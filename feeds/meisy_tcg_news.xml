@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @Meisy_TCG_News</title>
+  <link>https://x.com/Meisy_TCG_News</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/meisy_tcg_news.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @Meisy_TCG_News on X (auto-generated RSS)</description>
+  <lastBuildDate>Wed, 23 Dec 2026 05:09:52 +0000</lastBuildDate>
+  <language>ja</language>
+</channel>
+</rss>
