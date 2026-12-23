@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @techniahqrobot</title>
+  <link>https://x.com/techniahqrobot</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/techniahqrobot.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @techniahqrobot on X (auto-generated RSS)</description>
+  <lastBuildDate>Wed, 23 Dec 2026 13:25:33 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Everyone is talking about which company will build the best humanoid robot. I think an equally interesting race is happening behind the har…</title>
+    <link>https://x.com/techniahqrobot/status/2135727802670338290</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135727802670338290</guid>
+    <pubDate>Wed, 23 Dec 2026 13:22:42 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Everyone is talking about which company will build the best humanoid robot. I think an equally interesting race is happening behind the hardware.<br><br>Who will build the best robot brain?<br><br>From Physical Intelligence and Google DeepMind to Figure AI, NVIDIA, Skild AI, AGIBOT, Unitree</p><p>訳: 誰が最高のヒューマノイドロボットを作るか、みんな話題にしています。でも、ハードウェアの背後でも、同じくらい興味深い競争が起きていると思います。<br><br>誰が最高のロボットの頭脳を作るのでしょうか？<br><br>Physical IntelligenceやGoogle DeepMindから、Figure AI、NVIDIA、Skild AI、AGIBOT、Unitree、Robbyantまで、各社が、ロボットに指示を理解させ、周囲を認識させ、身体を使った作業を実行させるためのAIモデルを開発しています。<br><br>自社のロボット向けに知能を開発している企業もあれば、異なるロボットの身体に対応できる汎用モデルを開発している企業もあります。<br><br>一方、OpenVLA、SmolVLA、Octo、RDT-1Bといったオープンモデルは、研究者や独立系開発者に、別の道を開いています。<br><br>この競争が特に興味深いのは、最高のロボットハードウェアを作る企業が、最終的には別の企業が開発した知能に頼ることになるかもしれない点です。<br><br>ロボットの頭脳を開発するさまざまなプレイヤーを知ってもらうため、この分野の全体像をまとめました。<br><br>2027年にはロボット向けの支配的なAIモデルが登場するのでしょうか。それとも、ロボットごとに根本的に異なる頭脳が必要になるのでしょうか？</p><p><img src="https://pbs.twimg.com/media/HaOhHRkXAAAY2Yx.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2135727802670338290">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: A robotics company in Canada wants its own robots to build its next generation of robots. 18 months ago, AXIBO set out …</title>
+    <link>https://x.com/techniahqrobot/status/2135676842438733838</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135676842438733838</guid>
+    <pubDate>Wed, 23 Dec 2026 10:00:12 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>A robotics company in Canada wants its own robots to build its next generation of robots.<br><br>18 months ago, AXIBO set out to build one humanoid. They ended up building five.<br><br>The idea is to develop a shared platform capable of supporting different robotic embodiments without</p><p>訳: カナダのロボット企業は、次世代のロボットを自社のロボットに作らせたいと考えている。<br><br>18か月前、AXIBOは人型ロボットを1台作ることに着手した。結果的に作ったのは5台だった。<br><br>その狙いは、毎回ゼロから作り直すことなく、さまざまなロボットの形態に対応できる共通プラットフォームを開発することだ。<br><br>2027年には、同社のモジュール式ロボット「Junior」が研究機関やロボット開発者、そして同社自身の生産ラインに届く。<br><br>自社が販売するロボットを使って、人型ロボットメーカーが生産規模を拡大する姿を想像してみてほしい。<br><br>これは人型ロボット業界で最大の製造上の強みになるだろうか？</p><p><img src="https://pbs.twimg.com/media/HaNywhkW8AAE9z6.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135676842438733838">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: Here's what most people missed about Figure AI's latest announcement. The 400 humanoid robots are impressive, but the m…</title>
+    <link>https://x.com/techniahqrobot/status/2135630361723900305</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135630361723900305</guid>
+    <pubDate>Wed, 23 Dec 2026 06:55:30 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Here's what most people missed about Figure AI's latest announcement.<br><br>The 400 humanoid robots are impressive, but the most interesting part is what happens when one of them fails.<br><br>Inside The Loop, Figure's new reinforcement learning research facility, 400 Figure 03 humanoids</p><p>訳: Figure AIの最新発表で、多くの人が見落とした点を紹介します。<br><br>400台のヒューマノイドロボットは確かに印象的ですが、最も興味深いのは、そのうちの1台が失敗したときに何が起きるかです。<br><br>Figureの新たな強化学習研究施設「Inside The Loop」では、400台のFigure 03ヒューマノイドが、日常の家事を自律的にこなしています。<br><br>5分ごとに、全台が成功と失敗のデータをアップロードします。<br><br>Figureは、このデータを使って最大規模のAIモデルを微調整し、その後、OTAアップデートを通じて更新されたポリシーを400台すべてに展開します。<br><br>1台のヒューマノイドが犯したミスが、残る399台の能力向上につながる可能性があるのです。<br><br>これを、工場や倉庫、そして将来的には人々の家庭で稼働する何千台ものロボットに広げて想像してみてください。<br><br>あらゆる物理的な相互作用が、学習の機会になり得ます。<br><br>ヒューマノイドロボット分野では、実世界での経験をどれだけ素早くロボットの能力向上につなげられるかが、企業の競争優位をますます左右する時代に入っていると思います。<br><br>何千台ものヒューマノイドを導入している企業なら、ロボットが役に立つ仕事をこなす一方で、貴重な学習データを生み出せる可能性があります。<br><br>もちろん、異なる環境間でスキルを転移させることは、依然として大きな技術的課題です。<br><br>だからこそ、Figureのアプローチは注目に値します。<br><br>一度も見たことのないロボットたちの経験によって、ますます能力が高まるヒューマノイドロボットを購入する姿を想像してみてください。<br><br>今後数年で、稼働台数が最も多い企業は、競合他社にどれほどの優位性を持つことになるのでしょうか？</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135630245021499392/img/EScLwluLIY07UyO9.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135630361723900305">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I'd love to see someone turn this into a wearable controller for robots. HeyPCB reconstructed a smart ring inspired by the Oura Ring 4 and …</title>
+    <link>https://x.com/techniahqrobot/status/2135503152287739930</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135503152287739930</guid>
+    <pubDate>Tue, 22 Dec 2026 22:30:01 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>I'd love to see someone turn this into a wearable controller for robots.<br><br>HeyPCB reconstructed a smart ring inspired by the Oura Ring 4 and made the entire hardware design editable directly in your browser.<br><br>You can modify the PCB, sensors, processor, battery, mechanical assembly</p><p>訳: これをロボット用のウェアラブルコントローラーにする人が現れたら、ぜひ見てみたいです。<br><br>HeyPCBはOura Ring 4に着想を得たスマートリングを再現し、ハードウェア設計全体をブラウザ上で直接編集できるようにしました。<br><br>PCB、センサー、プロセッサー、バッテリー、機械的な組み立て構造、さらにはワイヤレス充電ドックまで変更できます。<br><br>このリングをカスタマイズして、指のジェスチャーでロボットハンドを操作する姿を想像してみてください。<br><br>これをベースに、面白いプロジェクトをいくらでも作れそうです。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134760762719805441/img/9lezS8acNYrBCH_B.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135503152287739930">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>All 1,000 companies are listed here by category.</title>
+    <link>https://x.com/techniahqrobot/status/2135480811420057762</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135480811420057762</guid>
+    <pubDate>Tue, 22 Dec 2026 21:01:15 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>All 1,000 companies are listed here by category.</p><p>訳: 全1,000社がカテゴリー別にこちらに掲載されています。<br>https://t.co/79TySBxruL</p><p><a href="https://techniahqrobot.com/companies/">techniahqrobot.com/companies/</a></p><p><a href="https://x.com/techniahqrobot/status/2135480811420057762">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-Ada taking first place on RoboColiseum II without any prior practice runs is pretty impressive. I also like that the benchmark tests th…</title>
+    <link>https://x.com/techniahqrobot/status/2135473141149503733</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135473141149503733</guid>
+    <pubDate>Tue, 22 Dec 2026 20:30:46 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>GPT-Ada taking first place on RoboColiseum II without any prior practice runs is pretty impressive.<br><br>I also like that the benchmark tests the same tasks across different robot embodiments.<br><br>With 50 tasks ranging from folding clothes to plugging in cables, we're getting a better</p><p>訳: GPT-Adaが事前の練習なしでRoboColiseum IIで首位に立ったのは、なかなかすごい。<br><br>同じタスクを異なるロボットの形態でテストするベンチマークなのも気に入っている。<br><br>服を畳むことからケーブルを差し込むことまで、50のタスクを通じて、汎用モデルをより適切に比較できるようになってきている。</p><p><a href="https://x.com/techniahqrobot/status/2135473141149503733">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Instead of spending hours searching across the internet to discover robotics companies, you now have 1,000 of them in one place, organized …</title>
+    <link>https://x.com/techniahqrobot/status/2135425164623933817</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135425164623933817</guid>
+    <pubDate>Tue, 22 Dec 2026 17:20:08 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Instead of spending hours searching across the internet to discover robotics companies, you now have 1,000 of them in one place, organized alphabetically.<br><br>I made this global robotics map to make discovery easier.<br><br>It brings together companies across Physical AI, Embodied AI and</p><p>訳: これまで何時間もかけてネット上を探し回ってロボット関連企業を見つける必要はありません。今では、1,000社がアルファベット順に整理され、一か所にまとまっています。<br><br>見つけやすくするために、この世界のロボット企業マップを作りました。<br><br>Physical AI、Embodied AI、ヒューマノイドロボットの分野の企業を、1枚の画像にまとめています。<br><br>Unitree、Figure AI、AGIBOT、Boston Dynamics、Teslaから、NVIDIA、Physical Intelligence、Skild AI、ROBOTIS、Fourier、Apptronik、そしてあまり知られていない数百社まで。<br><br>ロボット分野で働いている方や、この業界をもっとよく知りたい方にとって、かなりの時間を節約できるはずです。<br><br>おなじみの名前もいくつか見つかるでしょうし、存在すら知らなかった企業もたくさん見つかるはずです。<br><br>あとで見られるように保存しておいてください。あちこち検索する必要はありません。<br><br>しかも、これは1,000社だけです。<br><br>ロボット分野で取り組んでいる企業は、ほかにもたくさんあり、その多くはまだ私たちが聞いたことすらないでしょう。<br><br>ヒューマノイドを開発している企業もあれば、その能力を高めるためのハードウェアやAIを開発している企業もあります。<br><br>2027年はヒューマノイドロボットにとって大きな飛躍の年になる気がします。</p><p><img src="https://pbs.twimg.com/media/HaKN3JdXMAEUKjv.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2135425164623933817">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>This might be one of the most important steps toward general-purpose humanoid robots. Figure just introduced The Loop. 400 F.03 robots auto…</title>
+    <link>https://x.com/techniahqrobot/status/2135406854226284600</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135406854226284600</guid>
+    <pubDate>Tue, 22 Dec 2026 16:07:22 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>This might be one of the most important steps toward general-purpose humanoid robots.<br><br>Figure just introduced The Loop.<br><br>400 F.03 robots autonomously perform a household task. <br><br>Every five minutes, the fleet shares its successes and failures to improve the models before updated</p><p>訳: これは、汎用ヒューマノイドロボットの実現に向けた、最も重要な一歩の一つになるかもしれません。<br><br>Figureが「The Loop」を発表しました。<br><br>400台のF.03ロボットが、家事を自律的にこなします。<br><br>5分ごとにロボット群が成功例と失敗例を共有し、モデルを改善。更新されたポリシーは、400台すべてのロボットに展開されます。<br><br>ここで、何百万人ものヒューマノイドが互いの経験から学ぶ姿を想像してみてください。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135406854226284600">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: Humanoid robots are now sorting the packages people order online in China. ROBOTERA's M7 humanoids are working inside C…</title>
+    <link>https://x.com/techniahqrobot/status/2135345155423052042</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135345155423052042</guid>
+    <pubDate>Tue, 22 Dec 2026 12:02:12 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Humanoid robots are now sorting the packages people order online in China.<br><br>ROBOTERA's M7 humanoids are working inside China Post logistics sorting centers, with up to 45 robots deployed at a single location in Hangzhou.<br><br>According to ROBOTERA, sorting efficiency exceeds 1,500</p><p>訳: 中国では今、人型ロボットが人々がネットで注文した荷物を仕分けしている。<br><br>ROBOTERAの人型ロボットM7は、中国郵政の物流仕分けセンターで稼働しており、杭州の1拠点には最大45台が配備されている。<br><br>ROBOTERAによると、仕分け効率は1時間あたり1,500個を超える。<br><br>このロボットは1万種類以上の商品を認識でき、5本指のダイレクトドライブ式ハンドで壊れやすい荷物を扱い、自動搬送車（AGV）に荷物を移載できる。<br><br>ROBOTERAは中国郵政およびSFエクスプレスと提携している。<br><br>現在、同社のロボットは全国5つの省・市にまたがる15か所以上の物流拠点で稼働している。<br><br>既存の仕分けラインで、こうした人型ロボットがAGVと一緒に働く姿を見るのが好きだ。<br><br>次に荷物が届いたとき、あなたの荷物の仕分けを人型ロボットが手伝っていたかもしれない。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135345058425479168/img/oYReyoGqxlOkPEOq.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135345155423052042">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Take humanoid robot makers out of the equation and the US leads China by $7.5 billion in robotics and Physical AI funding in 2026. Include …</title>
+    <link>https://x.com/techniahqrobot/status/2135239521113407752</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135239521113407752</guid>
+    <pubDate>Tue, 22 Dec 2026 05:02:27 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Take humanoid robot makers out of the equation and the US leads China by $7.5 billion in robotics and Physical AI funding in 2026.<br><br>Include them and China takes the lead.<br><br>As of December 2026, Chinese robotics and Physical AI companies raised $16.6 billion, compared with $16.4</p><p>訳: ヒューマノイドロボットメーカーを除外すると、2026年のロボティクスとPhysical AIへの資金調達額で、米国は中国を75億ドル上回っている。<br><br>含めると、中国が首位に立つ。<br><br>2026年12月時点で、中国のロボティクス・Physical AI企業の資金調達額は166億ドルに達し、米国の164億ドルを上回った。<br><br>次に、ヒューマノイドロボットメーカーだけに絞って見てみよう。<br><br>中国：96億ドル。米国：19億ドル。ドイツ：14億ドル。<br><br>中国のヒューマノイドメーカーが集めた資金は、米国の同業他社の約5倍に上った。<br><br>特に興味深いのは、その資金の配分の違いだ。<br><br>ヒューマノイドメーカーがロボティクス・Physical AI分野全体の資金調達額に占める割合は、中国で約58%なのに対し、米国ではわずか12%だ。<br><br>これは、ロボティクスの未来に対する賭け方が大きく異なることを示している。<br><br>本当に知りたいのは、これほど多くの資金を集めた企業のうち、どれだけが、企業にとって実際に購入し、日々使いたいと思えるロボットを生み出せるかということだ。<br><br>中国の資金調達面での優位性は、実社会でのヒューマノイドロボットの普及におけるリードにつながると考えるだろうか？</p><p><img src="https://pbs.twimg.com/media/HaHlBpFXwAAtHb-.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135239521113407752">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Where are humanoid robots actually being used? Beyond the viral videos of robots running, dancing and performing backflips, humanoids are a…</title>
+    <link>https://x.com/techniahqrobot/status/2135199731957592132</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135199731957592132</guid>
+    <pubDate>Tue, 22 Dec 2026 02:24:20 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Where are humanoid robots actually being used?<br><br>Beyond the viral videos of robots running, dancing and performing backflips, humanoids are already being deployed or tested across eight different sectors.<br><br>• Automotive: Figure robots handling automotive components at BMW.<br><br>•</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135199694057832448/img/M_u1nt9GnYgUw46e.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135199731957592132">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: From harnessed prototypes to standing flips in just two years. 2024 → 2025 → 2026 Humanoid robots are progressing faste…</title>
+    <link>https://x.com/techniahqrobot/status/2135153360026370342</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135153360026370342</guid>
+    <pubDate>Mon, 21 Dec 2026 23:20:04 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>From harnessed prototypes to standing flips in just two years.<br><br>2024 → 2025 → 2026<br><br>Humanoid robots are progressing faster than most people expected.<br><br>Hardware, control and training are all accelerating at the same time.<br><br>Which year do you think marks the real turning point?</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135153325746089984/img/0Te-9rDP0fJ6kW6A.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135153360026370342">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: OpenAI’s GPT-Ada controlled a robot performing household and manufacturing tasks. What stands out is its ability to han…</title>
+    <link>https://x.com/techniahqrobot/status/2135029821994356977</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135029821994356977</guid>
+    <pubDate>Mon, 21 Dec 2026 15:09:11 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>OpenAI’s GPT-Ada controlled a robot performing household and manufacturing tasks.<br><br>What stands out is its ability to handle unfamiliar objects and complete tasks it had never encountered during training.<br><br> That's a promising step toward general-purpose robotics.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135029821994356977">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>What happens when humanoid robots become as easy to buy as smartphones? robotics company PrimeBot (Qiyuan Robotics) is already taking steps…</title>
+    <link>https://x.com/techniahqrobot/status/2135002162878939420</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2135002162878939420</guid>
+    <pubDate>Mon, 21 Dec 2026 13:19:16 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>What happens when humanoid robots become as easy to buy as smartphones?<br><br>robotics company PrimeBot (Qiyuan Robotics) is already taking steps in that direction, with its first overseas shipments of personal robots beginning in December 2026.<br><br>Look closely at the production</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135002079190011904/img/alggDWPHq-rpIW5R.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2135002162878939420">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Most people are looking at who is still in first place. I think the bigger story is how fast the gap is closing. Between H1 and Q3 2026, AG…</title>
+    <link>https://x.com/techniahqrobot/status/2134968619339534365</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134968619339534365</guid>
+    <pubDate>Mon, 21 Dec 2026 11:05:59 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Most people are looking at who is still in first place.<br><br>I think the bigger story is how fast the gap is closing.<br><br>Between H1 and Q3 2026, AGIBOT’s share of global humanoid shipments fell from 43.1% to 28.8%, while Unitree moved from 31.1% to 26.1%.<br><br>That means AGIBOT’s lead over</p><p><img src="https://pbs.twimg.com/media/HaDupCzXwAAuuFH.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2134968619339534365">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: This four-finger robotic hand lifted a 24 kg dumbbell. Do humanoid robots really need five fingers? South Korean roboti…</title>
+    <link>https://x.com/techniahqrobot/status/2134810821406450113</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134810821406450113</guid>
+    <pubDate>Mon, 21 Dec 2026 00:38:57 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>This four-finger robotic hand lifted a 24 kg dumbbell. Do humanoid robots really need five fingers?<br><br>South Korean robotics company TESOLLO is exploring a different approach to robotic manipulation with a reconfigurable four-finger gripper featuring 18 degrees of freedom.<br><br>Two</p><p><img src="https://pbs.twimg.com/media/HaBfICUWIAETBIr.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134810821406450113">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: Yaskawa, one of Japan's industrial robotics pioneers, is reportedly preparing to launch an AI-powered humanoid robot in…</title>
+    <link>https://x.com/techniahqrobot/status/2134698486918492568</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134698486918492568</guid>
+    <pubDate>Sun, 20 Dec 2026 17:12:34 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Yaskawa, one of Japan's industrial robotics pioneers, is reportedly preparing to launch an AI-powered humanoid robot in 2028, with a dedicated development division opening in March 2027.<br><br>Long before humanoid robots became a race between China and the United States, Japan was</p><p><img src="https://pbs.twimg.com/media/HZ_49TqWQAAGJIY.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134698486918492568">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I doubled my robotics directory from 200 to 400 companies and I’m starting to think the industry is running out of names. DexForce, Dex-Lab…</title>
+    <link>https://x.com/techniahqrobot/status/2134655143484309512</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134655143484309512</guid>
+    <pubDate>Sun, 20 Dec 2026 14:20:20 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>I doubled my robotics directory from 200 to 400 companies and I’m starting to think the industry is running out of names.<br><br>DexForce, Dex-Lab, Dexman. ai, Dexmate, Dexory, DexRobot and Dexterity are seven different companies sitting right next to each other.<br><br>Imagine telling</p><p><img src="https://pbs.twimg.com/media/HZ_RiMRWUAAGYX2.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2134655143484309512">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: Human video is the biggest untapped data source for robotics and US data companies are turning it into gold. Another co…</title>
+    <link>https://x.com/techniahqrobot/status/2134535442473075135</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134535442473075135</guid>
+    <pubDate>Sun, 20 Dec 2026 06:24:41 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Human video is the biggest untapped data source for robotics and US data companies are turning it into gold.<br><br>Another company just dropped something worth paying attention to. <br><br>Hub introduced HubWorld.<br><br>HubWorld shows what happens when you train on real-world, in-the-wild data</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134448229244903424/img/HxJdrlFeI-5xr54C.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134535442473075135">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I just found out my account has been flagged as spam. How is that possible? I post around 6 times a day and leave fewer than 20 comments. I…</title>
+    <link>https://x.com/techniahqrobot/status/2134410410073927772</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134410410073927772</guid>
+    <pubDate>Sat, 19 Dec 2026 22:07:51 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>I just found out my account has been flagged as spam. How is that possible?<br>I post around 6 times a day and leave fewer than 20 comments. Is this considered spam now?<br><br>My Under the Hood report shows no account-level spam label, only a few isolated post labels. Can someone check</p><p><img src="https://pbs.twimg.com/media/HZ7y83oWgAAMzIW.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2134410410073927772">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I wasn't expecting a badminton robot to be capable of sustaining a rally for 1,452 consecutive shots. The XA1 tracks the shuttlecock in rea…</title>
+    <link>https://x.com/techniahqrobot/status/2134391149779427573</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134391149779427573</guid>
+    <pubDate>Sat, 19 Dec 2026 20:51:19 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>I wasn't expecting a badminton robot to be capable of sustaining a rally for 1,452 consecutive shots.<br><br>The XA1 tracks the shuttlecock in real time, predicts where it's heading and moves into position to return the shot.<br><br>What's impressive is how quickly the robot has to</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134391089691807744/img/ewPwlyd8VFqiZEHh.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134391149779427573">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>This could change everything Your next EV charging station might have wheels and a robotic arm. This robotic charging system combines a mob…</title>
+    <link>https://x.com/techniahqrobot/status/2134320287986458934</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134320287986458934</guid>
+    <pubDate>Sat, 19 Dec 2026 16:09:45 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>This could change everything <br><br>Your next EV charging station might have wheels and a robotic arm.<br><br>This robotic charging system combines a mobile battery unit called CUBE with SRT, a shape-shifting robot designed to handle charging connectors.<br><br>SRT retrieves the charging cable,</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134320233150025728/img/i6Sh2JsXwyOXBHat.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134320287986458934">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: The automotive industry might be the first to prove that legs are an expensive luxury for humanoid robots. Audi is test…</title>
+    <link>https://x.com/techniahqrobot/status/2134277824085217323</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134277824085217323</guid>
+    <pubDate>Sat, 19 Dec 2026 13:21:00 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>The automotive industry might be the first to prove that legs are an expensive luxury for humanoid robots.<br><br>Audi is testing wheeled humanoids developed by Agile Robots at its Ingolstadt plant in Germany.<br><br>The robot picks up automotive components and places them into designated</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134277707219226624/img/qppZwRkzAWGeUUtr.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134277824085217323">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The most expensive part of Tesla Optimus Gen 2 isn't its brain. It's its hands. According to Morgan Stanley's February 2025 estimates, the …</title>
+    <link>https://x.com/techniahqrobot/status/2134270375781429253</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134270375781429253</guid>
+    <pubDate>Sat, 19 Dec 2026 12:51:25 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>The most expensive part of Tesla Optimus Gen 2 isn't its brain. It's its hands.<br><br>According to Morgan Stanley's February 2025 estimates, the hardware alone costs between $50,000 and $60,000 per robot.<br><br>The hands account for $9,500, followed by the shoulders and waist at $7,800</p><p><img src="https://pbs.twimg.com/media/HZ5zl8rWcAAIVN_.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2134270375781429253">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: I'd really appreciate it if everyone took a moment to read this. OpenAI's new Astra model could introduce some extremel…</title>
+    <link>https://x.com/techniahqrobot/status/2134140570817716597</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134140570817716597</guid>
+    <pubDate>Sat, 19 Dec 2026 04:15:37 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>I'd really appreciate it if everyone took a moment to read this.<br><br>OpenAI's new Astra model could introduce some extremely serious security and privacy risks.<br><br>Anyone on the street could potentially film you entering your phone's passcode and upload that video to Astra to</p><p><a href="https://x.com/techniahqrobot/status/2134140570817716597">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: This might be the beginning of humanoid robots building other humanoid robots. The footage shows robots handling circui…</title>
+    <link>https://x.com/techniahqrobot/status/2134108240061325526</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134108240061325526</guid>
+    <pubDate>Sat, 19 Dec 2026 02:07:08 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>This might be the beginning of humanoid robots building other humanoid robots.<br><br>The footage shows robots handling circuit boards, positioning mechanical components, manipulating tools and performing assembly tasks across multiple workstations.<br><br>Imagine humanoid manufacturers</p><p><img src="https://pbs.twimg.com/media/HZ3gIYRX0AEJjjp.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134108240061325526">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SuperSONIC could be the FSD equivalent for humanoid robots. Tested in unfamiliar buildings, these humanoids autonomously climb stairs, navi…</title>
+    <link>https://x.com/techniahqrobot/status/2134018234282029188</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2134018234282029188</guid>
+    <pubDate>Fri, 18 Dec 2026 20:09:29 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>SuperSONIC could be the FSD equivalent for humanoid robots.<br><br>Tested in unfamiliar buildings, these humanoids autonomously climb stairs, navigate obstacles, manipulate objects and open doors using a single RGB-based neural network guided by language and visual prompts.<br><br>The entire</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133983432481112064/img/k6a3N6qOPuTBv34I.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2134018234282029188">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: 85% of global humanoid robot shipments in Q3 2026 came from just five Chinese companies. More than 16,000 humanoid robo…</title>
+    <link>https://x.com/techniahqrobot/status/2133888775818215871</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133888775818215871</guid>
+    <pubDate>Fri, 18 Dec 2026 11:35:04 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>85% of global humanoid robot shipments in Q3 2026 came from just five Chinese companies.<br><br>More than 16,000 humanoid robots were shipped worldwide during the quarter, according to Counterpoint Research.<br><br>Here's how the global market was distributed:<br><br>AGIBOT: 28.8%<br>Unitree: 26.1%</p><p><img src="https://pbs.twimg.com/media/HZ0YhsDWAAAgGl5.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2133888775818215871">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @techniahqrobot: Nearly one in three humanoid robots shipped globally in H1 2026 was destined for entertainment. I didn't see that comin…</title>
+    <link>https://x.com/techniahqrobot/status/2133778883010801826</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133778883010801826</guid>
+    <pubDate>Fri, 18 Dec 2026 04:18:24 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Nearly one in three humanoid robots shipped globally in H1 2026 was destined for entertainment. I didn't see that coming.<br><br>Here's the breakdown of global shipments by intended use:<br><br>33.6% Entertainment &amp;amp; performance 27.0% Data production &amp;amp; research 19.0% Service &amp;amp; guidance <br>12.8%</p><p><img src="https://pbs.twimg.com/media/HZy0lTZWkAEuGjk.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2133778883010801826">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>France’s robotics ecosystem is much bigger than most people realize. 102 companies, 54 municipalities and 12 regions represented in this ma…</title>
+    <link>https://x.com/techniahqrobot/status/2133650660117614890</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133650660117614890</guid>
+    <pubDate>Thu, 17 Dec 2026 19:48:53 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>France’s robotics ecosystem is much bigger than most people realize.<br><br>102 companies, 54 municipalities and 12 regions represented in this mapping of humanoids, Physical AI, Embodied AI and related robotics technologies.<br><br>Île-de-France alone accounts for 54 companies, followed by</p><p><img src="https://pbs.twimg.com/media/HZw_9l-XYAAggYV.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2133650660117614890">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Would you rather compete against a faster human or a robot that never gets tired? Just put four Robotera robots in there, and you'll make e…</title>
+    <link>https://x.com/techniahqrobot/status/2133608164188696938</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133608164188696938</guid>
+    <pubDate>Thu, 17 Dec 2026 17:00:01 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Would you rather compete against a faster human or a robot that never gets tired?<br><br>Just put four Robotera robots in there, and you'll make enough money in one year for your entire bloodline to retire.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133608137177350145/img/be_t2eo0hZhxEi-j.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2133608164188696938">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I went back to the original Korean report about Boston Dynamics and those 10,000 Atlas robots. Hyundai Mobis is expected to manufacture the…</title>
+    <link>https://x.com/techniahqrobot/status/2133549833847763020</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133549833847763020</guid>
+    <pubDate>Thu, 17 Dec 2026 13:08:14 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>I went back to the original Korean report about Boston Dynamics and those 10,000 Atlas robots.<br><br>Hyundai Mobis is expected to manufacture the joint actuators and grippers. Samsung SDI and LG Energy Solution will reportedly supply the batteries.<br><br>Boston Dynamics wants its suppliers</p><p><img src="https://pbs.twimg.com/media/HZvkQx_WMAApS-j.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2133549833847763020">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Crazy! Every time you pause the video, the dog vanishes.</title>
+    <link>https://x.com/techniahqrobot/status/2133363997533524447</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133363997533524447</guid>
+    <pubDate>Thu, 17 Dec 2026 00:49:47 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Crazy! Every time you pause the video, the dog vanishes.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2133363997533524447">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Someone turned an IKEA RÅSKOG cart into a dual-arm mobile robot for around $660 in components. this open-source project combines two SO-101…</title>
+    <link>https://x.com/techniahqrobot/status/2133345490963964154</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133345490963964154</guid>
+    <pubDate>Wed, 16 Dec 2026 23:36:15 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Someone turned an IKEA RÅSKOG cart into a dual-arm mobile robot for around $660 in components.<br><br>this open-source project combines two SO-101 robotic arms, grippers, an omnidirectional three-wheel base, an RGB camera and a 288 Wh portable power station.<br><br>The robot weighs</p><p><img src="https://pbs.twimg.com/media/HW48LcjXsAApnYx.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2133345490963964154">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>12 robotics companies across 10 cities and 5 federal states in Germany. I've mapped a selection of German companies working on humanoid rob…</title>
+    <link>https://x.com/techniahqrobot/status/2133274489773244535</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133274489773244535</guid>
+    <pubDate>Wed, 16 Dec 2026 18:54:07 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>12 robotics companies across 10 cities and 5 federal states in Germany.<br><br>I've mapped a selection of German companies working on humanoid robots, including industrial applications, social robots and projects currently in development.<br><br>The map brings together established industrial</p><p><img src="https://pbs.twimg.com/media/HZrp1gAWsAEWkyu.jpg" alt=""></p><p><a href="https://x.com/techniahqrobot/status/2133274489773244535">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The next generation of robotics researchers might be working alongside humanoids like Origin F1. AheadForm is recruiting through its newly …</title>
+    <link>https://x.com/techniahqrobot/status/2133181207428898964</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133181207428898964</guid>
+    <pubDate>Wed, 16 Dec 2026 12:43:27 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>The next generation of robotics researchers might be working alongside humanoids like Origin F1.<br><br>AheadForm is recruiting through its newly announced Research Internship Program, covering artificial intelligence, robotics and human–robot interaction.<br><br>For me, human robot</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133179534866522112/img/6ZWBLToTA3NC7mnu.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2133181207428898964">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>This could be dangerous for humanity on many levels. People should start burning their confidential documents. Shredding them is no longer …</title>
+    <link>https://x.com/techniahqrobot/status/2133081759176634863</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2133081759176634863</guid>
+    <pubDate>Wed, 16 Dec 2026 06:08:16 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>This could be dangerous for humanity on many levels.<br><br>People should start burning their confidential documents. Shredding them is no longer enough.<br><br>By the way, I sell smokeless document incinerators. 😂</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132926060530675712/img/Q39clM3Jto9eb0jT.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2133081759176634863">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Despite all that.</title>
+    <link>https://x.com/techniahqrobot/status/2132954419301953653</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2132954419301953653</guid>
+    <pubDate>Tue, 15 Dec 2026 21:42:16 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Despite all that.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132954382916304897/img/wY-lx-X1jbbJ8IrI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2132954419301953653">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Physical AI and robotics have entered the economic discussions at the G20 Summit 2026 in Miami. South Korea outlined its investment plans i…</title>
+    <link>https://x.com/techniahqrobot/status/2132906197938569635</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2132906197938569635</guid>
+    <pubDate>Tue, 15 Dec 2026 18:30:39 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Physical AI and robotics have entered the economic discussions at the G20 Summit 2026 in Miami.<br><br>South Korea outlined its investment plans in semiconductor manufacturing, AI data centers and Physical AI.<br><br>The country also plans to revise regulations affecting robotics and</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132906126467309568/img/acSVuXHDN1XhvHBx.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2132906197938569635">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Armed robots were among the military technologies presented at the Indian Army Chief’s residence ahead of Vijay Diwas, which commemorates I…</title>
+    <link>https://x.com/techniahqrobot/status/2132901125355344303</link>
+    <guid isPermaLink="true">https://x.com/techniahqrobot/status/2132901125355344303</guid>
+    <pubDate>Tue, 15 Dec 2026 18:10:30 +0000</pubDate>
+    <dc:creator>@techniahqrobot</dc:creator>
+    <description><![CDATA[<p>Armed robots were among the military technologies presented at the Indian Army Chief’s residence ahead of Vijay Diwas, which commemorates India’s victory in the 1971 war.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132460406916403200/img/Z8crdEKERAxNF1IH.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/techniahqrobot/status/2132901125355344303">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
