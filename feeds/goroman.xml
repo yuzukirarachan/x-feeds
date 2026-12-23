@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @GOROman</title>
+  <link>https://x.com/GOROman</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/goroman.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @GOROman on X (auto-generated RSS)</description>
+  <lastBuildDate>Wed, 23 Dec 2026 06:18:35 +0000</lastBuildDate>
+  <language>ja</language>
+</channel>
+</rss>
