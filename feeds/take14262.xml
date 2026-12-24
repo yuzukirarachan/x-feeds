@@ -5,7 +5,327 @@
   <link>https://x.com/take14262</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/take14262.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @take14262 on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 23 Dec 2026 17:33:36 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 07:15:47 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>なんだかんだ言ってるけど結局何か利点がなければ(速度など)僕は使わない方針かなぁ V4.1 Flashって1214でもドジをしたりいろいろやらかすけどecoやultrafastがあってめっちゃ使えたりめっちゃ早く、そこそこ頭いいっていうとこがV4.1 Flashのいいところ。 …</title>
+    <link>https://x.com/take14262/status/2135994592784781410</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135994592784781410</guid>
+    <pubDate>Thu, 24 Dec 2026 07:02:50 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>なんだかんだ言ってるけど結局何か利点がなければ(速度など)僕は使わない方針かなぁ<br>V4.1 Flashって1214でもドジをしたりいろいろやらかすけどecoやultrafastがあってめっちゃ使えたりめっちゃ早く、そこそこ頭いいっていうとこがV4.1 Flashのいいところ。<br>Hy4.1</p><p><a href="https://x.com/take14262/status/2135994592784781410">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>V4.1 Flashより半分の性能を半分のパラメーターで実現しているのはすごいと思うけど、それだけなんだよね... しかも220Bって言っても実際のアクティブは約12BのMoEで、さらに半分近くがEngramだから、純粋な推論規模としてはもっと小さいと思ってる(ここはV4.1 …</title>
+    <link>https://x.com/take14262/status/2135993318496686082</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135993318496686082</guid>
+    <pubDate>Thu, 24 Dec 2026 06:57:46 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>V4.1 Flashより半分の性能を半分のパラメーターで実現しているのはすごいと思うけど、それだけなんだよね...<br>しかも220Bって言っても実際のアクティブは約12BのMoEで、さらに半分近くがEngramだから、純粋な推論規模としてはもっと小さいと思ってる(ここはV4.1 Flash1214と一緒)<br><br>よく考えてみればV4.1</p><p><a href="https://x.com/take14262/status/2135993318496686082">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hy4.1に期待を寄せていたけどコーディングだとV4.1Flash 1214以下か... Hy4 Flashの時も1017以下だったしやっぱサブエージェント用に使うとか良さそう まあ僕はK3.2 Flash＋V4.1Flash 1214が今のベストな組み合わせだと思ってる...</title>
+    <link>https://x.com/take14262/status/2135963787853484459</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135963787853484459</guid>
+    <pubDate>Thu, 24 Dec 2026 05:00:25 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>Hy4.1に期待を寄せていたけどコーディングだとV4.1Flash 1214以下か...<br>Hy4 Flashの時も1017以下だったしやっぱサブエージェント用に使うとか良さそう<br>まあ僕はK3.2 Flash＋V4.1Flash 1214が今のベストな組み合わせだと思ってる...</p><p><a href="https://x.com/take14262/status/2135963787853484459">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>マジでそれ Museって人々に馴染みやすい作りになっているけど課金しようがしまいがモデル性能も大して変わらないしなぁ（SOTAモデルのレベルが上がりすぎて相対的にSpark1.3 とWonderの差が小さく見えるっていう理由）</title>
+    <link>https://x.com/take14262/status/2135962234279072146</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135962234279072146</guid>
+    <pubDate>Thu, 24 Dec 2026 04:54:15 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>マジでそれ<br>Museって人々に馴染みやすい作りになっているけど課金しようがしまいがモデル性能も大して変わらないしなぁ（SOTAモデルのレベルが上がりすぎて相対的にSpark1.3 とWonderの差が小さく見えるっていう理由）</p><p><a href="https://x.com/take14262/status/2135962234279072146">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hermes Agentなぁ... 別に複数のパソコンノードを動かすことはどのエージェントハーネスでもできたし、ハーネスの性能はOpenCodeなどの下らへんでDSHやClaudeとより自律性能や成果物の品質が悪いことが多いからもう使ってないかなぁ。</title>
+    <link>https://x.com/take14262/status/2135959952544129367</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135959952544129367</guid>
+    <pubDate>Thu, 24 Dec 2026 04:45:11 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>Hermes Agentなぁ...<br>別に複数のパソコンノードを動かすことはどのエージェントハーネスでもできたし、ハーネスの性能はOpenCodeなどの下らへんでDSHやClaudeとより自律性能や成果物の品質が悪いことが多いからもう使ってないかなぁ。</p><p><a href="https://x.com/take14262/status/2135959952544129367">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @TencentAI_News: We open-sourced Hy4.1 flash, delivering Hy4-level performance at $0.07/M input and $0.281/M output. Built for fast, hig…</title>
+    <link>https://x.com/TencentAI_News/status/2135956130430157126</link>
+    <guid isPermaLink="true">https://x.com/TencentAI_News/status/2135956130430157126</guid>
+    <pubDate>Thu, 24 Dec 2026 04:30:00 +0000</pubDate>
+    <dc:creator>@TencentAI_News</dc:creator>
+    <description><![CDATA[<p>We open-sourced Hy4.1 flash, delivering Hy4-level performance at $0.07/M input and $0.281/M output.<br><br>Built for fast, high-frequency work, it upgrades daily office tasks, frontend code, and computer use, reaching 74.9% on OSWorld 2.1 with higher token efficiency.<br><br>BF16 and INT4</p><p>訳: Hy4.1 flashをオープンソースとして公開しました。入力$0.07/M、出力$0.281/MでHy4レベルの性能を実現します。<br><br>高速かつ高頻度の作業向けに設計され、日々のオフィス業務、フロントエンドのコード作成、コンピューター操作を強化。OSWorld 2.1で74.9%を達成し、トークン効率も向上しています。<br><br>vLLMとSGLang向けのBF16およびINT4の重みは初日から利用可能で、OpenRouter、OpenCode、Hermes Agent、Tencent Cloud TokenHubでAPIアクセスも提供しています。<br><br>重み: https://t.co/bgEpaxgeaz<br>リポジトリ:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135929995268874240/img/JbrzdyxgM2i5OPrL.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TencentAI_News/status/2135956130430157126">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @aitrackerbot: Tencent released open weights for hy4.1-flash on Hugging Face. 🔥 • 12B active parameters per token, 220B total • Accepts …</title>
+    <link>https://x.com/aitrackerbot/status/2135951289242538325</link>
+    <guid isPermaLink="true">https://x.com/aitrackerbot/status/2135951289242538325</guid>
+    <pubDate>Thu, 24 Dec 2026 04:10:46 +0000</pubDate>
+    <dc:creator>@aitrackerbot</dc:creator>
+    <description><![CDATA[<p>Tencent released open weights for hy4.1-flash on Hugging Face. 🔥<br><br>• 12B active parameters per token, 220B total<br>• Accepts text and image inputs, generates text<br>• Context window of up to 1M tokens<br>Also public: Hy4.1-flash-INT4.</p><p>訳: TencentがHugging Faceでhy4.1-flashのオープンウェイトを公開しました。🔥<br><br>• トークンあたりのアクティブパラメータ数は12B、総パラメータ数は220B<br>• テキストと画像を入力として受け付け、テキストを生成<br>• 最大100万トークンのコンテキストウィンドウ<br>Hy4.1-flash-INT4も公開されています。</p><p><img src="https://pbs.twimg.com/media/HaRsYFvWQAADwTn.jpg" alt=""></p><p><a href="https://x.com/aitrackerbot/status/2135951289242538325">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これ僕も同じこと思ってたけどちょっと違うらしい $200分使えるにはDevinのクラウドエージェントを$200分使えるってことと、どうやらGPTのサブスクでしかその$200は使えないっぽい... 謎（）</title>
+    <link>https://x.com/take14262/status/2135917690174996595</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135917690174996595</guid>
+    <pubDate>Thu, 24 Dec 2026 01:57:15 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>これ僕も同じこと思ってたけどちょっと違うらしい<br>$200分使えるにはDevinのクラウドエージェントを$200分使えるってことと、どうやらGPTのサブスクでしかその$200は使えないっぽい...<br>謎（）</p><p><a href="https://x.com/take14262/status/2135917690174996595">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>確定申告ってSOTAレベルのモデルのほうがいいと思うんだが果たしてMuse Spark1.3やMuse Wonderにできるのか...? Muse WonderがMuseの中で最上位といっても他社のベンチでだいぶ遅れをとっていて(多分今だと Helium mediumくらい？)…</title>
+    <link>https://x.com/take14262/status/2135909193618178325</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135909193618178325</guid>
+    <pubDate>Thu, 24 Dec 2026 01:23:29 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>確定申告ってSOTAレベルのモデルのほうがいいと思うんだが果たしてMuse Spark1.3やMuse Wonderにできるのか...?<br>Muse WonderがMuseの中で最上位といっても他社のベンチでだいぶ遅れをとっていて(多分今だと Helium mediumくらい？)だいぶ厳しかったきがするけど()</p><p><a href="https://x.com/take14262/status/2135909193618178325">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>昨日リークされていたHeliumのCyberが出たということはNeon2もそのうち出そう...？ できれば今日がいいけど明日ぐらいにプレゼントとしてしれっと出してきそう（ リセットもまだだから楽しみにしてるねGoogleさん...</title>
+    <link>https://x.com/take14262/status/2135886865983238227</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135886865983238227</guid>
+    <pubDate>Wed, 23 Dec 2026 23:54:46 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>昨日リークされていたHeliumのCyberが出たということはNeon2もそのうち出そう...？<br>できれば今日がいいけど明日ぐらいにプレゼントとしてしれっと出してきそう（<br>リセットもまだだから楽しみにしてるねGoogleさん...</p><p><a href="https://x.com/take14262/status/2135886865983238227">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT Plusに入ってるから$200分のクレジットもらえた！ Devin Maxが貰えると思ってたけどさすがに従量課金の方だったか... 期限は1カ月だかえらそこそこ早く使っていかないと減らないかも（）</title>
+    <link>https://x.com/take14262/status/2135875209337159703</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135875209337159703</guid>
+    <pubDate>Wed, 23 Dec 2026 23:08:27 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>GPT Plusに入ってるから$200分のクレジットもらえた！<br>Devin Maxが貰えると思ってたけどさすがに従量課金の方だったか...<br>期限は1カ月だかえらそこそこ早く使っていかないと減らないかも（）</p><p><img src="https://pbs.twimg.com/media/HaQnLqZboAAzpxG.jpg" alt=""></p><p><a href="https://x.com/take14262/status/2135875209337159703">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>やっぱ今日の夜中ごろにリセットされるのか...? Neonガンガン使っておいてよかった()</title>
+    <link>https://x.com/take14262/status/2135729409864982750</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135729409864982750</guid>
+    <pubDate>Wed, 23 Dec 2026 13:29:05 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>やっぱ今日の夜中ごろにリセットされるのか...?<br>Neonガンガン使っておいてよかった()</p><p><img src="https://pbs.twimg.com/media/HaOiksqbIAAxtSs.png" alt=""></p><p><a href="https://x.com/take14262/status/2135729409864982750">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>もしかしてPlusプランでGrok Botが使えるのって2週間だけかなぁ... でもPlusプランでも数回の会話で結構減ったからあまり使えないかも...</title>
+    <link>https://x.com/take14262/status/2135686487551447326</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135686487551447326</guid>
+    <pubDate>Wed, 23 Dec 2026 10:38:32 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>もしかしてPlusプランでGrok Botが使えるのって2週間だけかなぁ...<br>でもPlusプランでも数回の会話で結構減ったからあまり使えないかも...</p><p><a href="https://x.com/take14262/status/2135686487551447326">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>6.3 Astraっ出たばっかりの頃は頭いいしコスパも良くて（6.3 Astra Mediumで30分ぐらい回してもPlusの5時間制限の20%から25%）とても良かったんだけど、Chatモードとの統合で使用制限が減ったから評価が落ちたのかなぁって思ってる</title>
+    <link>https://x.com/take14262/status/2135572794901717364</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135572794901717364</guid>
+    <pubDate>Wed, 23 Dec 2026 03:06:45 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>6.3 Astraっ出たばっかりの頃は頭いいしコスパも良くて（6.3 Astra Mediumで30分ぐらい回してもPlusの5時間制限の20%から25%）とても良かったんだけど、Chatモードとの統合で使用制限が減ったから評価が落ちたのかなぁって思ってる</p><p><a href="https://x.com/take14262/status/2135572794901717364">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>この頃思うのはClaude3時代はClaudeの日本語力が評価されてた気がするけど だいぶ落ちてしまった... Geminiは昔も今も文章力で見ればSOTAレベルなのすごいと思う。 そしてGPTは文章力が低い...（）</title>
+    <link>https://x.com/take14262/status/2135540350836252770</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135540350836252770</guid>
+    <pubDate>Wed, 23 Dec 2026 00:57:50 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>この頃思うのはClaude3時代はClaudeの日本語力が評価されてた気がするけど<br>だいぶ落ちてしまった...<br>Geminiは昔も今も文章力で見ればSOTAレベルなのすごいと思う。<br>そしてGPTは文章力が低い...（）</p><p><a href="https://x.com/take14262/status/2135540350836252770">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>年末にリリースしていないのって本当にGrokぐらいな気がする... X検索にために渋々使ってるけどめっちゃ微妙... はやくGrok4.8を出してAnthoropicとOpenAIを余裕で超えてね...（）</title>
+    <link>https://x.com/take14262/status/2135525716724961587</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135525716724961587</guid>
+    <pubDate>Tue, 22 Dec 2026 23:59:41 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>年末にリリースしていないのって本当にGrokぐらいな気がする...<br>X検索にために渋々使ってるけどめっちゃ微妙...<br>はやくGrok4.8を出してAnthoropicとOpenAIを余裕で超えてね...（）</p><p><a href="https://x.com/take14262/status/2135525716724961587">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>個人的にAI ProとOpenDesign Go PlusとOpenKodo Goか最高だと思ってる。 確かに大手3社を全部課金しているのは賢い選択肢だと思うけど、費用がかかりすぎたり性能低下や制限が少なくなることがよくあるからオープンモデルを組み込んだほうが一番いいと思うんだ…</title>
+    <link>https://x.com/take14262/status/2135515201969811585</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135515201969811585</guid>
+    <pubDate>Tue, 22 Dec 2026 23:17:54 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>個人的にAI ProとOpenDesign Go PlusとOpenKodo Goか最高だと思ってる。<br><br>確かに大手3社を全部課金しているのは賢い選択肢だと思うけど、費用がかかりすぎたり性能低下や制限が少なくなることがよくあるからオープンモデルを組み込んだほうが一番いいと思うんだけど...</p><p><a href="https://x.com/take14262/status/2135515201969811585">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Pro 100でも全然使えないのか... 1万6千も課金しているユーザーなんだからOpenAIはPlusの5倍ぐらい使えるようにしろよ...（）</title>
+    <link>https://x.com/take14262/status/2135503798609264954</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135503798609264954</guid>
+    <pubDate>Tue, 22 Dec 2026 22:32:35 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>Pro 100でも全然使えないのか...<br>1万6千も課金しているユーザーなんだからOpenAIはPlusの5倍ぐらい使えるようにしろよ...（）</p><p><a href="https://x.com/take14262/status/2135503798609264954">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @opencode: Kimi K3.2 Flash is now available in OpenCode Go</title>
+    <link>https://x.com/opencode/status/2135397222821073210</link>
+    <guid isPermaLink="true">https://x.com/opencode/status/2135397222821073210</guid>
+    <pubDate>Tue, 22 Dec 2026 15:29:06 +0000</pubDate>
+    <dc:creator>@opencode</dc:creator>
+    <description><![CDATA[<p>Kimi K3.2 Flash is now available in OpenCode Go</p><p>訳: Kimi K3.2 FlashсЂїOpenCode GoсЂДтѕЕућетЈ»УЃйсЂФсЂфсѓісЂЙсЂЌсЂЪ</p><p><a href="https://x.com/opencode/status/2135397222821073210">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ついにOpenDeisginにもK3.2 Flashが来た！ と思ってみてみたらGo Plusで＄105ドル分あるらしい(7日間の推定リクエストは１２万回) さすがにV4.1 Flash ecoより枠は多くないけど、そこそこ性能がいいものを＄20支払うだけでこんなに使えるのめっ…</title>
+    <link>https://x.com/take14262/status/2135348320554135996</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135348320554135996</guid>
+    <pubDate>Tue, 22 Dec 2026 12:14:47 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>ついにOpenDeisginにもK3.2 Flashが来た！<br>と思ってみてみたらGo Plusで＄105ドル分あるらしい(7日間の推定リクエストは１２万回)<br>さすがにV4.1 Flash ecoより枠は多くないけど、そこそこ性能がいいものを＄20支払うだけでこんなに使えるのめっちゃいいなぁ。</p><p><img src="https://pbs.twimg.com/media/HaJHXu5a4AICiNj.jpg" alt=""></p><p><a href="https://x.com/take14262/status/2135348320554135996">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @OpenDesignJapan: Hello, Japan. 🇯🇵 OpenDesign 日本公式アカウントです。 デザインからアプリ開発、動画制作までAIでまるごと作れるワークスペースです。 これからは日本語でも、最新アップデートや活用Tipsをお届けしていきます！</title>
+    <link>https://x.com/OpenDesignJapan/status/2135343210193150315</link>
+    <guid isPermaLink="true">https://x.com/OpenDesignJapan/status/2135343210193150315</guid>
+    <pubDate>Tue, 22 Dec 2026 11:54:28 +0000</pubDate>
+    <dc:creator>@OpenDesignJapan</dc:creator>
+    <description><![CDATA[<p>Hello, Japan. 🇯🇵<br>OpenDesign 日本公式アカウントです。<br><br>デザインからアプリ開発、動画制作までAIでまるごと作れるワークスペースです。<br>これからは日本語でも、最新アップデートや活用Tipsをお届けしていきます！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135342004372672512/img/ZqORUFmPI44qxgSz.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/OpenDesignJapan/status/2135343210193150315">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @qoder_ai_ide: Kimi K3.2 Flash (@Kimi_Moonshot ) just landed in Qoder. 1M context. Native image &amp;amp; video support. And a 0.1× credit m…</title>
+    <link>https://x.com/qoder_ai_ide/status/2135320939411980456</link>
+    <guid isPermaLink="true">https://x.com/qoder_ai_ide/status/2135320939411980456</guid>
+    <pubDate>Tue, 22 Dec 2026 10:25:58 +0000</pubDate>
+    <dc:creator>@qoder_ai_ide</dc:creator>
+    <description><![CDATA[<p>Kimi K3.2 Flash (@Kimi_Moonshot ) just landed in Qoder. <br><br>1M context. Native image &amp;amp; video support.<br>And a 0.1× credit multiplier.<br><br>Explore a new codebase, squash a bug, write some tests. Repeat without sweating your credits.<br><br>Day 0 support. Happy hacking 🫡</p><p>訳: Kimi K3.2 Flash（@Kimi_Moonshot ）がQoderに登場しました。<br><br>100万トークンのコンテキスト。画像と動画をネイティブでサポート。<br>さらに、クレジット消費は0.1倍。<br><br>新しいコードベースを探索したり、バグを潰したり、テストを書いたり。クレジットを気にせず、何度でも繰り返せます。<br><br>リリース当日からの対応。思いっきりハックを楽しんで 🫡</p><p><img src="https://pbs.twimg.com/media/HaIuxnTaIAAqFfh.jpg" alt=""></p><p><a href="https://x.com/qoder_ai_ide/status/2135320939411980456">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>もしPro50が出たらTLでどれぐらい使えるのかとか調べてから決めるかな... Plusでは足りないけどPro 100だと高すぎるっていう層が一定数いると思う（僕もその中の一人）から、もしかしたらあるかもしれない。 実際TiboがPro</title>
+    <link>https://x.com/take14262/status/2135297030746689678</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135297030746689678</guid>
+    <pubDate>Tue, 22 Dec 2026 08:50:58 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>もしPro50が出たらTLでどれぐらい使えるのかとか調べてから決めるかな...<br><br>Plusでは足りないけどPro 100だと高すぎるっていう層が一定数いると思う（僕もその中の一人）から、もしかしたらあるかもしれない。<br>実際TiboがPro</p><p><a href="https://x.com/take14262/status/2135297030746689678">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これ反応しなかったけど結構良さそう...Neonに最適化させまくったらDflash2で100tk/sぐらいでて結構早かった（マシンスペック：8840u/16GB） LFM3のアーティクチャのd1 2Bと組み合わせることで爆速Computer Useアプリの完成にまた一歩近づいた！</title>
+    <link>https://x.com/take14262/status/2135293502867362290</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135293502867362290</guid>
+    <pubDate>Tue, 22 Dec 2026 08:36:57 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>これ反応しなかったけど結構良さそう...Neonに最適化させまくったらDflash2で100tk/sぐらいでて結構早かった（マシンスペック：8840u/16GB）<br><br>LFM3のアーティクチャのd1 2Bと組み合わせることで爆速Computer Useアプリの完成にまた一歩近づいた！</p><p><a href="https://x.com/take14262/status/2135293502867362290">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>K3.2 Flash、早期アクセスの人の意見をTLで見たんだけど結構いいらしい 使ってみないとわからないけど6.3 Astraに奮闘しているレベルだから結構使えそう</title>
+    <link>https://x.com/take14262/status/2135200235882475590</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135200235882475590</guid>
+    <pubDate>Tue, 22 Dec 2026 02:26:20 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>K3.2 Flash、早期アクセスの人の意見をTLで見たんだけど結構いいらしい<br>使ってみないとわからないけど6.3 Astraに奮闘しているレベルだから結構使えそう</p><p><a href="https://x.com/take14262/status/2135200235882475590">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>新しく出たK3.2 Flash、V4.1Flash1214より何個かベンチで勝ってるけど価格が少し高い気がする... まあでもV4.1Flash1214よりは上だから格安サブスクに出てきたら使うのもありかも。</title>
+    <link>https://x.com/take14262/status/2135197520397770939</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135197520397770939</guid>
+    <pubDate>Tue, 22 Dec 2026 02:15:33 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>新しく出たK3.2 Flash、V4.1Flash1214より何個かベンチで勝ってるけど価格が少し高い気がする...<br>まあでもV4.1Flash1214よりは上だから格安サブスクに出てきたら使うのもありかも。</p><p><img src="https://pbs.twimg.com/media/HaG-0YsbIAAVpKq.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaG-08ZawAA4FWF.jpg" alt=""></p><p><a href="https://x.com/take14262/status/2135197520397770939">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Kimi_Moonshot: Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency. 1M context. Native …</title>
+    <link>https://x.com/Kimi_Moonshot/status/2135195945151471724</link>
+    <guid isPermaLink="true">https://x.com/Kimi_Moonshot/status/2135195945151471724</guid>
+    <pubDate>Tue, 22 Dec 2026 02:09:18 +0000</pubDate>
+    <dc:creator>@Kimi_Moonshot</dc:creator>
+    <description><![CDATA[<p>Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency.<br><br>1M context. Native image &amp;amp; video inputs.<br><br>Rolling out today across Kimi Work, Kimi Code, , and the Kimi app. <br><br>🔗 Tech Blog:</p><p>訳: Kimi K3.2 Flashをご紹介 — スピードとコスト効率を追求し、日々の業務向けに開発した、初のFlashモデルです。<br><br>コンテキスト長は100万トークン。画像と動画をネイティブで入力可能。<br><br>本日、Kimi Work、Kimi Code、https://t.co/6IPutmbPnh、Kimiアプリで順次提供を開始します。<br><br>🔗 技術ブログ: https://t.co/GOk8WycJd6</p><p><img src="https://pbs.twimg.com/media/HaG9VUbbEAAAxg3.jpg" alt=""></p><p><a href="https://Kimi.ai">Kimi.ai</a></p><p><a href="https://x.com/Kimi_Moonshot/status/2135195945151471724">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>チャットの途中で5.6 Lunaにルーティングされたのかなぁ... やっぱり何故ルーティングされるのかがわかんないなぁ。 OpenAIは一体何を考えているんだろう... 自分の株を自分自身で下げているじゃん</title>
+    <link>https://x.com/take14262/status/2135183859818152270</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135183859818152270</guid>
+    <pubDate>Tue, 22 Dec 2026 01:21:16 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>チャットの途中で5.6 Lunaにルーティングされたのかなぁ...<br>やっぱり何故ルーティングされるのかがわかんないなぁ。<br>OpenAIは一体何を考えているんだろう...<br>自分の株を自分自身で下げているじゃん</p><p><a href="https://x.com/take14262/status/2135183859818152270">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ChatGPT: Did you procrastinate on holiday shopping? Santa’s a little busy, but your dot can help you find a last-minute gift. …or you c…</title>
+    <link>https://x.com/ChatGPT/status/2135179943328043466</link>
+    <guid isPermaLink="true">https://x.com/ChatGPT/status/2135179943328043466</guid>
+    <pubDate>Tue, 22 Dec 2026 01:05:42 +0000</pubDate>
+    <dc:creator>@ChatGPT</dc:creator>
+    <description><![CDATA[<p>Did you procrastinate on holiday shopping? Santa’s a little busy, but your dot can help you find a last-minute gift.<br><br>…or you can just give the gift of a dot 🎁<br><br>In the U.S., you can now send a ChatGPT gift card toward a Plus or Pro subscription, dot included:</p><p>訳: クリスマスプレゼントの買い物、先延ばしにしちゃいましたか？サンタさんはちょっと忙しいけど、あなたのドットが駆け込みプレゼント探しを手伝ってくれます。<br><br>…それか、ドットそのものをプレゼントしてもいいですね 🎁<br><br>米国では今、PlusまたはProのサブスクリプションに使えるChatGPTギフトカードを送れるようになりました。ドットも付いてきます：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135179850667483136/img/bRidtFTf4DrP1LQb.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChatGPT/status/2135179943328043466">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>仕方ないよ、AI界隈は手のひらクルクルしないとやっていけないからね... まあでも手のTLを見ているとひら返し過ぎではないかと思ってしまう（）</title>
+    <link>https://x.com/take14262/status/2135170220310606034</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135170220310606034</guid>
+    <pubDate>Tue, 22 Dec 2026 00:27:04 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>仕方ないよ、AI界隈は手のひらクルクルしないとやっていけないからね...<br>まあでも手のTLを見ているとひら返し過ぎではないかと思ってしまう（）</p><p><a href="https://x.com/take14262/status/2135170220310606034">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>こうやって一部企業に制限するからGeminiやオープンソースモデルにガンガン抜かされていくんだよ... でもオープンソースモデルはまだ6.3 Astraには敵わないだろうし、GPT Adaにも全然届かないと思う。 でもGoogleならもしかしたら抜かしてしまうかもしれない...</title>
+    <link>https://x.com/take14262/status/2135165177800847475</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135165177800847475</guid>
+    <pubDate>Tue, 22 Dec 2026 00:07:02 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>こうやって一部企業に制限するからGeminiやオープンソースモデルにガンガン抜かされていくんだよ...<br><br>でもオープンソースモデルはまだ6.3  Astraには敵わないだろうし、GPT Adaにも全然届かないと思う。<br>でもGoogleならもしかしたら抜かしてしまうかもしれない...</p><p><a href="https://x.com/take14262/status/2135165177800847475">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>MuseはChatGPTみたいな道を歩んでほしくないと個人的に思ってる... 無料でバラ撒きしすぎて大丈夫かなって少し心配してたけど、やっぱりユーザーをめっちゃ獲得してから広告をどんどん出すようになっていったか... まあそうしないと赤字になるしねぇ...</title>
+    <link>https://x.com/take14262/status/2135156637036110168</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135156637036110168</guid>
+    <pubDate>Mon, 21 Dec 2026 23:33:06 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>MuseはChatGPTみたいな道を歩んでほしくないと個人的に思ってる...<br>無料でバラ撒きしすぎて大丈夫かなって少し心配してたけど、やっぱりユーザーをめっちゃ獲得してから広告をどんどん出すようになっていったか...<br><br>まあそうしないと赤字になるしねぇ...</p><p><a href="https://x.com/take14262/status/2135156637036110168">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>よくagy使ってるから結構ありがたい！ 今までPWAで凌いでいたけどめっちゃ遅かったからこれで高速化されることを願う...</title>
+    <link>https://x.com/take14262/status/2135148359866630625</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135148359866630625</guid>
+    <pubDate>Mon, 21 Dec 2026 23:00:12 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>よくagy使ってるから結構ありがたい！<br>今までPWAで凌いでいたけどめっちゃ遅かったからこれで高速化されることを願う...</p><p><a href="https://x.com/take14262/status/2135148359866630625">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Opus5.6/Sonnet5.6の使用量が2倍かぁ これは結構良さそう。 さてOpenAIは果たしてこういうことをやるのだろうか...</title>
+    <link>https://x.com/take14262/status/2135148106299895893</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135148106299895893</guid>
+    <pubDate>Mon, 21 Dec 2026 22:59:12 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>Opus5.6/Sonnet5.6の使用量が2倍かぁ<br>これは結構良さそう。<br>さてOpenAIは果たしてこういうことをやるのだろうか...</p><p><a href="https://x.com/take14262/status/2135148106299895893">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>T3 Codeの制作者が絶賛するレベルだからモデル自体はそんなに悪くなさそう..？ まあでもAnthoropicだからなぁ。どうせ安全面がーとかOpus5.5に頻繁にルーティングされていそう（） まあ今のところは静観かな</title>
+    <link>https://x.com/take14262/status/2135147445172699208</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2135147445172699208</guid>
+    <pubDate>Mon, 21 Dec 2026 22:56:34 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>T3 Codeの制作者が絶賛するレベルだからモデル自体はそんなに悪くなさそう..？<br>まあでもAnthoropicだからなぁ。どうせ安全面がーとかOpus5.5に頻繁にルーティングされていそう（）<br>まあ今のところは静観かな</p><p><a href="https://x.com/take14262/status/2135147445172699208">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @antigravity: The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build an…</title>
+    <link>https://x.com/antigravity/status/2135071849931559109</link>
+    <guid isPermaLink="true">https://x.com/antigravity/status/2135071849931559109</guid>
+    <pubDate>Mon, 21 Dec 2026 17:56:11 +0000</pubDate>
+    <dc:creator>@antigravity</dc:creator>
+    <description><![CDATA[<p>The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build and manage agents from anywhere.<br><br>Kick off remote agents with no laptop required, or pair with Antigravity on desktop and CLI to watch live progress, review</p><p>訳: Google Antigravityのネイティブモバイルアプリが本日、AndroidとiOSで順次提供開始。どこからでもエージェントを構築・管理できるミッションコントロールセンターとして使えます。<br><br>ノートPCなしでリモートエージェントを起動したり、デスクトップ版やCLIのAntigravityと連携して、進行状況をリアルタイムで確認し、計画や差分をレビューし、エージェントをリアルタイムで操作したりできます。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135071661653364736/img/r7rlImylVau-X6o5.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/antigravity/status/2135071849931559109">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ダメだこりゃ... OpenAIとAnthoropicはナーフしたり雑魚モデルにルーティングしたりサブスクの制限を減らしたり...（） これはもう本気でNeonとDeepSeek V4.1 Flashでコーディングしていくしかなさそうなんだが...？</title>
+    <link>https://x.com/take14262/status/2134973080430875073</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2134973080430875073</guid>
+    <pubDate>Mon, 21 Dec 2026 11:23:42 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>ダメだこりゃ...<br>OpenAIとAnthoropicはナーフしたり雑魚モデルにルーティングしたりサブスクの制限を減らしたり...（）<br><br>これはもう本気でNeonとDeepSeek V4.1 Flashでコーディングしていくしかなさそうなんだが...？</p><p><a href="https://x.com/take14262/status/2134973080430875073">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>DeepSeek自然保護区の大肥鱼達はTokenを蓄えている（DeepSeek自然保护区里的大肥鱼们正在囤积Token。）</title>
+    <link>https://x.com/take14262/status/2134959950875287955</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2134959950875287955</guid>
+    <pubDate>Mon, 21 Dec 2026 10:31:32 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>DeepSeek自然保護区の大肥鱼達はTokenを蓄えている（DeepSeek自然保护区里的大肥鱼们正在囤积Token。）</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134959917761261569/img/zuDkAONPRDB6tUWp.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/take14262/status/2134959950875287955">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Chinazhidx: 🚀 Hy4.1 Flash is coming! Public beta applications are now open. It delivers a significant upgrade over Hy4 Flash on everyda…</title>
+    <link>https://x.com/Chinazhidx/status/2134957724098261410</link>
+    <guid isPermaLink="true">https://x.com/Chinazhidx/status/2134957724098261410</guid>
+    <pubDate>Mon, 21 Dec 2026 10:22:41 +0000</pubDate>
+    <dc:creator>@Chinazhidx</dc:creator>
+    <description><![CDATA[<p>🚀 Hy4.1 Flash  is coming!<br><br>Public beta applications are now open.<br><br>It delivers a significant upgrade over Hy4 Flash on everyday productivity tasks, while slightly outperforming Hy4 at just 1/12 of the cost.</p><p>訳: 🚀 Hy4.1 Flash が登場！<br><br>パブリックベータの応募受付を開始しました。<br><br>日常的な生産性向上タスクでは Hy4 Flash から大幅に進化し、わずか1/12のコストで Hy4 をわずかに上回る性能を発揮します。</p><p><a href="https://x.com/Chinazhidx/status/2134957724098261410">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>やっぱSOTAレベルでそこそこ安いってなると人気が出るんだろうなぁ... まあその前にプランの使用量について解決してほしいわ。Chatモードとの統合（統合だから使用量が増えないとおかしい）されても何故か制限が統合前より低いっていうにはおかしいなぁ</title>
+    <link>https://x.com/take14262/status/2134923514230825341</link>
+    <guid isPermaLink="true">https://x.com/take14262/status/2134923514230825341</guid>
+    <pubDate>Mon, 21 Dec 2026 08:06:45 +0000</pubDate>
+    <dc:creator>@take14262</dc:creator>
+    <description><![CDATA[<p>やっぱSOTAレベルでそこそこ安いってなると人気が出るんだろうなぁ...<br><br>まあその前にプランの使用量について解決してほしいわ。Chatモードとの統合（統合だから使用量が増えないとおかしい）されても何故か制限が統合前より低いっていうにはおかしいなぁ</p><p><a href="https://x.com/take14262/status/2134923514230825341">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>

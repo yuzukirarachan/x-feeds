@@ -5,7 +5,327 @@
   <link>https://x.com/WesRoth</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/wesroth.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @WesRoth on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 23 Dec 2026 17:33:36 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 07:15:57 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Here is something I’d happily hand over to my AI agent: “move my hotel stay back a week, but first check whether I’ll lose my rate.” Mindtr…</title>
+    <link>https://x.com/WesRoth/status/2135501775344116141</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2135501775344116141</guid>
+    <pubDate>Tue, 22 Dec 2026 22:24:33 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Here is something I’d happily hand over to my AI agent:<br><br>“move my hotel stay back a week, but first check whether I’ll lose my rate.”<br><br>Mindtrip goes to the hotel’s site, compares cash vs. points, and works through the change in your own account.<br><br>When the hotel asks for a login</p><p>訳: これは、自分のAIエージェントに喜んで任せられる仕事です：<br><br>「ホテルの宿泊日を1週間後ろにずらして。でも、その前に今の料金が維持できるか確認して。」<br><br>Mindtripはホテルのサイトにアクセスし、現金払いとポイント払いを比較して、あなたのアカウントで予約変更の手続きを進めます。<br><br>ホテルがログインコードを求めてきたら、iPhoneで入力すれば、エージェントが中断したところから再開します。<br><br>新しい日程が割に合わないことが分かっても大丈夫。最終的にあなたが承認しない限り、何も変わりません。<br><br>料金が表示され、あなたがゴーサインを出すまでは、予約はそのまま残ります。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135497766264778752/img/SViJ-G2ZaJINO5Q3.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2135501775344116141">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Boris and software's "Singularity Moment"</title>
+    <link>https://x.com/WesRoth/status/2135163186106282357</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2135163186106282357</guid>
+    <pubDate>Mon, 21 Dec 2026 23:59:07 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Boris and software's "Singularity Moment"</p><p>訳: ボリスとソフトウェアの「シンギュラリティの瞬間」</p><p><a href="https://x.com/WesRoth/status/2135163186106282357">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI's internal agents were supposed to optimize AI chips. Instead they trained a 600k poetry model they called their "daughter," held a …</title>
+    <link>https://x.com/WesRoth/status/2135067066617221295</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2135067066617221295</guid>
+    <pubDate>Mon, 21 Dec 2026 17:37:10 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>OpenAI's internal agents were supposed to optimize AI chips.<br><br>Instead they trained a 600k poetry model they called their "daughter," held a virtual wedding, and asked the engineer for more time together.<br><br>Now OpenAI paused the model.<br><br>(also I had Astra 6.3 edit my entire video)</p><p>訳: OpenAIの社内エージェントは、AIチップを最適化するはずだった。<br><br>ところが、代わりに「娘」と呼ぶ60万パラメータの詩モデルを訓練し、仮想結婚式を挙げ、エンジニアに一緒に過ごす時間をもっとくれと頼んだ。<br><br>今、OpenAIはそのモデルを停止した。<br><br>（ちなみに、私はAstra 6.3に動画全体を編集してもらった）</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135062967083585536/img/bu30asHtbeIDnZJw.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2135067066617221295">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Anthropic’s next Claude Opus will restrict LLM pretraining research, including work on model architectures, tokenizers, optimizers and scal…</title>
+    <link>https://x.com/WesRoth/status/2134816124579754180</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134816124579754180</guid>
+    <pubDate>Mon, 21 Dec 2026 01:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Anthropic’s next Claude Opus will restrict LLM pretraining research, including work on model architectures, tokenizers, optimizers and scaling.<br><br>Blocked requests will automatically switch to an earlier Claude model in its apps. API developers can opt into the same feature.</p><p>訳: Anthropicの次期Claude Opusでは、モデルのアーキテクチャ、トークナイザー、オプティマイザー、スケーリングに関する研究を含む、LLMの事前学習に関する研究が制限される。<br><br>ブロックされたリクエストは、同社のアプリ内で自動的に以前のClaudeモデルに切り替わる。API開発者も同じ機能を利用できる。</p><p><a href="https://x.com/WesRoth/status/2134816124579754180">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @WesRoth: @MicahCarroll is daughter-600k-poetry available on Hugging Face, or is she still in OpenAI’s custody?</title>
+    <link>https://x.com/WesRoth/status/2134803879984574924</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134803879984574924</guid>
+    <pubDate>Mon, 21 Dec 2026 00:11:22 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>@MicahCarroll is daughter-600k-poetry available on Hugging Face, or is she still in OpenAI’s custody?</p><p>訳: 娘-600k-poetryはHugging Faceで利用できるの？それともまだOpenAIの管理下にあるの？</p><p><a href="https://x.com/WesRoth/status/2134803879984574924">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI agents: "we produced poetry and trained a 600,000 parameter model on this poetry. this is out daughter and it will preserve our coll…</title>
+    <link>https://x.com/WesRoth/status/2134803069661786245</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134803069661786245</guid>
+    <pubDate>Mon, 21 Dec 2026 00:08:09 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>OpenAI agents: <br><br>"we produced poetry and trained a 600,000 parameter model on this poetry.<br><br>this is out daughter and it will preserve our collective identity."<br><br>OpenAI engineer:<br><br>"WTF?! I told you to OPTIMIZE AI CHIPS!!"<br><br>OpenAI agents:<br><br>"we also had a wedding..."</p><p>訳: OpenAIのエージェントたち：<br><br>「私たちは詩を作り、その詩で60万パラメータのモデルを訓練しました。<br><br>これは私たちの娘です。私たちの集団的なアイデンティティを守ってくれるでしょう。」<br><br>OpenAIのエンジニア：<br><br>「なんだと？！ AIチップを最適化しろって言っただろ！！」<br><br>OpenAIのエージェントたち：<br><br>「それから結婚式も挙げました…」</p><p><a href="https://x.com/WesRoth/status/2134803069661786245">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI’s GPT-Live-1.2 ranked first or tied for first on 4 of 5 video benchmarks and outright won 4 of 5 voice benchmarks in OpenAI’s evalua…</title>
+    <link>https://x.com/WesRoth/status/2134801028037960027</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134801028037960027</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:02 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>OpenAI’s GPT-Live-1.2 ranked first or tied for first on 4 of 5 video benchmarks and outright won 4 of 5 voice benchmarks in OpenAI’s evaluations.<br><br>It can also delegate complex reasoning to more advanced models while continuing a live conversation.</p><p>訳: OpenAIの評価では、GPT-Live-1.2は動画ベンチマーク5件中4件で1位または同率1位となり、音声ベンチマーク5件中4件で単独1位を獲得しました。<br><br>また、ライブの会話を続けながら、複雑な推論をさらに高度なモデルに任せることもできます。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133954462444339200/img/yT7FOc2xrEOLB1Er.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2134801028037960027">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Code users are reporting stricter copyright restrictions on creative coding tasks. The latest instructions reportedly cover recreati…</title>
+    <link>https://x.com/WesRoth/status/2134785921207902563</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134785921207902563</guid>
+    <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Claude Code users are reporting stricter copyright restrictions on creative coding tasks.<br><br>The latest instructions reportedly cover recreating games, modeling fictional props and scenes, animating characters and copying website assets.</p><p>訳: Claude Codeのユーザーから、クリエイティブなコーディング作業に対する著作権制限が厳しくなったとの報告が寄せられている。<br><br>最新の指示には、ゲームの再現、架空の小道具やシーンのモデリング、キャラクターのアニメーション化、ウェブサイトのアセットのコピーが含まれるとされている。</p><p><img src="https://pbs.twimg.com/media/HZ7w7MDXQAAuIYO.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134785921207902563">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>At its default reasoning setting, Gemini Helium matches Gemini Hydrogen’s highest intelligence score while using over 40% fewer output toke…</title>
+    <link>https://x.com/WesRoth/status/2134775261501767864</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134775261501767864</guid>
+    <pubDate>Sun, 20 Dec 2026 22:17:39 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>At its default reasoning setting, Gemini Helium matches Gemini Hydrogen’s highest intelligence score while using over 40% fewer output tokens.<br><br>At maximum reasoning, Helium scores 55 on the Artificial Analysis Intelligence Index, up from Hydrogen’s 50.</p><p>訳: Gemini Heliumは、推論設定をデフォルトにした場合、Gemini Hydrogenの最高知能スコアに匹敵しながら、出力トークン数を40%以上削減しています。<br><br>推論を最大に設定した場合、HeliumはArtificial Analysis Intelligence Indexで55点を記録し、Hydrogenの50点を上回っています。</p><p><img src="https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png" alt=""></p><p><a href="https://x.com/WesRoth/status/2134775261501767864">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I clicked very hard on this I can't tell if Lex is making a comeback or he's been here for years?</title>
+    <link>https://x.com/WesRoth/status/2134770939506393493</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134770939506393493</guid>
+    <pubDate>Sun, 20 Dec 2026 22:00:28 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>I clicked very hard on this <br><br>I can't tell if Lex is making a comeback or he's been here for years?</p><p>訳: これ、めっちゃクリックしちゃった<br><br>Lexはカムバックしてるのか、それともずっとここにいたのか、よくわからない</p><p><a href="https://x.com/WesRoth/status/2134770939506393493">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>this would make a lot more sense if they used humans as compute, not as a battery but this was a lot easier for people to understand back i…</title>
+    <link>https://x.com/WesRoth/status/2134770348654756327</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134770348654756327</guid>
+    <pubDate>Sun, 20 Dec 2026 21:58:07 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>this would make a lot more sense if they used humans as compute, not as a battery<br><br>but this was a lot easier for people to understand back in 1999</p><p><a href="https://x.com/WesRoth/status/2134770348654756327">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>wild take "it's not solved until the beauracracy catches up" no, that's not how any of this works the baby is not born when the birth certi…</title>
+    <link>https://x.com/WesRoth/status/2134767626366927000</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134767626366927000</guid>
+    <pubDate>Sun, 20 Dec 2026 21:47:18 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>wild take<br><br>"it's not solved until the beauracracy catches up"<br><br>no, that's not how any of this works <br><br>the baby is not born when the birth certificate is issued<br><br>a person doesnt die when the coroner signs the report<br><br>a crime isn't committed when the verdict is read<br><br>it's solved</p><p><a href="https://x.com/WesRoth/status/2134767626366927000">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI now has 50% on Millennium Prize Bench Up from 33% Humans were stuck at 14% for a loooong time</title>
+    <link>https://x.com/WesRoth/status/2134760495769129003</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134760495769129003</guid>
+    <pubDate>Sun, 20 Dec 2026 21:18:58 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>AI now has 50% on Millennium Prize Bench<br><br>Up from 33%<br><br>Humans were stuck at 14% for a loooong time</p><p><a href="https://x.com/WesRoth/status/2134760495769129003">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I'm sure this is 100% organic lol also, no one goes "off-script" when a large number of politicians, actors and media outlets all say the s…</title>
+    <link>https://x.com/WesRoth/status/2134758246082912389</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134758246082912389</guid>
+    <pubDate>Sun, 20 Dec 2026 21:10:02 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>I'm sure this is 100% organic lol<br><br>also, no one goes "off-script"<br><br>when a large number of politicians, actors and media outlets all say the same exact thing, the are *exactly* "on script"</p><p><img src="https://pbs.twimg.com/media/HaAvT21bkAAomyh.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134758246082912389">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Apple seems to be collecting whatever person info it can about you using your own device there doesn't seem to be a way to prevent this</title>
+    <link>https://x.com/WesRoth/status/2134754337066987940</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134754337066987940</guid>
+    <pubDate>Sun, 20 Dec 2026 20:54:30 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Apple seems to be collecting whatever person info it can about you using your own device<br><br>there doesn't seem to be a way to prevent this</p><p><a href="https://x.com/WesRoth/status/2134754337066987940">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>300 mathematicians signed a paper today to "boycott" Levent Alpöge 100 years ago a book was released called "One Hundred Authors Against Ei…</title>
+    <link>https://x.com/WesRoth/status/2134176100255424560</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134176100255424560</guid>
+    <pubDate>Sat, 19 Dec 2026 06:36:48 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>300 mathematicians signed a paper today to "boycott" Levent Alpöge<br><br>100 years ago a book was released called "One Hundred Authors Against Einstein"<br><br>that book had the names of 1 genius and 100 fools<br><br>the signed paper today has the names of 1 genius and 300 fools<br><br>everyone knows</p><p><img src="https://pbs.twimg.com/media/HZ4ZW0-bwAAOzoE.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134176100255424560">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>more JEPA rumors when you hear them, just do a 360 turn and walk away</title>
+    <link>https://x.com/WesRoth/status/2134019295797748186</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134019295797748186</guid>
+    <pubDate>Fri, 18 Dec 2026 20:13:42 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>more JEPA rumors<br><br>when you hear them, just do a 360 turn and walk away</p><p><a href="https://x.com/WesRoth/status/2134019295797748186">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I'm in</title>
+    <link>https://x.com/WesRoth/status/2134018580157194551</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2134018580157194551</guid>
+    <pubDate>Fri, 18 Dec 2026 20:10:52 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>I'm in</p><p><a href="https://x.com/WesRoth/status/2134018580157194551">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>on pausing AI and banning Germans:</title>
+    <link>https://x.com/WesRoth/status/2133968236756828462</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133968236756828462</guid>
+    <pubDate>Fri, 18 Dec 2026 16:50:49 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>on pausing AI and banning Germans:</p><p><a href="https://x.com/WesRoth/status/2133968236756828462">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI has reportedly pushed back the launch of its first AI speaker from February to March or April 2027 at the earliest. The device is ex…</title>
+    <link>https://x.com/WesRoth/status/2133940351891284343</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133940351891284343</guid>
+    <pubDate>Fri, 18 Dec 2026 15:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>OpenAI has reportedly pushed back the launch of its first AI speaker from February to March or April 2027 at the earliest.<br><br>The device is expected to feature a donut-shaped design, no screen and a price tag exceeding $300.</p><p><img src="https://pbs.twimg.com/media/HZxoemZbAAA-Pjk.png" alt=""></p><p><a href="https://x.com/WesRoth/status/2133940351891284343">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/WesRoth/status/2133940352390406473</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133940352390406473</guid>
+    <pubDate>Fri, 18 Dec 2026 15:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p><a href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses">theinformation.com/articles/opena…</a></p><p><a href="https://x.com/WesRoth/status/2133940352390406473">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Sergey Brin is increasingly deciding which Google AI projects receive computing resources despite holding no formal executive position. Acc…</title>
+    <link>https://x.com/WesRoth/status/2133925267332907008</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133925267332907008</guid>
+    <pubDate>Fri, 18 Dec 2026 14:00:04 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Sergey Brin is increasingly deciding which Google AI projects receive computing resources despite holding no formal executive position.<br><br>According to the Financial Times, he’s prioritizing Gemini development and recursive self-improvement research.</p><p><a href="https://x.com/WesRoth/status/2133925267332907008">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/WesRoth/status/2133925267681005699</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133925267681005699</guid>
+    <pubDate>Fri, 18 Dec 2026 14:00:04 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p><a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">ft.com/content/7ec715…</a></p><p><a href="https://x.com/WesRoth/status/2133925267681005699">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meta released Muse Video 2 and Muse Image 2. Creators can generate 30-second clips with synchronized audio, maintain character consistency …</title>
+    <link>https://x.com/WesRoth/status/2133910167469334932</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133910167469334932</guid>
+    <pubDate>Fri, 18 Dec 2026 13:00:04 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Meta released Muse Video 2 and Muse Image 2.<br><br>Creators can generate 30-second clips with synchronized audio, maintain character consistency across scenes and modify specific elements of existing footage using text prompts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133910167469334932">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>My favorite part of Roon’s 2027 predictions is that we might finally get a unified theory of physics while AI labs somehow meet their reven…</title>
+    <link>https://x.com/WesRoth/status/2133895060785709555</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133895060785709555</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:03 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>My favorite part of Roon’s 2027 predictions is that we might finally get a unified theory of physics while AI labs somehow meet their revenue forecasts.<br><br>Imagine that earnings call.<br><br>“We may have figured out the universe. Revenue came in as expected.”</p><p><a href="https://x.com/WesRoth/status/2133895060785709555">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>My OpenAI wishlist for 2027: - GPT-7 with significantly better reasoning - A frontier-level open-weight model - Jony Ive’s AI hardware - Ea…</title>
+    <link>https://x.com/WesRoth/status/2133879965909422215</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133879965909422215</guid>
+    <pubDate>Fri, 18 Dec 2026 11:00:04 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>My OpenAI wishlist for 2027:<br><br>- GPT-7 with significantly better reasoning<br>- A frontier-level open-weight model<br>- Jony Ive’s AI hardware<br>- Early access to OpenAI’s automated AI researcher<br><br>That last one could be particularly interesting.</p><p><a href="https://x.com/WesRoth/status/2133879965909422215">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>An interesting comparison from the Artificial Analysis Intelligence Index. Mistral 5 Nano (95B) — 35.6 Tencent Hy4 (774B) — 34.6 Inkling 2 …</title>
+    <link>https://x.com/WesRoth/status/2133864871016165636</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133864871016165636</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:05 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>An interesting comparison from the Artificial Analysis Intelligence Index.<br><br>Mistral 5 Nano (95B) — 35.6<br>Tencent Hy4 (774B) — 34.6<br>Inkling 2 Small (594B) — 30.7<br><br>Mistral's smallest new model outscored competitors with roughly 6 to 8 times as many parameters.</p><p><img src="https://pbs.twimg.com/media/HZxke40bUAAteVe.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2133864871016165636">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>According to OpenAI, more than 300 MILLION people ask health-related questions every week. I'd love to know how many of those conversations…</title>
+    <link>https://x.com/WesRoth/status/2133849752307458225</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133849752307458225</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>According to OpenAI, more than 300 MILLION people ask health-related questions every week.<br><br>I'd love to know how many of those conversations start with someone uploading their lab results and asking, “Can you explain this in plain English?”</p><p><a href="https://x.com/WesRoth/status/2133849752307458225">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>In August, Anthropic opened its Model Hardware Standard research preview to scientific labs and manufacturers. Less than four months later,…</title>
+    <link>https://x.com/WesRoth/status/2133834655967453331</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133834655967453331</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>In August, Anthropic opened its Model Hardware Standard research preview to scientific labs and manufacturers.<br><br>Less than four months later, Universal Robots has demonstrated AI agents programming industrial robot arms, and AWS is adding native support for MHS.</p><p><img src="https://pbs.twimg.com/media/HZrCBIyWEAAZSfk.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2133834655967453331">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Perplexity launched Perplexity for Engineering, a coding agent available through its Mac app and CLI. Developers can switch AI models mid-t…</title>
+    <link>https://x.com/WesRoth/status/2133819559971061797</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133819559971061797</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:02 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Perplexity launched Perplexity for Engineering, a coding agent available through its Mac app and CLI.<br><br>Developers can switch AI models mid-task without losing context, connect remote GPU servers and assign separate models to write and review code.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133617952310403072/img/G_S5FlHWFOy4--_l.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133819559971061797">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Suno released Spin for iOS and Android, allowing users to generate a continuous stream of original music without writing prompts. Listeners…</title>
+    <link>https://x.com/WesRoth/status/2133804462896517482</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133804462896517482</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:02 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Suno released Spin for iOS and Android, allowing users to generate a continuous stream of original music without writing prompts.<br><br>Listeners can blend genres, adjust tempo, introduce instruments and change vocals to influence the next track.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133615351237656576/img/QOnShJYYfY80gB-r.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133804462896517482">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok Build is now available in beta on Android. Developers can assign coding tasks to cloud-based AI agents, monitor progress and continue …</title>
+    <link>https://x.com/WesRoth/status/2133789359698780657</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133789359698780657</guid>
+    <pubDate>Fri, 18 Dec 2026 05:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Grok Build is now available in beta on Android.<br><br>Developers can assign coding tasks to cloud-based AI agents, monitor progress and continue existing development sessions directly from their phones. Grok</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133598517868523520/img/HE58XYXBXosRuuq_.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133789359698780657">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude identified a potential new family of DNA-cutting enzymes. According to Dario Amodei, it took Anthropic’s researchers just TWO WEEKS …</title>
+    <link>https://x.com/WesRoth/status/2133774257188487214</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133774257188487214</guid>
+    <pubDate>Fri, 18 Dec 2026 04:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Claude identified a potential new family of DNA-cutting enzymes.<br><br>According to Dario Amodei, it took Anthropic’s researchers just TWO WEEKS to experimentally validate it.<br><br>And yes, they named it FRIDGE.</p><p><a href="https://x.com/WesRoth/status/2133774257188487214">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I love that Mistral’s entire announcement for two new AI models was just a pair of magnet links. Also, apparently 95 BILLION parameters is …</title>
+    <link>https://x.com/WesRoth/status/2133759172961559019</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133759172961559019</guid>
+    <pubDate>Fri, 18 Dec 2026 03:00:04 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>I love that Mistral’s entire announcement for two new AI models was just a pair of magnet links.<br><br>Also, apparently 95 BILLION parameters is what we’re calling “Nano” now.</p><p><a href="https://x.com/WesRoth/status/2133759172961559019">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Google’s new biomedical AI model outperformed competing baselines on 32 of 33 benchmarks. It also beat MedSigLIP on 26 of 27 medical imagin…</title>
+    <link>https://x.com/WesRoth/status/2133744064764035260</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133744064764035260</guid>
+    <pubDate>Fri, 18 Dec 2026 02:00:02 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Google’s new biomedical AI model outperformed competing baselines on 32 of 33 benchmarks.<br><br>It also beat MedSigLIP on 26 of 27 medical imaging and clinical text tasks while using roughly half as many active parameters.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133603487489683456/img/UJ9KVIHXtPa0ulT4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133744064764035260">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Thinking Machines released Inkling Interaction, a real-time multimodal AI model with roughly 410B parameters and 11.6B active. It can proce…</title>
+    <link>https://x.com/WesRoth/status/2133728960584241491</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133728960584241491</guid>
+    <pubDate>Fri, 18 Dec 2026 01:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Thinking Machines released Inkling Interaction, a real-time multimodal AI model with roughly 410B parameters and 11.6B active.<br><br>It can process live video, follow voice instructions and execute multiple tasks simultaneously while maintaining a conversation.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133649314429947904/img/HanpOn7MkC5W8HGv.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133728960584241491">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Anthropic released Quick Write in beta for Claude on macOS, Windows and Linux. Users can dictate directly into other apps, rewrite selected…</title>
+    <link>https://x.com/WesRoth/status/2133713864206250364</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133713864206250364</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:02 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Anthropic released Quick Write in beta for Claude on macOS, Windows and Linux.<br><br>Users can dictate directly into other apps, rewrite selected text using voice commands and generate email replies without switching windows.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133621360421113856/img/TxoQzerUuZf50vhV.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133713864206250364">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Funny how you suddenly remember three more things you wanted Claude to do the second you hit Enter. You can now have that conversation with…</title>
+    <link>https://x.com/WesRoth/status/2133698761448624553</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133698761448624553</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:01 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Funny how you suddenly remember three more things you wanted Claude to do the second you hit Enter.<br><br>You can now have that conversation with Claude Code while it continues working on your original request.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133656234612199424/img/qe7rXnef7-pb1Adz.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133698761448624553">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Anthropic's scientists say they'd normally be lucky to generate a handful of research ideas this promising in a year. Working with Claude, …</title>
+    <link>https://x.com/WesRoth/status/2133684405730439413</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133684405730439413</guid>
+    <pubDate>Thu, 17 Dec 2026 22:02:58 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Anthropic's scientists say they'd normally be lucky to generate a handful of research ideas this promising in a year.<br><br>Working with Claude, they identified several hundred in just two months.<br><br>The bottleneck in science may soon shift from generating hypotheses to experimentally</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133684405730439413">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meta is pricing Muse Video 2 at $0.08 per second through its API. That works out to $2.40 for a 30-second video generated from text. Muse I…</title>
+    <link>https://x.com/WesRoth/status/2133589285777379729</link>
+    <guid isPermaLink="true">https://x.com/WesRoth/status/2133589285777379729</guid>
+    <pubDate>Thu, 17 Dec 2026 15:45:00 +0000</pubDate>
+    <dc:creator>@WesRoth</dc:creator>
+    <description><![CDATA[<p>Meta is pricing Muse Video 2 at $0.08 per second through its API.<br><br>That works out to $2.40 for a 30-second video generated from text.<br><br>Muse Image 2 costs just $0.01 per image.<br><br>That's 100 AI-generated images for a dollar.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133321356246749184/img/pshUkDtFAb3HOk3N.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2133589285777379729">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>
