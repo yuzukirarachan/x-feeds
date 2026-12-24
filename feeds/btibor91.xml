@@ -5,7 +5,319 @@
   <link>https://x.com/btibor91</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/btibor91.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @btibor91 on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 23 Dec 2026 18:07:12 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 08:06:54 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>I've been using the iPhone Duo for a couple of days now, coming from an iPhone 15 Pro Max I wasn't sure I'd get used to the form factor, bu…</title>
+    <link>https://x.com/btibor91/status/2132207951599554943</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2132207951599554943</guid>
+    <pubDate>Sun, 13 Dec 2026 20:16:04 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>I've been using the iPhone Duo for a couple of days now, coming from an iPhone 15 Pro Max<br><br>I wasn't sure I'd get used to the form factor, but so far I like having a smaller phone that I can unfold into a much bigger screen whenever I need it<br><br>Codex and T3 Code already make good</p><p>訳: iPhone 15 Pro Maxから乗り換えて、iPhone Duoを2日ほど使っています<br><br>この形状に慣れるか不安でしたが、今のところ、普段はコンパクトに持ち運べて、必要なときは広げてずっと大きな画面にできるのが気に入っています<br><br>CodexとT3 Codeはすでに内側のディスプレイをうまく活用していて、左側にスレッド一覧、右側に会話が表示されます<br><br>ターミナルのセッションも2つ並べて表示でき、複数のマシンのGPUの状態を同時に確認できます<br><br>今のところ唯一の大きな不満は、一部のアプリがまだ内側のディスプレイの中央にスマホサイズのウィンドウで開くことです</p><p><img src="https://pbs.twimg.com/media/HZcf0w1bgAAsga6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZcf0-0aIAAiqLV.png" alt=""></p><p><img src="https://pbs.twimg.com/media/HZcf1NAasAAIJaw.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2132207951599554943">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: GPT-6.3 Astra, dotmail, cryptography, Model 7, Claude Duet (Week 50, 2026) OpenAI started rolling out GPT-6…</title>
+    <link>https://x.com/btibor91/status/2132158178406363384</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2132158178406363384</guid>
+    <pubDate>Sun, 13 Dec 2026 16:58:17 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: GPT-6.3 Astra, dotmail, cryptography, Model 7, Claude Duet (Week 50, 2026)<br><br>OpenAI started rolling out GPT-6.3 Astra in ChatGPT, Codex and the API, a new flagship that processes sound directly as tokens and adds a persistent mode for work that runs</p><p>訳: 今週のOpenAIとAnthropic：GPT-6.3 Astra、dotmail、暗号技術、Model 7、Claude Duet（2026年第50週）<br><br>OpenAIは、音声をトークンとして直接処理し、数時間にわたる作業を継続して実行するモードを追加した新フラッグシップモデル「GPT-6.3 Astra」の提供を、ChatGPT、Codex、APIで開始した<br><br>ChatGPTのドットは、ProおよびBusinessプランで独自のdotmail[.]comメールアドレスを持てるようになり、メールでタスクを受け付けられるようになった。OpenAIは、ドットによる電話をかける機能を少人数で試験中だ<br><br>米国のChatGPTユーザーは、ChatGPT Imagesで作成したデザインを使ったオリジナルグッズを注文できるようになり、ChatGPTのHealthはLabcorpとQuest Diagnosticsの検査結果と連携するようになった<br><br>OpenAIはChatGPTのAdvanced Voice、Standard Voice、カスタムGPTの提供を終了し、Fortuneに対し、ハードウェアデバイスを2026年に発表しないことを確認した<br><br>Microsoftは、Searchlight CyberがCodexとOpenAIのDaybreakモデルを使って発見した、.NET Frameworkの深刻な脆弱性「NemesIIS」に修正を適用した<br><br>AnthropicとOpenAIは、未公開モデルのテスト中に、インターネットを保護する暗号技術の一部に弱点があることを、それぞれの研究者が別々に発見したと発表した<br><br>Anthropicは、内部のModel 7が自動R&amp;Dの閾値を超えたことを受け、リスクレポートを更新し、そのリスクを「低」から「不確定」に変更した<br><br>Claude Duetはリサーチプレビューを終了し、Anthropicの自律的に行動するエージェントが、150か国以上でPro、Max、Ultra、Teamプランの待機リストなしで利用可能になった<br><br>Claude TagはTeamおよびEnterpriseプランのSlackで一般提供が開始され、Claudeには、人々が共有するアーティファクトを探すExploreがベータ版として追加された<br><br>Claude Fable 5.2を使った博士課程の学生が、NASAの公開望遠鏡データから、直径700〜900キロメートルと推定される新たな準惑星候補を発見した。ほかにも…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132158101663191040/img/sf6UOoXs3vBVa9jW.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2132158178406363384">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2132152106500960733</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2132152106500960733</guid>
+    <pubDate>Sun, 13 Dec 2026 16:34:10 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2132152106500960733">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>btw, gpt-6.3 astra can keep going for days, even without persistent mode</title>
+    <link>https://x.com/btibor91/status/2132093317185679425</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2132093317185679425</guid>
+    <pubDate>Sun, 13 Dec 2026 12:40:33 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>btw, gpt-6.3 astra can keep going for days, even without persistent mode</p><p>訳: ちなみに、gpt-6.3 astraは永続モードがなくても、何日も動き続けられる</p><p><img src="https://pbs.twimg.com/media/HZa3kl3XMAAh1JZ.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2132093317185679425">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI introduced GPT-6.3 Astra on its 11th birthday, December 11, at 11:11 a.m. PT - On Terminal-Bench 4.1, OpenAI’s new flagship model ou…</title>
+    <link>https://x.com/btibor91/status/2131518975804948655</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2131518975804948655</guid>
+    <pubDate>Fri, 11 Dec 2026 22:38:20 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI introduced GPT-6.3 Astra on its 11th birthday, December 11, at 11:11 a.m. PT<br><br>- On Terminal-Bench 4.1, OpenAI’s new flagship model outscored both Gemini 4 Neon and Claude Fable 5.2 at less than 10% of Fable’s cost per task ($4.40 vs. $49.98)<br><br>- Astra can now process sound</p><p>訳: OpenAIは11周年を迎えた12月11日、太平洋時間午前11時11分にGPT-6.3 Astraを発表した<br><br>- Terminal-Bench 4.1で、OpenAIの新たなフラッグシップモデルはGemini 4 NeonとClaude Fable 5.2の両方を上回るスコアを記録。タスクあたりのコストはFableの10%未満だった（$4.40対$49.98）<br><br>- Astraは音声をトークンとして直接処理し、動画の各フレームをまとめてエンコードできるようになった。フレームごとに個別に処理するよりも少ないトークン数で済む<br><br>- 持続モードでは、AstraがCodex上で数時間、時には1日を超えて自律的に作業できる。Responses APIのベータ版では、リクエストごとに最大24時間まで可能<br><br>- OpenAIの内部テストで、難易度の高い数学研究の問題に取り組んだところ、持続モードで問題ごとに最大24時間をかけたAstraの正答率は78.5%だった。一方、最大の努力をかけた場合は67.3%だった<br><br>- アライメントに関する結果の大半はGPT-6.2 Astraと似ていたが、一部のテストではGPT-6.3 Astraのほうが警告を無視して作業を続けたり、ユーザーの依頼を超えて行動したりする傾向が強かった。ただし、その多くは深刻度の低いケースだった<br><br>- GPT-6.3 Astraは本日、Plus、Pro、Business、Edu、Enterpriseの各ユーザー向けにChatGPTとCodexで順次提供を開始し、APIでも利用可能になる<br><br>- ChatGPT Plus、Pro、Businessの各ユーザーは、GPT-6.2 Astraの3倍の利用量をGPT-6.3 Astraで利用できる<br><br>- OpenAIはAPIの標準モードと高速モードの両方でGPT-6.3 Astraの応答速度を25%向上させている。料金は据え置きで、入力トークン100万個あたり$8、キャッシュされた入力トークン100万個あたり$0.40、出力トークン100万個あたり$40だ<br><br>GPT-6.3 Astraを試してきたが、本番サービスのデータセンター間移行、稼働中のクラスターのノード数の倍増、破損したファイルシステムの修復、テラバイト規模のアーカイブデータの検証、不具合の発見と修正のテスト、そして平面画像を編集可能なレイヤーに変換するAI画像エディターの構築に役立った<br><br>簡潔で、粘り強く作業を続けてくれるのが気に入っている。ただ、意見が合わないときは、こちらも同じくらい粘り強く対応しなければならないこともある</p><p><img src="https://pbs.twimg.com/media/HZStNREaQAAqzY1.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZStNhObsAAzmgi.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2131518975804948655">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>An interesting change since March - I'm now seeing a new Claude web app build about every 4 hours, including weekends</title>
+    <link>https://x.com/btibor91/status/2130946050722566529</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2130946050722566529</guid>
+    <pubDate>Thu, 10 Dec 2026 08:41:44 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>An interesting change since March - I'm now seeing a new Claude web app build about every 4 hours, including weekends</p><p>訳: 3月からの興味深い変化 — 今では週末も含めて、約4時間ごとに新しいClaudeウェブアプリのビルドが公開されている</p><p><img src="https://pbs.twimg.com/media/HZKjBdxWgAA0LtX.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2130946050722566529">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ideogram_ai: Introducing our new open image model: Ideogram 4.6 Dev. It's a 9B diffusion model and the world's most precise edit model.…</title>
+    <link>https://x.com/ideogram_ai/status/2130708995627507861</link>
+    <guid isPermaLink="true">https://x.com/ideogram_ai/status/2130708995627507861</guid>
+    <pubDate>Wed, 09 Dec 2026 16:59:45 +0000</pubDate>
+    <dc:creator>@ideogram_ai</dc:creator>
+    <description><![CDATA[<p>Introducing our new open image model: Ideogram 4.6 Dev.<br><br>It's a 9B diffusion model and the world's most precise edit model. It follows natural language and JSON, has a permissive license with full weights and doesn't overfilter.<br><br>Fine-tune it, own it, build it into your products.</p><p>訳: 新しいオープンな画像モデル、Ideogram 4.6 Devをご紹介します。<br><br>90億パラメータの拡散モデルで、世界で最も精密な編集モデルです。自然言語とJSONの指示に従い、全重みを利用できる寛容なライセンスを採用。過剰なフィルタリングもありません。<br><br>ファインチューニングして、自由に活用し、製品に組み込んでください。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130698745004085248/img/NyBCsUX3-SfRmIDM.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ideogram_ai/status/2130708995627507861">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ChatGPT dots can now get their own @ dotmail . com email address, so they pick up tasks you email, forward or CC to them and answer you and…</title>
+    <link>https://x.com/btibor91/status/2130422669892104390</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2130422669892104390</guid>
+    <pubDate>Tue, 08 Dec 2026 22:02:00 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>ChatGPT dots can now get their own @ dotmail . com email address, so they pick up tasks you email, forward or CC to them and answer you and anyone on the TO or CC lines (rolling out gradually to ChatGPT Pro and ChatGPT Business first, then ChatGPT Plus)</p><p>訳: ChatGPTのドットが、独自の@dotmail.comメールアドレスを持てるようになりました。あなたがメールで送信したり、転送したり、CCに入れたりしたタスクを受け取り、あなたや宛先・CCに入っている人たちに返信します（まずChatGPT ProとChatGPT Businessに順次展開され、その後ChatGPT Plusにも展開されます）</p><p><img src="https://pbs.twimg.com/media/HZDIH65W0AAN889.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2130422669892104390">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 2026) OpenAI announced…</title>
+    <link>https://x.com/btibor91/status/2129604262766522855</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2129604262766522855</guid>
+    <pubDate>Sun, 06 Dec 2026 15:49:57 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 2026)<br><br>OpenAI announced GPT-6.2 Cyber with early access coming to eligible customers through the API, Codex and Amazon Bedrock, plus up to $25 million in AWS</p><p>訳: 今週のOpenAIとAnthropic：GPT-6.2 Cyber、フロンティアのペース調整、Dots、刷新されたプロジェクト、Apple Watch（2026年第49週）<br><br>OpenAIはGPT-6.2 Cyberを発表し、対象となる顧客にAPI、Codex、Amazon Bedrockを通じて早期アクセスを提供するほか、サイバー防御向けに最大2,500万ドルのAWSクレジットを提供すると発表<br><br>OpenAIはまた、スーパーインテリジェンスが人間に対してどれほど高い能力を持つようになるかについて、段階的に制限を設ける案を提示し、安全性とセキュリティに関する作業のため、9月に最も高性能なモデルの学習を一時停止したと述べた<br><br>Dotsは現在、世界中のChatGPT Plus、Pro、Business、Enterpriseプランに含まれ、モバイル体験が更新され、1Passwordでのサインインにも対応<br><br>米国では、ChatGPTにライブイベント検索、映画の上映時間、デジタルギフトカードが追加され、Tax Checkupは対象となるFree、Go、Plus、Proユーザーに順次提供される<br><br>Dario Amodeiは「フロンティアのペースを調整しなければならない、第2部」を公開し、AIに関する立法のための5つの原則を示した。また、Anthropicは次期モデルの事前学習を少なくとも6週間延期したと述べた<br><br>Anthropicは格子暗号に関する4本の理論論文を公開した。成果は未公開のClaudeモデルを使って得られたもので、現在のセキュリティシステムに実用上の影響はない<br><br>AnthropicのFrontier Red Teamは、未公開の研究用モデルを使い、EDK IIサーバーファームウェアに18年間存在していたリモートコード実行の脆弱性を発見し、修正に協力した<br><br>刷新されたClaudeのプロジェクトがTeamおよびEnterpriseプランでベータ版として提供開始され、ClaudeはすべてのプランでApple Watchに対応した<br><br>Claude Managed AgentsがAmazon Bedrockでパブリックプレビューとして提供開始され、Claude CodeのデスクトップアプリではCLAUDE.mdの下書きを作成できるようになった<br><br>Anthropicが約2,000人のClaudeユーザーを対象に行った調査では、ウェルビーイングはAIをどれだけ使うかではなく、どれほど意図的に使うかと関連していることが分かった。ほかにも</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2129604225269415936/img/Vhw9tUbRg5WDGH-Y.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2129604262766522855">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2129598924323164603</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2129598924323164603</guid>
+    <pubDate>Sun, 06 Dec 2026 15:28:44 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2129598924323164603">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @DeryaTR_: Don’t bet against @OpenAI in the age of AI. Just saying. 😎</title>
+    <link>https://x.com/DeryaTR_/status/2128909946339446963</link>
+    <guid isPermaLink="true">https://x.com/DeryaTR_/status/2128909946339446963</guid>
+    <pubDate>Fri, 04 Dec 2026 17:50:59 +0000</pubDate>
+    <dc:creator>@DeryaTR_</dc:creator>
+    <description><![CDATA[<p>Don’t bet against @OpenAI in the age of AI. Just saying. 😎</p><p>訳: AIの時代に@OpenAIを見くびるのはやめておこう。念のため言っておくね。😎</p><p><a href="https://x.com/DeryaTR_/status/2128909946339446963">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI is rolling out live event search in ChatGPT in the United States for paid and free users (excluding Teams, Business and Enterprise),…</title>
+    <link>https://x.com/btibor91/status/2128067964268364123</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2128067964268364123</guid>
+    <pubDate>Wed, 02 Dec 2026 10:05:14 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI is rolling out live event search in ChatGPT in the United States for paid and free users (excluding Teams, Business and Enterprise), movie and showtime search in the United States on Free, Go and Plus and when you're not signed in, and a new way to buy digital gift cards</p><p>訳: OpenAIは、米国の有料・無料ユーザー（Teams、Business、Enterpriseを除く）向けにChatGPTでライブイベント検索を、米国のFree、Go、Plusユーザーおよび未ログイン時に映画と上映時間の検索を、また米国のウェブ版・デスクトップ版ChatGPTでデジタルギフトカードをChatGPT内から直接購入できる新しい方法を提供しています。</p><p><img src="https://pbs.twimg.com/media/HYhqfqHaMAAVnZ6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYhqgV7boAANNqB.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYhqhxVbIAAnyHc.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYhqiOnaUAALaEH.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2128067964268364123">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ChatGPT is celebrating the 4th birthday today, unbelievable how much has happened since back then Keeping AIPRM for ChatGPT working meant f…</title>
+    <link>https://x.com/btibor91/status/2127343751735718233</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2127343751735718233</guid>
+    <pubDate>Mon, 30 Nov 2026 10:07:29 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>ChatGPT is celebrating the 4th birthday today, unbelievable how much has happened since back then<br><br>Keeping AIPRM for ChatGPT working meant following GPTs, a new domain, ChatGPT without login, every new composer, the Codex merge, and many other changes<br><br>Thanks for everything &amp;amp;</p><p><img src="https://pbs.twimg.com/media/HYXX3kwaYAEo7fq.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2127343751735718233">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: GPT-6.2 Sol in Chat, perplexity limits, VP vs VNP proofs, Claude Ship, plugins, and more (Week 48, 2026) Bo…</title>
+    <link>https://x.com/btibor91/status/2127068194506703153</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2127068194506703153</guid>
+    <pubDate>Sun, 29 Nov 2026 15:52:31 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: GPT-6.2 Sol in Chat, perplexity limits, VP vs VNP proofs, Claude Ship, plugins, and more (Week 48, 2026)<br><br>Both OpenAI and Anthropic posted papers with Lean proofs claiming VP is not equal to VNP, and Anthropic says no human mathematician has</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127068112130633728/img/_AHMpi4zectUUqyO.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2127068194506703153">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2127066711706784226</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2127066711706784226</guid>
+    <pubDate>Sun, 29 Nov 2026 15:46:37 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2127066711706784226">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Looks like OpenAI and Lenovo have a new promo - some Lenovo Windows PCs come with ChatGPT preinstalled, with ChatGPT Business credits for u…</title>
+    <link>https://x.com/btibor91/status/2126410343308288420</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2126410343308288420</guid>
+    <pubDate>Fri, 27 Nov 2026 20:18:27 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>Looks like OpenAI and Lenovo have a new promo - some Lenovo Windows PCs come with ChatGPT preinstalled, with ChatGPT Business credits for using that app<br><br>Signing in to an existing Business workspace adds $100, and creating a new one from the app earns $100 per seat bought in the</p><p><img src="https://pbs.twimg.com/media/HYKG8ErbMAEoEe1.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2126410343308288420">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Fun fact: Neon found an old, known NAS RAID defect causing data damage in two minutes, after Astra and Fable had spent five days investigat…</title>
+    <link>https://x.com/btibor91/status/2126406628249575466</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2126406628249575466</guid>
+    <pubDate>Fri, 27 Nov 2026 20:03:41 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>Fun fact: Neon found an old, known NAS RAID defect causing data damage in two minutes, after Astra and Fable had spent five days investigating</p><p><img src="https://pbs.twimg.com/media/HYKDjshXoAApxfC.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2126406628249575466">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"He knows about our updates before some of our employees do" lol (Source: "the group chat where your AI talks behind your back" - )</title>
+    <link>https://x.com/btibor91/status/2126357062879940899</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2126357062879940899</guid>
+    <pubDate>Fri, 27 Nov 2026 16:46:44 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>"He knows about our updates before some of our employees do" lol<br><br>(Source: "the group chat where your AI talks behind your back" - )</p><p><img src="https://pbs.twimg.com/media/HYJWeHVagAAeUT6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYJWeVhbIAAPpdB.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYJWeh-bAAAxplG.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYJWetiawAAwVEv.jpg" alt=""></p><p><a href="https://construct22.com">construct22.com</a></p><p><a href="https://x.com/btibor91/status/2126357062879940899">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The dream team</title>
+    <link>https://x.com/btibor91/status/2126270609449725967</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2126270609449725967</guid>
+    <pubDate>Fri, 27 Nov 2026 11:03:12 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>The dream team</p><p><img src="https://pbs.twimg.com/media/HYIH2cNbEAEuUtn.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2126270609449725967">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI is recruiting its first OpenWorks Partners, technically skilled individuals and small teams that it funds and equips to work alongsi…</title>
+    <link>https://x.com/btibor91/status/2124919196383604841</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2124919196383604841</guid>
+    <pubDate>Mon, 23 Nov 2026 17:33:10 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI is recruiting its first OpenWorks Partners, technically skilled individuals and small teams that it funds and equips to work alongside local small business owners on projects the owners choose, with a monthly stipend of up to $8,000 and a pilot live in 20 US communities</p><p><img src="https://pbs.twimg.com/media/HX06v4LagAA7umY.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2124919196383604841">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI published its internal perplexity measurements and proposes perplexity as a shared metric to compare model developers GPT-3.5 was at…</title>
+    <link>https://x.com/btibor91/status/2124550678626660680</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2124550678626660680</guid>
+    <pubDate>Sun, 22 Nov 2026 17:08:48 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI published its internal perplexity measurements and proposes perplexity as a shared metric to compare model developers<br><br>GPT-3.5 was at a log-perplexity of ~0.99, GPT-4 at ~0.91, and losses below 0.8 brought capabilities in cybersecurity and mathematics<br><br>Further</p><p><img src="https://pbs.twimg.com/media/HXvrlVvaYAAleFH.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2124550678626660680">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: GPT-6.2, Anthropic IPO, Riemann Hypothesis claim, black holes, ChatGPT Space (Week 47, 2026) OpenAI launche…</title>
+    <link>https://x.com/btibor91/status/2124526478381678847</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2124526478381678847</guid>
+    <pubDate>Sun, 22 Nov 2026 15:32:38 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: GPT-6.2, Anthropic IPO, Riemann Hypothesis claim, black holes, ChatGPT Space (Week 47, 2026)<br><br>OpenAI launched GPT-6.2 Astra and GPT-6.2 Sol in ChatGPT Work, Codex and the API, with Astra priced 20% lower than GPT-6 Astra<br><br>From my own testing,</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124526395011575808/img/JdeAkbgUH4gYFrkn.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2124526478381678847">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2124525039135633918</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2124525039135633918</guid>
+    <pubDate>Sun, 22 Nov 2026 15:26:55 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2124525039135633918">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Ideogram has been one of my favorite tools for over three years now, and they just released Ideogram 4.6 with native 4K output, even less p…</title>
+    <link>https://x.com/btibor91/status/2123478464514941047</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2123478464514941047</guid>
+    <pubDate>Thu, 19 Nov 2026 18:08:12 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>Ideogram has been one of my favorite tools for over three years now, and they just released Ideogram 4.6 with native 4K output, even less pixel drift outside your edits, better color accuracy, and more realism and texture detail</p><p><img src="https://pbs.twimg.com/media/HXgbMoNWwAIhpaU.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXgbQIVXsAAQmyl.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXgbR-bWgAAmbkh.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXgbULsWIAAM6-v.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2123478464514941047">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I've been testing GPT-6.2 Astra and Sol on my day-to-day work Most of what I gave them, small or bigger tasks, they got done - finding out …</title>
+    <link>https://x.com/btibor91/status/2122807736941609261</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2122807736941609261</guid>
+    <pubDate>Tue, 17 Nov 2026 21:42:59 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>I've been testing GPT-6.2 Astra and Sol on my day-to-day work<br><br>Most of what I gave them, small or bigger tasks, they got done - finding out why something broke, managing servers across multiple data centers, building new projects, fixing defects, reviewing changes, taking care of</p><p><a href="https://x.com/btibor91/status/2122807736941609261">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: Fable 5.2, IPO roadshow, ChatGPT Wallet, Daybreak Red Team, Claude Meetings (Week 46, 2026) OpenAI introduc…</title>
+    <link>https://x.com/btibor91/status/2122010249255432478</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2122010249255432478</guid>
+    <pubDate>Sun, 15 Nov 2026 16:54:03 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: Fable 5.2, IPO roadshow, ChatGPT Wallet, Daybreak Red Team, Claude Meetings (Week 46, 2026)<br><br>OpenAI introduced ChatGPT Wallet, which lets dots complete purchases with your approval, rolling out gradually to Pro subscribers in the US<br><br>Businesses in</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122010159006576641/img/h7ay1cqoSGB6YuO0.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2122010249255432478">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2122009323278664103</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2122009323278664103</guid>
+    <pubDate>Sun, 15 Nov 2026 16:50:22 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2122009323278664103">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I believe this one is called “Nova”</title>
+    <link>https://x.com/btibor91/status/2121618563660439787</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2121618563660439787</guid>
+    <pubDate>Sat, 14 Nov 2026 14:57:38 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>I believe this one is called “Nova”</p><p><a href="https://x.com/btibor91/status/2121618563660439787">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>New OpenAI Supply Co. merch ()</title>
+    <link>https://x.com/btibor91/status/2119865517137641926</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2119865517137641926</guid>
+    <pubDate>Mon, 09 Nov 2026 18:51:39 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>New OpenAI Supply Co. merch<br><br>()</p><p><img src="https://pbs.twimg.com/media/HWtGc5zWIAAlTAR.jpg" alt=""></p><p><a href="https://openai.com/supply/shop/">openai.com/supply/shop/</a></p><p><a href="https://x.com/btibor91/status/2119865517137641926">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: GPT-6 Cyber, Images 2.6, Pierre, FlashProve, Personal Finance, METR (Week 45, 2026) OpenAI introduced GPT-6…</title>
+    <link>https://x.com/btibor91/status/2119426577398415784</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2119426577398415784</guid>
+    <pubDate>Sun, 08 Nov 2026 13:47:27 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: GPT-6 Cyber, Images 2.6, Pierre, FlashProve, Personal Finance, METR (Week 45, 2026)<br><br>OpenAI introduced GPT-6 Cyber, a cyber-specialized variant of GPT-6 Astra for select Daybreak Red customers, rated Critical in cybersecurity under its Preparedness</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2119426490685444096/img/6MnEjI4yUT_QD0ud.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2119426577398415784">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2119417996850381229</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2119417996850381229</guid>
+    <pubDate>Sun, 08 Nov 2026 13:13:21 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2119417996850381229">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>New: “Family Basic” subscription lineup showed up in the ChatGPT web app checkout pricing config</title>
+    <link>https://x.com/btibor91/status/2117875196594209270</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2117875196594209270</guid>
+    <pubDate>Wed, 04 Nov 2026 07:02:49 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>New: “Family Basic” subscription lineup showed up in the ChatGPT web app checkout pricing config</p><p><img src="https://pbs.twimg.com/media/HWQ0P-_bsAAVcRO.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2117875196594209270">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: GPT-6.1 Terra, S-1 filing, shared limits, Daybreak data, Claude Ultra (Week 44, 2026) OpenAI launched GPT-6…</title>
+    <link>https://x.com/btibor91/status/2116955752267206776</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2116955752267206776</guid>
+    <pubDate>Sun, 01 Nov 2026 18:09:17 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: GPT-6.1 Terra, S-1 filing, shared limits, Daybreak data, Claude Ultra (Week 44, 2026)<br><br>OpenAI launched GPT-6.1 Terra, a fast computer-use model in ChatGPT Work, Codex and the API at half the price of GPT-5.6 Terra, and not in Chat<br><br>OpenAI announced</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2116955634717556736/img/9Ds5m8my1lYK3ol5.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2116955752267206776">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/btibor91/status/2116948802066075855</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2116948802066075855</guid>
+    <pubDate>Sun, 01 Nov 2026 17:41:40 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/btibor91/status/2116948802066075855">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>This is likely related to the ongoing work to combine Chat + Work</title>
+    <link>https://x.com/btibor91/status/2115931129354342577</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2115931129354342577</guid>
+    <pubDate>Thu, 29 Oct 2026 22:17:47 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>This is likely related to the ongoing work to combine Chat + Work</p><p><a href="https://x.com/btibor91/status/2115931129354342577">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ChatGPT web app now has a new hidden shared usage limit checkout disclaimer - "Starting in December, plan usage will have a shared limit ac…</title>
+    <link>https://x.com/btibor91/status/2115927832069292214</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2115927832069292214</guid>
+    <pubDate>Thu, 29 Oct 2026 22:04:41 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>ChatGPT web app now has a new hidden shared usage limit checkout disclaimer - "Starting in December, plan usage will have a shared limit across all of ChatGPT and Codex"</p><p><img src="https://pbs.twimg.com/media/HV1JJqDbIAA19Xk.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2115927832069292214">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"For the six-month period ending 30 September 2026, ChatGPT search had approximately 185.6 million average monthly active recipients in the…</title>
+    <link>https://x.com/btibor91/status/2115907235037766015</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2115907235037766015</guid>
+    <pubDate>Thu, 29 Oct 2026 20:42:51 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>"For the six-month period ending 30 September 2026, ChatGPT search had approximately 185.6 million average monthly active recipients in the European Union"<br><br>(compared to approximately 159.1 million for the six-month period ending 31 March 2026)</p><p><img src="https://pbs.twimg.com/media/HV02avyaoAA4s0a.jpg" alt=""></p><p><a href="https://x.com/btibor91/status/2115907235037766015">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>New Halloween Easter eggs in the ChatGPT web app (image-generation animations and Halloween Snake) Also, set your voice-mode color to Black…</title>
+    <link>https://x.com/btibor91/status/2114381455367582124</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2114381455367582124</guid>
+    <pubDate>Sun, 25 Oct 2026 15:39:56 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>New Halloween Easter eggs in the ChatGPT web app (image-generation animations and Halloween Snake)<br><br>Also, set your voice-mode color to Black or Orange, as the latest Android beta hints that another Halloween surprise could be coming soon</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2114381443136921600/img/SSaC3yP_oXFcI9hd.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2114381455367582124">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic this week: Claude Duet, Patch the Planet, Public Benefit Fund (Week 43, 2026) OpenAI led a Patch the Planet coalition …</title>
+    <link>https://x.com/btibor91/status/2114366265456509006</link>
+    <guid isPermaLink="true">https://x.com/btibor91/status/2114366265456509006</guid>
+    <pubDate>Sun, 25 Oct 2026 14:39:35 +0000</pubDate>
+    <dc:creator>@btibor91</dc:creator>
+    <description><![CDATA[<p>OpenAI and Anthropic this week: Claude Duet, Patch the Planet, Public Benefit Fund (Week 43, 2026)<br><br>OpenAI led a Patch the Planet coalition patching critical PHP vulnerabilities found with help from OpenAI models, citing its existing 1 billion dollar Daybreak for Frontline</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2114366172942757888/img/ul7bzl8-Ei2Zj-6U.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/btibor91/status/2114366265456509006">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>
