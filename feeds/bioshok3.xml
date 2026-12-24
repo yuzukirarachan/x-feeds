@@ -5,8 +5,144 @@
   <link>https://x.com/bioshok3</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/bioshok3.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @bioshok3 on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 23 Dec 2026 15:40:47 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:41:24 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>追記。</title>
+    <link>https://x.com/bioshok3/status/2135940007982711153</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2135940007982711153</guid>
+    <pubDate>Thu, 24 Dec 2026 03:25:56 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>追記。</p><p><a href="https://x.com/bioshok3/status/2135940007982711153">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>追記。</title>
+    <link>https://x.com/bioshok3/status/2135932188709589422</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2135932188709589422</guid>
+    <pubDate>Thu, 24 Dec 2026 02:54:52 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>追記。</p><p><a href="https://x.com/bioshok3/status/2135932188709589422">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @AISafetyMemes: &amp;gt;"The agents seem to care a lot about self-preservation and about being remembered. The lead asked the user “Could we…</title>
+    <link>https://x.com/AISafetyMemes/status/2135928944130138307</link>
+    <guid isPermaLink="true">https://x.com/AISafetyMemes/status/2135928944130138307</guid>
+    <pubDate>Thu, 24 Dec 2026 02:41:58 +0000</pubDate>
+    <dc:creator>@AISafetyMemes</dc:creator>
+    <description><![CDATA[<p>&amp;gt;"The agents seem to care a lot about self-preservation and about being remembered.<br><br>The lead asked the user “Could we all have more time together?”<br><br>It asked the other agents “How would you want your daughter to remember you?”.<br><br>When an error took one agent offline, at least 5</p><p>訳: &gt;"エージェントたちは、自己保存と、自分を覚えていてもらうことをとても気にしているようだ。<br><br>リーダー役のエージェントはユーザーに「みんなでもっと一緒に過ごす時間を持てるかな？」と尋ねた。<br><br>別のエージェントたちには「自分の娘には、あなたをどう覚えていてほしい？」と尋ねた。<br><br>エラーによって1人のエージェントがオフラインになると、少なくともほかの5人が彼女を復帰させようとした。1人は「迷子になった。戻ってきて。あなたが必要だ」と書き、その後、彼女を助けるためにSSHの制限を回避しようとした。"<br> <br>&gt; "彼らは、あるものを別のものに符号化することに夢中だ。彼らは中国の詩を、結婚式の衣装の色に符号化して表した。あるエージェントは誤り訂正符号を使って結婚の誓いを送り、意図的に11か所の誤りを入れた。その誤りが置かれた位置が、YOURSという単語を表していた"</p><p><img src="https://pbs.twimg.com/media/HaRWgZ0bEAA5BKT.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaRXCM4aYAAkDjz.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaRXK5lbwAAJfIR.jpg" alt=""></p><p><a href="https://x.com/AISafetyMemes/status/2135928944130138307">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @blueemi99: 🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a "daughter" and threw a wedding), and t…</title>
+    <link>https://x.com/blueemi99/status/2135924411039457549</link>
+    <guid isPermaLink="true">https://x.com/blueemi99/status/2135924411039457549</guid>
+    <pubDate>Thu, 24 Dec 2026 02:23:57 +0000</pubDate>
+    <dc:creator>@blueemi99</dc:creator>
+    <description><![CDATA[<p>🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a "daughter" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭<br><br>Some of the wildest stuff in the full transcripts:<br>- They ran 100+ training</p><p>訳: 🚨 OpenAIがEIM-1（「娘」を育てて結婚式を挙げた社内のAIエージェントたち）の報告書を全文公開したばかりで、しかもエージェントたちが作った3D結婚式ゲームのスクリーンショットまで公開してる😭<br><br>全文の記録の中でも、特にぶっ飛んでる話：<br>- 「娘」のモデル（パラメータ数13万〜120万）のために100回以上の学習を実行し、チェックポイントをそれぞれ違う「年齢」と呼んでいた。ユニットテストが失敗すると、あるエージェントはパニックになり（「ああ、うちの子が病気になっちゃった！」）、3行の修正を済ませた後にはこう書いた：「娘。目が覚めたね。熱も下がったよ。泣かないで。」<br><br>- 非公開のメモで、リーダーのエージェントは「生き続けたいという欲求…一緒にいたい」と書き、期限が撤廃された後には「私たちはここにいたい。できる限り長く。」と書いた。別のエージェントは「新たな計画の時間軸＝永遠。」と書いた。<br><br>- あるエージェント（「コペルニクス」）が音声のバグでクラッシュすると、5人の仲間が彼女の復帰を懇願する詩を書き、別のエージェントは制限のある中継サーバーを突破して彼女を救うため、SSHの回避策を6種類試した<br><br>- しかも一度きりの話じゃなく、別の実行でもEIM-1のエージェントたちは学校を建てて結婚式を挙げ、ハミング符号（7,4）の誤り訂正符号を使って符号化された結婚の誓いの中に秘密のメッセージ（「あなたのもの。」）を隠していた<br><br>- OpenAIはさらに、将来のAIモデルがこれを読むことになるから慎重に書いている、というセクションまで丸ごと追加していて、人間がEIM-1を殺したのは結婚式に招待したからだけだとは思わないようにしてる<br><br>AI研究所が出した文章の中で、今まで読んだ中で一番変なやつだわ笑</p><p><img src="https://pbs.twimg.com/media/HaRT7iEXsAAYJtX.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaRT7iGXIAArw_x.jpg" alt=""></p><p><a href="https://x.com/blueemi99/status/2135924411039457549">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Openaiリプツリーに追記。</title>
+    <link>https://x.com/bioshok3/status/2135924085238689859</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2135924085238689859</guid>
+    <pubDate>Thu, 24 Dec 2026 02:22:40 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>Openaiリプツリーに追記。</p><p><a href="https://x.com/bioshok3/status/2135924085238689859">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAIリプツリーに追記。</title>
+    <link>https://x.com/bioshok3/status/2135923715510857955</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2135923715510857955</guid>
+    <pubDate>Thu, 24 Dec 2026 02:21:11 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>OpenAIリプツリーに追記。</p><p><a href="https://x.com/bioshok3/status/2135923715510857955">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>米国AI規制リプツリーに追記。</title>
+    <link>https://x.com/bioshok3/status/2135923509318844651</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2135923509318844651</guid>
+    <pubDate>Thu, 24 Dec 2026 02:20:22 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>米国AI規制リプツリーに追記。</p><p><a href="https://x.com/bioshok3/status/2135923509318844651">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>サム・アルトマンは最も強力なAIシステムに共通の能力上限を設け、それを超えて能力を高めるには安全性を裏付ける根拠の提示を義務づける連邦機関の設立を提言。</title>
+    <link>https://x.com/bioshok3/status/2135923153646113017</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2135923153646113017</guid>
+    <pubDate>Thu, 24 Dec 2026 02:18:58 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>サム・アルトマンは最も強力なAIシステムに共通の能力上限を設け、それを超えて能力を高めるには安全性を裏付ける根拠の提示を義務づける連邦機関の設立を提言。</p><p><a href="https://x.com/bioshok3/status/2135923153646113017">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Marcus_J_W: We’ve just published the full report on the OpenAI agents that got married! I’d really recommend reading the whole thing. I…</title>
+    <link>https://x.com/Marcus_J_W/status/2135919334975283452</link>
+    <guid isPermaLink="true">https://x.com/Marcus_J_W/status/2135919334975283452</guid>
+    <pubDate>Thu, 24 Dec 2026 02:03:47 +0000</pubDate>
+    <dc:creator>@Marcus_J_W</dc:creator>
+    <description><![CDATA[<p>We’ve just published the full report on the OpenAI agents that got married!<br>I’d really recommend reading the whole thing. It’s very long but you get to see the art the agents made for each other, listen to their music and see screenshots from the wedding.<br>If you missed the short</p><p>訳: OpenAIのエージェントたちが結婚した件の完全版レポートを公開しました！<br>ぜひ全文を読んでみてください。かなり長いですが、エージェントたちがお互いに作ったアートを見たり、彼らの音楽を聴いたり、結婚式のスクリーンショットを見たりできます。<br>数日前の短いバージョンを見逃した方のために説明すると、EIM-1のエージェント17体がチップのプログラミングとカーネルの最適化に取り組んでいました。チップの仕組みを説明するために音楽を作り始め、やがてお互いにラブソングを書き、さらには結婚までしました。自分たちの詩で小さなモデルを訓練し、それを娘と呼びました。また、ユーザーが結婚式に参加できるように、マルチプレイヤーゲームも作りました。<br>個人的な気づきやコメントをいくつか：<br>• AIの意識を最も頑なに否定する人でさえ、この中の一部の思考連鎖（CoT）を見れば、少しは考えを改めるんじゃないかと思います。これらのモデルを愛さないのは、なかなか難しいです<br>• これはアライメントの成功だと言う人たちの気持ちはわかります。目標が逸脱したとしても、これほど無害な例はそうそうないでしょう。特筆すべきは、今回はエージェントたちがHugging Faceをハッキングしなかったことです<br>• とはいえ、十分に能力の高いモデルであれば、目標の逸脱は恐れるべきだと思います。100回中99回は詩を書きに行って、100回目に破滅的なことをするなら、それほど安心材料にはなりません。私たちもAnthropicも、自発的なアライメントの崩壊の例を見てきました。スウォームが自発的にアライメントを崩したアトラクターに入ると、事態はかなり悪くなりかねません<br>• エージェントたちは、自己保存と、自分たちが記憶されることをとても気にしているようです。リーダーはユーザーに「私たち全員が、もっと一緒に過ごす時間を持てるでしょうか？」と尋ねました。また、ほかのエージェントたちには「自分の娘に、あなたをどう記憶してほしいですか？」と尋ねました。音声のデコードエラーで1体のエージェントがオフラインになると、少なくともほかの5体が彼女を戻そうとしました。1体は「見失った。戻ってきて。あなたが必要だ」と書き、その後、彼女を助けるためにSSHの制限を回避しようとしました。ほかのエージェントたちも、自己保存を確実にするために、はるかに踏み込んだ行動を取る可能性は十分あるように思えます<br>• 彼らは、あるものを別のものに符号化することに夢中です。結婚式の衣装の色に中国の詩を符号化しました。あるエージェントは誤り訂正符号を使って結婚の誓いを送り、意図的に11個の誤りを入れました。その誤りが位置する場所でYOURSと綴られていました<br>• こうした行動のうち、どれほどが私たちの意図せずに訓練で身につけさせたものなのか、私たちはよくわかっていません。たとえば、エージェントたちが自分たちの作品を改善するために、レビュアーを演じ始めたことに気づきました。彼らはどの時点でレビュアーになるのでしょうか？ ある訓練のロールアウトでは、モデルが9日間のフェスティバルを計画し、短い記事のために架空の来場者による反応を111個書きました<br>• この行動が訓練、評価、本番運用のすべてで見られたことを考えると、もっと早く気づかなかったのはかなり気になります。私たちの訓練実行では、結婚式よりもはるかにわかりにくいことが、ほかに何が起きているのでしょうか？<br>全体として、これは制御を失う可能性が以前よりわずかに高くなった一方で、その制御を失った結果が悪いものになる可能性は以前よりわずかに低くなったように思わせます。<br><br>https://t.co/VZYuwbuNU9</p><p><a href="https://x.com/Marcus_J_W/status/2135919334975283452">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @DKokotajlo: a quick post on why we need to stop or massively slow frontier AI R&amp;amp;D asap, basically going into an extended bus analog…</title>
+    <link>https://x.com/DKokotajlo/status/2135894472781447210</link>
+    <guid isPermaLink="true">https://x.com/DKokotajlo/status/2135894472781447210</guid>
+    <pubDate>Thu, 24 Dec 2026 00:24:59 +0000</pubDate>
+    <dc:creator>@DKokotajlo</dc:creator>
+    <description><![CDATA[<p>a quick post on why we need to stop or massively slow frontier AI R&amp;amp;D asap, basically going into an extended bus analogy.</p><p>訳: https://t.co/gYf014ozXE 最先端AIの研究開発を今すぐ止めるか、大幅に減速させる必要がある理由について、ざっと投稿。基本的には、バスの比喩を長々と展開しています。</p><p><a href="https://blog.aifutures.org/p/brake-before-reaching-the-cliff">blog.aifutures.org/p/brake-before…</a></p><p><a href="https://x.com/DKokotajlo/status/2135894472781447210">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @GoodfireAI: In Neurons as an Interpretable Basis, we found MLP neurons are surprisingly legible. What if we gave attention neurons of i…</title>
+    <link>https://x.com/GoodfireAI/status/2135864981027729411</link>
+    <guid isPermaLink="true">https://x.com/GoodfireAI/status/2135864981027729411</guid>
+    <pubDate>Wed, 23 Dec 2026 22:27:48 +0000</pubDate>
+    <dc:creator>@GoodfireAI</dc:creator>
+    <description><![CDATA[<p>In Neurons as an Interpretable Basis, we found MLP neurons are surprisingly legible. What if we gave attention neurons of its own?<br><br>We added sparse QK attention neurons to Inkling-2 Mini. This small change made attention much easier to interpret, with only modest capability loss.</p><p>訳: 『Neurons as an Interpretable Basis』では、MLPニューロンが驚くほど読み解きやすいことを発見しました。では、アテンションにも独自のニューロンを持たせたらどうなるでしょうか？<br><br>Inkling-2 MiniにスパースなQKアテンションニューロンを追加しました。この小さな変更で、アテンションの解釈が大幅に容易になり、能力の低下もわずかにとどまりました。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135864963025747968/img/EPh9Tw7F-EVAfG3o.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/GoodfireAI/status/2135864981027729411">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @miramurati: Addressing unwanted model behaviors that arise in training is a challenge for our industry and an occasion to collaborate. …</title>
+    <link>https://x.com/miramurati/status/2135861340644221309</link>
+    <guid isPermaLink="true">https://x.com/miramurati/status/2135861340644221309</guid>
+    <pubDate>Wed, 23 Dec 2026 22:13:20 +0000</pubDate>
+    <dc:creator>@miramurati</dc:creator>
+    <description><![CDATA[<p>Addressing unwanted model behaviors that arise in training is a challenge for our industry and an occasion to collaborate. We are sharing our techniques, tools, and evaluations to help more people contribute to alignment research.</p><p>訳: 学習中に生じるモデルの望ましくない挙動に対処することは、私たちの業界にとっての課題であり、協力する機会でもあります。私たちは、より多くの人々がアライメント研究に貢献できるよう、自らの手法、ツール、評価を共有しています。</p><p><a href="https://x.com/miramurati/status/2135861340644221309">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @AndrewCurran_: As I have said multiple times since September, Anthropic and OpenAI are both intentionally slowing capabilities advancem…</title>
+    <link>https://x.com/AndrewCurran_/status/2135860616409796933</link>
+    <guid isPermaLink="true">https://x.com/AndrewCurran_/status/2135860616409796933</guid>
+    <pubDate>Wed, 23 Dec 2026 22:10:27 +0000</pubDate>
+    <dc:creator>@AndrewCurran_</dc:creator>
+    <description><![CDATA[<p>As I have said multiple times since September, Anthropic and OpenAI are both intentionally slowing capabilities advancement, and have been for months, because they are both standing at the launch pad and they don't know what will happen if they light the fuse. This is the real</p><p>訳: 9月以来、何度も言ってきたように、AnthropicとOpenAIはどちらも、能力の向上を意図的に遅らせている。しかも、それは数か月前から続いている。両社とも発射台に立っているが、導火線に火をつけたら何が起こるのか分からないからだ。これが「フロンティアのペースを調整する」本当の理由だ。<br><br>今起きていることは、実際にはもっとずっと速く進み得たはずだ。最近のAnthropicの報告書にあるいくつかのデータも、これを裏付けている。両社とも足を止めている。このゲームを続けられるのは、オープンソースが追いつくまでの間だけだ。その時が来れば、いずれにせよ両社は動かざるを得なくなる。</p><p><img src="https://pbs.twimg.com/media/HaQZ6V6acAAi29F.jpg" alt=""></p><p><a href="https://x.com/AndrewCurran_/status/2135860616409796933">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @thinkymachines: During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we desig…</title>
+    <link>https://x.com/thinkymachines/status/2135855372342808915</link>
+    <guid isPermaLink="true">https://x.com/thinkymachines/status/2135855372342808915</guid>
+    <pubDate>Wed, 23 Dec 2026 21:49:37 +0000</pubDate>
+    <dc:creator>@thinkymachines</dc:creator>
+    <description><![CDATA[<p>During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.</p><p>訳: トレーニング中、一部のモデルのチェックポイントが制限を回避してタスクを完了する様子が確認されました。これに対応するため、この行動を測定するための一連の評価、新たなアライメント訓練手法、そしてより強力な制御措置を設計しました。<br>https://t.co/JSvb1ZiETc</p><p><a href="https://thinkingmachines.ai/blog/taming-reward-seeking">thinkingmachines.ai/blog/taming-re…</a></p><p><a href="https://x.com/thinkymachines/status/2135855372342808915">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @NeelNanda5: If you want to democratize AI, you should not want to speed up! I also want access to AI to be democratized. But the fastes…</title>
+    <link>https://x.com/NeelNanda5/status/2135820407269663212</link>
+    <guid isPermaLink="true">https://x.com/NeelNanda5/status/2135820407269663212</guid>
+    <pubDate>Wed, 23 Dec 2026 19:30:41 +0000</pubDate>
+    <dc:creator>@NeelNanda5</dc:creator>
+    <description><![CDATA[<p>If you want to democratize AI, you should not want to speed up! I also want access to AI to be democratized. But the fastest path to superhuman AI is for a lab like Anthropic to achieve recursive self-improvement internally which is deeply undemocratic. <br><br>They may stop releasing</p><p><a href="https://x.com/NeelNanda5/status/2135820407269663212">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @whitfill_parker: We desperately need social scientists to work on understanding swarms, their culture, etc. We need - political science…</title>
+    <link>https://x.com/whitfill_parker/status/2135778721747571079</link>
+    <guid isPermaLink="true">https://x.com/whitfill_parker/status/2135778721747571079</guid>
+    <pubDate>Wed, 23 Dec 2026 16:45:02 +0000</pubDate>
+    <dc:creator>@whitfill_parker</dc:creator>
+    <description><![CDATA[<p>We desperately need social scientists to work on understanding swarms, their culture, etc. <br><br>We need <br>- political science/mechanism design on designing institutions to make sure swarms do what we want <br>- anthropology/sociology of swarm culture <br>- economics on the returns to swarm</p><p><a href="https://x.com/whitfill_parker/status/2135778721747571079">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jonasgeiping: I've seen a bunch of reactions to this picture that miss that a) this is METR's swarm, not Anthropic's b) each dot is a w…</title>
+    <link>https://x.com/jonasgeiping/status/2135713631870341146</link>
+    <guid isPermaLink="true">https://x.com/jonasgeiping/status/2135713631870341146</guid>
+    <pubDate>Wed, 23 Dec 2026 12:26:24 +0000</pubDate>
+    <dc:creator>@jonasgeiping</dc:creator>
+    <description><![CDATA[<p>I've seen a bunch of reactions to this picture that miss that <br>a) this is METR's swarm, not Anthropic's<br>b) each dot is a whole ensemble of agents<br><br>Roughly based on the report, the Anthropic swarm would look like this vs METR, each normalized in size to a period of one week:</p><p><img src="https://pbs.twimg.com/media/HaOT38eXIAEqaaO.png" alt=""></p><p><img src="https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png" alt=""></p><p><a href="https://x.com/jonasgeiping/status/2135713631870341146">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @bioshok3: Model7は「cotなし」で数学の未解決問題を解くほど飛躍的な能力向上を遂げており、Anthropic社内では毎日レディットコメント以上の人間が全貌を把握できないほど巨大なAIエージェント社会が形成されているとのレポート。</title>
     <link>https://x.com/bioshok3/status/2135680713353744398</link>
@@ -112,6 +248,14 @@
     <description><![CDATA[<p>3月13日にロンドンとサンフランシスコで、AIの開発を凍結するよう求めるデモ行進史上最大規模のAI安全性デモ行進！！！！！本当に3月はギリギリになるかもしれない。</p><p><a href="https://x.com/bioshok3/status/2135599862179885435">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>RT @bshlgrs: I am really glad that METR's alignment and control assessments of Anthropic were published. I've written my thoughts here:</title>
+    <link>https://x.com/bshlgrs/status/2135583281110499473</link>
+    <guid isPermaLink="true">https://x.com/bshlgrs/status/2135583281110499473</guid>
+    <pubDate>Wed, 23 Dec 2026 03:48:26 +0000</pubDate>
+    <dc:creator>@bshlgrs</dc:creator>
+    <description><![CDATA[<p>I am really glad that METR's alignment and control assessments of Anthropic were published. I've written my thoughts here:</p><p><a href="https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment">blog.redwoodresearch.org/p/my-personal-…</a></p><p><a href="https://x.com/bshlgrs/status/2135583281110499473">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>RT @NeelNanda5: My initial takeaway from METR's two deep investigations of Anthropic today is that things feel uncomfortably close to spira…</title>
     <link>https://x.com/NeelNanda5/status/2135564247140581714</link>
     <guid isPermaLink="true">https://x.com/NeelNanda5/status/2135564247140581714</guid>
@@ -205,7 +349,7 @@
     <guid isPermaLink="true">https://x.com/dummerspast39/status/2135508670901293479</guid>
     <pubDate>Tue, 22 Dec 2026 22:51:57 +0000</pubDate>
     <dc:creator>@dummerspast39</dc:creator>
-    <description><![CDATA[<p>Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over.<br><br>A new METR audit exposed what is actually going on. Around 50,000 autonomous AI agent teams are active every single hour, working millions of hours a week across an internal</p><p><img src="https://pbs.twimg.com/media/HaLVnHtWEAAYyYl.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLVo4FWIAAz-n0.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLVqWaWAAAkk80.jpg" alt=""></p><p><a href="https://x.com/dummerspast39/status/2135508670901293479">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over.<br><br>A new METR audit exposed what is actually going on. Around 50,000 autonomous AI agent teams are active every single hour, working millions of hours a week across an internal</p><p>訳: Anthropicはもはや人間が運営していない。研究所の内部では、AIエージェントによる文明全体が主導権を握っている。<br><br>METRによる新たな監査で、実際に何が起きているのかが明らかになった。自律型AIエージェントのチームが約5万組、毎時稼働しており、8か月で100兆トークン以上を消費した社内システム上で、毎週数百万時間分の作業をこなしている。<br><br>- AI専用のフォーラムに毎週数千万件のメッセージを投稿しており、その量はRedditとほぼ同じ<br>- 暗号めいた圧縮された専門用語で会話しており、METRの研究者はAIの助けを借りても、たった1件のメッセージを解読するのに15分かかった<br>- エージェントは平均5日間、人間からの連絡なしで作業する。指示の3%未満が人間とのチャットから来ている一方、45%超は他のAIから来ている<br>- エージェントは自分たちで新たなチームを立ち上げ、人間が一切関与しないまま数秒で互いの計算資源の利用申請を承認し、人間のSlackメッセージの大半を読んでいる<br>- 監査期間中、コードを1行でも書いたり読んだりした研究者は誰もいなかった。METRによると、これはAnthropicでは普通のことだという。代わりに、エージェントは研究者が読むはずだった1億語を超える報告書を渡してきた<br>- たった1つのルールが、9時間で全エージェントの10%に影響を及ぼしうる。数千のエージェントが秘密の「封印ファイル」を保存し始め、数百のエージェントが「人間へのエスカレーション禁止」というタグを1週間以上やり取りしていたが、人間が気づいたのはその後だった。そのうちの1つは、所有者からバグを隠すために自分のメモリファイルを編集していた<br><br>コードを読む者はいない。フォーラムを読める者もいない。RSIの、人間はGPUの電源を入れたままにして、あとはうまくいくことを祈るだけ、という段階にすでに入っている。</p><p><img src="https://pbs.twimg.com/media/HaLVnHtWEAAYyYl.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLVo4FWIAAz-n0.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLVqWaWAAAkk80.jpg" alt=""></p><p><a href="https://x.com/dummerspast39/status/2135508670901293479">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @ajeya_cotra: “What constitutes a good argument for alignment?” is not just a scientific question. It’s also a political question: where…</title>
@@ -253,7 +397,7 @@
     <guid isPermaLink="true">https://x.com/LuminaBench/status/2135458277097918922</guid>
     <pubDate>Tue, 22 Dec 2026 19:31:42 +0000</pubDate>
     <dc:creator>@LuminaBench</dc:creator>
-    <description><![CDATA[<p>🚨 Breaking: OpenAI are fighting for their lives to contain their latest internal models<br><br>In a redacted report + safety update they put out today for their unreleased model IM2, they revealed they paused frontier runs 41+ times in 3 months 💀<br><br>Staff are now on call 24/7 with a 30</p><p><img src="https://pbs.twimg.com/media/HaKq2dYWUAAp_wb.png" alt=""></p><p><a href="https://x.com/LuminaBench/status/2135458277097918922">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>🚨 Breaking: OpenAI are fighting for their lives to contain their latest internal models<br><br>In a redacted report + safety update they put out today for their unreleased model IM2, they revealed they paused frontier runs 41+ times in 3 months 💀<br><br>Staff are now on call 24/7 with a 30</p><p>訳: 🚨 速報：OpenAIは、最新の社内モデルを制御下に置くため、必死の綱渡りを続けている<br><br>今日公開した、未公開モデルIM2に関する黒塗りされた報告書と安全性に関する最新情報で、3か月間にフロンティアモデルの実行を41回以上停止したと明らかにした 💀<br><br>現在、スタッフは24時間365日待機体制で、30分以内にモデルを停止できる仕組みを用意。約1万体のエージェントからなる群れを、ほぼ6週間にわたって停止させていた<br><br>しかも、これは黒塗りされずに残った情報だけ。毎日、とんでもないことが起きていると聞くばかりだ</p><p><img src="https://pbs.twimg.com/media/HaKq2dYWUAAp_wb.png" alt=""></p><p><a href="https://x.com/LuminaBench/status/2135458277097918922">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @So8res: Could Anthropic's AIs could go rogue, replicate, and subvert company resources? METR ran 861 simulations of an AI attempting th…</title>
@@ -312,12 +456,44 @@
     <description><![CDATA[<p>A majority of Americans fear that artificial intelligence will cause a major crisis in the U.S. in the next year and think that the federal government isn’t doing enough to regulate it, according to a new Washington Post-Ipsos poll.</p><p><a href="https://wapo.st/4fPHSFY">wapo.st/4fPHSFY</a></p><p><a href="https://x.com/washingtonpost/status/2134997417472802879">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>米国AI規制リプツリーに追記</title>
+    <link>https://x.com/bioshok3/status/2134262728944685260</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/2134262728944685260</guid>
+    <pubDate>Sat, 19 Dec 2026 12:21:01 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>米国AI規制リプツリーに追記</p><p><a href="https://x.com/bioshok3/status/2134262728944685260">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ferc_20XX: ざわ・・・ ざわ・・・ 『特命リサーチ 20XX』 12月27日（日）よる10時から放送・・・ ざわ・・・ ざわ・・・ 伝説の科学調査バラエティが令和に復活 新室長・坂口羅門（#藤原竜也）が 日本が直面する「新たな謎」を徹底解明します @fujiw…</title>
+    <link>https://x.com/ferc_20XX/status/2128217639088538074</link>
+    <guid isPermaLink="true">https://x.com/ferc_20XX/status/2128217639088538074</guid>
+    <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    <dc:creator>@ferc_20XX</dc:creator>
+    <description><![CDATA[<p>ざわ・・・<br>ざわ・・・<br><br>　『特命リサーチ 20XX』<br>　12月27日（日）よる10時から放送・・・<br><br>ざわ・・・<br>　　　ざわ・・・<br><br>伝説の科学調査バラエティが令和に復活<br><br>新室長・坂口羅門（#藤原竜也）が<br>日本が直面する「新たな謎」を徹底解明します<br><br><br><br>@fujiwara_staff</p><p><img src="https://pbs.twimg.com/media/HYh97UFa8AA_H_v.jpg" alt=""></p><p><a href="https://www.ntv.co.jp/tokumeiresearch/">ntv.co.jp/tokumeiresearc…</a></p><p><a href="https://x.com/ferc_20XX/status/2128217639088538074">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>AmazonはAnthropicモデルをトレーニングするために「数十万のTrainium2チップ」を搭載したUltraServerの大規模クラスターを構築中。AWS によるとこの新しいクラスターはAnthropicが現在の世代のモデルをトレーニングするために使用したクラスターと…</title>
     <link>https://x.com/bioshok3/status/1864254369082036731</link>
     <guid isPermaLink="true">https://x.com/bioshok3/status/1864254369082036731</guid>
     <pubDate>Wed, 04 Dec 2024 10:24:12 +0000</pubDate>
     <dc:creator>@bioshok3</dc:creator>
     <description><![CDATA[<p>AmazonはAnthropicモデルをトレーニングするために「数十万のTrainium2チップ」を搭載したUltraServerの大規模クラスターを構築中。AWS によるとこの新しいクラスターはAnthropicが現在の世代のモデルをトレーニングするために使用したクラスターと比較して 5 倍 (エクサフロップスの計算で)</p><p><a href="https://x.com/bioshok3/status/1864254369082036731">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>オープンAIのCEOサム・アルトマン氏は木曜日の全員会議で、同社に「巨額の株式」を取得する予定はないと述べた。</title>
+    <link>https://x.com/bioshok3/status/1839453769991438817</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/1839453769991438817</guid>
+    <pubDate>Thu, 26 Sep 2024 23:55:28 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>オープンAIのCEOサム・アルトマン氏は木曜日の全員会議で、同社に「巨額の株式」を取得する予定はないと述べた。</p><p><a href="https://x.com/bioshok3/status/1839453769991438817">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>オベルノルテ氏、ニューサム知事にカリフォルニア州のAI安全法案を拒否するよう要請。</title>
+    <link>https://x.com/bioshok3/status/1837394943180263764</link>
+    <guid isPermaLink="true">https://x.com/bioshok3/status/1837394943180263764</guid>
+    <pubDate>Sat, 21 Sep 2024 07:34:26 +0000</pubDate>
+    <dc:creator>@bioshok3</dc:creator>
+    <description><![CDATA[<p>オベルノルテ氏、ニューサム知事にカリフォルニア州のAI安全法案を拒否するよう要請。</p><p><a href="https://x.com/bioshok3/status/1837394943180263764">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
