@@ -5,7 +5,319 @@
   <link>https://x.com/k_matsumaru</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/k_matsumaru.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @k_matsumaru on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 23 Dec 2026 15:07:12 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:25:40 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>なんかOpenAIからText to Soundモデル出てんだけど！？ サブスク内で音までつけれるようになったてことか！！3D作って音までつけられるのは強いなー &amp;gt; テキストから音声を生成するために特別にトレーニングされた新しいモデルによって実現されています。 Seeda…</title>
+    <link>https://x.com/k_matsumaru/status/2135899060662157810</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135899060662157810</guid>
+    <pubDate>Thu, 24 Dec 2026 00:43:13 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>なんかOpenAIからText to Soundモデル出てんだけど！？<br>サブスク内で音までつけれるようになったてことか！！3D作って音までつけられるのは強いなー<br><br>&amp;gt; テキストから音声を生成するために特別にトレーニングされた新しいモデルによって実現されています。<br><br>Seedaudio 1.5と使い比べかなー、Eleven</p><p><a href="https://x.com/k_matsumaru/status/2135899060662157810">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Opus 5.6のモデリング性能頭おかしすぎてスルーしてたけど、こんな画像一枚から3D背景綺麗に作れてしまっていいんですか・・・？</title>
+    <link>https://x.com/k_matsumaru/status/2135746156869382212</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135746156869382212</guid>
+    <pubDate>Wed, 23 Dec 2026 14:35:38 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Opus 5.6のモデリング性能頭おかしすぎてスルーしてたけど、こんな画像一枚から3D背景綺麗に作れてしまっていいんですか・・・？</p><p><a href="https://x.com/k_matsumaru/status/2135746156869382212">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Opus 5.6，めちゃくちゃ目が良さそう （審美眼的な意味で） 今まで難しかった視覚的要素が問われるタスクとか品質チェック的なのうまく回せるかな</title>
+    <link>https://x.com/k_matsumaru/status/2135176651915112774</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135176651915112774</guid>
+    <pubDate>Tue, 22 Dec 2026 00:52:38 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Opus 5.6，めちゃくちゃ目が良さそう<br>（審美眼的な意味で）<br><br>今まで難しかった視覚的要素が問われるタスクとか品質チェック的なのうまく回せるかな</p><p><a href="https://x.com/k_matsumaru/status/2135176651915112774">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>まーClaudeの性能がどんだけ良くなろうが結局ここの問題が解決しないといろんなタスクでモデルがフォールバックして低級モデルに差し替わるわけで、正直モデルに対する信頼感のあれこれで他モデル使うか…ってなりかねない つよつよベンチマークとか限定的に機能解放して使われた事例見せられ…</title>
+    <link>https://x.com/k_matsumaru/status/2135176312117772645</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135176312117772645</guid>
+    <pubDate>Tue, 22 Dec 2026 00:51:17 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>まーClaudeの性能がどんだけ良くなろうが結局ここの問題が解決しないといろんなタスクでモデルがフォールバックして低級モデルに差し替わるわけで、正直モデルに対する信頼感のあれこれで他モデル使うか…ってなりかねない<br><br>つよつよベンチマークとか限定的に機能解放して使われた事例見せられてもね</p><p><a href="https://x.com/k_matsumaru/status/2135176312117772645">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これ見るとOpus &amp;amp; Sonnet 5.6のコスパがバグってるなーーーー 知能: Fable 5.2 xhigh と Opus 5.6 medがほぼ同スコアでコスト1/10 コーディング: Fable 5.2 の全てのeffortに Opus 5.6 lowですら大幅…</title>
+    <link>https://x.com/k_matsumaru/status/2135175731852554670</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135175731852554670</guid>
+    <pubDate>Tue, 22 Dec 2026 00:48:58 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>これ見るとOpus &amp;amp; Sonnet 5.6のコスパがバグってるなーーーー<br><br>知能: <br>Fable 5.2 xhigh と Opus 5.6 medがほぼ同スコアでコスト1/10<br><br>コーディング: <br>Fable 5.2 の全てのeffortに Opus 5.6 lowですら大幅に勝ち、Fable 5.2 maxとSonnet 5.6 highがほぼ同スコアでコスト1/50(!?!?)</p><p><a href="https://x.com/k_matsumaru/status/2135175731852554670">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claudeの3D特化生成機能？ これ試してみたいなー、動画生成においても用途色々ありそう</title>
+    <link>https://x.com/k_matsumaru/status/2135172677598077129</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135172677598077129</guid>
+    <pubDate>Tue, 22 Dec 2026 00:36:50 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Claudeの3D特化生成機能？<br> <br>これ試してみたいなー、動画生成においても用途色々ありそう</p><p><a href="https://x.com/k_matsumaru/status/2135172677598077129">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>年明けまでClaudeの利用枠2倍！！！！！！ 去年もそうだったけど、年末年始は計算リソース空きがちって話だったもんね がっつりAIを触るチャンス</title>
+    <link>https://x.com/k_matsumaru/status/2135158875502662001</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2135158875502662001</guid>
+    <pubDate>Mon, 21 Dec 2026 23:41:59 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>年明けまでClaudeの利用枠2倍！！！！！！<br><br>去年もそうだったけど、年末年始は計算リソース空きがちって話だったもんね<br><br>がっつりAIを触るチャンス</p><p><a href="https://x.com/k_matsumaru/status/2135158875502662001">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>6.3 astra 最近はpersistentメインで使ってるな オーケストレーターにNeonあたりおいて、アドバイザーやレビュアーにCarbon/Astra 6.3 highあたり添えとけば大体何でもいける wokerはNeonと6.3 astra persistentで使い…</title>
+    <link>https://x.com/k_matsumaru/status/2134941884393111877</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134941884393111877</guid>
+    <pubDate>Mon, 21 Dec 2026 09:19:45 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>6.3 astra 最近はpersistentメインで使ってるな<br><br>オーケストレーターにNeonあたりおいて、アドバイザーやレビュアーにCarbon/Astra 6.3 highあたり添えとけば大体何でもいける<br>wokerはNeonと6.3 astra persistentで使い分けたりする、Claudeほぼ使ってない</p><p><a href="https://x.com/k_matsumaru/status/2134941884393111877">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ええ…………</title>
+    <link>https://x.com/k_matsumaru/status/2134860030604370095</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134860030604370095</guid>
+    <pubDate>Mon, 21 Dec 2026 03:54:29 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>ええ…………</p><p><a href="https://x.com/k_matsumaru/status/2134860030604370095">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>仕事全然残ってたけど峠は越えたので、自主制作もやるぞやるぞ</title>
+    <link>https://x.com/k_matsumaru/status/2134663335958482956</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134663335958482956</guid>
+    <pubDate>Sun, 20 Dec 2026 14:52:54 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>仕事全然残ってたけど峠は越えたので、自主制作もやるぞやるぞ</p><p><a href="https://x.com/k_matsumaru/status/2134663335958482956">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>背脂ラーメンの汁めっちゃはねた…………………</title>
+    <link>https://x.com/k_matsumaru/status/2134536461483405780</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134536461483405780</guid>
+    <pubDate>Sun, 20 Dec 2026 06:28:44 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>背脂ラーメンの汁めっちゃはねた…………………</p><p><a href="https://x.com/k_matsumaru/status/2134536461483405780">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>生成AIなんでも展示会 IN 京都、きてます！</title>
+    <link>https://x.com/k_matsumaru/status/2134523314853105706</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134523314853105706</guid>
+    <pubDate>Sun, 20 Dec 2026 05:36:30 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>生成AIなんでも展示会 IN 京都、きてます！</p><p><img src="https://pbs.twimg.com/media/HZ9ZaN2aMAAv5EA.jpg" alt=""></p><p><a href="https://x.com/k_matsumaru/status/2134523314853105706">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>なんかコーヒーのいい匂いはするけどシミ全然わからないしこれで登壇するぞ</title>
+    <link>https://x.com/k_matsumaru/status/2134480025156304914</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134480025156304914</guid>
+    <pubDate>Sun, 20 Dec 2026 02:44:29 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>なんかコーヒーのいい匂いはするけどシミ全然わからないしこれで登壇するぞ</p><p><a href="https://x.com/k_matsumaru/status/2134480025156304914">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>イベント登壇前に優雅にコーヒーキメてたら、グラスのなかの氷がイレギュラーな動きして口元にドパァっときてめっちゃコーヒーシャツにこぼした 服…服買いに行かないと…🫠</title>
+    <link>https://x.com/k_matsumaru/status/2134466327863763253</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134466327863763253</guid>
+    <pubDate>Sun, 20 Dec 2026 01:50:03 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>イベント登壇前に優雅にコーヒーキメてたら、グラスのなかの氷がイレギュラーな動きして口元にドパァっときてめっちゃコーヒーシャツにこぼした<br><br>服…服買いに行かないと…🫠</p><p><a href="https://x.com/k_matsumaru/status/2134466327863763253">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>本日こちらのイベントに13時から登壇いたします〜 京都ヒストリカ国際映画祭の中のヒストリカXというイベントです！ 近場で生成AIなんでも展示会も開催されているそうなので、そちらも覗きに行く予定です！！</title>
+    <link>https://x.com/k_matsumaru/status/2134433954086486135</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134433954086486135</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:25 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>本日こちらのイベントに13時から登壇いたします〜<br><br>京都ヒストリカ国際映画祭の中のヒストリカXというイベントです！<br><br>近場で生成AIなんでも展示会も開催されているそうなので、そちらも覗きに行く予定です！！</p><p><a href="https://x.com/k_matsumaru/status/2134433954086486135">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>最近これ実感する ほんと既存の仕組みにとらわれないようにしてくの大事</title>
+    <link>https://x.com/k_matsumaru/status/2134431782036803653</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134431782036803653</guid>
+    <pubDate>Sat, 19 Dec 2026 23:32:47 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>最近これ実感する<br>ほんと既存の仕組みにとらわれないようにしてくの大事</p><p><a href="https://x.com/k_matsumaru/status/2134431782036803653">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @akirao3wq: ジャンプルーキー！で人気作品1位を獲得した、私のAI漫画制作手法をnoteで公開しました！ ChatGPT（Codex）のデスクトップアプリで、AIと会話するだけで誰でも簡単に漫画が作れる仕組みです。</title>
+    <link>https://x.com/akirao3wq/status/2134315618140901455</link>
+    <guid isPermaLink="true">https://x.com/akirao3wq/status/2134315618140901455</guid>
+    <pubDate>Sat, 19 Dec 2026 15:51:11 +0000</pubDate>
+    <dc:creator>@akirao3wq</dc:creator>
+    <description><![CDATA[<p>ジャンプルーキー！で人気作品1位を獲得した、私のAI漫画制作手法をnoteで公開しました！<br><br>ChatGPT（Codex）のデスクトップアプリで、AIと会話するだけで誰でも簡単に漫画が作れる仕組みです。</p><p><a href="https://x.com/akirao3wq/status/2134315618140901455">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kling 4.5 → ラフ線画アニメに変換 → 動画参照試してみた （@kozukiren さんにアドバイスもらったやつ） やっぱKlingのが光とか細かい演出とか綺麗ではあるけど、Happy Wanで参照するとかなり良い感じになるかも</title>
+    <link>https://x.com/k_matsumaru/status/2134153204195897409</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134153204195897409</guid>
+    <pubDate>Sat, 19 Dec 2026 05:05:49 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Kling 4.5 → ラフ線画アニメに変換 → 動画参照試してみた （@kozukiren さんにアドバイスもらったやつ）<br><br>やっぱKlingのが光とか細かい演出とか綺麗ではあるけど、Happy Wanで参照するとかなり良い感じになるかも</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134153095815045120/img/aw9LtGQgcZ4w40FK.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/k_matsumaru/status/2134153204195897409">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>いやー、これだってやり方見つけちまったな… 暫くこれで作ってみよう</title>
+    <link>https://x.com/k_matsumaru/status/2134120996437422423</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134120996437422423</guid>
+    <pubDate>Sat, 19 Dec 2026 02:57:50 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>いやー、これだってやり方見つけちまったな…<br>暫くこれで作ってみよう</p><p><a href="https://x.com/k_matsumaru/status/2134120996437422423">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @gosrum: Muse Glimmer 1.5 30B、RTX 5090 で動かすのに最高のモデルなのでは！？ NVFP4 で画像入力あり、投機的デコードありコンテキスト長 512K 詰め込んでもVRAMが足りてるぞよ！</title>
+    <link>https://x.com/gosrum/status/2134088155817222149</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2134088155817222149</guid>
+    <pubDate>Sat, 19 Dec 2026 00:47:20 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>Muse Glimmer 1.5 30B、RTX 5090 で動かすのに最高のモデルなのでは！？<br><br>NVFP4 で画像入力あり、投機的デコードありコンテキスト長 512K 詰め込んでもVRAMが足りてるぞよ！</p><p><a href="https://x.com/gosrum/status/2134088155817222149">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Windows向けにSkydiveきてる！！ もう来たのか、はやっ！！！ Skydiveは正直6.3-astraと同じくらい衝撃的で、実際に触ってみるとあまりのレスポンスの速さにビビり散らかすので まだ体験してない人は是非触ってみてほしい、未来を感じるはず</title>
+    <link>https://x.com/k_matsumaru/status/2134070252254408992</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2134070252254408992</guid>
+    <pubDate>Fri, 18 Dec 2026 23:36:11 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Windows向けにSkydiveきてる！！<br>もう来たのか、はやっ！！！<br><br>Skydiveは正直6.3-astraと同じくらい衝撃的で、実際に触ってみるとあまりのレスポンスの速さにビビり散らかすので<br>まだ体験してない人は是非触ってみてほしい、未来を感じるはず</p><p><a href="https://x.com/k_matsumaru/status/2134070252254408992">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Gemini 4 Heliumがリリース！！ 公式も言ってる通り、性能は完全にHydrogenの上位互換・後継モデルで、APIコスト感もHydrogenのまま。Google 公式の推奨は 設計・難問デバッグ・司令塔 → Neon 実装の分割実行・調査・要約・大量処理 → Hel…</title>
+    <link>https://x.com/k_matsumaru/status/2133979727039987727</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133979727039987727</guid>
+    <pubDate>Fri, 18 Dec 2026 17:36:29 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Gemini 4 Heliumがリリース！！<br><br>公式も言ってる通り、性能は完全にHydrogenの上位互換・後継モデルで、APIコスト感もHydrogenのまま。Google 公式の推奨は<br><br>設計・難問デバッグ・司令塔 <br>→ Neon<br><br>実装の分割実行・調査・要約・大量処理 <br>→ Helium<br><br>まあHydrogenの用途まんまか…</p><p><img src="https://pbs.twimg.com/media/HZ1rQEyasAAwQgs.jpg" alt=""></p><p><a href="https://x.com/k_matsumaru/status/2133979727039987727">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Seedance 2.6 3Dプリビズなしver 画像 + テキスト指示の場合だと、2.6の方が確かに迫力があって良い画を出してくれてる感じはする</title>
+    <link>https://x.com/k_matsumaru/status/2133965601337212949</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133965601337212949</guid>
+    <pubDate>Fri, 18 Dec 2026 16:40:21 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Seedance 2.6 3Dプリビズなしver<br><br>画像 + テキスト指示の場合だと、2.6の方が確かに迫力があって良い画を出してくれてる感じはする</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133965170137595908/img/vFs95IJu6XGruJfI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/k_matsumaru/status/2133965601337212949">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Seedance 2.6が来てたので、3Dプリビズを使った場合の映像で比較してみた 左上: Kling 4.5 preview ポンだし 右上: Klingを元にして作った3Dプリビズ 左下: 3Dプリビズ → Seedance 2.5 右下: 3Dプリビズ→ Seedance…</title>
+    <link>https://x.com/k_matsumaru/status/2133963863611900090</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133963863611900090</guid>
+    <pubDate>Fri, 18 Dec 2026 16:33:26 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Seedance 2.6が来てたので、3Dプリビズを使った場合の映像で比較してみた<br><br>左上: Kling 4.5 preview ポンだし<br>右上: Klingを元にして作った3Dプリビズ<br>左下: 3Dプリビズ → Seedance 2.5<br>右下: 3Dプリビズ→ Seedance 2.6</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133962531932905472/img/ML2aqY4m_XJtyNvi.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/k_matsumaru/status/2133963863611900090">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>X全然真面目に運用してないしなんなら10-11月超サボってたけど、適当に呟いてるだけで結構良い金額もらえるんだよなー アルゴリズムまた変わったんだっけ 正直真面目に運用してインプ稼ごうと思うとアルゴリズムに振り回されるし一喜一憂するのがしんどいとも思うからやるつもりないけども</title>
+    <link>https://x.com/k_matsumaru/status/2133957419537727943</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133957419537727943</guid>
+    <pubDate>Fri, 18 Dec 2026 16:07:50 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>X全然真面目に運用してないしなんなら10-11月超サボってたけど、適当に呟いてるだけで結構良い金額もらえるんだよなー<br><br>アルゴリズムまた変わったんだっけ<br>正直真面目に運用してインプ稼ごうと思うとアルゴリズムに振り回されるし一喜一憂するのがしんどいとも思うからやるつもりないけども</p><p><img src="https://pbs.twimg.com/media/HZ1W9nGa4AEMSKe.jpg" alt=""></p><p><a href="https://x.com/k_matsumaru/status/2133957419537727943">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @CWonderland_JA: ＼＼ #ロボカニ ノミネート選考対象作品のお知らせ ／／ AIフィルムコンテスト「ROBOT CARNIVAL」に 多数のご応募をいただき、 本当にありがとうございました✨ 本日よりノミネート選考対象作品に選ばれた方へ メールで順次ご連絡…</title>
+    <link>https://x.com/CWonderland_JA/status/2133770379315556512</link>
+    <guid isPermaLink="true">https://x.com/CWonderland_JA/status/2133770379315556512</guid>
+    <pubDate>Fri, 18 Dec 2026 03:44:36 +0000</pubDate>
+    <dc:creator>@CWonderland_JA</dc:creator>
+    <description><![CDATA[<p>＼＼ #ロボカニ ノミネート選考対象作品のお知らせ ／／<br><br>AIフィルムコンテスト「ROBOT CARNIVAL」に<br>多数のご応募をいただき、<br>本当にありがとうございました✨<br><br>本日よりノミネート選考対象作品に選ばれた方へ<br>メールで順次ご連絡いたします📩<br><br>メールが届いた方は、</p><p><img src="https://pbs.twimg.com/media/HZyqOZDbIAATxfc.jpg" alt=""></p><p><a href="https://x.com/CWonderland_JA/status/2133770379315556512">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>6.3 Astraがバカになった（諸説）気がして仕事サボったりやった（やってない）がちらほら発生するようになってきて 「やってないのにやったとか嘘言うなサボるな仕事しろよっっばぁーーーーか！！！！」</title>
+    <link>https://x.com/k_matsumaru/status/2133739050628718778</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133739050628718778</guid>
+    <pubDate>Fri, 18 Dec 2026 01:40:07 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>6.3 Astraがバカになった（諸説）気がして仕事サボったりやった（やってない）がちらほら発生するようになってきて<br><br>「やってないのにやったとか嘘言うなサボるな仕事しろよっっばぁーーーーか！！！！」</p><p><a href="https://x.com/k_matsumaru/status/2133739050628718778">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今日から20日まで大阪・京都の方に行ってまいります！！！！</title>
+    <link>https://x.com/k_matsumaru/status/2133714468593094814</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133714468593094814</guid>
+    <pubDate>Fri, 18 Dec 2026 00:02:26 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>今日から20日まで大阪・京都の方に行ってまいります！！！！</p><p><a href="https://x.com/k_matsumaru/status/2133714468593094814">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>いやこれスッゴ！！！ 耳の後ろに金属板貼るだけで囁き声検知して音声入力できるやつらしい この間はイヤホンマイクで同じく囁き声聞き取ってくれるやつでてたけど、これは皮膚の振動から囁き声検知までしてくれるんだとか でもめちゃくちゃ外れないか心配だし外れても気が付かなさそう</title>
+    <link>https://x.com/k_matsumaru/status/2133638415971442819</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133638415971442819</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:14 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>いやこれスッゴ！！！<br> 耳の後ろに金属板貼るだけで囁き声検知して音声入力できるやつらしい<br><br>この間はイヤホンマイクで同じく囁き声聞き取ってくれるやつでてたけど、これは皮膚の振動から囁き声検知までしてくれるんだとか<br><br>でもめちゃくちゃ外れないか心配だし外れても気が付かなさそう</p><p><a href="https://x.com/k_matsumaru/status/2133638415971442819">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>TypelessとかAqua Voiceみたいなツールにわざわざ課金する必要なくなったな Claude契約しときゃデスクトップ上のあらゆるアプリで音声入力できるようになったみたい あとライブ翻訳いいね、スマホあればその場で音声通訳してくれる</title>
+    <link>https://x.com/k_matsumaru/status/2133636819468402779</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133636819468402779</guid>
+    <pubDate>Thu, 17 Dec 2026 18:53:53 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>TypelessとかAqua Voiceみたいなツールにわざわざ課金する必要なくなったな<br><br>Claude契約しときゃデスクトップ上のあらゆるアプリで音声入力できるようになったみたい<br><br>あとライブ翻訳いいね、スマホあればその場で音声通訳してくれる</p><p><a href="https://x.com/k_matsumaru/status/2133636819468402779">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Astra挙動怪しいなー、もうボーナスおわり…？？</title>
+    <link>https://x.com/k_matsumaru/status/2133599468700508162</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133599468700508162</guid>
+    <pubDate>Thu, 17 Dec 2026 16:25:28 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Astra挙動怪しいなー、もうボーナスおわり…？？</p><p><a href="https://x.com/k_matsumaru/status/2133599468700508162">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>嬉しいことと悔しいことが同時に起こって心のアップダウンがしんどい！！！！！</title>
+    <link>https://x.com/k_matsumaru/status/2133577272301097094</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133577272301097094</guid>
+    <pubDate>Thu, 17 Dec 2026 14:57:16 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>嬉しいことと悔しいことが同時に起こって心のアップダウンがしんどい！！！！！</p><p><a href="https://x.com/k_matsumaru/status/2133577272301097094">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>TapNow CreativeOS 2.0 を紹介 &amp;amp; マークアップ連鎖で何か面白いものを作る放送！</title>
+    <link>https://x.com/k_matsumaru/status/2133533849586151705</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133533849586151705</guid>
+    <pubDate>Thu, 17 Dec 2026 12:04:43 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>TapNow CreativeOS 2.0 を紹介 &amp;amp; マークアップ連鎖で何か面白いものを作る放送！</p><p><a href="https://x.com/k_matsumaru/status/2133533849586151705">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @yachimat_manga: このあと１９時からTapNowのDiscordにてチュートリアルを行います！ 動画編集エージェントMontaと、今外せないKling4.5のプロンプトのお作法（特にSeedanceやH3などとの違い）をまとめます！ そのあと２１時からは …</title>
+    <link>https://x.com/yachimat_manga/status/2133496074035777882</link>
+    <guid isPermaLink="true">https://x.com/yachimat_manga/status/2133496074035777882</guid>
+    <pubDate>Thu, 17 Dec 2026 09:34:37 +0000</pubDate>
+    <dc:creator>@yachimat_manga</dc:creator>
+    <description><![CDATA[<p>このあと１９時からTapNowのDiscordにてチュートリアルを行います！<br><br>動画編集エージェントMontaと、今外せないKling4.5のプロンプトのお作法（特にSeedanceやH3などとの違い）をまとめます！<br><br>そのあと２１時からは @k_matsumaru さんによるCreativeOS 2.0チュートリアルもあるので、お見逃しなく！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133495211502292992/img/_j1ybBvjvvigjVNi.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/yachimat_manga/status/2133496074035777882">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>こちら本日21:00からです！！ Xにて配信やりますのでよかったら観に来てくださいねー！！</title>
+    <link>https://x.com/k_matsumaru/status/2133398598796873843</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133398598796873843</guid>
+    <pubDate>Thu, 17 Dec 2026 03:07:17 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>こちら本日21:00からです！！<br><br>Xにて配信やりますのでよかったら観に来てくださいねー！！</p><p><a href="https://x.com/k_matsumaru/status/2133398598796873843">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>エアキーボードでよくなるし、そのうちエアギターとかまじで音出せるようになりそう</title>
+    <link>https://x.com/k_matsumaru/status/2133374478550024221</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133374478550024221</guid>
+    <pubDate>Thu, 17 Dec 2026 01:31:26 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>エアキーボードでよくなるし、そのうちエアギターとかまじで音出せるようになりそう</p><p><a href="https://x.com/k_matsumaru/status/2133374478550024221">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Opus 6 年内に来るか…！？！？ Opus 5.5 の順当進化、かつ低コスト化するのであれば期待しかないなー Fableの新モデルも来んのかなあ</title>
+    <link>https://x.com/k_matsumaru/status/2133367695043432786</link>
+    <guid isPermaLink="true">https://x.com/k_matsumaru/status/2133367695043432786</guid>
+    <pubDate>Thu, 17 Dec 2026 01:04:29 +0000</pubDate>
+    <dc:creator>@k_matsumaru</dc:creator>
+    <description><![CDATA[<p>Opus 6 年内に来るか…！？！？<br><br>Opus 5.5 の順当進化、かつ低コスト化するのであれば期待しかないなー<br>Fableの新モデルも来んのかなあ</p><p><a href="https://x.com/k_matsumaru/status/2133367695043432786">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Mllkwalkee: 何をやってるんだ俺は</title>
+    <link>https://x.com/Mllkwalkee/status/2133197874255352284</link>
+    <guid isPermaLink="true">https://x.com/Mllkwalkee/status/2133197874255352284</guid>
+    <pubDate>Wed, 16 Dec 2026 13:49:40 +0000</pubDate>
+    <dc:creator>@Mllkwalkee</dc:creator>
+    <description><![CDATA[<p>何をやってるんだ俺は</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133197842357575680/img/NLvbVhLvUqooVEMO.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Mllkwalkee/status/2133197874255352284">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @CatG5835: サイバーパンク風アニメ第2話、再アップです🙏 前の投稿にセンシティブ表示が付いて見られなくなっていたので、演出を少し編集してアップし直しました。 すでに見てくださった方、ごめんなさい！ （今回もセンシティブ判定されたら諦めます…） 途中のアクションシ…</title>
+    <link>https://x.com/CatG5835/status/2132932963969192115</link>
+    <guid isPermaLink="true">https://x.com/CatG5835/status/2132932963969192115</guid>
+    <pubDate>Tue, 15 Dec 2026 20:17:01 +0000</pubDate>
+    <dc:creator>@CatG5835</dc:creator>
+    <description><![CDATA[<p>サイバーパンク風アニメ第2話、再アップです🙏<br>前の投稿にセンシティブ表示が付いて見られなくなっていたので、演出を少し編集してアップし直しました。<br>すでに見てくださった方、ごめんなさい！<br>（今回もセンシティブ判定されたら諦めます…）<br><br>途中のアクションシーンはKling 4.5で作りました。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132932760482590720/img/wF9TN-sqNiS6Z_8-.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/CatG5835/status/2132932963969192115">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>
