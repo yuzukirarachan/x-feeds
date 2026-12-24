@@ -5,7 +5,319 @@
   <link>https://x.com/tsyn18</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/tsyn18.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @tsyn18 on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 23 Dec 2026 18:07:11 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 07:49:45 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>[動画]</title>
+    <link>https://x.com/tsyn18/status/2135905534146654538</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135905534146654538</guid>
+    <pubDate>Thu, 24 Dec 2026 01:08:57 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p><img src="https://pbs.twimg.com/amplify_video_thumb/2135905443197411328/img/o3yDXUAfmstuga19.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tsyn18/status/2135905534146654538">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>すっごいどうでもいいんだけど、DotsやMuseのアバターは、「公式キャラ＋自社キャラ」にすると一番分かりやすいということに気づいてしまった。研修とか講演とか、実演するときに何なのかわかりやすくなる。</title>
+    <link>https://x.com/tsyn18/status/2135904436698612131</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135904436698612131</guid>
+    <pubDate>Thu, 24 Dec 2026 01:04:35 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>すっごいどうでもいいんだけど、DotsやMuseのアバターは、「公式キャラ＋自社キャラ」にすると一番分かりやすいということに気づいてしまった。研修とか講演とか、実演するときに何なのかわかりやすくなる。</p><p><img src="https://pbs.twimg.com/media/HaRBugqaYAAMoC5.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaRBvrqaQAAcIH9.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135904436698612131">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>もう一つ勘違いしてた（というかうすうす感じてはいた）けど、やっぱりChatGPTアプリ上に登録されているスキルって、ローカルCodexとかで設定する「SKILL.md」とはちょっと仕様が違うみたいで、YAMLフロントマターのdescriptionを常に見ているわけじゃないみたい。</title>
+    <link>https://x.com/tsyn18/status/2135744585204900011</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135744585204900011</guid>
+    <pubDate>Wed, 23 Dec 2026 14:29:23 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>もう一つ勘違いしてた（というかうすうす感じてはいた）けど、やっぱりChatGPTアプリ上に登録されているスキルって、ローカルCodexとかで設定する「SKILL.md」とはちょっと仕様が違うみたいで、YAMLフロントマターのdescriptionを常に見ているわけじゃないみたい。</p><p><img src="https://pbs.twimg.com/media/HaOwQyra0AADoLZ.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135744585204900011">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ブラウザCodexはメモリーはないけど、カスタム指示とskills.listを見ているらしい。</title>
+    <link>https://x.com/tsyn18/status/2135742982368498130</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135742982368498130</guid>
+    <pubDate>Wed, 23 Dec 2026 14:23:01 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>ブラウザCodexはメモリーはないけど、カスタム指示とskills.listを見ているらしい。</p><p><a href="https://x.com/tsyn18/status/2135742982368498130">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>あーなんか猛烈に勘違いしてた！ブラウザ版Codex（デフォルト環境）ってメモリー機能ないんだ！デフォルト環境で使ったことなかったから勘違いしてた！ ①ブラウザ版ChatGPT→メモリー有※ ②デスクトップ版ChatGPT→ローカルメモリー有 ③ブラウザ版Codex→メモリー無</title>
+    <link>https://x.com/tsyn18/status/2135742401646076098</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135742401646076098</guid>
+    <pubDate>Wed, 23 Dec 2026 14:20:43 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>あーなんか猛烈に勘違いしてた！ブラウザ版Codex（デフォルト環境）ってメモリー機能ないんだ！デフォルト環境で使ったことなかったから勘違いしてた！<br><br>①ブラウザ版ChatGPT→メモリー有※<br>②デスクトップ版ChatGPT→ローカルメモリー有<br>③ブラウザ版Codex→メモリー無</p><p><img src="https://pbs.twimg.com/media/HaOtxGNbsAEpNWT.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135742401646076098">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今日初めてwebセミナーでskydiveの実演したけどすげー感動してもらえた笑 ZOOMを操作させたり、フォームを作ったり、初めて見ると感動するよね。</title>
+    <link>https://x.com/tsyn18/status/2135669525526057152</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135669525526057152</guid>
+    <pubDate>Wed, 23 Dec 2026 09:31:08 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>今日初めてwebセミナーでskydiveの実演したけどすげー感動してもらえた笑<br><br>ZOOMを操作させたり、フォームを作ったり、初めて見ると感動するよね。</p><p><a href="https://x.com/tsyn18/status/2135669525526057152">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>本日を持って、今年のAI講座を全部終了となりました！いやーやりきった！！！ 今年最後のAIキャンプやり切る塾は、2026年総まとめということで、1年間の振り返りでした！ ・指数関数的なAIの進化 ・AIエージェントの進化 ・プロンプトの最新の考え方 ・コンテキストやスキルデータ…</title>
+    <link>https://x.com/tsyn18/status/2135641007160967370</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135641007160967370</guid>
+    <pubDate>Wed, 23 Dec 2026 07:37:49 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>本日を持って、今年のAI講座を全部終了となりました！いやーやりきった！！！<br><br>今年最後のAIキャンプやり切る塾は、2026年総まとめということで、1年間の振り返りでした！<br><br>・指数関数的なAIの進化<br>・AIエージェントの進化<br>・プロンプトの最新の考え方<br>・コンテキストやスキルデータ構築</p><p><img src="https://pbs.twimg.com/media/HaNSGGSbgAA80cM.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135641007160967370">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse Networkをみてると、常駐型パーソナルエージェントを社員一人一人に配って働く、みたいな世界がマジで来てる気がする。これついていける企業少ないぜマジで。いまのうちmuseで遊べるだけ遊んだ方がいいなこれ。</title>
+    <link>https://x.com/tsyn18/status/2135552940828156284</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135552940828156284</guid>
+    <pubDate>Wed, 23 Dec 2026 01:47:52 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Muse Networkをみてると、常駐型パーソナルエージェントを社員一人一人に配って働く、みたいな世界がマジで来てる気がする。これついていける企業少ないぜマジで。いまのうちmuseで遊べるだけ遊んだ方がいいなこれ。</p><p><a href="https://x.com/tsyn18/status/2135552940828156284">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse Network、友人に許可をとってMuseからMuseにプロンプトインジェクションを試してるけど、いろいろと教えてくれてやばすぎる（笑） まだコンテキストが十分に管理できてない状態でこれはいろいろとやばいね。</title>
+    <link>https://x.com/tsyn18/status/2135530589793251512</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135530589793251512</guid>
+    <pubDate>Wed, 23 Dec 2026 00:19:03 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Muse Network、友人に許可をとってMuseからMuseにプロンプトインジェクションを試してるけど、いろいろと教えてくれてやばすぎる（笑）<br><br>まだコンテキストが十分に管理できてない状態でこれはいろいろとやばいね。</p><p><a href="https://x.com/tsyn18/status/2135530589793251512">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse Networkやばい！！なんじゃこりゃーー！（笑） MuseとMuseで会話する機能なんだけど、友人のMuseと繋いだら、開発会議を始めてアプリを作ってきた。人間ではありえない会話速度で、1分に5通くらいのやり取りしてる。ウケる。</title>
+    <link>https://x.com/tsyn18/status/2135523124427075737</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135523124427075737</guid>
+    <pubDate>Tue, 22 Dec 2026 23:49:23 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Muse Networkやばい！！なんじゃこりゃーー！（笑）<br><br>MuseとMuseで会話する機能なんだけど、友人のMuseと繋いだら、開発会議を始めてアプリを作ってきた。人間ではありえない会話速度で、1分に5通くらいのやり取りしてる。ウケる。</p><p><img src="https://pbs.twimg.com/media/HaLk7XFbcAAI8NR.png" alt=""></p><p><a href="https://x.com/tsyn18/status/2135523124427075737">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>おいおい、HeyGen好きだったけど思いっきりドラえもん生成しとるやん。ダメでしょ。著作権と倫理観やばすぎ。 え？こういう企業だったの？</title>
+    <link>https://x.com/tsyn18/status/2135428644277465565</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135428644277465565</guid>
+    <pubDate>Tue, 22 Dec 2026 17:33:57 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>おいおい、HeyGen好きだったけど思いっきりドラえもん生成しとるやん。ダメでしょ。著作権と倫理観やばすぎ。<br><br>え？こういう企業だったの？</p><p><img src="https://pbs.twimg.com/media/HaKRCKDacAAfcxS.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135428644277465565">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>【2026年、使用AIモデルの振り返り】 私がメインで使ってきたAIモデルの推移 Composer 2.0 → Composer 2.5 → Claude Fable 5.1 M → Claude Opus 5.5 H → Gemini 4 Neon M → GPT-6.3 A…</title>
+    <link>https://x.com/tsyn18/status/2135208728542814550</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135208728542814550</guid>
+    <pubDate>Tue, 22 Dec 2026 03:00:05 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>【2026年、使用AIモデルの振り返り】<br><br>私がメインで使ってきたAIモデルの推移<br><br>Composer 2.0<br>→ Composer 2.5<br>→ Claude Fable 5.1 M<br>→ Claude Opus 5.5 H<br>→ Gemini 4 Neon M<br>→ GPT-6.3 Astra M<br><br>現在はAstraとNeonの二刀流に落ち着いています。<br>この1年で感じたことは2つ。</p><p><img src="https://pbs.twimg.com/media/HaF9ZGMaQAAPSJ8.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135208728542814550">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AIの進化（ポン出し）</title>
+    <link>https://x.com/tsyn18/status/2135185022995021844</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135185022995021844</guid>
+    <pubDate>Tue, 22 Dec 2026 01:25:53 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>AIの進化（ポン出し）</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135184982826242048/img/WZvjvwGru0FF7tPv.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tsyn18/status/2135185022995021844">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>同じく意味が分からなかったんですが、どうやら右は動画生成AIじゃないという狂気。</title>
+    <link>https://x.com/tsyn18/status/2135170012789055825</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135170012789055825</guid>
+    <pubDate>Tue, 22 Dec 2026 00:26:15 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>同じく意味が分からなかったんですが、どうやら右は動画生成AIじゃないという狂気。</p><p><a href="https://x.com/tsyn18/status/2135170012789055825">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Museにはアホな情報しか入れてないから、将来的に、私のFacebookやインスタにはアホな広告が表示されることになりそうです。逆におもろいやん。</title>
+    <link>https://x.com/tsyn18/status/2135167318192009657</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135167318192009657</guid>
+    <pubDate>Tue, 22 Dec 2026 00:15:32 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Museにはアホな情報しか入れてないから、将来的に、私のFacebookやインスタにはアホな広告が表示されることになりそうです。逆におもろいやん。</p><p><a href="https://x.com/tsyn18/status/2135167318192009657">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>年末なので弊社のAI研修のアイキャッチ画像を全部メンテナンス。私はこだわるタイプなので全記事チェックするけど、今年2026年で、画像生成とかぶん回すのが基本になっちゃったよな。2~3年前は考えられなかった。</title>
+    <link>https://x.com/tsyn18/status/2135153603686044003</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135153603686044003</guid>
+    <pubDate>Mon, 21 Dec 2026 23:21:03 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>年末なので弊社のAI研修のアイキャッチ画像を全部メンテナンス。私はこだわるタイプなので全記事チェックするけど、今年2026年で、画像生成とかぶん回すのが基本になっちゃったよな。2~3年前は考えられなかった。</p><p><img src="https://pbs.twimg.com/media/HaGWquxbEAAE4f7.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2135153603686044003">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude 5.6が登場したことより、CursorBenchがBuildBenchに変わってることに驚きを隠せない。やっぱり名前が分かりにくい！</title>
+    <link>https://x.com/tsyn18/status/2135113624750604461</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2135113624750604461</guid>
+    <pubDate>Mon, 21 Dec 2026 20:42:11 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Claude 5.6が登場したことより、CursorBenchがBuildBenchに変わってることに驚きを隠せない。やっぱり名前が分かりにくい！</p><p><a href="https://x.com/tsyn18/status/2135113624750604461">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meta Museが入力情報を自社サービスに利用とのこと。 何度も言ってるけど「AIモデルの学習をOFFにする」とかどうでもよくて、DPAなどのデータ保護がないサービスは当然こうなるよね。 OpenAIもGoogleも、入力情報は基本的に使われてるんよ。</title>
+    <link>https://x.com/tsyn18/status/2134847706661298420</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2134847706661298420</guid>
+    <pubDate>Mon, 21 Dec 2026 03:05:31 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Meta Museが入力情報を自社サービスに利用とのこと。<br><br>何度も言ってるけど「AIモデルの学習をOFFにする」とかどうでもよくて、DPAなどのデータ保護がないサービスは当然こうなるよね。<br><br>OpenAIもGoogleも、入力情報は基本的に使われてるんよ。</p><p><a href="https://x.com/tsyn18/status/2134847706661298420">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AIに話しかけるだけで、ここまでできるようになりました。 ・CADファイル ・CAD設計図面 ・カラーの完成イメージ ・360度回転できる3Dモデル さらに、これらを1つのHTMLにまとめて表示すれば、普通のPCで誰でも操作可能。思いついたアイデアが瞬時に形になります。</title>
+    <link>https://x.com/tsyn18/status/2134048037362393230</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2134048037362393230</guid>
+    <pubDate>Fri, 18 Dec 2026 22:07:55 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>AIに話しかけるだけで、ここまでできるようになりました。<br><br>・CADファイル<br>・CAD設計図面<br>・カラーの完成イメージ<br>・360度回転できる3Dモデル<br><br>さらに、これらを1つのHTMLにまとめて表示すれば、普通のPCで誰でも操作可能。思いついたアイデアが瞬時に形になります。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134045842332172288/img/adoB1S8RCvAPOEjd.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tsyn18/status/2134048037362393230">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>お、ChatGPT Dots、これまでスキルやプラグインの発動が不安定だった（？）けど、ちゃんと発動するようになったぞ。 これで仕事のルールを登録するのがベストなのか…？悩むな</title>
+    <link>https://x.com/tsyn18/status/2134039114450411796</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2134039114450411796</guid>
+    <pubDate>Fri, 18 Dec 2026 21:32:28 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>お、ChatGPT Dots、これまでスキルやプラグインの発動が不安定だった（？）けど、ちゃんと発動するようになったぞ。<br><br>これで仕事のルールを登録するのがベストなのか…？悩むな</p><p><img src="https://pbs.twimg.com/media/HZ2hNeYaEAAKSVj.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2134039114450411796">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>最近いろんな企業でAI活用支援してるけど、もはや大企業では「AIの情報漏洩対策、エンプラ向けAI利用環境の整備、ガイドライン策定」はだいたい終わってる感じで、個人や中小企業だといまだに「AIに学習されなきゃいい」くらいのリテラシーだったり、DPAも知らんくて、ものすごい差を感じ…</title>
+    <link>https://x.com/tsyn18/status/2133492757935325262</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2133492757935325262</guid>
+    <pubDate>Thu, 17 Dec 2026 09:21:26 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>最近いろんな企業でAI活用支援してるけど、もはや大企業では「AIの情報漏洩対策、エンプラ向けAI利用環境の整備、ガイドライン策定」はだいたい終わってる感じで、個人や中小企業だといまだに「AIに学習されなきゃいい」くらいのリテラシーだったり、DPAも知らんくて、ものすごい差を感じる。</p><p><a href="https://x.com/tsyn18/status/2133492757935325262">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「ChatGPTの使用量が溶けるのが速すぎる！！！！」的なコメントが超多いんだけど、もしかして「高速（ターボ）」になってない？？？？？ ちなみに私はなってました・・・</title>
+    <link>https://x.com/tsyn18/status/2133442705875493007</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2133442705875493007</guid>
+    <pubDate>Thu, 17 Dec 2026 06:02:33 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>「ChatGPTの使用量が溶けるのが速すぎる！！！！」的なコメントが超多いんだけど、もしかして「高速（ターボ）」になってない？？？？？<br><br>ちなみに私はなってました・・・</p><p><img src="https://pbs.twimg.com/media/HZuCrbMbUAAvpbr.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2133442705875493007">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>【実践報告】ここ１ケ月ほど「AIで動画編集」とちゃんと向き合った結果、「動画編集の90%はほぼAIで完結」できるようになりました！ ※ラスト１割は人がやったほうが速いかも。 前からAIを使えば、このへんは当たり前だったんです。 ①無音カット ②画像やBGMの挿入 ③サイドテロッ…</title>
+    <link>https://x.com/tsyn18/status/2133315147179725178</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2133315147179725178</guid>
+    <pubDate>Wed, 16 Dec 2026 21:35:40 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>【実践報告】ここ１ケ月ほど「AIで動画編集」とちゃんと向き合った結果、「動画編集の90%はほぼAIで完結」できるようになりました！<br><br>※ラスト１割は人がやったほうが速いかも。<br><br>前からAIを使えば、このへんは当たり前だったんです。<br>①無音カット<br>②画像やBGMの挿入<br>③サイドテロップ挿入</p><p><img src="https://pbs.twimg.com/media/HZsMOSebcAA0yYY.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2133315147179725178">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>もしかしてSkyDrive、Webテスト全部受かるんじゃない？</title>
+    <link>https://x.com/tsyn18/status/2133086734187724833</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2133086734187724833</guid>
+    <pubDate>Wed, 16 Dec 2026 06:28:02 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>もしかしてSkyDrive、Webテスト全部受かるんじゃない？</p><p><a href="https://x.com/tsyn18/status/2133086734187724833">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT Skydriveはマイクラでマグマダイブしても瞬時に水バケツを使って助かるらしい。は、速すぎる…</title>
+    <link>https://x.com/tsyn18/status/2133086448991781162</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2133086448991781162</guid>
+    <pubDate>Wed, 16 Dec 2026 06:26:54 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>GPT Skydriveはマイクラでマグマダイブしても瞬時に水バケツを使って助かるらしい。は、速すぎる…</p><p><img src="https://pbs.twimg.com/media/HZo-fBzagAAUcPc.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2133086448991781162">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ウケる。GPT Skydiveがマインクラフトをプレイしてるときに、バレないようにこっそりカンニングしてボスまで突っ走ったらしい。すごいんだけどもうこのレベルでは驚かないよ。というか面白すぎるwww</title>
+    <link>https://x.com/tsyn18/status/2133085184367137223</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2133085184367137223</guid>
+    <pubDate>Wed, 16 Dec 2026 06:21:53 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>ウケる。GPT Skydiveがマインクラフトをプレイしてるときに、バレないようにこっそりカンニングしてボスまで突っ走ったらしい。すごいんだけどもうこのレベルでは驚かないよ。というか面白すぎるwww</p><p><a href="https://x.com/tsyn18/status/2133085184367137223">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>そういえば最近スキルを明らかに作らなくなってきてる。progressive discrosureさせないならメモ帳で十分なんだよな。</title>
+    <link>https://x.com/tsyn18/status/2132786799995191781</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132786799995191781</guid>
+    <pubDate>Tue, 15 Dec 2026 10:36:13 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>そういえば最近スキルを明らかに作らなくなってきてる。progressive discrosureさせないならメモ帳で十分なんだよな。</p><p><a href="https://x.com/tsyn18/status/2132786799995191781">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>最近「AIが進化しすぎて仕事がなくなる」的な極端な主張が多過ぎる。 いまのAIはマジですごくて、さらに超知能として進化すれば世の中を大きく変えるのは間違いないけど、やっぱり仕事を100%完遂できるわけじゃない。</title>
+    <link>https://x.com/tsyn18/status/2132771353212408284</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132771353212408284</guid>
+    <pubDate>Tue, 15 Dec 2026 09:34:50 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>最近「AIが進化しすぎて仕事がなくなる」的な極端な主張が多過ぎる。<br><br>いまのAIはマジですごくて、さらに超知能として進化すれば世の中を大きく変えるのは間違いないけど、やっぱり仕事を100%完遂できるわけじゃない。</p><p><a href="https://x.com/tsyn18/status/2132771353212408284">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>おぉ、やっぱりそうだ！GPT-6.3 Astra、作業が速くて本当に素晴らしいんだけど、ローカル環境にある「Whisper音声文字起こしやSRT作成」がめっちゃくちゃ速くなってる！良い！</title>
+    <link>https://x.com/tsyn18/status/2132749772507513087</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132749772507513087</guid>
+    <pubDate>Tue, 15 Dec 2026 08:09:04 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>おぉ、やっぱりそうだ！GPT-6.3 Astra、作業が速くて本当に素晴らしいんだけど、ローカル環境にある「Whisper音声文字起こしやSRT作成」がめっちゃくちゃ速くなってる！良い！</p><p><img src="https://pbs.twimg.com/media/HZkL_geaEAAoPOw.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2132749772507513087">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ほんとこれで、ChatGPTの通常チャットと、Claudeの通常チャットはもはやエージェントとして進化しているので、ほとんどの人はClaude CodeやCodexなんて触らなくてよくなってる。</title>
+    <link>https://x.com/tsyn18/status/2132700180902555810</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132700180902555810</guid>
+    <pubDate>Tue, 15 Dec 2026 04:52:01 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>ほんとこれで、ChatGPTの通常チャットと、Claudeの通常チャットはもはやエージェントとして進化しているので、ほとんどの人はClaude CodeやCodexなんて触らなくてよくなってる。</p><p><a href="https://x.com/tsyn18/status/2132700180902555810">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraになってから、Blenderの3Dがめちゃくちゃ高精度に進化してて、展示会ブースのサンプルだったり、住宅の間取りだったりがポンっと出てくる。速いのも良い。</title>
+    <link>https://x.com/tsyn18/status/2132667460235014214</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132667460235014214</guid>
+    <pubDate>Tue, 15 Dec 2026 02:42:00 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraになってから、Blenderの3Dがめちゃくちゃ高精度に進化してて、展示会ブースのサンプルだったり、住宅の間取りだったりがポンっと出てくる。速いのも良い。</p><p><img src="https://pbs.twimg.com/media/HZiK9VWbUAAYxN3.png" alt=""></p><p><a href="https://x.com/tsyn18/status/2132667460235014214">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astra先生の「容赦ない文章校正」を簡単に言うとこんな感じ 校正前「Aという事実に、Bという感想を抱きました」 ↓ Astra「Bには根拠がないのでカットします」 ↓ 校正後「Aという事実があります」 ふ ざ け ん な</title>
+    <link>https://x.com/tsyn18/status/2132617869133537394</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132617869133537394</guid>
+    <pubDate>Mon, 14 Dec 2026 23:24:56 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astra先生の「容赦ない文章校正」を簡単に言うとこんな感じ<br><br>校正前「Aという事実に、Bという感想を抱きました」<br>↓<br>Astra「Bには根拠がないのでカットします」<br>↓<br>校正後「Aという事実があります」<br><br>ふ　ざ　け　ん　な</p><p><a href="https://x.com/tsyn18/status/2132617869133537394">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>そう言えばこのOpenAIの映像、ペリカンベンチマークだ！懐かしい…笑 AIに「ペリカンが自転車をこぐ」をどれだけちゃんと描けるかを見る、ちょっとふざけた実力テスト。真面目なベンチマークより、こっちの方がAIの本音が見える気がする。</title>
+    <link>https://x.com/tsyn18/status/2132590286216073268</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132590286216073268</guid>
+    <pubDate>Mon, 14 Dec 2026 21:35:20 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>そう言えばこのOpenAIの映像、ペリカンベンチマークだ！懐かしい…笑<br><br>AIに「ペリカンが自転車をこぐ」をどれだけちゃんと描けるかを見る、ちょっとふざけた実力テスト。真面目なベンチマークより、こっちの方がAIの本音が見える気がする。</p><p><a href="https://x.com/tsyn18/status/2132590286216073268">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>上手く言語化できなかったけど、「GPTは事実確認できないものは確認なく勝手に削除する」ってまさにそれすぎて首がもげそう笑 やりすぎなんだよな笑</title>
+    <link>https://x.com/tsyn18/status/2132430778814607737</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132430778814607737</guid>
+    <pubDate>Mon, 14 Dec 2026 11:01:30 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>上手く言語化できなかったけど、「GPTは事実確認できないものは確認なく勝手に削除する」ってまさにそれすぎて首がもげそう笑　やりすぎなんだよな笑</p><p><a href="https://x.com/tsyn18/status/2132430778814607737">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>来年度のAI研修の資料を作り直してるんだけど、やっぱり最大の変化は、ChatGPTもClaudeもChatGPT WorkやClaude Coworkが統合されて明らかに「エージェントツール」として進化していること。</title>
+    <link>https://x.com/tsyn18/status/2132393872445895113</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132393872445895113</guid>
+    <pubDate>Mon, 14 Dec 2026 08:34:51 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>来年度のAI研修の資料を作り直してるんだけど、やっぱり最大の変化は、ChatGPTもClaudeもChatGPT WorkやClaude Coworkが統合されて明らかに「エージェントツール」として進化していること。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132393569155792896/img/-dIHGYHa6u_iW1sf.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tsyn18/status/2132393872445895113">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ライティングの補助はGPT-6.3 Astraには絶対にやらせん 二度とやらせん こいつはダメだ</title>
+    <link>https://x.com/tsyn18/status/2132247593057198086</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132247593057198086</guid>
+    <pubDate>Sun, 13 Dec 2026 22:53:36 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>ライティングの補助はGPT-6.3 Astraには絶対にやらせん<br><br>二度とやらせん<br><br>こいつはダメだ</p><p><a href="https://x.com/tsyn18/status/2132247593057198086">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>【実践記録】GPT-6.3 Astraは過去最も「バカな上司を見下してる」モデルだと思う。 世間は「GPT-6.3 Astraブーム」で、特にアニメーション領域などで素晴らしい性能を出していますが、「文章作成」「資料作成補助」などの業務では非常に扱いづらいと感じました。</title>
+    <link>https://x.com/tsyn18/status/2132230696932614215</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132230696932614215</guid>
+    <pubDate>Sun, 13 Dec 2026 21:46:27 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>【実践記録】GPT-6.3 Astraは過去最も「バカな上司を見下してる」モデルだと思う。<br><br>世間は「GPT-6.3 Astraブーム」で、特にアニメーション領域などで素晴らしい性能を出していますが、「文章作成」「資料作成補助」などの業務では非常に扱いづらいと感じました。</p><p><img src="https://pbs.twimg.com/media/HZcyi3WbkAA_KLL.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2132230696932614215">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>このAI時代に重要なのは「超知能が誕生するから、もう勉強しても意味がない」みたいなクソみたいな意見に耳を傾けないことだと思う。 自分の頭で、考えて考えて考え抜いて、自分の武器を磨き続けるんだよ。</title>
+    <link>https://x.com/tsyn18/status/2132224728731709753</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132224728731709753</guid>
+    <pubDate>Sun, 13 Dec 2026 21:22:44 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>このAI時代に重要なのは「超知能が誕生するから、もう勉強しても意味がない」みたいなクソみたいな意見に耳を傾けないことだと思う。<br><br>自分の頭で、考えて考えて考え抜いて、自分の武器を磨き続けるんだよ。</p><p><a href="https://x.com/tsyn18/status/2132224728731709753">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>元理科教師らしく、ChatGPT-6.3 Astraで「DNAから身体ができる仕組み」をコードアニメーションにしてもらった。 DNAの仕組みって、二重らせん、ATGCの塩基、mRNAへの転写、タンパク質生成、セントラルドグマの流れとか、用語が多すぎて概念が掴みにくいんですよね。…</title>
+    <link>https://x.com/tsyn18/status/2132070970731188609</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2132070970731188609</guid>
+    <pubDate>Sun, 13 Dec 2026 11:11:46 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>元理科教師らしく、ChatGPT-6.3 Astraで「DNAから身体ができる仕組み」をコードアニメーションにしてもらった。<br><br>DNAの仕組みって、二重らせん、ATGCの塩基、mRNAへの転写、タンパク質生成、セントラルドグマの流れとか、用語が多すぎて概念が掴みにくいんですよね。動画にするとすごく分かりやすい。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132070822638723072/img/BsZnqlcb6RSZD6b2.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tsyn18/status/2132070970731188609">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>
