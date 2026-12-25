@@ -1,12 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @FABYMETAL4</title>
-  <link>https://x.com/FABYMETAL4</link>
+  <title>X: @fabymetal4</title>
+  <link>https://x.com/fabymetal4</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/fabymetal4.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @FABYMETAL4 on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 02:15:24 +0000</lastBuildDate>
+  <description>Posts from @fabymetal4 on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 07:03:23 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @elonmusk: We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and…</title>
+    <link>https://x.com/elonmusk/status/2136222634945790377</link>
+    <guid isPermaLink="true">https://x.com/elonmusk/status/2136222634945790377</guid>
+    <pubDate>Thu, 24 Dec 2026 22:08:59 +0000</pubDate>
+    <dc:creator>@elonmusk</dc:creator>
+    <description><![CDATA[<p>We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.<br><br>The 3.6T looped model has started training and has a lot more unique</p><p>訳: Grok 4.8には、1.7Tのループなしモデルを大きく上回る性能を示した1.8Tのループありモデルを採用することにしました。1.8Tは現在、強化学習（RL）を進めており、性能が向上しています。クリスマスの直後には、少なくともベータ版を公開する予定です。<br><br>3.6Tのループありモデルは学習を開始しており、より多くの独自の学習データを使用しています。完了まで約20日です。</p><p><a href="https://x.com/elonmusk/status/2136222634945790377">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🤘情報提供 Stock Slayer :</title>
+    <link>https://x.com/FABYMETAL4/status/2136208254300787121</link>
+    <guid isPermaLink="true">https://x.com/FABYMETAL4/status/2136208254300787121</guid>
+    <pubDate>Thu, 24 Dec 2026 21:11:51 +0000</pubDate>
+    <dc:creator>@FABYMETAL4</dc:creator>
+    <description><![CDATA[<p>🤘情報提供<br>Stock Slayer :</p><p>訳: 🤘情報提供<br>Stock Slayer : https://t.co/Vu3omd5k31</p><p><a href="https://stock-slayer.com/?p=post-2026-12-24-2&amp;d=2026-12-24">stock-slayer.com/?p=post-2026-1…</a></p><p><a href="https://x.com/FABYMETAL4/status/2136208254300787121">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今年6月に最上位だった AI と同じ賢さの AI が、来年の半ばには自分の MacBook で動くかもしれない。研究機関の Epoch AI が12月22日、メモリ48GBの MacBook Pro を例にそう予測した。追いつく相手は、Anthropic $ANT の Clau…</title>
+    <link>https://x.com/FABYMETAL4/status/2136208252312719402</link>
+    <guid isPermaLink="true">https://x.com/FABYMETAL4/status/2136208252312719402</guid>
+    <pubDate>Thu, 24 Dec 2026 21:11:50 +0000</pubDate>
+    <dc:creator>@FABYMETAL4</dc:creator>
+    <description><![CDATA[<p>今年6月に最上位だった AI と同じ賢さの AI が、来年の半ばには自分の MacBook で動くかもしれない。研究機関の Epoch AI が12月22日、メモリ48GBの MacBook Pro を例にそう予測した。追いつく相手は、Anthropic $ANT の Claude Fable 5 だ。</p><p><img src="https://pbs.twimg.com/media/HaVWB6ia8AE2Ctl.jpg" alt=""></p><p><a href="https://x.com/FABYMETAL4/status/2136208252312719402">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>ChatGPTユーザーに、コードを書くAI「Devin」が30日間無料で開放された Devinを動かすクラウド代など200ドル分は開発元のCognitionが負担する。 ただし、頭脳にあたるAI利用分は自分のChatGPTの利用枠から引かれるとのこと。</title>
     <link>https://x.com/FABYMETAL4/status/2135954595964932231</link>
