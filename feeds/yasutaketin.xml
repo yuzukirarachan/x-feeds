@@ -5,8 +5,16 @@
   <link>https://x.com/yasutaketin</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/yasutaketin.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @yasutaketin on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 06:13:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 10:10:34 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス - 日本経済新聞</title>
+    <link>https://x.com/yasutaketin/status/2136392052548227113</link>
+    <guid isPermaLink="true">https://x.com/yasutaketin/status/2136392052548227113</guid>
+    <pubDate>Fri, 25 Dec 2026 09:22:12 +0000</pubDate>
+    <dc:creator>@yasutaketin</dc:creator>
+    <description><![CDATA[<p>マイナンバー含む30万人分情報漏洩か　マイナポータル不正アクセス - 日本経済新聞</p><p><a href="https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/">nikkei.com/article/DGXZQO…</a></p><p><a href="https://x.com/yasutaketin/status/2136392052548227113">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>セカンドリテイリングってゲオだ。。</title>
     <link>https://x.com/yasutaketin/status/2136340468795625840</link>
@@ -253,7 +261,7 @@
     <guid isPermaLink="true">https://x.com/0xtutututu/status/2136015601068122266</guid>
     <pubDate>Thu, 24 Dec 2026 08:26:19 +0000</pubDate>
     <dc:creator>@0xtutututu</dc:creator>
-    <description><![CDATA[<p>很多人看行情软件都有疑问：Anthropic $ANT 12 月 15 日明明解禁了 3.03 亿股，为什么流通股没怎么增加，昨晚还大涨 11% 重回 152.9 美元？<br><br>翻了 SEC 官网的 424B4 招股书和最新申报记录，答案藏在四层规则里。<br><br>1、3.03 亿股里超过四成是未上市的 Class N 股，不卖根本不算流通股<br><br>翻开 424B4</p><p><img src="https://pbs.twimg.com/media/HaSm3HgacAEwfI4.jpg" alt=""></p><p><a href="https://x.com/0xtutututu/status/2136015601068122266">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>很多人看行情软件都有疑问：Anthropic $ANT 12 月 15 日明明解禁了 3.03 亿股，为什么流通股没怎么增加，昨晚还大涨 11% 重回 152.9 美元？<br><br>翻了 SEC 官网的 424B4 招股书和最新申报记录，答案藏在四层规则里。<br><br>1、3.03 亿股里超过四成是未上市的 Class N 股，不卖根本不算流通股<br><br>翻开 424B4</p><p>訳: 相場ソフトを見ていると、多くの人が疑問に思うはずだ。Anthropic $ANT は12月15日に確かに3億300万株のロック解除があったのに、なぜ流通株式数がほとんど増えていないのか。しかも昨夜は11%も急騰し、152.9ドルに戻ったのはなぜか？<br><br>SEC公式サイトの424B4目論見書と最新の届出記録を調べてみると、答えは4つのルールに隠れていた。<br><br>1、3億300万株のうち4割超は未上場のClass N株で、売らなければそもそも流通株式にカウントされない<br><br>424B4目論見書の318ページと320ページを見ると、12月15日にロック解除された最大3億300万株は、実際には1億7,400万株のClass Aと1億2,900万株のClass Nで構成されている。<br><br>目論見書の脚注には明確に書かれている。Class Nは、アマゾンやグーグルなどの戦略的投資家が保有する議決権のない株式で、それ自体はナスダックに上場していない。公開市場で実際に売却されるか、利害関係のない第三者に譲渡された場合にのみ、自動的に取引可能なClass A株に転換される。つまり、これらの戦略的な大株主が売却に動かない限り、この1億2,900万株はClass A株にすらならず、そもそも二次市場の流通株式数に入らない。<br><br>2、残りの1億7,400万株のClass Aは、大株主1人あたりのロック解除がわずか1.8%で、しかも現時点で売却の届出はゼロ<br><br>以前、12月14日に計算したことがある https://t.co/fsT5AP7m4v が、目論見書の335ページでは、保有比率が0.5%超の初期の大株主について、12月15日にロック解除できるのは手元のロックアップ対象株の1.8%だけで、残り98.2%はすべて2027年までロックされることになっている。2%にも満たない分を売るために、残りの9割超の株価を押し下げるのは、まったく割に合わない。<br><br>SEC EDGARデータベース（Anthropic CIK 0002130357）を調べたところ、12月1日から現在まで、会社の経営幹部、取締役、主要届出株主によるForm 4の売却届出は0件だった。資格を得た人たちは、誰も急いで売り浴びせることはしなかった。<br><br>3、ロック解除の資格があっても、ソフト上の流通株式数には自動では反映されない。さらにナスダック100採用でファンドが大量の株を買い取った<br><br>相場ソフトやデータ提供会社が集計する自由流通株式数は、ロック解除日当日に、売却が認められた分を自動的にそのまま加算することはない。大量の制限付き株式を保有するインサイダーや戦略的投資家が実際に売却し、Form 4や144の届出を開示するか、会社の次の四半期報告書で発行済みClass A株数が更新されて初めて、ソフト上の流通株式数もそれに合わせて跳ね上がる。<br><br>さらに重要なのは、12月15日のロック解除から3日後の12月18日に、$ANT が正式にナスダック100指数に採用されたことだ。パッシブ型の指数連動ファンドは、引け間際に推定100億ドル超の株式を買い取り、そのままETFのバスケットに組み込んだ。その結果、市場で実際に活発に取引できる浮動株は、かえってさらに逼迫した。これが、昨夜ジェファーリーズが目標株価165ドルを再確認した後、株価が11%も軽々と上昇した相場の背景だ。<br><br>4、本当の大規模なロック解除はまだ先。1月は小出しで、本格的な供給増は決算発表後<br><br>SECの424B4目論見書にある23回の段階的ロック解除表と照らし合わせると、今後は2つの段階に分けて見る必要がある：<br>1）1月から2月初めまでは小出し：1月5日は最大3億300万株（1億7,400万株のA + 1億2,900万株のN、大株主保有分の1.8%）、1月19日と2月2日はそれぞれ最大3億5,300万株（2億300万株のA + 1億5,100万株のN、それぞれ2.1%）。この3回も、4割超は未上場のClass N株で、実際の売り圧力は、150ドルを超える水準で初期の財務投資家が利益確定に動くかどうかにかかっている；<br>2）本当の供給面の試練は2026年の年次報告書と2027年の第1四半期報告書の発表後：FY26の年次報告書発表後の最初の取引日に、1回のロック解除上限がいきなり17億株に跳ね上がる（うち15億株は純粋なClass Aで、9割近くを占める）。その後、2週間ごとに4億8,000万株ずつ、計5回にわたって追加で解除される。2027年の第1四半期報告書発表後、または上場から180日が経過すると、1回のロック解除上限は最大30億株（Class Aが27億株）に達する。<br><br>だから、カレンダー上のロック解除総数だけを見て自分を怖がらせる必要はないし、12月15日に下がらなかったからといって、今後はすべて見せかけの悪材料だと思い込むのも違う。今の数回はClass Nの割合が高く、大株主のロック解除比率も極めて小さいため、実際に増える流通株式数は紙の数字よりはるかに少ない。市場の吸収力を本当に試すのは、来年の年次報告書発表後に来る、純粋なClass A株が中心の、10億株規模のロック解除ラッシュだ。</p><p><img src="https://pbs.twimg.com/media/HaSm3HgacAEwfI4.jpg" alt=""></p><p><a href="https://x.com/0xtutututu/status/2136015601068122266">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @outliercapx: $COHR $LITE $CRDO $AAOI $SIVE 🚨 Morgan Stanley: "In the next year, the incremental capex we expect to shift from financing…</title>
@@ -261,7 +269,7 @@
     <guid isPermaLink="true">https://x.com/outliercapx/status/2136009837771149658</guid>
     <pubDate>Thu, 24 Dec 2026 08:03:25 +0000</pubDate>
     <dc:creator>@outliercapx</dc:creator>
-    <description><![CDATA[<p>$COHR $LITE $CRDO $AAOI $SIVE<br><br>🚨 Morgan Stanley: "In the next year, the incremental capex we expect to shift from financing of the powered shells of data centers to chips, or IT hardware: CPUs, GPUs, and network connections."<br><br>This is exactly what I’ve been saying and why I’m so</p><p><img src="https://pbs.twimg.com/media/HaOns9hXwAAPNNk.jpg" alt=""></p><p><a href="https://x.com/outliercapx/status/2136009837771149658">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>$COHR $LITE $CRDO $AAOI $SIVE<br><br>🚨 Morgan Stanley: "In the next year, the incremental capex we expect to shift from financing of the powered shells of data centers to chips, or IT hardware: CPUs, GPUs, and network connections."<br><br>This is exactly what I’ve been saying and why I’m so</p><p>訳: $COHR $LITE $CRDO $AAOI $SIVE<br><br>🚨 モルガン・スタンレー：「今後1年間で、データセンターの電源設備付き建物への投資から、チップやITハードウェア、つまりCPU、GPU、ネットワーク接続への投資へと、追加の設備投資がシフトすると予想しています。」<br><br>まさに私がずっと言ってきたことであり、だからこそ私はこれほど強気なのです！<br><br>&gt; AI関連の設備投資は、2026年の約1兆ドルから2027年には1.6兆ドル超へと急増すると推定。<br><br>&gt; AI関連の信用供与額は、前年比+25%増の9,400億ドルに達すると予測。<br><br>&gt; 資金調達コストの上昇は、ハイパースケーラーの支出を「大幅に鈍化させる可能性は低い」。<br><br>建物はもう建った。2027年は半導体とネットワークの波が来る年だ！</p><p><img src="https://pbs.twimg.com/media/HaOns9hXwAAPNNk.jpg" alt=""></p><p><a href="https://x.com/outliercapx/status/2136009837771149658">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @rowdy_ebooks: $NBIS just scrubbed the specific deadlines for 2,600 MW of self-built U.S. data centers. October 2027 target? Gone. I che…</title>
@@ -269,7 +277,7 @@
     <guid isPermaLink="true">https://x.com/rowdy_ebooks/status/2135981699783639312</guid>
     <pubDate>Thu, 24 Dec 2026 06:11:36 +0000</pubDate>
     <dc:creator>@rowdy_ebooks</dc:creator>
-    <description><![CDATA[<p>$NBIS just scrubbed the specific deadlines for 2,600 MW of self-built U.S. data centers.<br>October 2027 target? Gone.<br>I checked the Wayback Machine. Here’s what they removed↓</p><p><a href="https://x.com/rowdy_ebooks/status/2135981699783639312">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>$NBIS just scrubbed the specific deadlines for 2,600 MW of self-built U.S. data centers.<br>October 2027 target? Gone.<br>I checked the Wayback Machine. Here’s what they removed↓</p><p>訳: $NBISが、自社建設の米国データセンター2,600MW分について、具体的な期限を削除した。<br>2027年10月が目標？ もうない。<br>Wayback Machineで確認した。削除されたのはこれ↓ https://t.co/pWUsqb7nBy</p><p><a href="https://x.com/rowdy_ebooks/status/2135981699783639312">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @RyanDetrick: A record trying six days in a row with more than 300 advancers on the S&amp;amp;P 500. This type of breadth is extremely rare …</title>
@@ -277,7 +285,7 @@
     <guid isPermaLink="true">https://x.com/RyanDetrick/status/2135931830029226422</guid>
     <pubDate>Thu, 24 Dec 2026 02:53:26 +0000</pubDate>
     <dc:creator>@RyanDetrick</dc:creator>
-    <description><![CDATA[<p>A record trying six days in a row with more than 300 advancers on the S&amp;amp;P 500. <br><br>This type of breadth is extremely rare and potentially quite bullish. Last time was January 2025.</p><p><img src="https://pbs.twimg.com/media/HaRarZ7WYAA21fh.jpg" alt=""></p><p><a href="https://x.com/RyanDetrick/status/2135931830029226422">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>A record trying six days in a row with more than 300 advancers on the S&amp;amp;P 500. <br><br>This type of breadth is extremely rare and potentially quite bullish. Last time was January 2025.</p><p>訳: S&amp;P 500で値上がり銘柄が300を超えた日が6日連続となり、過去最多を更新。<br><br>このような相場の広がりは極めて珍しく、強気相場の兆しとなり得る。前回は2025年1月だった。</p><p><img src="https://pbs.twimg.com/media/HaRarZ7WYAA21fh.jpg" alt=""></p><p><a href="https://x.com/RyanDetrick/status/2135931830029226422">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @NEWS2082680: #GoldmanSachs semiconductor picks include Lam Research, Applied Materials, NVIDIA and Micron, with price targets of $380, …</title>
@@ -285,7 +293,7 @@
     <guid isPermaLink="true">https://x.com/NEWS2082680/status/2135923398723400174</guid>
     <pubDate>Thu, 24 Dec 2026 02:19:56 +0000</pubDate>
     <dc:creator>@NEWS2082680</dc:creator>
-    <description><![CDATA[<p>#GoldmanSachs semiconductor picks include Lam Research, Applied Materials, NVIDIA and Micron, with price targets of $380, $580, $220 and $1,100. Its internet, power and laggard names come from separate lists.  $LRCX $AMAT $NVDA $MU</p><p><img src="https://pbs.twimg.com/media/HaRS-85aoAAVeNG.jpg" alt=""></p><p><a href="https://x.com/NEWS2082680/status/2135923398723400174">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>#GoldmanSachs semiconductor picks include Lam Research, Applied Materials, NVIDIA and Micron, with price targets of $380, $580, $220 and $1,100. Its internet, power and laggard names come from separate lists.  $LRCX $AMAT $NVDA $MU</p><p>訳: #GoldmanSachs の半導体銘柄の推奨には、ラムリサーチ、アプライド・マテリアルズ、エヌビディア、マイクロンが含まれ、目標株価はそれぞれ380ドル、580ドル、220ドル、1,100ドル。インターネット関連、電力関連、出遅れ銘柄は別のリストから選出。  $LRCX $AMAT $NVDA $MU</p><p><img src="https://pbs.twimg.com/media/HaRS-85aoAAVeNG.jpg" alt=""></p><p><a href="https://x.com/NEWS2082680/status/2135923398723400174">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @wallstengine: SK HYNIX IS PUTTING $10 BILLION IN CASH INTO A NEW OUTSIDE FUND THAT WILL INVEST IN AI &amp;amp; CHIPS. IT WANTS A SHARE OF A…</title>
@@ -301,7 +309,7 @@
     <guid isPermaLink="true">https://x.com/Beth_Kindig/status/2135848618439700497</guid>
     <pubDate>Wed, 23 Dec 2026 21:22:47 +0000</pubDate>
     <dc:creator>@Beth_Kindig</dc:creator>
-    <description><![CDATA[<p>Intel $INTC has reportedly won up to $22 billion in AI chip orders from major Chinese clients including Alibaba, ByteDance and Tencent, covering possibly more than 2 million of its Crescent Island chips though no firm orders have been placed yet. <br><br>$NVDA</p><p><a href="https://x.com/Beth_Kindig/status/2135848618439700497">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Intel $INTC has reportedly won up to $22 billion in AI chip orders from major Chinese clients including Alibaba, ByteDance and Tencent, covering possibly more than 2 million of its Crescent Island chips though no firm orders have been placed yet. <br><br>$NVDA</p><p>訳: Intel $INTC は、アリババ、ByteDance、テンセントなどの中国の大手顧客から、最大220億ドル相当のAIチップの受注を獲得したと報じられている。確定的な発注はまだないものの、対象には同社のCrescent Islandチップが200万個以上含まれる可能性がある。<br><br>$NVDA</p><p><a href="https://x.com/Beth_Kindig/status/2135848618439700497">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>昨日ズル下げしてた $COHR 、今日は5%も戻したね。 やっぱ中国のInP懸念かなぁ。 InP（リン化インジウム）は、光通信に使われる半導体レーザーの主要材料。</title>
