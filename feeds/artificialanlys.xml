@@ -5,8 +5,224 @@
   <link>https://x.com/ArtificialAnlys</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/artificialanlys.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @ArtificialAnlys on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 01:44:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:11:38 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Compare Qwen Audio 3.1 Realtime Flash to other Speech to Speech models: Speech Agent Arena leaderboard: Methodology:</title>
+    <link>https://x.com/ArtificialAnlys/status/2136265656760963331</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136265656760963331</guid>
+    <pubDate>Fri, 25 Dec 2026 00:59:57 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Compare Qwen Audio 3.1 Realtime Flash to other Speech to Speech models: <br><br>Speech Agent Arena leaderboard: <br><br>Methodology:</p><p>訳: Qwen Audio 3.1 Realtime Flashを他のSpeech to Speechモデルと比較：https://t.co/Ld90Hvwwsh<br><br>Speech Agent Arenaのリーダーボード：https://t.co/KCwzHldAG7<br><br>評価方法：https://t.co/XcGPHYRZtO</p><p><a href="https://artificialanalysis.ai/speech-to-speech">artificialanalysis.ai/speech-to-spee…</a></p><p><a href="https://x.com/ArtificialAnlys/status/2136265656760963331">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Qwen Audio 3.1 Realtime Flash has a Cost per Hour of Input Audio of $0.49, the lowest on the Index. The cheapest higher-scoring model with …</title>
+    <link>https://x.com/ArtificialAnlys/status/2136265654579999110</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136265654579999110</guid>
+    <pubDate>Fri, 25 Dec 2026 00:59:56 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Qwen Audio 3.1 Realtime Flash has a Cost per Hour of Input Audio of $0.49, the lowest on the Index. The cheapest higher-scoring model with a public API, Realtime1-Mini, costs $1.20. It starts speaking 2.09s after a question on average (Time to First Audio), the second slowest of</p><p>訳: Qwen Audio 3.1 Realtime Flashの入力音声1時間あたりの料金は$0.49で、このインデックスで最も安い。公開APIを備えた、より高いスコアを持つモデルの中で最安のRealtime1-Miniは$1.20かかる。質問から発話を開始するまでの時間（Time to First Audio）は平均2.09秒で、このインデックスの30モデル中2番目に遅く、それより遅いのはGemini 3.1 Flash Live High（2.99秒）のみ。</p><p><img src="https://pbs.twimg.com/media/HaWKM3CbkAA3MBb.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136265654579999110">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any hi…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136265640675881372</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136265640675881372</guid>
+    <pubDate>Fri, 25 Dec 2026 00:59:53 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API<br><br>➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index<br><br>➤ Speech to Speech Index: 84.7, up</p><p>訳: アリババのQwen Audio 3.1 Realtime Flashは、Artificial AnalysisのSpeech to Speech Indexで84.7を記録。公開APIを持つスコア上位モデルの半額未満で利用できます<br><br>➤ 入力音声1時間あたりのコスト：0.49ドル、同指数で最安値<br><br>➤ Speech to Speech Index：84.7、Qwen Audio 3.0 Realtime Flashの64.9から上昇<br><br>➤ 𝜏-Voice 2.0：76.0%、28.0%から上昇<br><br>➤ 最初の音声が出力されるまでの時間：2.09秒、同指数で2番目に遅い<br><br>@Alibaba_Qwen のリリース、おめでとうございます！ 🧵</p><p><img src="https://pbs.twimg.com/media/HaWJPR-bQAAZNaC.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136265640675881372">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Full results: Methodology:</title>
+    <link>https://x.com/ArtificialAnlys/status/2136263001741406678</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136263001741406678</guid>
+    <pubDate>Fri, 25 Dec 2026 00:49:24 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Full results: <br><br>Methodology:</p><p>訳: 全結果: https://t.co/Rf5yzmuzVx<br><br>方法論: https://t.co/Giipt1dGaq</p><p><a href="https://artificialanalysis.ai/speech-to-text/non-streaming">artificialanalysis.ai/speech-to-text…</a></p><p><a href="https://x.com/ArtificialAnlys/status/2136263001741406678">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Seed ASR 2.5 costs $2.00 per 1,000 minutes, or $0.12 per hour That is less than Fun-Realtime-ASR-preview ($2.82) and Scribe v3 ($3.33), and…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136262999942009244</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136262999942009244</guid>
+    <pubDate>Fri, 25 Dec 2026 00:49:23 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Seed ASR 2.5 costs $2.00 per 1,000 minutes, or $0.12 per hour<br><br>That is less than Fun-Realtime-ASR-preview ($2.82) and Scribe v3 ($3.33), and more than MAI-Transcribe-2.5 ($1.67)</p><p>訳: Seed ASR 2.5の料金は1,000分あたり$2.00、つまり1時間あたり$0.12です<br><br>これはFun-Realtime-ASR-preview（$2.82）やScribe v3（$3.33）より安く、MAI-Transcribe-2.5（$1.67）より高いです</p><p><img src="https://pbs.twimg.com/media/HaWH0Usa4AEoO-S.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136262999942009244">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate It transcribes pre-re…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136262993071751595</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136262993071751595</guid>
+    <pubDate>Fri, 25 Dec 2026 00:49:22 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate<br><br>It transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.<br><br>➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)</p><p>訳: ByteDance SeedのSeed ASR 2.5が、非ストリーミング音声認識のAA-WER Indexで単語誤り率1.59%を記録し、第1位にランクイン<br><br>@BytePlusGlobalのAudio File ASR APIを通じて、事前に録音された音声を文字起こしします。<br><br>➤ AA-WER Index：1.59%で、AlibabaのFun-Realtime-ASR-preview（1.67%）をわずかに上回る<br>➤ データセット別：Earnings22で第1位、VoxPopuliで第5位、AA-AgentTalkで第13位<br>➤ 速度：リアルタイムの28倍の速さだが、精度上位10モデルの大半より遅い<br>➤ 価格：1,000分あたり$2.00で、Fun-Realtime-ASR-preview（$2.82）より安い<br><br>ByteDance Seedチームのリリース、おめでとうございます！ 🧵</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaWHmveaEAAJFOL.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ArtificialAnlys/status/2136262993071751595">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Agents keep improving through the full 48 hours: on a log time axis, Elo climbs in a nearly straight line for most models GPT-6.3 Astra (ma…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136162073780597228</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136162073780597228</guid>
+    <pubDate>Thu, 24 Dec 2026 18:08:21 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Agents keep improving through the full 48 hours: on a log time axis, Elo climbs in a nearly straight line for most models<br><br>GPT-6.3 Astra (max) leads early, but Claude Opus 5.6 (max) passes it around hour 16 and stays ahead. GPT-6.2 Sol (max), Kimi K3.1 Pro (max) and GPT-6.3 Astra</p><p>訳: エージェントは48時間の全期間を通じて性能を向上させ続けている。ログ時間軸で見ると、ほとんどのモデルでEloがほぼ直線的に上昇している。<br><br>GPT-6.3 Astra (max) は序盤でリードするが、Claude Opus 5.6 (max) が16時間付近で追い越し、その後も首位を維持している。GPT-6.2 Sol (max)、Kimi K3.1 Pro (max)、GPT-6.3 Astra (max) は、時間制限内で他のモデルよりはるかに多くのターンを消化した。前者は約2,000〜2,500ターンだったのに対し、他のモデルは約500〜1,000ターンだった。</p><p><img src="https://pbs.twimg.com/media/HaUoyxGXIAAWQbe.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136162073780597228">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>See the full DeepRSI v1.1 results, including Elo by category, progress through the run and the overfitting gap: For more information on Hil…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136162077026714048</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136162077026714048</guid>
+    <pubDate>Thu, 24 Dec 2026 18:08:21 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>See the full DeepRSI v1.1 results, including Elo by category, progress through the run and the overfitting gap: <br><br>For more information on Hillclimb’s approach, see their launch blog:</p><p>訳: カテゴリ別のElo、実行中の進捗、過学習のギャップを含む、DeepRSI v1.1の全結果はこちら：https://t.co/ufBEyyRvUj<br><br>Hillclimbのアプローチの詳細については、ローンチブログをご覧ください：https://t.co/EN6hURUN5w</p><p><a href="https://artificialanalysis.ai/evaluations/deeprsi">artificialanalysis.ai/evaluations/de…</a></p><p><a href="https://x.com/ArtificialAnlys/status/2136162077026714048">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML resear…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136162065693966674</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136162065693966674</guid>
+    <pubDate>Thu, 24 Dec 2026 18:08:19 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons<br><br>In our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of</p><p>訳: Artificial AnalysisでDeepRSI v1.1を発表：Hillclimbが提供する、48時間という長時間にわたって、進行中の実世界のML研究課題でエージェントを評価する非公開ベンチマーク<br><br>@hillclimbaiのベンチマークでの実行結果では、Claude Opus 5.6 (max)が1987 Eloで首位に立ち、GPT-6.3 Astra (max)を193 Elo上回っています。また、13タスク中7タスクで最高スコアを記録しています<br><br>13の非公開タスクそれぞれで、エージェントには動作するスターターコードと測定可能な目標が与えられます。非公開の検証プログラムが、エージェントには一切公開されないテストで最終提出物を採点します。各タスクでモデルを直接比較し、スターターコードのEloを1000に固定してEloレーティングを算出します<br><br>DeepRSIの主な特徴：<br><br>➤ 超長時間の再帰的自己改善（RSI）ベンチマーク：エージェントはタスクごとに最大48時間、最大3,500ターンまで作業できます。早期終了を試みると、実行環境が作業を続けるよう促します。すべてのモデルで、最後の12時間もEloが上昇し続けていました<br><br>➤ 実際に進行中の研究に基づくタスク：DeepRSI v1.1には、Hillclimbが協力するML研究者の現在進行中の研究から派生した13タスクが含まれています。モデルの学習、GPUの高速化、推定量の精度、アルゴリズムの最適化をカバーしています。10タスクはNVIDIA H200またはB200 GPU上で実行されます<br><br>➤ 短い指示とオープンエンドな作業：タスクの説明は平均約850文字で、目標、ルール、進捗の確認方法に重点を置いています。作業の進め方や環境の使い方を含め、それ以外のすべてはエージェントの判断に委ねられます<br><br>➤ 主要指標としてのElo：スターターコードからの改善度をモデル同士で直接比較し、その結果に基づいてモデルを順位付けします。報酬ハッキングが確認されたモデルは、改善度ゼロとして扱います<br><br>発表時点の結果：<br><br>➤ Claude Opus 5.6 (max)が1987で首位に立ち、続いてGPT-6.3 Astra (max)が1794、Claude Opus 5.5 (max)が1694、Claude Fable 5.2 (max)が1690です<br><br>➤ Claude Opus 5.6 (max)のタスクあたりコストは$150で、GPT-6.3 Astra (max)の$790、Claude Fable 5.2 (max)の$213、Claude Opus 5.5 (max)の$114に対して、大幅に低い水準です。これはトークン費用のみで、エージェントが使用するGPU時間は含まれていません<br><br>DeepRSIをArtificial Analysisに導入するにあたり、ご協力いただいた@jparkjmc、@pruthvi_pmr、そして@hillclimbaiのチームに感謝します</p><p><img src="https://pbs.twimg.com/media/HaUopKiW0AAmC8Z.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136162065693966674">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Check out Dreamina Seedance 2.6 for yourself on the Artificial Analysis Video Leaderboards: AA-Video-I2V v2.1: AA-Video-T2V v2.1: AA-Video-…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136160665685643439</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136160665685643439</guid>
+    <pubDate>Thu, 24 Dec 2026 18:02:45 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Check out Dreamina Seedance 2.6 for yourself on the Artificial Analysis Video Leaderboards:<br><br>AA-Video-I2V v2.1: <br><br>AA-Video-T2V v2.1: <br><br>AA-Video-Editing v1.2:</p><p>訳: Dreamina Seedance 2.6を、Artificial Analysisの動画モデルランキングでぜひご確認ください：<br><br>AA-Video-I2V v2.1: https://t.co/QJznzx1mKv<br><br>AA-Video-T2V v2.1: https://t.co/4Z2WdlyXtq<br><br>AA-Video-Editing v1.2: https://t.co/Xcln3CxspW</p><p><a href="https://artificialanalysis.ai/video/leaderboard/image-to-video">artificialanalysis.ai/video/leaderbo…</a></p><p><a href="https://x.com/ArtificialAnlys/status/2136160665685643439">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Dreamina Seedance 2.6 ranks #3 in Video Editing, behind Muse Video 2 (720p) and HappyWan. It ranks #3 in both Object Editing and Visual Eff…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136160663471067430</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136160663471067430</guid>
+    <pubDate>Thu, 24 Dec 2026 18:02:44 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Dreamina Seedance 2.6 ranks #3 in Video Editing, behind Muse Video 2 (720p) and HappyWan.<br><br>It ranks #3 in both Object Editing and Visual Effects Editing, where Seedance 2.5 ranks #10. Complex Edits remain a weak spot at #10.<br><br>Seedance 2.6 declined some source videos showing real</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaUph_ibgAASFtS.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136159293829488640/img/JcnvHOVUNEDt6RHE.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ArtificialAnlys/status/2136160663471067430">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Dreamina Seedance 2.6 is the most expensive model on our Text to Video and Image to Video leaderboards. It costs $37.32 per minute at 1080p…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136160657280254289</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136160657280254289</guid>
+    <pubDate>Thu, 24 Dec 2026 18:02:43 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Dreamina Seedance 2.6 is the most expensive model on our Text to Video and Image to Video leaderboards.<br><br>It costs $37.32 per minute at 1080p, up from $34.12 for Seedance 2.5. Kling 4.5 Preview ranks higher on both leaderboards at $14.76, and Muse Video 2 (720p) is the value pick</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaUpQ7ZawAAFDhM.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ArtificialAnlys/status/2136160657280254289">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Dreamina Seedance 2.6 ranks #2 in Image to Video, behind Kling 4.5 Preview and clearly ahead of PixVerse V7. Multi-Scene &amp;amp; Narrative is…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136160659478069484</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136160659478069484</guid>
+    <pubDate>Thu, 24 Dec 2026 18:02:43 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Dreamina Seedance 2.6 ranks #2 in Image to Video, behind Kling 4.5 Preview and clearly ahead of PixVerse V7.<br><br>Multi-Scene &amp;amp; Narrative is a standout, where it ranks #2 and Seedance 2.5 ranks #8.<br><br>Seedance 2.6 declined starting frames that appear to show real people, so its results</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaUpUYMaQAAVsHi.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136159070730244096/img/j_hgNG-1uPtH02hZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ArtificialAnlys/status/2136160659478069484">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing ByteDance See…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136160654281330924</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136160654281330924</guid>
+    <pubDate>Thu, 24 Dec 2026 18:02:42 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing<br><br>ByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaUpNAXbgAAjsGN.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ArtificialAnlys/status/2136160654281330924">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Sonnet 5.6 averages ~$63 per scene, ~35% less than Claude Opus 5.6 and GPT-6.3 Astra (both ~$97). GPT-6.2 Sol remains far cheaper th…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136134877926072383</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136134877926072383</guid>
+    <pubDate>Thu, 24 Dec 2026 16:20:17 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Claude Sonnet 5.6 averages ~$63 per scene, ~35% less than Claude Opus 5.6 and GPT-6.3 Astra (both ~$97). GPT-6.2 Sol remains far cheaper than other leading models at ~$4 per scene</p><p><img src="https://pbs.twimg.com/media/HaUTC5nWAAAw3kM.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136134877926072383">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Explore the scenes each model built in the AA-3D Explorer: For full AA-3D results, see</title>
+    <link>https://x.com/ArtificialAnlys/status/2136134880992117035</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136134880992117035</guid>
+    <pubDate>Thu, 24 Dec 2026 16:20:17 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Explore the scenes each model built in the AA-3D Explorer: <br><br>For full AA-3D results, see</p><p><a href="https://artificialanalysis.ai/3d/explorer">artificialanalysis.ai/3d/explorer</a></p><p><a href="https://x.com/ArtificialAnlys/status/2136134880992117035">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes Claude Sonnet 5.6 …</title>
+    <link>https://x.com/ArtificialAnlys/status/2136134871932137658</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136134871932137658</guid>
+    <pubDate>Thu, 24 Dec 2026 16:20:15 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes<br><br>Claude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136134406343479311/img/bMSm6wrUwjy2hRmR.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ArtificialAnlys/status/2136134871932137658">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Full Decision Index evaluations breakdown:</title>
+    <link>https://x.com/ArtificialAnlys/status/2136122316702761022</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136122316702761022</guid>
+    <pubDate>Thu, 24 Dec 2026 15:30:22 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Full Decision Index evaluations breakdown:</p><p><img src="https://pbs.twimg.com/media/HaUGlZ8W0AA0j22.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136122316702761022">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Explore the full results on Artificial Analysis:</title>
+    <link>https://x.com/ArtificialAnlys/status/2136122319915336140</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136122319915336140</guid>
+    <pubDate>Thu, 24 Dec 2026 15:30:22 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Explore the full results on Artificial Analysis:</p><p><a href="https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index">artificialanalysis.ai/evaluations/ar…</a></p><p><a href="https://x.com/ArtificialAnlys/status/2136122319915336140">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1 @NaceAI's new Drex Max v2.5 scores 81 on the Artificial An…</title>
+    <link>https://x.com/ArtificialAnlys/status/2136122299883389378</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2136122299883389378</guid>
+    <pubDate>Thu, 24 Dec 2026 15:30:18 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1<br><br>@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch</p><p><img src="https://pbs.twimg.com/media/HaUGbJ8W0AAZE8o.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2136122299883389378">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Helium (xhigh) scores 50 for $1.72 per task, ~24% less than Gemini 4 Hydrogen (high)'s $2.25 for the same score, though GPT-6.2 Sol (xhigh,…</title>
+    <link>https://x.com/ArtificialAnlys/status/2135980867759857671</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135980867759857671</guid>
+    <pubDate>Thu, 24 Dec 2026 06:08:18 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Helium (xhigh) scores 50 for $1.72 per task, ~24% less than Gemini 4 Hydrogen (high)'s $2.25 for the same score, though GPT-6.2 Sol (xhigh, 50) costs $0.90</p><p><img src="https://pbs.twimg.com/media/HaSHE5NbEAAeQr4.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2135980867759857671">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Compare Gemini Helium with other coding agents: Methodology:</title>
+    <link>https://x.com/ArtificialAnlys/status/2135980869915726244</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135980869915726244</guid>
+    <pubDate>Thu, 24 Dec 2026 06:08:18 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Compare Gemini Helium with other coding agents: <br><br>Methodology:</p><p><a href="https://artificialanalysis.ai/agents/coding-agents">artificialanalysis.ai/agents/coding-…</a></p><p><a href="https://x.com/ArtificialAnlys/status/2135980869915726244">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Google's new Gemini Helium scores 50 on the Artificial Analysis Coding Agent Index, 2 points below Gemini 4 Hydrogen while reducing Cost an…</title>
+    <link>https://x.com/ArtificialAnlys/status/2135980859253825731</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135980859253825731</guid>
+    <pubDate>Thu, 24 Dec 2026 06:08:16 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Google's new Gemini Helium scores 50 on the Artificial Analysis Coding Agent Index, 2 points below Gemini 4 Hydrogen while reducing Cost and Time per Task<br><br>@GoogleDeepMind’s Gemini Helium succeeds Gemini 4 Hydrogen in Google’s lineup of smaller, faster models. In Antigravity CLI,</p><p><img src="https://pbs.twimg.com/media/HaSGweia4AAtHgs.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2135980859253825731">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Explore the full results: Methodology and changelog:</title>
+    <link>https://x.com/ArtificialAnlys/status/2135920936138514813</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135920936138514813</guid>
+    <pubDate>Thu, 24 Dec 2026 02:10:09 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Explore the full results: <br><br>Methodology and changelog:</p><p><a href="https://artificialanalysis.ai/">artificialanalysis.ai</a></p><p><a href="https://x.com/ArtificialAnlys/status/2135920936138514813">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Largest score gains on Terminal-Bench Science with compaction:</title>
+    <link>https://x.com/ArtificialAnlys/status/2135920933831594098</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135920933831594098</guid>
+    <pubDate>Thu, 24 Dec 2026 02:10:08 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Largest score gains on Terminal-Bench Science with compaction:</p><p><img src="https://pbs.twimg.com/media/HaRQaxfbcAAmfbC.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2135920933831594098">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Largest score gains on Terminal-Bench 4.1 with compaction:</title>
+    <link>https://x.com/ArtificialAnlys/status/2135920931247989046</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135920931247989046</guid>
+    <pubDate>Thu, 24 Dec 2026 02:10:08 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>Largest score gains on Terminal-Bench 4.1 with compaction:</p><p><img src="https://pbs.twimg.com/media/HaRQWxPaAAAGvy7.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2135920931247989046">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We have updated the Artificial Analysis Intelligence Index to v5.1.1 adding compaction to Terminal-Bench 4.1 and Terminal-Bench Science, an…</title>
+    <link>https://x.com/ArtificialAnlys/status/2135920927972237477</link>
+    <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135920927972237477</guid>
+    <pubDate>Thu, 24 Dec 2026 02:10:07 +0000</pubDate>
+    <dc:creator>@ArtificialAnlys</dc:creator>
+    <description><![CDATA[<p>We have updated the Artificial Analysis Intelligence Index to v5.1.1 adding compaction to Terminal-Bench 4.1 and Terminal-Bench Science, and improving FrontierPhysics grading<br><br>Key changes:<br><br>➤ Terminal-Bench 4.1 and Terminal-Bench Science now run on mini-SWE-agent 3.1.0 with</p><p><img src="https://pbs.twimg.com/media/HaRPkBzbAAAEVGm.jpg" alt=""></p><p><a href="https://x.com/ArtificialAnlys/status/2135920927972237477">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>Explore the Artificial Analysis Healthcare &amp;amp; Medical Index: MLCR-AA results: HealthBench Professional results:</title>
     <link>https://x.com/ArtificialAnlys/status/2135832040725700799</link>
