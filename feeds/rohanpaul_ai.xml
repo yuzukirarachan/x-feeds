@@ -5,8 +5,320 @@
   <link>https://x.com/rohanpaul_ai</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/rohanpaul_ai.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @rohanpaul_ai on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 08:05:56 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 08:00:27 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>In the early days of Google Brain, friends in academia, told Andrew Ng to tweak algorithms instead of scaling up deep learning, but he kept…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136363817538093284</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136363817538093284</guid>
+    <pubDate>Fri, 25 Dec 2026 07:30:00 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>In the early days of Google Brain, friends in academia, told Andrew Ng to tweak algorithms instead of scaling up deep learning, but he kept going because experiments he had seen showed scaling would work.<br><br>And Scaling turned out to be right.<br><br>----<br>Full video on "Vocal Bridge"</p><p>訳: Google Brainの初期、学界の友人たちはアンドリュー・ンに、ディープラーニングの規模を拡大するのではなく、アルゴリズムを調整するよう助言した。しかし彼は、目にした実験結果から規模の拡大が有効だと分かっていたため、そのまま進めた。<br><br>そして、規模の拡大という方針は正しかったことが分かった。<br><br>----<br>動画のフルバージョンは「Vocal Bridge」のYouTubeチャンネルで（リンクはコメント欄に）</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136326282694774784/img/w2YcTygXzewL4ouN.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136363817538093284">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Full video on "Vocal Bridge" YouTube channel</title>
+    <link>https://x.com/rohanpaul_ai/status/2136363817944936939</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136363817944936939</guid>
+    <pubDate>Fri, 25 Dec 2026 07:30:00 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Full video on "Vocal Bridge" YouTube channel</p><p>訳: フル動画は「Vocal Bridge」のYouTubeチャンネルで<br><br>https://t.co/2U6tNOP4dP</p><p><a href="https://www.youtube.com/watch?v=GKYRc6yxhsI">youtube.com/watch?v=GKYRc6…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136363817944936939">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the featu…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136341173166084160</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136341173166084160</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:01 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.<br><br> shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they</p><p>訳: Google、オックスフォード大学、カリフォルニア工科大学などの一流研究機関による新たな論文は、AIエージェントが多くのウェブページを再構築できる一方で、その背後にある機能の再構築はほとんどできないことを明らかにしました。<br><br>この研究は、機能が動作するのを見るだけでは不十分だと示しています。エージェントは、探索したデータ変更アクションの89.7%を再構築できなかったからです。<br><br>これまでのテストでは、エージェントにスクリーンショットや文章で書かれた仕様書を渡していました。実際のウェブサイトには、ログイン、注文、保存されたデータに関するルールもあり、その多くはサイトを使って初めて分かります。<br><br>研究者らは、Amazon、LinkedIn、Notionなどのサイトを70件、動作する形で再現したWebsiteBenchを構築しました。各エージェントには、ブラウザでサイトを探索し、ソースコードを見ずに再構築するために16時間の時間が与えられました。<br><br>8つのモデルの中でClaude Opus 5.5が最も高い成績を収め、すべての非公開テストの26.1%に合格しました。単一ページの応答に関するテストには71.2%で合格しましたが、レコードの保存など複数の手順を踏むアクションに関するテストでは、合格率はわずか21.8%でした。<br><br>エージェントが構築したアプリを確認する際は、ユーザーの一連の操作をテストし、アプリを再起動して、データが残っていることを確認してから、成果物を受け入れてください。</p><p><img src="https://pbs.twimg.com/media/HaWr0lZagAA_Ntk.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136341173166084160">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>– Title: "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"</title>
+    <link>https://x.com/rohanpaul_ai/status/2136341173530993085</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136341173530993085</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:01 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>– <br><br>Title: "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"</p><p>訳: – https://t.co/kDxFzDQLKp<br><br>タイトル：「WebsiteBench：AIエージェントはブラウザーでの探索を通じてウェブサイトを再構築できるか？」</p><p><a href="https://arxiv.org/abs/2612.39766">arxiv.org/abs/2612.39766</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136341173530993085">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"open weight is just going to fall behind inexorably (in 2027)" - Brett Winton (@wintonARK), chief futurist at ARK Invest Because, even wit…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136338902294442218</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136338902294442218</guid>
+    <pubDate>Fri, 25 Dec 2026 05:51:00 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>"open weight is just going to fall behind inexorably (in 2027)"<br><br>- Brett Winton (@wintonARK), chief futurist at ARK Invest<br><br>Because, even with Anthropic's compute efficiency, the best of all the labs, an open-weight provider would need about $70 bn in 2027 R&amp;amp;D to stay within 6</p><p>訳: 「オープンウェイトは、（2027年には）容赦なく後れを取るだけだ」<br><br>- ブレット・ウィントン（@wintonARK）、ARK Investのチーフ・フューチャリスト<br><br>なぜなら、Anthropicが持つ計算効率は全ラボの中で最高水準だが、それでもオープンウェイトの提供者が最先端から6か月以内の水準を維持するには、2027年の研究開発に約700億ドルが必要になり、そんな額を投じるところは出ないと彼は見ているからだ。<br><br>&gt; 「700億ドルは、世界最大の研究開発支出を行う組織の規模にほぼ匹敵する。だから、そんなことは起きない」</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136322756748947456/img/6gL3d7iTTZbqSVqu.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136338902294442218">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136338902659338567</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136338902659338567</guid>
+    <pubDate>Fri, 25 Dec 2026 05:51:00 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136338902659338567">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tencent is dismantling its standalone AI labs, with AI Lab disbanded in March and YouTu Lab now moving into the cloud business and other de…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136322292787638568</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136322292787638568</guid>
+    <pubDate>Fri, 25 Dec 2026 04:45:00 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Tencent is dismantling its standalone AI labs, with AI Lab disbanded in March and YouTu Lab now moving into the cloud business and other departments.<br><br>The company says fast progress in large models has changed what it needs from AI research, so research and business will now sit</p><p>訳: テンセントは独立したAI研究所の解体を進めており、AI Labは3月に解散し、YouTu Labも現在、クラウド事業部門などへの移管が進んでいる。<br><br>同社は、大規模モデルの急速な進歩により、AI研究に求めるものが変わったため、今後は研究と事業を同じ組織に置くと説明している。<br><br>これは、3月にAI Labが解散し、一部のスタッフが混元に加わったのに続き、今年2件目となるテンセントの研究所の解体となる。</p><p><img src="https://pbs.twimg.com/media/HaW5i0-a8AEhfgQ.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136322292787638568">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136322293169348801</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136322293169348801</guid>
+    <pubDate>Fri, 25 Dec 2026 04:45:00 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source">scmp.com/tech/big-tech/…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136322293169348801">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@wintonARK</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321547812102155</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321547812102155</guid>
+    <pubDate>Fri, 25 Dec 2026 04:42:02 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>@wintonARK</p><p>訳: https://t.co/Tq6M3GsECr</p><p><a href="https://x.com/rohanpaul_ai/status/2136321547812102155">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@wintonARK</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321519995486630</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321519995486630</guid>
+    <pubDate>Fri, 25 Dec 2026 04:41:55 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>@wintonARK</p><p>訳: https://t.co/Tq6M3GsECr</p><p><a href="https://x.com/rohanpaul_ai/status/2136321519995486630">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321477716951517</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321477716951517</guid>
+    <pubDate>Fri, 25 Dec 2026 04:41:45 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136321477716951517">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321444804219188</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321444804219188</guid>
+    <pubDate>Fri, 25 Dec 2026 04:41:38 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136321444804219188">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321416262000806</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321416262000806</guid>
+    <pubDate>Fri, 25 Dec 2026 04:41:31 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136321416262000806">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Full video on "ARK Invest" YouTube channel</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321245671288961</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321245671288961</guid>
+    <pubDate>Fri, 25 Dec 2026 04:40:50 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Full video on "ARK Invest" YouTube channel</p><p>訳: 「ARK Invest」のYouTubeチャンネルでフル動画を公開中<br><br>https://t.co/0k7LTrfvDX</p><p><a href="https://www.youtube.com/watch?v=JU3QGvDjq2k">youtube.com/watch?v=JU3QGv…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136321245671288961">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"Some meaningful and surprising corporate entity will suddenly be mortally wounded by a cyber attack." Brett Winton ( @wintonARK , ARK Inve…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136321241879634354</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136321241879634354</guid>
+    <pubDate>Fri, 25 Dec 2026 04:40:49 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>"Some meaningful and surprising corporate entity will suddenly be mortally wounded by a cyber attack."<br><br>Brett Winton ( @wintonARK , ARK Invest's chief futurist)<br><br>"As in, pick whatever the largest market moving cyber attack, data breach, whatever has been of all time, it'll be</p><p>訳: 「ある重要な企業体が、サイバー攻撃によって突然、致命的な打撃を受けることになるでしょう」<br><br>ブレット・ウィントン（@wintonARK、ARK Investのチーフ・フューチャリスト）<br><br>「つまり、過去最大の市場変動を引き起こしたサイバー攻撃やデータ漏洩など、何でもいいので、それを上回る規模の出来事が今年起こるということです」<br><br>----<br>動画の全編は「ARK Invest」のYouTubeチャンネルでご覧いただけます（リンクはコメント欄に）</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136320943165521921/img/1bAOGDDybwXrf4XS.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136321241879634354">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136316375618707651</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136316375618707651</guid>
+    <pubDate>Fri, 25 Dec 2026 04:21:29 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136316375618707651">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136316340684402972</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136316340684402972</guid>
+    <pubDate>Fri, 25 Dec 2026 04:21:21 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136316340684402972">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136315342213554266</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136315342213554266</guid>
+    <pubDate>Fri, 25 Dec 2026 04:17:23 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/">csa.gov.sg/news-events/pr…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136315342213554266">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Singapore has newly raised its National Cyber Threat Alert Level to a heightened state, urging every organization to strengthen defenses im…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136315338778407404</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136315338778407404</guid>
+    <pubDate>Fri, 25 Dec 2026 04:17:22 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Singapore has newly raised its National Cyber Threat Alert Level to a heightened state, urging every organization to strengthen defenses immediately as AI makes attacks faster, cheaper and easier.<br><br>Banks face the same pressure, with the Monetary Authority of Singapore expecting</p><p>訳: シンガポールは国家サイバー脅威警戒レベルを新たに引き上げ、AIによって攻撃がより速く、安く、容易になる中、すべての組織に対し、直ちに防御を強化するよう促している。<br><br>銀行も同様の圧力に直面しており、シンガポール通貨庁は金融機関に対し、脆弱性のスキャン、システムの強化、攻撃中も業務を継続できる体制の整備を求めている。<br><br>シンガポールのサイバーセキュリティ機関によると、AIはサイバー攻撃の速度、規模、経済性を変えた。攻撃者は、より少ない資金と専門知識で、より速く脆弱性を見つけて悪用できるようになったためだ。</p><p><img src="https://pbs.twimg.com/media/HaW200abMAAGwri.png" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136315338778407404">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136314521841230226</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136314521841230226</guid>
+    <pubDate>Fri, 25 Dec 2026 04:14:07 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136314521841230226">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Bloomberg: Australian banks and pension funds have newly canceled holiday leave for cybersecurity staff, as regulators across Asia issue fr…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136314470465216969</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136314470465216969</guid>
+    <pubDate>Fri, 25 Dec 2026 04:13:55 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Bloomberg: Australian banks and pension funds have newly canceled holiday leave for cybersecurity staff, as regulators across Asia issue fresh warnings about AI-assisted attacks during the festive season.<br><br>They have recalled workers to a roughly 900-person cyber team focused on</p><p><img src="https://pbs.twimg.com/media/HaW2XM5bQAAjfTJ.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136314470465216969">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136314473346687014</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136314473346687014</guid>
+    <pubDate>Fri, 25 Dec 2026 04:13:55 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://www.bloomberg.com/news/articles/2026-12-24/cyber-hacks-keep-banks-in-asia-on-alert-during-holiday-season">bloomberg.com/news/articles/…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136314473346687014">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136313936941302166</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136313936941302166</guid>
+    <pubDate>Fri, 25 Dec 2026 04:11:48 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach">bloomberg.com/news/articles/…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136313936941302166">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Bloomberg: Bank of India newly disclosed an attempted cyberattack and froze online transfers, warning that customers' credentials may have …</title>
+    <link>https://x.com/rohanpaul_ai/status/2136313932474192099</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136313932474192099</guid>
+    <pubDate>Fri, 25 Dec 2026 04:11:46 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Bloomberg: Bank of India newly disclosed an attempted cyberattack and froze online transfers, warning that customers' credentials may have been compromised.<br><br>The freeze covers retail internet, mobile and corporate banking, so mobile app users can check balances but can't move</p><p><img src="https://pbs.twimg.com/media/HaW17n8bEAACrLT.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136313932474192099">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>China's chip problem goes beyond factories. It also depends on foreign EDA, the software every modern chip is designed with. AI is starting…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136303665032176050</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136303665032176050</guid>
+    <pubDate>Fri, 25 Dec 2026 03:30:59 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>China's chip problem goes beyond factories. It also depends on foreign EDA, the software every modern chip is designed with. AI is starting to loosen that dependence.<br><br>Huawei researchers helped show that AI can write chip layout software from scratch that beats a leading</p><p><img src="https://pbs.twimg.com/media/HaWsXySbsAANitD.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136303665032176050">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>– Title: "LLM Agents Can Beat Commercial EDA Tool from Scratch"</title>
+    <link>https://x.com/rohanpaul_ai/status/2136303668723106084</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136303668723106084</guid>
+    <pubDate>Fri, 25 Dec 2026 03:30:59 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>– <br><br>Title: "LLM Agents Can Beat Commercial EDA Tool from Scratch"</p><p><a href="https://arxiv.org/abs/2612.35488">arxiv.org/abs/2612.35488</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136303668723106084">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>New NUS and Peking University paper finds that coding agents often find a project's dead code but do not know when to stop deleting. Coding…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136303424912466240</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136303424912466240</guid>
+    <pubDate>Fri, 25 Dec 2026 03:30:01 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>New NUS and Peking University paper finds that coding agents often find a project's dead code but do not know when to stop deleting.<br><br>Coding agents are usually tested on fixing bugs or adding features. Cleaning up is a different skill, because old-looking code may still be doing</p><p><img src="https://pbs.twimg.com/media/HaWkYZFaIAA-HKY.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136303424912466240">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>– Title: "Coding Agents Can Write Code. Can They Delete It?"</title>
+    <link>https://x.com/rohanpaul_ai/status/2136303425289912766</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136303425289912766</guid>
+    <pubDate>Fri, 25 Dec 2026 03:30:01 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>– <br><br>Title: "Coding Agents Can Write Code. Can They Delete It?"</p><p><a href="https://arxiv.org/abs/2612.39207">arxiv.org/abs/2612.39207</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136303425289912766">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136297266055147659</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136297266055147659</guid>
+    <pubDate>Fri, 25 Dec 2026 03:05:33 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136297266055147659">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Andy Jassy, CEO of Amazon, explains why Amazon is comfortable spending so much on AI: the servers and networking gear last about 5 to 6 yea…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136295902088216749</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136295902088216749</guid>
+    <pubDate>Fri, 25 Dec 2026 03:00:08 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Andy Jassy, CEO of Amazon, explains why Amazon is comfortable spending so much on AI: the servers and networking gear last about 5 to 6 years, and Amazon breaks even on them in 2 to 3.<br><br>&amp;gt; "But if you look at the economics on the server networking CapEx, which is the larger part</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136284584698634240/img/f-ZLSkjWeHM0L_4a.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136295902088216749">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Full video on "All-In Podcast" YouTube channel</title>
+    <link>https://x.com/rohanpaul_ai/status/2136295902864130143</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136295902864130143</guid>
+    <pubDate>Fri, 25 Dec 2026 03:00:08 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Full video on "All-In Podcast" YouTube channel</p><p>訳: フル動画は「All-In Podcast」のYouTubeチャンネルで<br><br>https://t.co/Tw3ggT1e1E</p><p><a href="https://www.youtube.com/watch?v=cvQpGNXe4kw">youtube.com/watch?v=cvQpGN…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136295902864130143">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI safety NGOs are funded by the AI companies themselves. - Arthur Mensch, CEO of Mistral AI &amp;gt; "We need to be very cautious about NGOs t…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136288322271990072</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136288322271990072</guid>
+    <pubDate>Fri, 25 Dec 2026 02:30:01 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>AI safety NGOs are funded by the AI companies themselves.<br><br> - Arthur Mensch, CEO of Mistral AI<br><br>&amp;gt; "We need to be very cautious about NGOs that have been advocating for AI safety and that in many ways are trying to intervene and to be the de facto enforcer. The problem with those</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136283227954503681/img/fZP0HTdcR_8A9lIV.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136288322271990072">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Full video on "Norges Bank Investment Management" YouTube channel</title>
+    <link>https://x.com/rohanpaul_ai/status/2136283064615715274</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136283064615715274</guid>
+    <pubDate>Fri, 25 Dec 2026 02:09:07 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Full video on "Norges Bank Investment Management" YouTube channel</p><p><a href="https://www.youtube.com/watch?v=GJPP6OCKa4U">youtube.com/watch?v=GJPP6O…</a></p><p><a href="https://x.com/rohanpaul_ai/status/2136283064615715274">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Mistral says it matched US rivals using only 2 to 3% of their compute. - Arthur Mensch, CEO of Mistral AI "We've used 2 or 3% of the comput…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136283061436485709</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136283061436485709</guid>
+    <pubDate>Fri, 25 Dec 2026 02:09:06 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Mistral says it matched US rivals using only 2 to 3% of their compute.<br><br>- Arthur Mensch, CEO of Mistral AI<br><br>"We've used 2 or 3% of the compute of our competitors in the US and achieved very similar results."<br><br>And says closed models lead open-weight models by about 4 to 6 months</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136282283854442497/img/9LnNgZ5PJg_BefL6.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136283061436485709">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136257444510933240</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136257444510933240</guid>
+    <pubDate>Fri, 25 Dec 2026 00:27:19 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136257444510933240">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meredith Whittaker, president of Signal (the encrypted messenger app with a ~100mn userbase), explains why core infrastructure should be ve…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136257440903835649</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136257440903835649</guid>
+    <pubDate>Fri, 25 Dec 2026 00:27:18 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Meredith Whittaker, president of Signal (the encrypted messenger app with a ~100mn userbase), explains why core infrastructure should be verifiable / validated and not taken on trust or marketing.<br><br>"I don't want you to trust Signal because you like my vibes. I don't really want</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136257042478428160/img/7sbLdmOkm65cfuo6.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136257440903835649">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/rohanpaul_ai/status/2136247076170457228</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136247076170457228</guid>
+    <pubDate>Thu, 24 Dec 2026 23:46:07 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/rohanpaul_ai/status/2136247076170457228">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Looks like math professors are having a hard time with how AI companies do math. Here's some comment from Lauren Williams, Harvard Univ mat…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136205249430114793</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136205249430114793</guid>
+    <pubDate>Thu, 24 Dec 2026 20:59:54 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>Looks like math professors are having a hard time with how AI companies do math.<br><br>Here's some comment from Lauren Williams, Harvard Univ mathematician.<br><br>"Academic math is slamming up against corporate culture. And what's happening inside the big AI companies is they're producing</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136204770683883520/img/fY08jWEQKSi0DfxQ.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/rohanpaul_ai/status/2136205249430114793">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @rohanpaul_ai: A new decision model just passed Google at 1/3 of the cost. Nace AI's Drex Max v2.5, is built on Google's open-weight Gem…</title>
+    <link>https://x.com/rohanpaul_ai/status/2136187814576550351</link>
+    <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136187814576550351</guid>
+    <pubDate>Thu, 24 Dec 2026 19:50:38 +0000</pubDate>
+    <dc:creator>@rohanpaul_ai</dc:creator>
+    <description><![CDATA[<p>A new decision model just passed Google at 1/3 of the cost.<br><br>Nace AI's Drex Max v2.5, is built on Google's open-weight Gemma 4 31B, returns a calibrated probability for every preset option in a single pass, instead of writing text.<br><br>Because agents make these decisions constantly,</p><p><img src="https://pbs.twimg.com/media/HaVCF32bEAAntvM.jpg" alt=""></p><p><a href="https://x.com/rohanpaul_ai/status/2136187814576550351">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>Homework scores are now close to 100%, but exam scores have gone down because of AI - Lauren Williams, Harvard University mathematician: &amp;g…</title>
     <link>https://x.com/rohanpaul_ai/status/2136008995500384514</link>

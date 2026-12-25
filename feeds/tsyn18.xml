@@ -5,8 +5,40 @@
   <link>https://x.com/tsyn18</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/tsyn18.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @tsyn18 on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 07:49:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 08:00:17 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>この半年間、エンジニアやAIインフルエンサーたちの「GitHubを使え」という言葉にかなり振りわまされてきたけど、結論いらないことがよく分かった。というクリスマスでした。</title>
+    <link>https://x.com/tsyn18/status/2136343024007594290</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2136343024007594290</guid>
+    <pubDate>Fri, 25 Dec 2026 06:07:22 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>この半年間、エンジニアやAIインフルエンサーたちの「GitHubを使え」という言葉にかなり振りわまされてきたけど、結論いらないことがよく分かった。というクリスマスでした。</p><p><a href="https://x.com/tsyn18/status/2136343024007594290">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これ私も？？？ってなるんですが、ブラウザ版ChatGPTでVM上で何か作業をするときに「Node.jsを実行していいですか？」とか承認が出ることがあるんだよな。え？・・・いいよ？いいのか？？？ってなる（笑） あれ非エンジニアにはすげー困る。</title>
+    <link>https://x.com/tsyn18/status/2136233953195675853</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2136233953195675853</guid>
+    <pubDate>Thu, 24 Dec 2026 22:53:58 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>これ私も？？？ってなるんですが、ブラウザ版ChatGPTでVM上で何か作業をするときに「Node.jsを実行していいですか？」とか承認が出ることがあるんだよな。え？・・・いいよ？いいのか？？？ってなる（笑）　あれ非エンジニアにはすげー困る。</p><p><a href="https://x.com/tsyn18/status/2136233953195675853">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Dotsにメール返信ルールを登録してるので、返信が必要なメールを自動判定し、下書きも型通りにしっかりと作ってくれるようになった。満足。 これまでGASやGeminiの自動機能を使ってたけど、柔軟性・精度ともに明らかにこっちの方がいいよな。 今はこうした仕組み作りに集中すると良さ…</title>
+    <link>https://x.com/tsyn18/status/2136011791788597425</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2136011791788597425</guid>
+    <pubDate>Thu, 24 Dec 2026 08:11:10 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>Dotsにメール返信ルールを登録してるので、返信が必要なメールを自動判定し、下書きも型通りにしっかりと作ってくれるようになった。満足。<br><br>これまでGASやGeminiの自動機能を使ってたけど、柔軟性・精度ともに明らかにこっちの方がいいよな。<br><br>今はこうした仕組み作りに集中すると良さそう。</p><p><img src="https://pbs.twimg.com/media/HaShtiTa0AAx0Et.jpg" alt=""></p><p><a href="https://x.com/tsyn18/status/2136011791788597425">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AIエージェントが非常に発展してきたので、いわゆる「.agent/SKILL.md」のような自動発動はあんまり重要じゃなくなってきたなぁと思う。普通に手順書（SKILL.md）を置くだけでよいのでは？と思うようになってきた。 自動発動の仕組みがいろいろと邪魔をしてくる。</title>
+    <link>https://x.com/tsyn18/status/2136008332217618630</link>
+    <guid isPermaLink="true">https://x.com/tsyn18/status/2136008332217618630</guid>
+    <pubDate>Thu, 24 Dec 2026 07:57:26 +0000</pubDate>
+    <dc:creator>@tsyn18</dc:creator>
+    <description><![CDATA[<p>AIエージェントが非常に発展してきたので、いわゆる「.agent/SKILL.md」のような自動発動はあんまり重要じゃなくなってきたなぁと思う。普通に手順書（SKILL.md）を置くだけでよいのでは？と思うようになってきた。<br><br>自動発動の仕組みがいろいろと邪魔をしてくる。</p><p><a href="https://x.com/tsyn18/status/2136008332217618630">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>[動画]</title>
     <link>https://x.com/tsyn18/status/2135905534146654538</link>

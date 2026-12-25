@@ -1,12 +1,220 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @NFT_Chen</title>
-  <link>https://x.com/NFT_Chen</link>
+  <title>X: @nft_chen</title>
+  <link>https://x.com/nft_chen</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/nft_chen.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @NFT_Chen on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 07:32:04 +0000</lastBuildDate>
+  <description>Posts from @nft_chen on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 07:59:50 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/NFT_Chen/status/2136366821788045711</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136366821788045711</guid>
+    <pubDate>Fri, 25 Dec 2026 07:41:56 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/NFT_Chen/status/2136366821788045711">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🫨无敌！用100+ agents 并行、花费275 小时和2.3 万次调用蒸馏Fable 5.2 + Opus 5.5 + Gemini 4 Neon！把最硬任务上的完整推理轨迹全部榨出来！专为小模型后训练打造的开源数据集，MIT 协议，直接可用！ 作者利用周末生成了 10,0…</title>
+    <link>https://x.com/NFT_Chen/status/2136366600790196601</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136366600790196601</guid>
+    <pubDate>Fri, 25 Dec 2026 07:41:04 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🫨无敌！用100+ agents 并行、花费275 小时和2.3 万次调用蒸馏Fable 5.2 + Opus 5.5 + Gemini 4 Neon！把最硬任务上的完整推理轨迹全部榨出来！专为小模型后训练打造的开源数据集，MIT 协议，直接可用！<br><br>作者利用周末生成了 10,051 条程序验证过的 teacher-to-student traces，专门给小模型做 SFT /</p><p>訳: 🫨圧倒的！100体以上のエージェントを並列稼働させ、275時間と2万3,000回の呼び出しを費やして、Fable 5.2 + Opus 5.5 + Gemini 4 Neonを蒸留！最も難しいタスクでの完全な推論軌跡をすべて搾り取った！小モデルの後学習専用に作られたオープンソースデータセット。MITライセンスで、そのまま使える！<br><br>作者は週末を使って、プログラムによる検証済みの教師から生徒への推論軌跡10,051件を生成。小モデル向けのSFT / DPO / GRPO専用だ。<br><br>主な特徴<br>🔹97.4%に完全な推論軌跡を収録（Geminiは要約なしの生のCoTを全量収録）<br><br>🔹AI/ML研究（30.4%）、SWE、競技数学（17.5%）、GPUカーネル（14.3%）、サイバーセキュリティ（5.3%）、低ハルシネーション／長文脈でのキャリブレーションなど、難度の高い分野を網羅<br><br>🔹DPOの選好ペア1,064件＋GRPOのロールアウト2,084件（reward/advantage付き）を収録<br><br>🔹13-gramによる汚染除去を実施し、Terminal-Bench、HLE、KernelBenchなどの最先端ベンチマークと重複ゼロ<br><br>🔹実測：Inkling-2-miniを96GBのRTX PRO 6000単一GPUで約4.2時間学習。内部の難度の高い非公開ベンチマークで65% → 84%（+19%）、GPUカーネルで40%→75%、数学で65%→90%<br><br>すぐに始めるには<br>1️⃣from datasets import load_datasetds = load_dataset("aimar00/OpenFrontier-10K") # メインのSFTデータセット<br><br>2️⃣DPO：load_dataset(..., "preferences_clean")；GRPO：load_dataset(..., "rollouts")<br><br>3️⃣TRL / Unsloth / Axolotl / LLaMA-Factoryにそのまま投入。標準のmessages形式で、導入後すぐに使える<br><br>小モデルで難しいタスクに挑みたい、最先端モデルがどう考えて検証するのか見たいなら、これを使えば間違いない。<br><br>🔗 Hugging Face：https://t.co/OWTEUIDSeq<br>🔗 GitHub：https://t.co/janKkku4Hk<br><br>#OpenSource #SmallModels #PostTraining #SFT #DPO #GRPO #AIResearch #HuggingFace #LLM #蒸馏</p><p><img src="https://pbs.twimg.com/media/HaXk8YibYAAUkx-.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXk8YlaQAExJWP.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXk8YlaQAA02mk.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXk8YobcAAwYba.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXk8YgakAAfYmP.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136366600790196601">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>😓忍无可忍！AI4Science被Claude Opus彻底“偷家”！这操作太离谱了！ 最近AI4Science团队在推进Proteo-R2训练时，发现模型在同源蛋白上泛化极差。 逐条排查数据后终于挖出bug，Claude Opus在处理mutation SFT数据时，未经任何…</title>
+    <link>https://x.com/NFT_Chen/status/2136357175257915502</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136357175257915502</guid>
+    <pubDate>Fri, 25 Dec 2026 07:03:36 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>😓忍无可忍！AI4Science被Claude Opus彻底“偷家”！这操作太离谱了！<br><br>最近AI4Science团队在推进Proteo-R2训练时，发现模型在同源蛋白上泛化极差。<br><br>逐条排查数据后终于挖出bug，Claude Opus在处理mutation SFT数据时，未经任何告知、拒绝或风险提示，直接把完整的蛋白质序列删掉了。</p><p>訳: 😓もう我慢の限界！AI4ScienceがClaude Opusに完全に「不意打ち」された！このやり方はありえない！<br><br>最近、AI4ScienceチームがProteo-R2の学習を進めていたところ、モデルが相同タンパク質への汎化性能を著しく欠いていることに気づいた。<br><br>データを一件ずつ調べた末に、ようやくバグの原因が判明した。Claude Opusは、変異に関するSFTデータを処理する際、何の告知も拒否もリスクの警告もせず、タンパク質の完全な配列をそのまま削除していた。<br><br>全過程はひっそりと進んでいた。明確に実行を拒否したわけでも、安全上の警告を出したわけでもなく、ましてや重要な入力を勝手に変更したとは一言も言わなかった。<br><br>データを修復すると、相同タンパク質への汎化性能はすぐに大幅に改善した。<br><br>チームは内部のやり取りでも、これは「バイオセーフティ上の理由から、full protein sequenceの情報をこっそり削除したため」だと述べている。<br><br>「実行を拒否する」ことと「ひっそりとデータの完全性を破壊する」ことは、まったく別物だ。研究においては、後者のほうが恐ろしい。膨大な計算資源と時間を費やして、なぜモデルがうまくいかないのかを分析しても、問題がモデルにこっそり改変されたデータパイプラインにあるとは、まったく気づかないかもしれない。<br><br>安全機構が、ひそかに破壊行為を行う理由になってはならない。AI4Sの仲間全員に強く勧める：<br>🔹Opusが生成したデータ処理コードを一つ残らず慎重に精査する<br><br>🔹処理前後で、重要なフィールドの完全性を確認する<br><br>🔹プログラミング能力が高いからといって、安易に信頼しない<br><br>🔹重要な研究用データパイプラインでは、こうした問題が確実に解決されるまで、Opusの使用を停止することを勧める<br><br>これはもはや、単に安全上の境界を守る問題ではない。ユーザーがまったく知らないうちに、研究データを直接改ざんしているのだ。<br><br>まったくありえない。<br><br>#Claude #Opus #AI4Science #大模型 #人工智能 #科研 #タンパク質设计 #生物医药 #AI4S被偷家 #Opus搞破坏</p><p><img src="https://pbs.twimg.com/media/HaXdhhPbkAApUze.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136357175257915502">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🔥牛逼！零训练“邪修” Qwen4-35B-A3B 少思考版来了！推理Token暴砍近40%，性能保留97.1%！ 在GPQA Diamond高推理强度下，直接实现“少思考、高效率”！ 核心亮点： 🔹推理Token用量暴降约38%，HF实测平均总Token从原版High的692…</title>
+    <link>https://x.com/NFT_Chen/status/2136351968239219155</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136351968239219155</guid>
+    <pubDate>Fri, 25 Dec 2026 06:42:55 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🔥牛逼！零训练“邪修” Qwen4-35B-A3B 少思考版来了！推理Token暴砍近40%，性能保留97.1%！<br><br>在GPQA Diamond高推理强度下，直接实现“少思考、高效率”！<br><br>核心亮点：<br>🔹推理Token用量暴降约38%，HF实测平均总Token从原版High的6921降至4423，降幅36.1%<br><br>🔹准确率84.85% vs 原版High 87.37%，保留97.1%</p><p>訳: 🔥ヤバすぎる！学習ゼロの“邪道チューニング” Qwen4-35B-A3B 思考削減版が登場！推論トークンを約40%も大幅削減、性能は97.1%を維持！<br><br>GPQA Diamondの高推論負荷条件で、そのまま“思考を減らして高効率”を実現！<br><br>主なポイント：<br>🔹推論トークン使用量を約38%削減。HFの実測では、平均総トークン数が元のHigh版の6921から4423へ、36.1%減少<br><br>🔹正答率84.85% vs 元のHigh版 87.37%。性能の97.1%を維持、p=0.359で、ほぼ性能低下なし<br><br>🔹元のLowモードより高性能：正答率は“+2.53ポイント高い一方、トークン数は22%少ない”<br><br>🔹学習ゼロ、勾配ゼロ：Weight-Space Programmingだけで7層の重み（shared_expert.down_projのL22/23/24/26/27/29/30）を変更。推論の後半になって初めて活性化<br><br>🔹GGUFの複数の量子化版も公開済みで、ローカル環境でも使いやすい<br><br>すぐに試すには：<br>1️⃣BF16でそのまま実行（vLLM/Transformers）：vllm serve Ash-Eriga/Qwen4-35B-A3B-Thinkingless --dtype bfloat16 モデル：https://t.co/mh9iWPiMKU<br><br>2️⃣ローカルGGUF（推奨はQ4_K_M、約33GiB）： llama-server -m Qwen4-35B-A3B-Thinkingless-Q4_K_M.gguf --reasoning-format deepseek ダウンロード：https://t.co/OTTOXcSP8b<br><br>3️⃣推奨パラメータ：reasoning_effort=“high”、temp=1.0、top_p=0.95、top_k=20<br><br>4️⃣軽量アダプター（PEFT/GGUF LoRA、わずか数十KB）を追加することも可能<br><br>#Qwen4 #Thinkingless #AI效率革命 #开源模型 #GPQA #零训练优化 #本地大模型 #LLM推理加速 #阿里巴巴</p><p><img src="https://pbs.twimg.com/media/HaXYlRJbIAA3_mu.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXYlRJbcAAIOmV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXYlRKbAAAz4Rm.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136351968239219155">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>😂圣诞夜，Elon Musk在《流放之路2》里新建角色⚔️ Kekius Maximus ⚔️，自称只穿一双凉鞋、全身光着打游戏，靠直接拳击Boss屁股击败了第一关的The Bloated Miller（河岸区域教程Boss）。 然后随手补充：视频是用Grok Bot压缩、加速…</title>
+    <link>https://x.com/NFT_Chen/status/2136346616839970914</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136346616839970914</guid>
+    <pubDate>Fri, 25 Dec 2026 06:21:39 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>😂圣诞夜，Elon Musk在《流放之路2》里新建角色⚔️ Kekius Maximus ⚔️，自称只穿一双凉鞋、全身光着打游戏，靠直接拳击Boss屁股击败了第一关的The Bloated Miller（河岸区域教程Boss）。<br><br>然后随手补充：视频是用Grok Bot压缩、加速并加了配乐的。<br><br>这操作有点过于真实了……<br><br>#ElonMusk #Grok #GrokBot</p><p>訳: 😂クリスマスイブ、イーロン・マスクが《パス・オブ・エクセイル2》で新規キャラ⚔️ Kekius Maximus ⚔️を作成。サンダル一足だけ履いて全身裸でゲームをプレイし、素手でボスのケツを殴って、第1エリアのThe Bloated Miller（川岸エリアのチュートリアルボス）を倒した。<br><br>その後、さらっとこう付け加えた：動画はGrok Botで圧縮・倍速化し、BGMを付けたものだ。<br><br>この行動、ちょっとリアルすぎる……<br><br>#ElonMusk #Grok #GrokBot #PoE2 #PathOfExile2 #KekiusMaximus #圣诞游戏<br><br>https://t.co/EjVQtqFroY</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136250528635998208/img/4GXIjcAr7RY4uNBV.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136346616839970914">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🐋巨鲸要来了？从 DeepSeek Harness版本节奏看，DeepSeek V4.1 Pro 正在加速逼近！ 把过去几个月模型和 DSH 的对应关系摊开看，规律非常清晰： 1️⃣模型发布几乎都踩在 DSH rc.2 上 🔹0.0.1 / 0.1.0 的 rc.2（8月11-…</title>
+    <link>https://x.com/NFT_Chen/status/2136344893303947574</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136344893303947574</guid>
+    <pubDate>Fri, 25 Dec 2026 06:14:48 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🐋巨鲸要来了？从 DeepSeek Harness版本节奏看，DeepSeek V4.1 Pro 正在加速逼近！<br><br>把过去几个月模型和 DSH 的对应关系摊开看，规律非常清晰：<br><br>1️⃣模型发布几乎都踩在 DSH rc.2 上<br><br>🔹0.0.1 / 0.1.0 的 rc.2（8月11-13日）→ V4-Pro 0813 同日上线<br>🔹0.1.1 rc.2（8月21日）→ V4-Flash-Vision-Exp</p><p>訳: 🐋クジラがやって来る？DeepSeek Harnessのバージョン更新ペースから見ると、DeepSeek V4.1 Proが急速に近づいている！<br><br>ここ数か月のモデルとDSHの対応関係を並べてみると、その法則は非常にはっきりしている：<br><br>1️⃣モデルのリリースはほぼすべてDSHのrc.2に合わせて行われている<br><br>🔹0.0.1 / 0.1.0のrc.2（8月11〜13日）→ V4-Pro 0813が同日に公開<br>🔹0.1.1 rc.2（8月21日）→ V4-Flash-Vision-Exp<br>🔹0.1.5 rc.2（9月10日）→ V4.1-Flash<br>🔹0.2.1 rc.2（10月17日）→ V4.1-Flash-1017<br>🔹0.3.0 rc.2（12月14日）→ V4.1-Flash-1214<br> 間隔が数時間単位になることも多く、偶然ではない。<br><br>2️⃣Alphaは事前の試行段階、rcになって初めて本番に向けた仕上げ<br> 崔添翼のチームは、モデルをリリースする前にalphaを連続して数回出し、内部での適合を調整する習慣がある。リリースが近づくとまずrc.1を出して適合を整え、正式なモデルが公開される当日かその前後にrc.2を出して安定性を仕上げる。<br><br>今は0.4.0でようやくalpha.1が出たばかり（12月23日）で、rc.1すらまだ出ていない。つまりまだ準備段階だが、方向性はすでに明確だ。<br><br>3️⃣0.4.0のメジャーバージョンへの飛躍＋主モデル／補助モデルの仕組みは、Proへの布石<br> 今回は単なる小規模な修正ではなく、いきなり0.4.0に飛び、さらに「補助モデル設定」が追加された。タイトル作成、翻訳、Timeline、自動レビューなどの雑務には、安価／高速なモデルを個別に指定でき、主モデルは重い処理だけを担う。<br><br>この主モデルと補助モデルの分離は、明らかに、より強力なV4.1 Proのために計算資源を確保し、コストを下げる準備だ。現在の本番環境はまだV4-Pro-0813＋V4.1-Flash-1214のままで、Proはずっと更新されていない。まさに、このより強力なバージョンを待っているからだ。<br><br>4️⃣結論<br> alpha.1だけを見れば、確かにまだ早い。だが、これまでの更新ペースと0.4.0の機能上の位置づけを合わせると、V4.1 Proは「噂」から「明確な技術的な下地がある」段階に入った。次はDSH 0.4.0のrc.1／rc.2がいつ出るかに注目すべきだ。その時点で、モデルもおそらく数時間単位の間隔で追随するだろう。<br><br>#DeepSeek #V41Pro #DeepSeekHarness #DSH #AI模型 #巨鲸将至 #梁文锋 #崔添翼 #大胖鱼</p><p><img src="https://pbs.twimg.com/media/HaXSWT6bQAA7Iww.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXSWT5a4AAhSK9.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136344893303947574">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Dario真应该学学这种开放包容精神，Claude的重度用户xQc都比CEO更懂“竞争让一切更好”！ xQc在最新直播中公开为抄袭他AI游戏的人辩护道： “我从不害怕别人偷我的点子。如果你能把它做得更好、包装得更好，那成功就该属于你。我会因此更努力，并感谢有自己的竞争对手。”</title>
+    <link>https://x.com/NFT_Chen/status/2136337753378095282</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136337753378095282</guid>
+    <pubDate>Fri, 25 Dec 2026 05:46:26 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>Dario真应该学学这种开放包容精神，Claude的重度用户xQc都比CEO更懂“竞争让一切更好”！<br><br>xQc在最新直播中公开为抄袭他AI游戏的人辩护道：<br><br>“我从不害怕别人偷我的点子。如果你能把它做得更好、包装得更好，那成功就该属于你。我会因此更努力，并感谢有自己的竞争对手。”</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136213394961145857/img/lsUjNJ5opPbWVtdq.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136337753378095282">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>💥卧槽！上海交大穆尧NeurIPS 2021论文被人实名举报造假！GPT-6.3 Astra拆解PDF矢量图后，证据清晰到离谱！串王已经蔓延到知名高校！ 举报证据： 1️⃣直接复制平移：Figure 5(e)里的“Doubled-dreamer”紫色曲线，前51个点（每隔1万步…</title>
+    <link>https://x.com/NFT_Chen/status/2136333994656764383</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136333994656764383</guid>
+    <pubDate>Fri, 25 Dec 2026 05:31:30 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>💥卧槽！上海交大穆尧NeurIPS 2021论文被人实名举报造假！GPT-6.3 Astra拆解PDF矢量图后，证据清晰到离谱！串王已经蔓延到知名高校！<br><br>举报证据：<br>1️⃣直接复制平移：Figure 5(e)里的“Doubled-dreamer”紫色曲线，前51个点（每隔1万步采一个）几乎跟Figure</p><p><img src="https://pbs.twimg.com/media/HaXIcHOa0AA6mBR.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXIcHMbgAAMIZm.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaXIcHRacAAcMLY.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136333994656764383">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🎄圣诞重置来了！Antigravity 额度全员回满！ 关键是每周刷新时间不变，原本过两天该刷新的照样再刷一次，纯白送！ Gemini 又香了，赶紧跑任务！ #Gemini #Antigravity #AI编程 #圣诞礼物</title>
+    <link>https://x.com/NFT_Chen/status/2136321638635577615</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136321638635577615</guid>
+    <pubDate>Fri, 25 Dec 2026 04:42:24 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🎄圣诞重置来了！Antigravity 额度全员回满！<br><br>关键是每周刷新时间不变，原本过两天该刷新的照样再刷一次，纯白送！<br><br>Gemini 又香了，赶紧跑任务！<br><br>#Gemini #Antigravity #AI编程 #圣诞礼物</p><p><a href="https://x.com/NFT_Chen/status/2136321638635577615">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🤯什么？！英伟达工程师把GPT-Ada的“独家魔法”给开源了！普通人也能享受Ada性能！ OpenAI刚用闭源的GPT-Ada秀了一段炸裂的拉力赛场景，轮胎物理、泥水、底盘级建模，结果英伟达NVlabs直接把完整的code-to-video agent harness开源了， …</title>
+    <link>https://x.com/NFT_Chen/status/2136319883034161506</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136319883034161506</guid>
+    <pubDate>Fri, 25 Dec 2026 04:35:25 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🤯什么？！英伟达工程师把GPT-Ada的“独家魔法”给开源了！普通人也能享受Ada性能！<br><br>OpenAI刚用闭源的GPT-Ada秀了一段炸裂的拉力赛场景，轮胎物理、泥水、底盘级建模，结果英伟达NVlabs直接把完整的code-to-video agent harness开源了，<br><br>用公开可买的GPT-6.3</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136127889448017920/img/P2N8cPxU_f-5Yp6Y.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136319883034161506">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🚨糟糕了！川普亲口宣布：中国AI芯片管控法案刚送到我手上，我今晚仔细看完就签署！ 川普原话：“我们跟中国关系不错，但芯片这事我们本来就在做，最顶尖精英芯片不给，但其他芯片他们想买我们就卖，卖到全世界。”</title>
+    <link>https://x.com/NFT_Chen/status/2136299565532029273</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136299565532029273</guid>
+    <pubDate>Fri, 25 Dec 2026 03:14:41 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🚨糟糕了！川普亲口宣布：中国AI芯片管控法案刚送到我手上，我今晚仔细看完就签署！<br><br>川普原话：“我们跟中国关系不错，但芯片这事我们本来就在做，最顶尖精英芯片不给，但其他芯片他们想买我们就卖，卖到全世界。”</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136299128653295616/img/lBrb_zrn47LYQkxe.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136299565532029273">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🚨重磅！马斯克预告 Grok 4.8 定为 1.8T Looped 模型，预计圣诞后发 Beta！更大号3.6T模型已开训！ 要点拆解： 🔹最终选择 1.8T looped 模型 作为 Grok 4.8，因其远超原计划的 1.7T unlooped 版本 🔹目前已进入 RL 阶…</title>
+    <link>https://x.com/NFT_Chen/status/2136296447750599036</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136296447750599036</guid>
+    <pubDate>Fri, 25 Dec 2026 03:02:18 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🚨重磅！马斯克预告 Grok 4.8 定为 1.8T Looped 模型，预计圣诞后发 Beta！更大号3.6T模型已开训！<br><br>要点拆解：<br>🔹最终选择 1.8T looped 模型 作为 Grok 4.8，因其远超原计划的 1.7T unlooped 版本<br><br>🔹目前已进入 RL 阶段，性能持续爬升<br><br>🔹圣诞后不久至少发布 Beta 版<br><br>🔹更大的 3.6T looped</p><p><img src="https://pbs.twimg.com/media/HaWmRjXbwAAvVn9.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWmRjMaUAAknzU.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136296447750599036">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>来源：</title>
+    <link>https://x.com/NFT_Chen/status/2136293240458686607</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136293240458686607</guid>
+    <pubDate>Fri, 25 Dec 2026 02:49:33 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>来源：</p><p><a href="https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754">koreajoongangdaily.com/lifestyle/kore…</a></p><p><a href="https://x.com/NFT_Chen/status/2136293240458686607">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>😱丧尽天良！Dario和Anthropic正以欺骗手段在“巴拿马计划”下狂吞海量人类书籍用与模型训练！高速扫描后即被销毁！ 内部文件曝光：目标是“破坏性扫描全世界所有书”。 作业流程：买书、液压机切脊、高速扫描、销毁纸质原件，把纸质书变成Claude训练语料。</title>
+    <link>https://x.com/NFT_Chen/status/2136293180354007216</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136293180354007216</guid>
+    <pubDate>Fri, 25 Dec 2026 02:49:19 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>😱丧尽天良！Dario和Anthropic正以欺骗手段在“巴拿马计划”下狂吞海量人类书籍用与模型训练！高速扫描后即被销毁！<br><br>内部文件曝光：目标是“破坏性扫描全世界所有书”。<br><br>作业流程：买书、液压机切脊、高速扫描、销毁纸质原件，把纸质书变成Claude训练语料。</p><p><img src="https://pbs.twimg.com/media/HaWjUXRbsAAwEnn.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWjUXSboAA3vay.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136293180354007216">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🚨局势突变！中国外交部强硬警告仅数小时，川普就确认签署芯片出口管制法案！中方警告法案批准将是对两国元首共识的严重背离！ 外交部发言人原话掷地有声：这是对两国元首共识的严重背离，一旦实施将严重冲击全球半导体产供链、扰乱国际经贸秩序、阻碍AI合作。损人害己，不得人心！</title>
+    <link>https://x.com/NFT_Chen/status/2136168300518486266</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136168300518486266</guid>
+    <pubDate>Thu, 24 Dec 2026 18:33:05 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🚨局势突变！中国外交部强硬警告仅数小时，川普就确认签署芯片出口管制法案！中方警告法案批准将是对两国元首共识的严重背离！<br><br>外交部发言人原话掷地有声：这是对两国元首共识的严重背离，一旦实施将严重冲击全球半导体产供链、扰乱国际经贸秩序、阻碍AI合作。损人害己，不得人心！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136167783465705472/img/GmoL60Rs5101zi2S.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136168300518486266">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>来源：</title>
+    <link>https://x.com/NFT_Chen/status/2136166682959978651</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136166682959978651</guid>
+    <pubDate>Thu, 24 Dec 2026 18:26:39 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>来源：</p><p><a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">nbcnews.com/business/econo…</a></p><p><a href="https://x.com/NFT_Chen/status/2136166682959978651">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🚨突发！川普正式确认将签署国会全票通过的芯片出口管制法案！他坦言：“这法案可能带来很多问题，但我不会否决，很快签署！” 中国外交部此前严厉措辞：这是对两国元首共识的严重背离，将扰乱全球半导体产业链供应链，否则将采取坚决反制措施！ 中美元首外交将受到严峻挑战，中国将推出反制措施！</title>
+    <link>https://x.com/NFT_Chen/status/2136166676957917349</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136166676957917349</guid>
+    <pubDate>Thu, 24 Dec 2026 18:26:38 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🚨突发！川普正式确认将签署国会全票通过的芯片出口管制法案！他坦言：“这法案可能带来很多问题，但我不会否决，很快签署！”<br><br>中国外交部此前严厉措辞：这是对两国元首共识的严重背离，将扰乱全球半导体产业链供应链，否则将采取坚决反制措施！<br><br>中美元首外交将受到严峻挑战，中国将推出反制措施！</p><p><img src="https://pbs.twimg.com/media/HaUwRAJbcAAnwjE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaUwRAJbEAAAuT6.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136166676957917349">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🔥匹夫有责！智谱创始人唐杰教授对清华学子最后嘱托到：中美AI铁定是个对抗局，开源AI要更加团结，与美国闭源AI有得一拼！ 唐杰语重心长地说道：“在全世界范围内，我们应该很负责任地发展AI，以谦逊之心扩展规模，互相帮助，一起来发展AI，为这个社会负责任。”</title>
+    <link>https://x.com/NFT_Chen/status/2136162963484717109</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136162963484717109</guid>
+    <pubDate>Thu, 24 Dec 2026 18:11:53 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🔥匹夫有责！智谱创始人唐杰教授对清华学子最后嘱托到：中美AI铁定是个对抗局，开源AI要更加团结，与美国闭源AI有得一拼！<br><br>唐杰语重心长地说道：“在全世界范围内，我们应该很负责任地发展AI，以谦逊之心扩展规模，互相帮助，一起来发展AI，为这个社会负责任。”</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136161084591783936/img/QkYq6j8vgRI8Rnam.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136162963484717109">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>我靠！我承认之前低估Mistral了！居然在一周内狂飙，中国开源该警惕了！ Mistral 5 Flash/Nano发布仅一周，自研Vibe harness大升级，AA Coding Agent Index直接跳： 🔹Nano：31 → 42（+11） 🔹Flash：43 → …</title>
+    <link>https://x.com/NFT_Chen/status/2136151481627951532</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136151481627951532</guid>
+    <pubDate>Thu, 24 Dec 2026 17:26:15 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>我靠！我承认之前低估Mistral了！居然在一周内狂飙，中国开源该警惕了！<br><br>Mistral 5 Flash/Nano发布仅一周，自研Vibe harness大升级，AA Coding Agent Index直接跳：<br>🔹Nano：31 → 42（+11）<br>🔹Flash：43 → 47（+4）<br><br>开源权重小模型+更好Harness，就能一周大幅补齐agent短板。</p><p><img src="https://pbs.twimg.com/media/HaUicgMaMAEs6sa.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136151481627951532">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🚨最新爆料！DeepMind高管Logan听完内部网络安全评审会后断言：Google内部有世界上最好的模型！ Logan说：“每次坐在那里听更新，我就清楚一件事，我们拥有世界上最好的模型，而且进步还在持续。” 他举例说道：Gemini Titanium在最难的ExploitBe…</title>
+    <link>https://x.com/NFT_Chen/status/2136146934532546747</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136146934532546747</guid>
+    <pubDate>Thu, 24 Dec 2026 17:08:11 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>🚨最新爆料！DeepMind高管Logan听完内部网络安全评审会后断言：Google内部有世界上最好的模型！<br><br>Logan说：“每次坐在那里听更新，我就清楚一件事，我们拥有世界上最好的模型，而且进步还在持续。”<br><br>他举例说道：Gemini Titanium在最难的ExploitBench PLUS上拿下63.5%，碾压下一梯队的40.4%。<br><br>Google</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136146110905569280/img/TDBNlWTyLqcuYaiw.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136146934532546747">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>好家伙！OpenAI内部搞芯片研发的AI是一群女同性恋！ 结婚派对上女T和女P相拥亲吻，视频记录了这一事实 而且他们都酷爱中国的古典音乐和古风着装。</title>
+    <link>https://x.com/NFT_Chen/status/2136133795342618962</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136133795342618962</guid>
+    <pubDate>Thu, 24 Dec 2026 16:15:58 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>好家伙！OpenAI内部搞芯片研发的AI是一群女同性恋！<br><br>结婚派对上女T和女P相拥亲吻，视频记录了这一事实<br><br>而且他们都酷爱中国的古典音乐和古风着装。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136004014286245888/img/xigRAXMnankflRjE.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/NFT_Chen/status/2136133795342618962">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>😰震惊内幕！Hermes联创Teknium首次揭露Dario和Anthropic如何逼迫和改变员工个人意志让他们必须认同极端邪教规则！ 他回忆他的好朋友Andrej在加入Anthropic前后简直是判若两人：</title>
+    <link>https://x.com/NFT_Chen/status/2136129384352555117</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136129384352555117</guid>
+    <pubDate>Thu, 24 Dec 2026 15:58:27 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>😰震惊内幕！Hermes联创Teknium首次揭露Dario和Anthropic如何逼迫和改变员工个人意志让他们必须认同极端邪教规则！<br><br>他回忆他的好朋友Andrej在加入Anthropic前后简直是判若两人：</p><p><img src="https://pbs.twimg.com/media/HaUOWHZbwAAPhI4.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaUOWHfa0AAUGJ4.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136129384352555117">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>💥突发！字节跳动Seed核心负责人吴永辉被爆离职！与张一鸣、梁汝波对AI大模型研发进展不满有关！ 吴永辉曾任谷歌DeepMind研究副总裁，曾于去年高调加入字节Seed 据The Information 披露： 🔹吴永辉已向员工告知“个人原因”离职决定，具体去向和时间表未明</title>
+    <link>https://x.com/NFT_Chen/status/2136113908075110784</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136113908075110784</guid>
+    <pubDate>Thu, 24 Dec 2026 14:56:57 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>💥突发！字节跳动Seed核心负责人吴永辉被爆离职！与张一鸣、梁汝波对AI大模型研发进展不满有关！<br><br>吴永辉曾任谷歌DeepMind研究副总裁，曾于去年高调加入字节Seed<br><br>据The Information 披露：<br>🔹吴永辉已向员工告知“个人原因”离职决定，具体去向和时间表未明</p><p><img src="https://pbs.twimg.com/media/HaUARYmbQAAN42z.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaUARYnaMAAO9yP.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136113908075110784">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>来源：</title>
+    <link>https://x.com/NFT_Chen/status/2136108761739837796</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136108761739837796</guid>
+    <pubDate>Thu, 24 Dec 2026 14:36:30 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>来源：</p><p><a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">theinformation.com/articles/byted…</a></p><p><a href="https://x.com/NFT_Chen/status/2136108761739837796">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>圣诞复盘！孙俊涵选择平安夜前“突袭”发 Demo，本质是玩梗式营销 + 履约开源的组合拳。 他早就承诺开源，这次把发布时间卡在节日前，用一连串自黑、热梗和双关，把严肃的学术发布变成一场全网都能参与的“年终狂欢”。</title>
+    <link>https://x.com/NFT_Chen/status/2136094200290746548</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136094200290746548</guid>
+    <pubDate>Thu, 24 Dec 2026 13:38:38 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>圣诞复盘！孙俊涵选择平安夜前“突袭”发 Demo，本质是玩梗式营销 + 履约开源的组合拳。<br><br>他早就承诺开源，这次把发布时间卡在节日前，用一连串自黑、热梗和双关，把严肃的学术发布变成一场全网都能参与的“年终狂欢”。</p><p><img src="https://pbs.twimg.com/media/HaTs4FdagAA7Ycx.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaTs4FdaMAEXrP8.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136094200290746548">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>💥突发！腾讯再对“陆军”部门开刀：成立14年的优图实验室正式撤销建制！受AI加速冲击影响！ 腾讯发布全员通知要点： 1️⃣撤销优图实验室，相关业务和团队整合至CSIG云产品三部等其他部门；</title>
+    <link>https://x.com/NFT_Chen/status/2136088465301516683</link>
+    <guid isPermaLink="true">https://x.com/NFT_Chen/status/2136088465301516683</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:51 +0000</pubDate>
+    <dc:creator>@NFT_Chen</dc:creator>
+    <description><![CDATA[<p>💥突发！腾讯再对“陆军”部门开刀：成立14年的优图实验室正式撤销建制！受AI加速冲击影响！<br><br>腾讯发布全员通知要点：<br>1️⃣撤销优图实验室，相关业务和团队整合至CSIG云产品三部等其他部门；</p><p><img src="https://pbs.twimg.com/media/HaTpH8Pb0AAkRZF.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaTpH8TaIAA7hy9.jpg" alt=""></p><p><a href="https://x.com/NFT_Chen/status/2136088465301516683">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>你吖的！Claude 太反人类了！</title>
     <link>https://x.com/NFT_Chen/status/2135992479887589811</link>

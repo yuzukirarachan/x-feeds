@@ -5,8 +5,24 @@
   <link>https://x.com/ns123abc</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/ns123abc.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @ns123abc on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 07:49:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 08:00:14 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RVTVRN</title>
+    <link>https://x.com/ns123abc/status/2136254442118726137</link>
+    <guid isPermaLink="true">https://x.com/ns123abc/status/2136254442118726137</guid>
+    <pubDate>Fri, 25 Dec 2026 00:15:23 +0000</pubDate>
+    <dc:creator>@ns123abc</dc:creator>
+    <description><![CDATA[<p>RVTVRN</p><p><a href="https://x.com/ns123abc/status/2136254442118726137">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @elonmusk: ⚔️ Kekius Maximus ⚔️</title>
+    <link>https://x.com/elonmusk/status/2136252029228257632</link>
+    <guid isPermaLink="true">https://x.com/elonmusk/status/2136252029228257632</guid>
+    <pubDate>Fri, 25 Dec 2026 00:05:48 +0000</pubDate>
+    <dc:creator>@elonmusk</dc:creator>
+    <description><![CDATA[<p>⚔️ Kekius Maximus ⚔️</p><p>訳: ⚔️ ケキウス・マクシマス ⚔️</p><p><a href="https://x.com/elonmusk/status/2136252029228257632">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @naval: Minimal AI regulation: • Safe models are safe for all. Equal access at equal prices. • Unsafe models are unsafe for all. Only fo…</title>
     <link>https://x.com/naval/status/2135957051138617734</link>
@@ -14,6 +30,14 @@
     <pubDate>Thu, 24 Dec 2026 04:33:39 +0000</pubDate>
     <dc:creator>@naval</dc:creator>
     <description><![CDATA[<p>Minimal AI regulation:<br><br>• Safe models are safe for all. Equal access at equal prices.<br><br>• Unsafe models are unsafe for all. Only for non-commercial use internally.<br><br>• Keep and enforce existing liability laws.<br><br>• Leave open-source be - it’s trailing and unstoppable anyway.</p><p>訳: 最小限のAI規制：<br><br>• 安全なモデルは誰にとっても安全。同じ価格で誰もが平等に利用できること。<br><br>• 安全でないモデルは誰にとっても安全ではない。社内での非商用利用に限ること。<br><br>• 既存の責任に関する法律を維持し、執行すること。<br><br>• オープンソースはそのままにしておくこと。そもそも後れを取っており、止めることもできない。</p><p><a href="https://x.com/naval/status/2135957051138617734">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @rao2z: Most of the "safety"/"alignment" evals done by self-appointed third party monitoring companies are clearly 𝔭𝔰𝔢𝔲𝔡𝔬𝔰𝔠𝔦𝔢𝔫𝔠𝔢. They d…</title>
+    <link>https://x.com/rao2z/status/2135936796030812348</link>
+    <guid isPermaLink="true">https://x.com/rao2z/status/2135936796030812348</guid>
+    <pubDate>Thu, 24 Dec 2026 03:13:10 +0000</pubDate>
+    <dc:creator>@rao2z</dc:creator>
+    <description><![CDATA[<p>Most of the "safety"/"alignment" evals done by self-appointed third party monitoring companies are clearly 𝔭𝔰𝔢𝔲𝔡𝔬𝔰𝔠𝔦𝔢𝔫𝔠𝔢. They don't get called out either by doomers who are happy to accept any tenuous support, or by frontier companies who like the  "we are the only</p><p>訳: 自称の第三者監視企業が実施している「安全性」／「アラインメント」の評価の大半は、明らかに疑似科学だ。どんな薄弱な根拠でも喜んで受け入れる終末論者も、この技術を制御できるのは自分たちだけだという物語を好むフロンティア企業も、世界が終わるという話には抗えないメディアも、それを問題視しない。</p><p><a href="https://x.com/rao2z/status/2135936796030812348">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Wait… OpenAI’s safety team put out an alarmist, unverified rough draft that triggered global "rogue AI" panic headlines, let it run for 3 d…</title>
@@ -38,6 +62,14 @@
     <pubDate>Wed, 23 Dec 2026 22:06:13 +0000</pubDate>
     <dc:creator>@ns123abc</dc:creator>
     <description><![CDATA[<p>Translation: we urgently need to pivot OpenAI from a cash-burning software company into a regulated national-security utility before our IPO. So pls give us a "national framework" to legally vaporize the 5 state AGs suing us, AND pls create a federal agency with power to "inspect</p><p>訳: 翻訳：私たちには、IPOの前に、OpenAIを資金を燃やし続けるソフトウェア企業から、規制下にある国家安全保障上の公益事業へと急いで転換する必要があります。だから、私たちを訴えている5州の司法長官を合法的に消し去るための「国家的枠組み」を、どうか与えてください。そして、GoogleとAnthropicの足を引っ張り、それ以外のすべての企業を弱体化させるために、「開発の検査」を行い、「限られた数の企業」に「共通の能力制限」を課す権限を持つ連邦機関を、どうか設立してください——人類を守るために！</p><p><img src="https://pbs.twimg.com/media/HaQY8GUW8AEkp8q.jpg" alt=""></p><p><a href="https://x.com/ns123abc/status/2135859547482816836">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Plinz: There are two large AI companies that are pushing for regulation to slow down the competition and de facto outlaw open source mo…</title>
+    <link>https://x.com/Plinz/status/2135857443511115806</link>
+    <guid isPermaLink="true">https://x.com/Plinz/status/2135857443511115806</guid>
+    <pubDate>Wed, 23 Dec 2026 21:57:51 +0000</pubDate>
+    <dc:creator>@Plinz</dc:creator>
+    <description><![CDATA[<p>There are two large AI companies that are pushing for regulation to slow down the competition and de facto outlaw open source models. <br><br>Purely by coincidence, these two companies spend more on training than they can earn back in revenue, and are the most threatened by competition</p><p>訳: 競争を鈍らせ、オープンソースモデルを事実上違法にしようと、規制を推進している大手AI企業は2社ある。<br><br>まったくの偶然だが、この2社は学習に投じる費用が収益で回収できる額を上回っており、競争によって最も脅威にさらされている。</p><p><a href="https://x.com/Plinz/status/2135857443511115806">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>&amp;gt;“MARCH TO FREEZE AI” &amp;gt;in london and sf &amp;gt;(connected via pakistan app store) totally not a chinese psyop</title>
@@ -93,7 +125,7 @@
     <guid isPermaLink="true">https://x.com/ns123abc/status/2135515466080952551</guid>
     <pubDate>Tue, 22 Dec 2026 23:18:57 +0000</pubDate>
     <dc:creator>@ns123abc</dc:creator>
-    <description><![CDATA[<p>When you find out your goat washed 💔</p><p><a href="https://x.com/ns123abc/status/2135515466080952551">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>When you find out your goat washed 💔</p><p>訳: 自分の推しがダサいってわかったとき 💔</p><p><a href="https://x.com/ns123abc/status/2135515466080952551">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>SI_Force_Protecting_America.pdf</title>
@@ -101,7 +133,7 @@
     <guid isPermaLink="true">https://x.com/ns123abc/status/2135509375284310168</guid>
     <pubDate>Tue, 22 Dec 2026 22:54:45 +0000</pubDate>
     <dc:creator>@ns123abc</dc:creator>
-    <description><![CDATA[<p>SI_Force_Protecting_America.pdf</p><p><a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf?hl=en-CA">whitehouse.gov/wp-content/upl…</a></p><p><a href="https://x.com/ns123abc/status/2135509375284310168">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>SI_Force_Protecting_America.pdf</p><p>訳: SI_Force_Protecting_America.pdf <br>https://t.co/weXsrYCO6x</p><p><a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf?hl=en-CA">whitehouse.gov/wp-content/upl…</a></p><p><a href="https://x.com/ns123abc/status/2135509375284310168">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>🚨BREAKING: Washington just fired back at Anthropic, OpenAI and the incoming Democratic Congress' attempt to write their own guardrails into…</title>
@@ -109,7 +141,7 @@
     <guid isPermaLink="true">https://x.com/ns123abc/status/2135508094440407093</guid>
     <pubDate>Tue, 22 Dec 2026 22:49:40 +0000</pubDate>
     <dc:creator>@ns123abc</dc:creator>
-    <description><![CDATA[<p>🚨BREAKING: Washington just fired back at Anthropic, OpenAI and the incoming Democratic Congress' attempt to write their own guardrails into federal law <br><br>President Trump's message to frontier labs:<br><br>&amp;gt;"We have guardrails, automatic guardrails. It's called the DOJ."<br><br>The Super</p><p><img src="https://pbs.twimg.com/media/HaLZSxwW0AAuDI5.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLZSx0XMAAuqMG.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLZSxxWEAADTCi.jpg" alt=""></p><p><a href="https://x.com/ns123abc/status/2135508094440407093">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>🚨BREAKING: Washington just fired back at Anthropic, OpenAI and the incoming Democratic Congress' attempt to write their own guardrails into federal law <br><br>President Trump's message to frontier labs:<br><br>&amp;gt;"We have guardrails, automatic guardrails. It's called the DOJ."<br><br>The Super</p><p>訳: 🚨速報：ワシントンが、Anthropic、OpenAI、そして発足間近の民主党主導の議会による、独自の安全策を連邦法に盛り込もうとする動きに、反撃を開始<br><br>トランプ大統領からフロンティアAI研究所へのメッセージ：<br><br>&gt;「我々には安全策がある。自動的に作動する安全策だ。それが司法省だ」<br><br>スーパーインテリジェンス・フォースは、すべての連邦機関にこれを送付した：<br><br>&gt;「SIの利用によって、人や組織が自らの違法行為に責任を負うという基本原則が変わることはない」<br>&gt;「SI企業による製品の設計が違法な方法で行われた場合、その企業は責任を問われなければならない」<br>&gt;「SI技術の何ものも、我々の法体系におけるこの古くからの原則を変えるものではない」<br><br>「ち、ちがう、僕じゃない。暴走したAIがやったんだ！」——は、もはや言い訳にならない<br><br>司法省は、既存の法律を全面的に活用し、次のいずれかに該当する者をすべて訴追する：<br><br>&gt;「違法行為を設計し、引き起こし、利用し、指揮し、援助し、教唆し、共謀して実行し、またはその他の方法で引き起こした者」<br><br>——あるいは：<br><br>&gt;「犯罪行為に故意に関与した者、またはそうした行為を知らないように意図的に目を背けた者」<br><br>チェック完了。<br>もう、おしまいだ</p><p><img src="https://pbs.twimg.com/media/HaLZSxwW0AAuDI5.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLZSx0XMAAuqMG.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLZSxxWEAADTCi.jpg" alt=""></p><p><a href="https://x.com/ns123abc/status/2135508094440407093">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @SpaceX: Humanity now has a fully reusable rocket. Starship Flight 16 marked the first time that an orbital rocket has been recovered in…</title>
@@ -117,7 +149,7 @@
     <guid isPermaLink="true">https://x.com/SpaceX/status/2135491927021932996</guid>
     <pubDate>Tue, 22 Dec 2026 21:45:25 +0000</pubDate>
     <dc:creator>@SpaceX</dc:creator>
-    <description><![CDATA[<p>Humanity now has a fully reusable rocket.<br> <br>Starship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary →</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135491390318530560/img/8FZPyB40_UowhdYM.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135491462829576192/img/k-AuZyJcRc6H43O5.jpg" alt=""></p><p>[動画]</p><p><a href="https://spacex.com/launches/starship-flight-16">spacex.com/launches/stars…</a></p><p><a href="https://x.com/SpaceX/status/2135491927021932996">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Humanity now has a fully reusable rocket.<br> <br>Starship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary →</p><p>訳: 人類は今、完全に再利用可能なロケットを手にした。<br> <br>Starship Flight 16は、軌道ロケットが初めて機体全体で回収されたことを意味し、人類が複数の惑星で暮らせるようになるために必要な根本的な突破口となった → https://t.co/nMgQ5gtfUi</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135491390318530560/img/8FZPyB40_UowhdYM.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135491462829576192/img/k-AuZyJcRc6H43O5.jpg" alt=""></p><p>[動画]</p><p><a href="https://spacex.com/launches/starship-flight-16">spacex.com/launches/stars…</a></p><p><a href="https://x.com/SpaceX/status/2135491927021932996">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Starship has the Mandate of Heaven now</title>
@@ -221,7 +253,7 @@
     <guid isPermaLink="true">https://x.com/elonmusk/status/2135133225840472487</guid>
     <pubDate>Mon, 21 Dec 2026 22:00:04 +0000</pubDate>
     <dc:creator>@elonmusk</dc:creator>
-    <description><![CDATA[<p>Each Starlink V3 satellite has &amp;gt;10X the bandwidth of V2</p><p><a href="https://x.com/elonmusk/status/2135133225840472487">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Each Starlink V3 satellite has &amp;gt;10X the bandwidth of V2</p><p>訳: Starlink V3衛星1基あたりの帯域幅は、V2の10倍超</p><p><a href="https://x.com/elonmusk/status/2135133225840472487">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Anthropic lobbyists are hard at work I see…</title>
