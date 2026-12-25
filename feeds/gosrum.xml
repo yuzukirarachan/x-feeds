@@ -5,8 +5,160 @@
   <link>https://x.com/gosrum</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/gosrum.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @gosrum on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:14:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 03:44:29 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>ちなみに名前「You」は適当に変更してます</title>
+    <link>https://x.com/gosrum/status/2136301778132246912</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136301778132246912</guid>
+    <pubDate>Fri, 25 Dec 2026 03:23:29 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>ちなみに名前「You」は適当に変更してます</p><p><a href="https://x.com/gosrum/status/2136301778132246912">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude web版、時間経つと雪が積もってマウスカーソルで雪玉作れて楽しいw</title>
+    <link>https://x.com/gosrum/status/2136301775988867151</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136301775988867151</guid>
+    <pubDate>Fri, 25 Dec 2026 03:23:28 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>Claude web版、時間経つと雪が積もってマウスカーソルで雪玉作れて楽しいw</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136301473562836992/img/d4Cfl4yb_tQExzz1.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/gosrum/status/2136301775988867151">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @gota_bara: 使い切れてなくてもリセットだけは忘れないようにしなきゃ！</title>
+    <link>https://x.com/gota_bara/status/2136267295605555218</link>
+    <guid isPermaLink="true">https://x.com/gota_bara/status/2136267295605555218</guid>
+    <pubDate>Fri, 25 Dec 2026 01:06:27 +0000</pubDate>
+    <dc:creator>@gota_bara</dc:creator>
+    <description><![CDATA[<p>使い切れてなくてもリセットだけは忘れないようにしなきゃ！</p><p><a href="https://x.com/gota_bara/status/2136267295605555218">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ひたすらベンチマーク回して来たけど、ぎり使い切れそうな塩梅だ</title>
+    <link>https://x.com/gosrum/status/2136242424574046627</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136242424574046627</guid>
+    <pubDate>Thu, 24 Dec 2026 23:27:38 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>ひたすらベンチマーク回して来たけど、ぎり使い切れそうな塩梅だ</p><p><a href="https://x.com/gosrum/status/2136242424574046627">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>みんな忘れないようにしよう！ Claude のリセット権、日本時間で今日 16:59 が消費期限</title>
+    <link>https://x.com/gosrum/status/2136242090065756384</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136242090065756384</guid>
+    <pubDate>Thu, 24 Dec 2026 23:26:18 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>みんな忘れないようにしよう！<br>Claude のリセット権、日本時間で今日 16:59 が消費期限</p><p><img src="https://pbs.twimg.com/media/HaV0eeqbUAAEVKI.jpg" alt=""></p><p><a href="https://x.com/gosrum/status/2136242090065756384">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SakanaAI の longtail-tts 使ってみたけど、これ確かにすごい。こういう海外のモデルではおよそ実現できないし実現しようとも考えないニッチを攻めることこそが、日本ユーザーに真に求められていることかもしれない ライセンスが非常に厳しいのが玉に瑕</title>
+    <link>https://x.com/gosrum/status/2136126058672082945</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136126058672082945</guid>
+    <pubDate>Thu, 24 Dec 2026 15:45:14 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>SakanaAI の longtail-tts 使ってみたけど、これ確かにすごい。こういう海外のモデルではおよそ実現できないし実現しようとも考えないニッチを攻めることこそが、日本ユーザーに真に求められていることかもしれない<br><br>ライセンスが非常に厳しいのが玉に瑕</p><p><a href="https://huggingface.co/SakanaAI/longtail-tts">huggingface.co/SakanaAI/longt…</a></p><p><a href="https://x.com/gosrum/status/2136126058672082945">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>私は性懲りもなく毎回挑んでますが、今回は普通に自分がプレイして面白い上に、簡単にAIエージェントが参戦できる仕組みを Opus 5.6 が作ってくれたので感動しました。しかもポン出しで</title>
+    <link>https://x.com/gosrum/status/2136057005815247306</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136057005815247306</guid>
+    <pubDate>Thu, 24 Dec 2026 11:10:50 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>私は性懲りもなく毎回挑んでますが、今回は普通に自分がプレイして面白い上に、簡単にAIエージェントが参戦できる仕組みを Opus 5.6 が作ってくれたので感動しました。しかもポン出しで</p><p><a href="https://x.com/gosrum/status/2136057005815247306">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「Muse のAIモデルはなぜ賢くないのにここまで人気なのか？」 たぶんそれを知ることに価値があるんだろう</title>
+    <link>https://x.com/gosrum/status/2136055950490714271</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136055950490714271</guid>
+    <pubDate>Thu, 24 Dec 2026 11:06:39 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>「Muse のAIモデルはなぜ賢くないのにここまで人気なのか？」<br><br>たぶんそれを知ることに価値があるんだろう</p><p><a href="https://x.com/gosrum/status/2136055950490714271">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @tegnike: 昔まだバイブコーディングが一般的じゃない時に麻雀作ろうとして挫折したけど、いまもうこんなのがポン出しでできてしまう時代なんすな…</title>
+    <link>https://x.com/tegnike/status/2136051886864122212</link>
+    <guid isPermaLink="true">https://x.com/tegnike/status/2136051886864122212</guid>
+    <pubDate>Thu, 24 Dec 2026 10:50:30 +0000</pubDate>
+    <dc:creator>@tegnike</dc:creator>
+    <description><![CDATA[<p>昔まだバイブコーディングが一般的じゃない時に麻雀作ろうとして挫折したけど、いまもうこんなのがポン出しでできてしまう時代なんすな…</p><p><a href="https://x.com/tegnike/status/2136051886864122212">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>めちゃくちゃ的を射たツッコミで草</title>
+    <link>https://x.com/gosrum/status/2136045588726854068</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136045588726854068</guid>
+    <pubDate>Thu, 24 Dec 2026 10:25:28 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>めちゃくちゃ的を射たツッコミで草</p><p><a href="https://x.com/gosrum/status/2136045588726854068">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ciniml: Tab5Xぼちぼちでるって言ってた気もする。(UIFlowのページは生えてきてる)</title>
+    <link>https://x.com/ciniml/status/2136036366677168431</link>
+    <guid isPermaLink="true">https://x.com/ciniml/status/2136036366677168431</guid>
+    <pubDate>Thu, 24 Dec 2026 09:48:50 +0000</pubDate>
+    <dc:creator>@ciniml</dc:creator>
+    <description><![CDATA[<p>Tab5Xぼちぼちでるって言ってた気もする。(UIFlowのページは生えてきてる)</p><p><a href="https://uiflow-micropython.readthedocs.io/en/2.5.3/controllers/tab5x.html">uiflow-micropython.readthedocs.io/en/2.5.3/contr…</a></p><p><a href="https://x.com/ciniml/status/2136036366677168431">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これ活用の幅広いのでおすすめです</title>
+    <link>https://x.com/gosrum/status/2136035917936910561</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136035917936910561</guid>
+    <pubDate>Thu, 24 Dec 2026 09:47:03 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>これ活用の幅広いのでおすすめです</p><p><a href="https://x.com/gosrum/status/2136035917936910561">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/gosrum/status/2136035920025645477</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136035920025645477</guid>
+    <pubDate>Thu, 24 Dec 2026 09:47:03 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p><a href="https://www.switch-science.com/products/10378">switch-science.com/products/10378</a></p><p><a href="https://x.com/gosrum/status/2136035920025645477">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @wmoto_ai: SenseNova-Decision-4B のtext/image系のスコアを他Jev代替Openモデルで比較 ※ColabのA100 結果：少なくとも27B級キラーは盛りすぎかも。 同じ4Bのpplx-decider-flash-v1.3と同等くら…</title>
+    <link>https://x.com/wmoto_ai/status/2136035403203555360</link>
+    <guid isPermaLink="true">https://x.com/wmoto_ai/status/2136035403203555360</guid>
+    <pubDate>Thu, 24 Dec 2026 09:45:00 +0000</pubDate>
+    <dc:creator>@wmoto_ai</dc:creator>
+    <description><![CDATA[<p>SenseNova-Decision-4B のtext/image系のスコアを他Jev代替Openモデルで比較  ※ColabのA100<br><br>結果：少なくとも27B級キラーは盛りすぎかも。<br>同じ4Bのpplx-decider-flash-v1.3と同等くらいか?</p><p><img src="https://pbs.twimg.com/media/HaSgMH4bYAEQvMC.jpg" alt=""></p><p><a href="https://x.com/wmoto_ai/status/2136035403203555360">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>NVIDIA-Nemotron-3.5-Decision-8B でOK！と書いたけど、このモデルはよく考えたら Vision 非対応なので画像入力したい場合は使えないですね 画像入力ありのベンチマーク指標も探さないと</title>
+    <link>https://x.com/gosrum/status/2136021441149796545</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136021441149796545</guid>
+    <pubDate>Thu, 24 Dec 2026 08:49:31 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>NVIDIA-Nemotron-3.5-Decision-8B でOK！と書いたけど、このモデルはよく考えたら Vision 非対応なので画像入力したい場合は使えないですね<br><br>画像入力ありのベンチマーク指標も探さないと</p><p><a href="https://x.com/gosrum/status/2136021441149796545">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ローカル Decision API ベンチマーク 4Bなのに強すぎると話題の SenseNova 4B を追加したので結果を共有する ●前提条件 ・BF16とQ4_K_Mを評価 ・@ RTX 5090 ●メモ ・性能 Qwen4-35B-A3B や DiffusionGemma…</title>
+    <link>https://x.com/gosrum/status/2136012635024036101</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136012635024036101</guid>
+    <pubDate>Thu, 24 Dec 2026 08:14:32 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>ローカル Decision API ベンチマーク<br>4Bなのに強すぎると話題の SenseNova 4B を追加したので結果を共有する<br><br>●前提条件<br>・BF16とQ4_K_Mを評価<br>・@ RTX 5090<br><br>●メモ<br>・性能<br>Qwen4-35B-A3B や DiffusionGemma 26B よりも性能が高いのは確か。4Bでの性能は確かにすごい。一方でNemotron 3.5 8B</p><p><img src="https://pbs.twimg.com/media/HaSjYaDaMAAQeYZ.jpg" alt=""></p><p><a href="https://x.com/gosrum/status/2136012635024036101">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ウェイトはこちら BF16 GGUF</title>
+    <link>https://x.com/gosrum/status/2136012637284749607</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2136012637284749607</guid>
+    <pubDate>Thu, 24 Dec 2026 08:14:32 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>ウェイトはこちら<br>BF16<br><br>GGUF</p><p><a href="https://huggingface.co/sensenova/SenseNova-Decision-4B">huggingface.co/sensenova/Sens…</a></p><p><a href="https://x.com/gosrum/status/2136012637284749607">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>と思ったらもう来てる！しかも$100分も使えるのか 早速ベンチマーク評価をしよう</title>
+    <link>https://x.com/gosrum/status/2135984521250259241</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2135984521250259241</guid>
+    <pubDate>Thu, 24 Dec 2026 06:22:49 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>と思ったらもう来てる！しかも$100分も使えるのか<br>早速ベンチマーク評価をしよう</p><p><img src="https://pbs.twimg.com/media/HaSKY6BawAAGGIP.jpg" alt=""></p><p><a href="https://x.com/gosrum/status/2135984521250259241">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hy4.1 flash がオープンウェイトで来てた！ 評価したいけど手元で動かせないのでどうしたものか。とりあえず opencode go に降ってくるのを待つかな</title>
+    <link>https://x.com/gosrum/status/2135982560266338477</link>
+    <guid isPermaLink="true">https://x.com/gosrum/status/2135982560266338477</guid>
+    <pubDate>Thu, 24 Dec 2026 06:15:01 +0000</pubDate>
+    <dc:creator>@gosrum</dc:creator>
+    <description><![CDATA[<p>Hy4.1 flash がオープンウェイトで来てた！<br>評価したいけど手元で動かせないのでどうしたものか。とりあえず opencode go に降ってくるのを待つかな</p><p><a href="https://x.com/gosrum/status/2135982560266338477">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>自分の育てたAIを送り込んで代理戦争するスタイルのゲームは今後流行ると思うんですよね...！ あと麻雀めちゃくちゃ楽しいので、よければ今度オンラインで遊びましょう！！</title>
     <link>https://x.com/gosrum/status/2135933765637771423</link>

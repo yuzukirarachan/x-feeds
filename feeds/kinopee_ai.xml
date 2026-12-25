@@ -5,8 +5,280 @@
   <link>https://x.com/kinopee_ai</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/kinopee_ai.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @kinopee_ai on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:35:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 03:44:29 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>うちの経理担当者が電子帳簿保存法に沿った PDF ファイル名（YYYYMMDD_取引先名_金額_書類種別.pdf）の一括変更を Grok Bot で自動化したらしい。 手間のかかる作業を楽にしてくれるテクノロジーは常に歓迎。</title>
+    <link>https://x.com/kinopee_ai/status/2136299967212089597</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136299967212089597</guid>
+    <pubDate>Fri, 25 Dec 2026 03:16:17 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>うちの経理担当者が電子帳簿保存法に沿った PDF ファイル名（YYYYMMDD_取引先名_金額_書類種別.pdf）の一括変更を Grok Bot で自動化したらしい。<br>手間のかかる作業を楽にしてくれるテクノロジーは常に歓迎。</p><p><a href="https://x.com/kinopee_ai/status/2136299967212089597">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ChatGPT から他のAIツールからコンテキストのインポートをお勧めされた（Cursorはもうないよ</title>
+    <link>https://x.com/kinopee_ai/status/2136293571078791323</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136293571078791323</guid>
+    <pubDate>Fri, 25 Dec 2026 02:50:52 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>ChatGPT から他のAIツールからコンテキストのインポートをお勧めされた（Cursorはもうないよ</p><p><img src="https://pbs.twimg.com/media/HaWja77a0AEZYrs.png" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136293571078791323">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>一昨日食べた牡蠣に当たったっぽい。昨日からお腹シクシク。家族は病院に行った。</title>
+    <link>https://x.com/kinopee_ai/status/2136285984023253375</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136285984023253375</guid>
+    <pubDate>Fri, 25 Dec 2026 02:20:43 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>一昨日食べた牡蠣に当たったっぽい。昨日からお腹シクシク。家族は病院に行った。</p><p><a href="https://x.com/kinopee_ai/status/2136285984023253375">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok 4.8 はまだですかね。</title>
+    <link>https://x.com/kinopee_ai/status/2136150143133254140</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136150143133254140</guid>
+    <pubDate>Thu, 24 Dec 2026 17:20:56 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Grok 4.8 はまだですかね。</p><p><a href="https://x.com/kinopee_ai/status/2136150143133254140">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>API 側のログを確認したら、全部 0 になってましたw 実務的には利用履歴の CSV を集計して計算していました（セッションIDで金額ベースの計算可能）</title>
+    <link>https://x.com/kinopee_ai/status/2136137951180652856</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136137951180652856</guid>
+    <pubDate>Thu, 24 Dec 2026 16:32:29 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>API 側のログを確認したら、全部 0 になってましたw 実務的には利用履歴の CSV を集計して計算していました（セッションIDで金額ベースの計算可能）</p><p><a href="https://x.com/kinopee_ai/status/2136137951180652856">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「OS握ってる企業つよすぎぃー！」はかつて Apple が Microsoft に対して持っていた気持ちw</title>
+    <link>https://x.com/kinopee_ai/status/2136132830283628676</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136132830283628676</guid>
+    <pubDate>Thu, 24 Dec 2026 16:12:08 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>「OS握ってる企業つよすぎぃー！」はかつて Apple が Microsoft に対して持っていた気持ちw</p><p><a href="https://x.com/kinopee_ai/status/2136132830283628676">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>管理画面のダッシュボードでセッションごとのトークン消費量は確認できます。あと、Cloud Agents であれば API 経由でもセッションごとの消費量は取得できます。</title>
+    <link>https://x.com/kinopee_ai/status/2136130243622793453</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136130243622793453</guid>
+    <pubDate>Thu, 24 Dec 2026 16:01:52 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>管理画面のダッシュボードでセッションごとのトークン消費量は確認できます。あと、Cloud Agents であれば API 経由でもセッションごとの消費量は取得できます。</p><p><img src="https://pbs.twimg.com/media/HaUOUwdbkAArlZd.jpg" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136130243622793453">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok Bot は、GUI では週間使用量の割合（1%刻み）と、ソース別・Bot 別・ルーティン別の内訳グラフが見えるだけです。ボットを呼び出して1回ごとの消費を測る API もないので、ユーザー側でベンチマークをするのは無理なんですよね。</title>
+    <link>https://x.com/kinopee_ai/status/2136123398413832499</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136123398413832499</guid>
+    <pubDate>Thu, 24 Dec 2026 15:34:40 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Grok Bot は、GUI では週間使用量の割合（1%刻み）と、ソース別・Bot 別・ルーティン別の内訳グラフが見えるだけです。ボットを呼び出して1回ごとの消費を測る API もないので、ユーザー側でベンチマークをするのは無理なんですよね。</p><p><a href="https://x.com/kinopee_ai/status/2136123398413832499">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>トークンを制限なく使えると、課金に無感覚になります（自分がそうでした） 同じタスクを単一ボットと複数ボットで実行し、成功率や消費トークンを比べるベンチマークをすれば定量的に分析できると思いますけど、そこまではまだ行われていないのかもしれません（元記事の動画は観ていません</title>
+    <link>https://x.com/kinopee_ai/status/2136121930940080416</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136121930940080416</guid>
+    <pubDate>Thu, 24 Dec 2026 15:28:50 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>トークンを制限なく使えると、課金に無感覚になります（自分がそうでした）<br>同じタスクを単一ボットと複数ボットで実行し、成功率や消費トークンを比べるベンチマークをすれば定量的に分析できると思いますけど、そこまではまだ行われていないのかもしれません（元記事の動画は観ていません</p><p><a href="https://x.com/kinopee_ai/status/2136121930940080416">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I first came across generative AI at the end of 2022. The trends around LLMs have never stopped shifting since. Debating how things "should…</title>
+    <link>https://x.com/kinopee_ai/status/2136119967724785799</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136119967724785799</guid>
+    <pubDate>Thu, 24 Dec 2026 15:21:02 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>I first came across generative AI at the end of 2022. The trends around LLMs have never stopped shifting since. Debating how things "should be" feels pointless. It'll change again next year, no doubt.<br>What matters is being able to adapt to whatever comes next.</p><p>訳: 私が初めて生成AIに触れたのは、2022年末のことだった。それ以来、LLMをめぐる潮流は絶えず移り変わってきた。物事がどう「あるべきか」を議論しても、意味がない気がする。来年にはまた変わるに違いない。<br>大切なのは、次に何が来ても適応できることだ。</p><p><a href="https://x.com/kinopee_ai/status/2136119967724785799">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>次回分の実験が終わって、内容が盛りだくさん過ぎるので、二回に分けよう。</title>
+    <link>https://x.com/kinopee_ai/status/2136110302311874930</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136110302311874930</guid>
+    <pubDate>Thu, 24 Dec 2026 14:42:37 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>次回分の実験が終わって、内容が盛りだくさん過ぎるので、二回に分けよう。</p><p><a href="https://x.com/kinopee_ai/status/2136110302311874930">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>データベースあるある、素朴でありがちパターンから言葉足らずな指示で AI がどう振る舞うかを測定する記事になってきているな。楽しみでやっていることだから、いいけど。</title>
+    <link>https://x.com/kinopee_ai/status/2136110157558145157</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136110157558145157</guid>
+    <pubDate>Thu, 24 Dec 2026 14:42:03 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>データベースあるある、素朴でありがちパターンから言葉足らずな指示で AI がどう振る舞うかを測定する記事になってきているな。楽しみでやっていることだから、いいけど。</p><p><a href="https://x.com/kinopee_ai/status/2136110157558145157">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Coding Agent + Automation（Routine） で足りる人が多いかも。特にエンジニア界隈。パーソナルエージェントのプロアクティブさは日常的な用事での便利さが多い気がします。買い物とか予約とか</title>
+    <link>https://x.com/kinopee_ai/status/2136107901538509029</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136107901538509029</guid>
+    <pubDate>Thu, 24 Dec 2026 14:33:05 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Coding Agent + Automation（Routine） で足りる人が多いかも。特にエンジニア界隈。パーソナルエージェントのプロアクティブさは日常的な用事での便利さが多い気がします。買い物とか予約とか</p><p><a href="https://x.com/kinopee_ai/status/2136107901538509029">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>レアジョブは英語の勉強というより、フィリピンの人たちを話すことを楽しんでいる。異なる文化、習慣、考え方などなど</title>
+    <link>https://x.com/kinopee_ai/status/2136106400573227160</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136106400573227160</guid>
+    <pubDate>Thu, 24 Dec 2026 14:27:07 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>レアジョブは英語の勉強というより、フィリピンの人たちを話すことを楽しんでいる。異なる文化、習慣、考え方などなど</p><p><a href="https://x.com/kinopee_ai/status/2136106400573227160">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>レアジョブ終了。明日はクリスマスでお休みの日。</title>
+    <link>https://x.com/kinopee_ai/status/2136106235837710453</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136106235837710453</guid>
+    <pubDate>Thu, 24 Dec 2026 14:26:28 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>レアジョブ終了。明日はクリスマスでお休みの日。</p><p><a href="https://x.com/kinopee_ai/status/2136106235837710453">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ここにある「最悪の場合」、アナフィラキシーショックで三途の川を渡る寸前を体験しました。外食で魚を避けるのはそういう理由。そういう人もいるということを知っていただけるとうれしいです（もとは魚好き</title>
+    <link>https://x.com/kinopee_ai/status/2136087360102367711</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136087360102367711</guid>
+    <pubDate>Thu, 24 Dec 2026 13:11:27 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>ここにある「最悪の場合」、アナフィラキシーショックで三途の川を渡る寸前を体験しました。外食で魚を避けるのはそういう理由。そういう人もいるということを知っていただけるとうれしいです（もとは魚好き</p><p><img src="https://pbs.twimg.com/media/HaTnMz6bEAEexe0.png" alt=""></p><p><a href="https://newsdig.tbs.co.jp/articles/rkk/3131238?display=1">newsdig.tbs.co.jp/articles/rkk/3…</a></p><p><a href="https://x.com/kinopee_ai/status/2136087360102367711">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>昨日 Muse に聞いた時、まだコネクタ一が見えていなかったので、公開されたら通知するように指示してあります。</title>
+    <link>https://x.com/kinopee_ai/status/2136081631270289793</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136081631270289793</guid>
+    <pubDate>Thu, 24 Dec 2026 12:48:42 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>昨日 Muse に聞いた時、まだコネクタ一が見えていなかったので、公開されたら通知するように指示してあります。</p><p><img src="https://pbs.twimg.com/media/HaTitlSbUAAWYoS.png" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136081631270289793">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>YouTube で流れてきた森高千里の歌が 「私がオバカさんになっても」に聞こえたので、疲れているのかもしれない。</title>
+    <link>https://x.com/kinopee_ai/status/2136080944717291545</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136080944717291545</guid>
+    <pubDate>Thu, 24 Dec 2026 12:45:58 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>YouTube で流れてきた森高千里の歌が 「私がオバカさんになっても」に聞こえたので、疲れているのかもしれない。</p><p><a href="https://x.com/kinopee_ai/status/2136080944717291545">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse 使う人も含めて、プロダクトの機能性では一番評価されているように私の TL では見えるので、まさにこの「もったいない」感があります。</title>
+    <link>https://x.com/kinopee_ai/status/2136079748464013757</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136079748464013757</guid>
+    <pubDate>Thu, 24 Dec 2026 12:41:13 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Muse 使う人も含めて、プロダクトの機能性では一番評価されているように私の TL では見えるので、まさにこの「もったいない」感があります。</p><p><a href="https://x.com/kinopee_ai/status/2136079748464013757">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok 4.8、ついにくるか？クリスマスプレゼント？</title>
+    <link>https://x.com/kinopee_ai/status/2136051135165477025</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136051135165477025</guid>
+    <pubDate>Thu, 24 Dec 2026 10:47:31 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Grok 4.8、ついにくるか？クリスマスプレゼント？</p><p><a href="https://x.com/kinopee_ai/status/2136051135165477025">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI がない日は人力労働（ハンドコーディング）でw</title>
+    <link>https://x.com/kinopee_ai/status/2136050102137770304</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136050102137770304</guid>
+    <pubDate>Thu, 24 Dec 2026 10:43:24 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>AI がない日は人力労働（ハンドコーディング）でw</p><p><a href="https://x.com/kinopee_ai/status/2136050102137770304">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>もうディナーの時間ですね。みなさん、楽しい時間をお過ごしください。Merry Christmas! 🎄🎅</title>
+    <link>https://x.com/kinopee_ai/status/2136048649738342592</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136048649738342592</guid>
+    <pubDate>Thu, 24 Dec 2026 10:37:38 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>もうディナーの時間ですね。みなさん、楽しい時間をお過ごしください。Merry Christmas! 🎄🎅</p><p><a href="https://x.com/kinopee_ai/status/2136048649738342592">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAI、Anthropic、Google ともに、サブスクに一定量の API クレジットが付くようになったのは、開発者にはありがたいですよね。自作エージェントの試作にも取り組みやすくなります。</title>
+    <link>https://x.com/kinopee_ai/status/2136046413545115898</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136046413545115898</guid>
+    <pubDate>Thu, 24 Dec 2026 10:28:45 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>OpenAI、Anthropic、Google ともに、サブスクに一定量の API クレジットが付くようになったのは、開発者にはありがたいですよね。自作エージェントの試作にも取り組みやすくなります。</p><p><a href="https://x.com/kinopee_ai/status/2136046413545115898">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>パーソナルエージェントのボリュームゾーンは非エンジニア。仕組みとか規格はどうでもよいのです。相手の立場で考えなければですね（→反省</title>
+    <link>https://x.com/kinopee_ai/status/2136045320463319214</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136045320463319214</guid>
+    <pubDate>Thu, 24 Dec 2026 10:24:24 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>パーソナルエージェントのボリュームゾーンは非エンジニア。仕組みとか規格はどうでもよいのです。相手の立場で考えなければですね（→反省</p><p><a href="https://x.com/kinopee_ai/status/2136045320463319214">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @asahiXXXXXXXXX: 1/13(水)は「はじめてのローカルLLM in 大阪」🤖 ローカルLLM...聞いたことはあるけど正直よく知らない人向けの入門イベントです。 （とはいえいい感じのゲストが集まったので興味ある人は来てください！） 📅 1/13(水) 19…</title>
+    <link>https://x.com/asahiXXXXXXXXX/status/2136041746018529481</link>
+    <guid isPermaLink="true">https://x.com/asahiXXXXXXXXX/status/2136041746018529481</guid>
+    <pubDate>Thu, 24 Dec 2026 10:10:12 +0000</pubDate>
+    <dc:creator>@asahiXXXXXXXXX</dc:creator>
+    <description><![CDATA[<p>1/13(水)は「はじめてのローカルLLM in 大阪」🤖<br><br>ローカルLLM...聞いたことはあるけど正直よく知らない人向けの入門イベントです。<br>（とはいえいい感じのゲストが集まったので興味ある人は来てください！）<br><br>📅 1/13(水) 19:00〜21:30<br>📍 大阪梅田エリア<br><br><br><br>@AM09_21</p><p><a href="https://luma.com/tg7uiufw">luma.com/tg7uiufw</a></p><p><a href="https://x.com/asahiXXXXXXXXX/status/2136041746018529481">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Cursor を使っていても度々 Grok Bot の広告が出てくるのが前から気になっていたけど、今回の学習データの許可は出方が頻繁すぎて、さすがに行きすぎだと思う。</title>
+    <link>https://x.com/kinopee_ai/status/2136036231238791413</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136036231238791413</guid>
+    <pubDate>Thu, 24 Dec 2026 09:48:17 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Cursor を使っていても度々 Grok Bot の広告が出てくるのが前から気になっていたけど、今回の学習データの許可は出方が頻繁すぎて、さすがに行きすぎだと思う。</p><p><a href="https://x.com/kinopee_ai/status/2136036231238791413">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>プロダクトが市場で勝つかどうかは、機能や性能だけでは決まりません。価格、マーケティング、戦略の合計点です。Muse はパーソナルエージェントの先駆けではありませんが、参入後の総合力は高かったと思います。この先はわかりませんが</title>
+    <link>https://x.com/kinopee_ai/status/2136034368108028126</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136034368108028126</guid>
+    <pubDate>Thu, 24 Dec 2026 09:40:53 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>プロダクトが市場で勝つかどうかは、機能や性能だけでは決まりません。価格、マーケティング、戦略の合計点です。Muse はパーソナルエージェントの先駆けではありませんが、参入後の総合力は高かったと思います。この先はわかりませんが</p><p><a href="https://x.com/kinopee_ai/status/2136034368108028126">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok Bot、有償プランの利用者に度々この通知を出すのは良くない。クリスマスのメッセージひとつで好感度を上げることもできるし、逆に、この通知で度々印象を悪くすることもできる。よく考えたほうが良い。</title>
+    <link>https://x.com/kinopee_ai/status/2136033578299654411</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136033578299654411</guid>
+    <pubDate>Thu, 24 Dec 2026 09:37:45 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Grok Bot、有償プランの利用者に度々この通知を出すのは良くない。クリスマスのメッセージひとつで好感度を上げることもできるし、逆に、この通知で度々印象を悪くすることもできる。よく考えたほうが良い。</p><p><img src="https://pbs.twimg.com/media/HaS2tIzbAAEyfDN.png" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136033578299654411">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>こういうちょっとした気づかいが好感度アップに繋がる。</title>
+    <link>https://x.com/kinopee_ai/status/2136012965271032179</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136012965271032179</guid>
+    <pubDate>Thu, 24 Dec 2026 08:15:50 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>こういうちょっとした気づかいが好感度アップに繋がる。</p><p><a href="https://x.com/kinopee_ai/status/2136012965271032179">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>プレゼント本を忘れた失態をリカバーする実績を解除</title>
+    <link>https://x.com/kinopee_ai/status/2135985945757507765</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135985945757507765</guid>
+    <pubDate>Thu, 24 Dec 2026 06:28:28 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>プレゼント本を忘れた失態をリカバーする実績を解除</p><p><a href="https://x.com/kinopee_ai/status/2135985945757507765">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI エージェント使いよ、ローカルリポを捨てよ、街へ出よう</title>
+    <link>https://x.com/kinopee_ai/status/2135983907174854698</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135983907174854698</guid>
+    <pubDate>Thu, 24 Dec 2026 06:20:22 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>AI エージェント使いよ、ローカルリポを捨てよ、街へ出よう</p><p><a href="https://x.com/kinopee_ai/status/2135983907174854698">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>素朴な疑問。Devin が働いて自分が遊んでいる時間は「勤務時間」？だとしたら、24時間働いている日もあるな。複数人分の日もある。 AI エージェント以降は「勤務」の定義が変わるよね。変わらざるを得ない。</title>
+    <link>https://x.com/kinopee_ai/status/2135978947464892478</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135978947464892478</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:40 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>素朴な疑問。Devin が働いて自分が遊んでいる時間は「勤務時間」？だとしたら、24時間働いている日もあるな。複数人分の日もある。<br>AI エージェント以降は「勤務」の定義が変わるよね。変わらざるを得ない。</p><p><a href="https://x.com/kinopee_ai/status/2135978947464892478">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>出かける前に仕掛けたタスク、7つ目の PR を作業中。ここまで全部自動マージ。シナリオ通りに進んでいるので安心して放置。</title>
+    <link>https://x.com/kinopee_ai/status/2135978479695098163</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135978479695098163</guid>
+    <pubDate>Thu, 24 Dec 2026 05:58:48 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>出かける前に仕掛けたタスク、7つ目の PR を作業中。ここまで全部自動マージ。シナリオ通りに進んでいるので安心して放置。</p><p><a href="https://x.com/kinopee_ai/status/2135978479695098163">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>馴染みのお店のローストチキンをピックアップしてきた。美味しいといいなぁ〜🍗</title>
+    <link>https://x.com/kinopee_ai/status/2135977977808875638</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135977977808875638</guid>
+    <pubDate>Thu, 24 Dec 2026 05:56:49 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>馴染みのお店のローストチキンをピックアップしてきた。美味しいといいなぁ〜🍗</p><p><img src="https://pbs.twimg.com/media/HaSEpU3bAAECbG_.jpg" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2135977977808875638">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>街のあちらこちらにサンタ🎅🤶 平和でいいね😊</title>
     <link>https://x.com/kinopee_ai/status/2135968044593942589</link>
@@ -14,6 +286,14 @@
     <pubDate>Thu, 24 Dec 2026 05:17:20 +0000</pubDate>
     <dc:creator>@kinopee_ai</dc:creator>
     <description><![CDATA[<p>街のあちらこちらにサンタ🎅🤶 平和でいいね😊</p><p><a href="https://x.com/kinopee_ai/status/2135968044593942589">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @yuma_prog: 今宣伝させていただいたこちら！明日です！ 何とか仕事を納めてみんなでわいがやしましょう！ みかんさんIgnite登壇体験談＆牛尾さんとAzure Functionsでわいがやする3周年イベ #azurewaigaya #GitHubDockyard</title>
+    <link>https://x.com/yuma_prog/status/2135959966951563516</link>
+    <guid isPermaLink="true">https://x.com/yuma_prog/status/2135959966951563516</guid>
+    <pubDate>Thu, 24 Dec 2026 04:45:14 +0000</pubDate>
+    <dc:creator>@yuma_prog</dc:creator>
+    <description><![CDATA[<p>今宣伝させていただいたこちら！明日です！<br>何とか仕事を納めてみんなでわいがやしましょう！<br><br>みかんさんIgnite登壇体験談＆牛尾さんとAzure Functionsでわいがやする3周年イベ  #azurewaigaya #GitHubDockyard</p><p><a href="https://azure-waigaya.connpass.com/event/415768/">azure-waigaya.connpass.com/event/415768/</a></p><p><a href="https://x.com/yuma_prog/status/2135959966951563516">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Devin Bots に任せた検証タスク、一気にAPIクレジット100ドル消費する予感。モデルを Sonnet にしておいた方が良かったかな。まあ、物は試し。</title>
@@ -102,6 +382,14 @@
     <pubDate>Wed, 23 Dec 2026 22:01:52 +0000</pubDate>
     <dc:creator>@vibe_walking</dc:creator>
     <description><![CDATA[<p>I'd love to make some foreign friends<br> I could show them all around Tokyo and teach them so much about Japan~</p><p>訳: 海外の友達を作りたいな<br>東京を隅々まで案内して、日本のことをたくさん教えられたらいいな〜</p><p><a href="https://x.com/vibe_walking/status/2135858453654745171">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @sysxplore: [画像]</title>
+    <link>https://x.com/sysxplore/status/2135847789901099119</link>
+    <guid isPermaLink="true">https://x.com/sysxplore/status/2135847789901099119</guid>
+    <pubDate>Wed, 23 Dec 2026 21:19:29 +0000</pubDate>
+    <dc:creator>@sysxplore</dc:creator>
+    <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HaQOPbPXQAAf8fY.jpg" alt=""></p><p><a href="https://x.com/sysxplore/status/2135847789901099119">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Cloud Agents がタスクの途中で別リポジトリを取り込んだり、別のマシン（VM）上でサブエージェントを起動したりできるようになりました。 Devin の親子セッションと同じく、独立した VM を持って作業できるのがポイントなのかなと思いますが、細かい概念はまだ理解しきれ…</title>
