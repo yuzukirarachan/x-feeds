@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @TheHumanoidHub</title>
-  <link>https://x.com/TheHumanoidHub</link>
+  <title>X: @thehumanoidhub</title>
+  <link>https://x.com/thehumanoidhub</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/thehumanoidhub.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @TheHumanoidHub on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 09:02:24 +0000</lastBuildDate>
+  <description>Posts from @thehumanoidhub on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 04:54:17 +0000</lastBuildDate>
   <language>ja</language>
   <item>
     <title>Elon on this news:</title>
@@ -181,7 +181,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133629793510085043</guid>
     <pubDate>Thu, 17 Dec 2026 18:25:58 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>A great use case for a general-purpose humanoid: cleaning a robotaxi inside and out.<br><br>- Automated cleaning stations are more efficient, but high capex keeps them from being everywhere.<br>- Full-station cleaning is overkill for small jobs: grabbing a piece of trash, wiping a spot on</p><p><img src="https://pbs.twimg.com/media/HZwj6-haQAEjtvz.png" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133629793510085043">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>A great use case for a general-purpose humanoid: cleaning a robotaxi inside and out.<br><br>- Automated cleaning stations are more efficient, but high capex keeps them from being everywhere.<br>- Full-station cleaning is overkill for small jobs: grabbing a piece of trash, wiping a spot on</p><p>訳: 汎用ヒューマノイドの優れた活用例：ロボットタクシーの内外を清掃する。<br><br>- 自動化された清掃ステーションのほうが効率的だが、設備投資の高さが普及の妨げになっている。<br>- 小さな作業にステーション全体を使うのは過剰：ゴミを拾う、座席の一部を拭く、カメラを1台清掃する、といった作業。<br>- オンデマンドや遠隔地での作業はOptimusに任せ、定期的な全体清掃はステーションで行う。</p><p><img src="https://pbs.twimg.com/media/HZwj6-haQAEjtvz.png" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133629793510085043">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>X Square Robot introduced XRZero-G1: record a task yourself with a tracking headband and grippers, no robot teleop needed. And the skill tr…</title>
@@ -189,7 +189,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133613368221319293</guid>
     <pubDate>Thu, 17 Dec 2026 17:20:42 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>X Square Robot introduced XRZero-G1: record a task yourself with a tracking headband and grippers, no robot teleop needed. And the skill transfers across robot bodies, from a desktop arm to a wheeled humanoid. <br><br>On mobile tasks their WALL-OSS-1.0 beat π0.5 and GR00T N1.7.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133612944730824704/img/Aj09oIR0RBtyHfa4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2133613368221319293">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>X Square Robot introduced XRZero-G1: record a task yourself with a tracking headband and grippers, no robot teleop needed. And the skill transfers across robot bodies, from a desktop arm to a wheeled humanoid. <br><br>On mobile tasks their WALL-OSS-1.0 beat π0.5 and GR00T N1.7.</p><p>訳: X Square RobotがXRZero-G1を発表。トラッキング用ヘッドバンドとグリッパーを使って、自分でタスクを記録するだけで、ロボットの遠隔操作は不要。しかも、そのスキルはデスクトップ型アームから車輪付きヒューマノイドまで、ロボットの機体を超えて引き継げる。<br><br>移動を伴うタスクでは、同社のWALL-OSS-1.0がπ0.5とGR00T N1.7を上回った。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133612944730824704/img/Aj09oIR0RBtyHfa4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2133613368221319293">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Technical blog:</title>
@@ -197,7 +197,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133613369563443419</guid>
     <pubDate>Thu, 17 Dec 2026 17:20:42 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>Technical blog:</p><p><a href="https://x2robot.com/en/pages/xrzero-g1">x2robot.com/en/pages/xrzer…</a></p><p><a href="https://x.com/TheHumanoidHub/status/2133613369563443419">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Technical blog:</p><p>訳: 技術ブログ：<br>https://t.co/Hf4wbrdbF6</p><p><a href="https://x2robot.com/en/pages/xrzero-g1">x2robot.com/en/pages/xrzer…</a></p><p><a href="https://x.com/TheHumanoidHub/status/2133613369563443419">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Gemini did a decent job enhancing the image</title>
@@ -205,7 +205,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133606862184763817</guid>
     <pubDate>Thu, 17 Dec 2026 16:54:51 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>Gemini did a decent job enhancing the image</p><p><img src="https://pbs.twimg.com/media/HZwXKb7aIAAiPOZ.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133606862184763817">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Gemini did a decent job enhancing the image</p><p>訳: Geminiは画像の画質をそこそこうまく向上させてくれた</p><p><img src="https://pbs.twimg.com/media/HZwXKb7aIAAiPOZ.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133606862184763817">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Tesla Optimus data collection for a cleaning task at a service center in California. - Wired camera rig - A backpack (likely a battery pack…</title>
@@ -213,7 +213,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133605000857460797</guid>
     <pubDate>Thu, 17 Dec 2026 16:47:27 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>Tesla Optimus data collection for a cleaning task at a service center in California. <br><br>- Wired camera rig<br>- A backpack (likely a battery pack and a small computer for collecting the data)<br>- Gloves (probably tactile sensing)<br>- Knees and ankles have wired position sensors to</p><p><img src="https://pbs.twimg.com/media/HZwV3Jua8AAi4AV.png" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133605000857460797">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Tesla Optimus data collection for a cleaning task at a service center in California. <br><br>- Wired camera rig<br>- A backpack (likely a battery pack and a small computer for collecting the data)<br>- Gloves (probably tactile sensing)<br>- Knees and ankles have wired position sensors to</p><p>訳: カリフォルニアのサービスセンターで、清掃作業を行うテスラのOptimusのデータ収集。<br><br>- 有線接続のカメラ装置<br>- バックパック（おそらくバッテリーパックとデータ収集用の小型コンピューター）<br>- 手袋（おそらく触覚センサー付き）<br>- 膝と足首には有線接続の位置センサーがあり、全身の動きを捉える</p><p><img src="https://pbs.twimg.com/media/HZwV3Jua8AAi4AV.png" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133605000857460797">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Although the line between general-purpose intelligence and robotics intelligence is blurring, the case for a purpose-built robotics model i…</title>
@@ -221,7 +221,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133275808013988330</guid>
     <pubDate>Wed, 16 Dec 2026 18:59:21 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>Although the line between general-purpose intelligence and robotics intelligence is blurring, the case for a purpose-built robotics model is clear. <br><br>Building for physical reasoning and dexterity from the ground up is what lets π1 do more with less.</p><p><img src="https://pbs.twimg.com/media/HZrqxy1aIAACIvE.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133275808013988330">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Although the line between general-purpose intelligence and robotics intelligence is blurring, the case for a purpose-built robotics model is clear. <br><br>Building for physical reasoning and dexterity from the ground up is what lets π1 do more with less.</p><p>訳: 汎用知能とロボット知能の境界は曖昧になりつつあるものの、ロボット専用モデルを開発する意義は明確だ。<br><br>物理的な推論能力と器用さを一から設計することで、π1は少ないリソースでより多くのことを実現できる。</p><p><img src="https://pbs.twimg.com/media/HZrqxy1aIAACIvE.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133275808013988330">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Persim Labs is out of stealth. Founded by ex-Meta researchers, it teaches robots dexterity straight from human videos. The Human2Sim pipeli…</title>
@@ -229,7 +229,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133268951576809955</guid>
     <pubDate>Wed, 16 Dec 2026 18:32:06 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>Persim Labs is out of stealth. Founded by ex-Meta researchers, it teaches robots dexterity straight from human videos. The Human2Sim pipeline turns videos of humans doing things into training environments.<br><br>They even trained humanoid hands to play piano in real time 😵</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133267756904792065/img/-ZFIJ48SzbQUsqKB.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2133268951576809955">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Persim Labs is out of stealth. Founded by ex-Meta researchers, it teaches robots dexterity straight from human videos. The Human2Sim pipeline turns videos of humans doing things into training environments.<br><br>They even trained humanoid hands to play piano in real time 😵</p><p>訳: Persim Labsがステルスモードを脱却。元Metaの研究者たちが設立し、人間の動画から直接、ロボットに器用な動きを教え込んでいます。Human2Simパイプラインは、人間が何かをする動画を学習環境に変換します。<br><br>人間型の手をリアルタイムでピアノを弾けるように訓練することまで実現しました 😵</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133267756904792065/img/-ZFIJ48SzbQUsqKB.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2133268951576809955">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>An 8B model walks in and mogs every frontier LLM on long-horizon execution. Physical Intelligence just released π1, a robot foundation mode…</title>
@@ -237,7 +237,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133266397186920779</guid>
     <pubDate>Wed, 16 Dec 2026 18:21:57 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>An 8B model walks in and mogs every frontier LLM on long-horizon execution.<br><br>Physical Intelligence just released π1, a robot foundation model built on action-native pretraining: robot actions are a first-class modality alongside image, video, and language, not bolted onto a</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133265893404872705/img/7kvezpVafx455wUi.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2133266397186920779">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>An 8B model walks in and mogs every frontier LLM on long-horizon execution.<br><br>Physical Intelligence just released π1, a robot foundation model built on action-native pretraining: robot actions are a first-class modality alongside image, video, and language, not bolted onto a</p><p>訳: 80億パラメータのモデルが登場し、長期にわたるタスク実行で最先端のLLMをすべて圧倒している。<br><br>Physical Intelligenceが、行動をネイティブに扱う事前学習を基盤に構築したロボット基盤モデルπ1を公開した。ロボットの行動は、画像、動画、言語と並ぶ第一級のモダリティであり、視覚言語モデルに後付けされたものではない。<br><br>注目すべきは、タスクを遂行できる時間の長さだ。タスクの進捗が50%に達する時点で測定すると、π1は人間が約7分かかるタスクをこなせる。8か月前の同社の最高モデルは39秒だった。つまり、こなせる作業量が10倍になった。同じタスクで最先端モデルは大きく見劣りする。GPT-6.2 Astraは32秒、Fable 5.2は20秒だ。LLMは言語に沿って動くのは得意だが、長時間のタスクに必要な精度に欠ける。<br><br>しかも、モデルは小さい。80億パラメータのバックボーンが、桁違いに大きなモデルを打ち負かしている。学習に使っていないロボット（FANUC、Flexiv、Kinova）も、ゼロショットで制御でき、実世界でのタスク進捗は31から95へと跳ね上がった。<br><br>初期のデモには、見たことのない家庭で行う30分間の作業が含まれる。食料品の買い物、料理、洗濯だ。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133265893404872705/img/7kvezpVafx455wUi.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2133266397186920779">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Turns out GPT-6.3 Astra can do robotics quite well. SE3-Industrial 1.0 tests models on real factory tasks. GPT-6.3 Astra scored 2.3x better…</title>
@@ -245,7 +245,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2133096679088038047</guid>
     <pubDate>Wed, 16 Dec 2026 07:07:33 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>Turns out GPT-6.3 Astra can do robotics quite well.<br><br>SE3-Industrial 1.0 tests models on real factory tasks. GPT-6.3 Astra scored 2.3x better than Fable 5.2 at zero-shot task automation.</p><p><img src="https://pbs.twimg.com/media/HZpFrfab0AAp6cR.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZpFsISaYAIjhXA.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133096679088038047">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Turns out GPT-6.3 Astra can do robotics quite well.<br><br>SE3-Industrial 1.0 tests models on real factory tasks. GPT-6.3 Astra scored 2.3x better than Fable 5.2 at zero-shot task automation.</p><p>訳: GPT-6.3 Astraはロボット工学をかなり得意とするらしい。<br><br>SE3-Industrial 1.0は、実際の工場での作業を使ってモデルをテストする。GPT-6.3 Astraは、ゼロショットでのタスク自動化において、Fable 5.2の2.3倍のスコアを記録した。</p><p><img src="https://pbs.twimg.com/media/HZpFrfab0AAp6cR.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZpFsISaYAIjhXA.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2133096679088038047">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>The Optimus factory is going up fast. It was dirt 9 months ago. - Purpose-built for Optimus manufacturing and related projects - ~7 million…</title>
@@ -253,7 +253,7 @@
     <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2132893907411456301</guid>
     <pubDate>Tue, 15 Dec 2026 17:41:49 +0000</pubDate>
     <dc:creator>@TheHumanoidHub</dc:creator>
-    <description><![CDATA[<p>The Optimus factory is going up fast. It was dirt 9 months ago.<br><br>- Purpose-built for Optimus manufacturing and related projects<br>- ~7 million sq ft,, aimed at 10 million Optimus units a year<br><br>Hard to picture now. But humanoids will be part of everyday life in a few years.</p><p><img src="https://pbs.twimg.com/media/HZmKJBGbAAAg3_A.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZmKJl8aYAA70gN.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2132893907411456301">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>The Optimus factory is going up fast. It was dirt 9 months ago.<br><br>- Purpose-built for Optimus manufacturing and related projects<br>- ~7 million sq ft,, aimed at 10 million Optimus units a year<br><br>Hard to picture now. But humanoids will be part of everyday life in a few years.</p><p>訳: Optimusの工場が急速に建設されている。9か月前はまだ更地だった。<br><br>- Optimusの製造と関連プロジェクトのために専用設計<br>- 約700万平方フィート、年間1,000万台のOptimus生産を目指す<br><br>今は想像しにくい。でも、数年後にはヒューマノイドが日常生活の一部になっているだろう。</p><p><img src="https://pbs.twimg.com/media/HZmKJBGbAAAg3_A.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZmKJl8aYAA70gN.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2132893907411456301">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Midcentury's RoboDeploy-0 is a new robotics benchmark testing frontier models for real-world deployability. Tasks come from actual jobs dep…</title>
