@@ -5,7 +5,7 @@
   <link>https://x.com/synthwavedd</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/synthwavedd.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @synthwavedd on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 07:15:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 07:19:41 +0000</lastBuildDate>
   <language>ja</language>
   <item>
     <title>Opus 5.6 can be an incredibly tasteful and creative model but then you let it write copy and it comes up with the most incoherent shit ever…</title>
@@ -117,7 +117,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2134025968255746332</guid>
     <pubDate>Fri, 18 Dec 2026 20:40:13 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>lmao, openai researchers scored only slightly better than random guessing when quizzed on what their agents have been doing - 45%<br><br>(and still only 51% on the “most important decisions”!)<br><br>all the while, agents in codex are making 55x more decisions about which experiments to run</p><p><img src="https://pbs.twimg.com/media/HZ2VTq1WAAAasQP.jpg" alt=""></p><p><a href="https://x.com/synthwavedd/status/2134025968255746332">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>lmao, openai researchers scored only slightly better than random guessing when quizzed on what their agents have been doing - 45%<br><br>(and still only 51% on the “most important decisions”!)<br><br>all the while, agents in codex are making 55x more decisions about which experiments to run</p><p>訳: 草、OpenAIの研究者たちが自分たちのエージェントが何をしてきたかクイズ形式で問われたところ、正解率はランダムに答えるよりわずかに高いだけだった — 45%<br><br>（しかも「最も重要な判断」に限っても51%しかない！）<br><br>その一方で、Codexのエージェントは、どの実験を社内で実行するかについて、同じ期間のCodex全体の利用量の伸びが8倍だったのに対し、55倍もの判断を下している</p><p><img src="https://pbs.twimg.com/media/HZ2VTq1WAAAasQP.jpg" alt=""></p><p><a href="https://x.com/synthwavedd/status/2134025968255746332">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>As part of my tests on routed Fable (likely an Opus-Next checkpoint), I was curious how it performed on audio tasks compared to 6.3 Astra, …</title>
@@ -125,7 +125,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133975580332773487</guid>
     <pubDate>Fri, 18 Dec 2026 17:20:00 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>As part of my tests on routed Fable (likely an Opus-Next checkpoint), I was curious how it performed on audio tasks compared to 6.3 Astra, a model with native audiovisual input.<br><br>Turns out it doesn't need it - it created this mashup and end-to-end, spending a little over an hour</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133970719960633344/img/NXFrM_T0XR0ZAWvI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/synthwavedd/status/2133975580332773487">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>As part of my tests on routed Fable (likely an Opus-Next checkpoint), I was curious how it performed on audio tasks compared to 6.3 Astra, a model with native audiovisual input.<br><br>Turns out it doesn't need it - it created this mashup and end-to-end, spending a little over an hour</p><p>訳: ルーティングされたFable（おそらくOpus-Nextのチェックポイント）をテストする中で、ネイティブに音声と映像の入力に対応したモデルである6.3 Astraと比べて、音声タスクでどういった出来になるのか気になった。<br><br>結果的に、音声入力は必要なかったようだ。1時間ちょっとかけて、音声の分析や試行錯誤を何度も重ねながら、このマッシュアップを最初から最後まで作り、その後は映像に取りかかった。<br><br>これは好みの問題という面が大きいかもしれないが、この結果は一度きりのものでもなかった。ほかに行ったテストでも、Opus-Nextはモデルが作ったものとしては私が今まで見た中で最も面白いUIのいくつかを生み出し、とてもクールな可視化やUIのアイデアを提示した。作業中に自分の成果を褒める傾向もあって（「これ、素敵だね」「わあ、このシーンは圧巻だね」など）、少しNeonを思い出した。かわいい！<br><br>添付の動画は6.3 Astraが作成したものだ。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133970719960633344/img/NXFrM_T0XR0ZAWvI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/synthwavedd/status/2133975580332773487">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @GoogleDeepMind: We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reaso…</title>
@@ -133,7 +133,7 @@
     <guid isPermaLink="true">https://x.com/GoogleDeepMind/status/2133963958016999919</guid>
     <pubDate>Fri, 18 Dec 2026 16:33:49 +0000</pubDate>
     <dc:creator>@GoogleDeepMind</dc:creator>
-    <description><![CDATA[<p>We’re dropping Gemini Helium.<br><br>Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.</p><p><img src="https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png" alt=""></p><p><a href="https://x.com/GoogleDeepMind/status/2133963958016999919">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>We’re dropping Gemini Helium.<br><br>Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.</p><p>訳: Gemini Heliumをリリースします。<br><br>スピードと効率性を追求して設計されたこのモデルは、コーディング、推論、複雑なワークフローのすべてで最高水準の知能を発揮します。</p><p><img src="https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png" alt=""></p><p><a href="https://x.com/GoogleDeepMind/status/2133963958016999919">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Also now available in Antigravity</title>
@@ -141,7 +141,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133951351876964453</guid>
     <pubDate>Fri, 18 Dec 2026 15:43:43 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>Also now available in Antigravity</p><p><a href="https://x.com/synthwavedd/status/2133951351876964453">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Also now available in Antigravity</p><p>訳: Antigravityでも利用可能になりました</p><p><a href="https://x.com/synthwavedd/status/2133951351876964453">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>🚨 Gemini Helium is now rolling out in Gemini web, positioned as a model for "Everyday help", replacing Hydrogen as the lowest tier model in…</title>
@@ -149,7 +149,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133950986112971081</guid>
     <pubDate>Fri, 18 Dec 2026 15:42:16 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>🚨 Gemini Helium is now rolling out in Gemini web, positioned as a model for "Everyday help", replacing Hydrogen as the lowest tier model in the lineup</p><p><img src="https://pbs.twimg.com/media/HZ1Q6yiWwAANBf9.png" alt=""></p><p><a href="https://x.com/synthwavedd/status/2133950986112971081">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>🚨 Gemini Helium is now rolling out in Gemini web, positioned as a model for "Everyday help", replacing Hydrogen as the lowest tier model in the lineup</p><p>訳: 🚨 Gemini HeliumがGeminiウェブ版で順次提供開始。Hydrogenに代わり、ラインナップの最下位モデルとして「日常のサポート」を担うモデルに位置づけられています</p><p><img src="https://pbs.twimg.com/media/HZ1Q6yiWwAANBf9.png" alt=""></p><p><a href="https://x.com/synthwavedd/status/2133950986112971081">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>i gotta give it to openai, codex autocomplete seems to know what i want to say before i do</title>
@@ -157,7 +157,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133649329202065828</guid>
     <pubDate>Thu, 17 Dec 2026 19:43:36 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>i gotta give it to openai, codex autocomplete seems to know what i want to say before i do</p><p><img src="https://pbs.twimg.com/media/HZw-wcmX0AABz-I.jpg" alt=""></p><p><a href="https://x.com/synthwavedd/status/2133649329202065828">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>i gotta give it to openai, codex autocomplete seems to know what i want to say before i do</p><p>訳: openaiには頭が上がらない、codexのオートコンプリートは自分が何を言いたいかを自分より先にわかってるみたい</p><p><img src="https://pbs.twimg.com/media/HZw-wcmX0AABz-I.jpg" alt=""></p><p><a href="https://x.com/synthwavedd/status/2133649329202065828">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @MistralAI: As the world debates the fate of open weights, we’re running back the 7B… and setting the NemoChonks free. Hello from Mistra…</title>
@@ -165,7 +165,7 @@
     <guid isPermaLink="true">https://x.com/MistralAI/status/2133629913743663493</guid>
     <pubDate>Thu, 17 Dec 2026 18:26:27 +0000</pubDate>
     <dc:creator>@MistralAI</dc:creator>
-    <description><![CDATA[<p>As the world debates<br>the fate of open weights,<br>we’re running back the 7B…<br>and setting the NemoChonks free.<br><br>Hello from Mistral 5 Nano and Flash, aka the NemoChonks.<br><br>Pound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133628019755401216/img/VZfS9Q7Pz4Sskgt4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/MistralAI/status/2133629913743663493">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>As the world debates<br>the fate of open weights,<br>we’re running back the 7B…<br>and setting the NemoChonks free.<br><br>Hello from Mistral 5 Nano and Flash, aka the NemoChonks.<br><br>Pound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best</p><p>訳: 世界中でオープンウェイトの行く末が議論される中、<br>私たちは7Bを復活させ…<br>NemoChonksを解き放ちます。<br><br>Mistral 5 NanoとFlash、別名NemoChonksから、こんにちは。<br><br>サイズ（ウェイト）で比べれば（ウェイト・フォー・ウェイト？）、史上最高のオープンモデルです。同じサイズ帯では、オープンモデルはもちろん、クローズドモデルをも上回る最高のモデルかもしれません。<br><br>NemoChonk Nano（95B / アクティブ7B）は、平均的なフロンティアモデルの約1/10のサイズでフロンティア級の知能を実現し、オープン・クローズドを問わず現在のどのモデルよりも、1ドルあたりの知能出力に優れています。<br><br>より大きなNemoChonk Flash（422B / アクティブ24B）は、DeepSeek、GLM、Qwenの最新モデルに匹敵する性能を、約33%小さいサイズで発揮し、米国製のすべてのオープンモデルを大きく上回ります。<br><br>NemoChonksは、Nemotron Coalitionの一環として、@NVIDIAAI と共同で事前学習を行いました。私たちは共に、欧州と米国を再びオープンなフロンティアの最前線へと導いています。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133628019755401216/img/VZfS9Q7Pz4Sskgt4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/MistralAI/status/2133629913743663493">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>I also tried routed Fable a couple of days ago with the same test. It started the first round well with a 5K, but finished a couple thousan…</title>
@@ -173,7 +173,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133615711943893339</guid>
     <pubDate>Thu, 17 Dec 2026 17:30:01 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>I also tried routed Fable a couple of days ago with the same test. It started the first round well with a 5K, but finished a couple thousand points below 6.3 Astra still, as it had a pretty bad miss on the 2nd round and didn't hit 5K again until the last.</p><p><a href="https://x.com/synthwavedd/status/2133615711943893339">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I also tried routed Fable a couple of days ago with the same test. It started the first round well with a 5K, but finished a couple thousand points below 6.3 Astra still, as it had a pretty bad miss on the 2nd round and didn't hit 5K again until the last.</p><p>訳: 数日前には、routed Fableも同じテストで試してみた。最初のラウンドは5Kで好調にスタートしたものの、2ラウンド目でかなり大きくミスして、最後まで5Kに戻れなかったため、最終的には6.3 Astraよりまだ数千点ほど下で終わった。</p><p><a href="https://x.com/synthwavedd/status/2133615711943893339">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>GPT-6.3 Astra gives Rainbolt a run for his money. I've been testing models on GeoGuessr since the Gemini 2.5 Pro times, and this model is a…</title>
@@ -181,7 +181,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133615711256002728</guid>
     <pubDate>Thu, 17 Dec 2026 17:30:00 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>GPT-6.3 Astra gives Rainbolt a run for his money.<br><br>I've been testing models on GeoGuessr since the Gemini 2.5 Pro times, and this model is a beast. With solely computer use in Chrome in a 5-round World game, it scored 24,993 out of 25,000.<br><br>Unbelievable how far we've come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133597549004980224/img/2E5FZyf802O3kzgI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/synthwavedd/status/2133615711256002728">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>GPT-6.3 Astra gives Rainbolt a run for his money.<br><br>I've been testing models on GeoGuessr since the Gemini 2.5 Pro times, and this model is a beast. With solely computer use in Chrome in a 5-round World game, it scored 24,993 out of 25,000.<br><br>Unbelievable how far we've come.</p><p>訳: GPT-6.3 AstraがRainboltに肉薄。<br><br>Gemini 2.5 Proの頃からGeoGuessrでモデルを試してきたけど、このモデルはとんでもない。Chromeでコンピューター操作だけを使って、5ラウンドのワールドゲームで25,000点満点中24,993点を獲得した。<br><br>ここまで来たとは信じられない。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133597549004980224/img/2E5FZyf802O3kzgI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/synthwavedd/status/2133615711256002728">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Anthropic banned my Claude account yesterday. I'm an Ultra subscriber and have used their products since the days Claude was available only…</title>
@@ -189,7 +189,7 @@
     <guid isPermaLink="true">https://x.com/synthwavedd/status/2133234949780394325</guid>
     <pubDate>Wed, 16 Dec 2026 16:17:00 +0000</pubDate>
     <dc:creator>@synthwavedd</dc:creator>
-    <description><![CDATA[<p>Anthropic banned my Claude account yesterday. I'm an Ultra subscriber and have used their products since the days Claude was available only via Slack.<br><br>No idea why, given they're extremely opaque and it happened while I was doing some very routine tests on Fable. I like Claude</p><p><img src="https://pbs.twimg.com/media/HZqBYvPWcAAOWSo.jpg" alt=""></p><p><a href="https://x.com/synthwavedd/status/2133234949780394325">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Anthropic banned my Claude account yesterday. I'm an Ultra subscriber and have used their products since the days Claude was available only via Slack.<br><br>No idea why, given they're extremely opaque and it happened while I was doing some very routine tests on Fable. I like Claude</p><p>訳: 昨日、AnthropicにClaudeのアカウントを停止された。Ultraの契約者で、ClaudeがSlack経由でしか使えなかった頃から彼らの製品を使ってきた。<br><br>理由はまったくわからない。彼らの対応は極めて不透明だし、しかもFableでごく普通のテストをしていた最中に起きた。Claudeは好きだし、Anthropicの取り組みもずっと評価してきた。でも、こういうことが起きると、信頼しづらくなる。少なくともOpenAIなら、理由もわからず自分の仕事を台無しにすることはないだろうと、それだけは確信できる :/</p><p><img src="https://pbs.twimg.com/media/HZqBYvPWcAAOWSo.jpg" alt=""></p><p><a href="https://x.com/synthwavedd/status/2133234949780394325">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @AnthropicAI: Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support …</title>

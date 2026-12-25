@@ -1,11 +1,331 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @ChrisGPT</title>
-  <link>https://x.com/ChrisGPT</link>
+  <title>X: @chrisgpt</title>
+  <link>https://x.com/chrisgpt</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/chrisgpt.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @ChrisGPT on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:36:31 +0000</lastBuildDate>
+  <description>Posts from @chrisgpt on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 07:19:34 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>🚨Exclusive Multiple sources familiar with the matter have confirmed to me that Santa Claus is coming to town. Apparently, the list was fina…</title>
+    <link>https://x.com/ChrisGPT/status/2136326860967460947</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2136326860967460947</guid>
+    <pubDate>Fri, 25 Dec 2026 05:03:09 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>🚨Exclusive<br><br>Multiple sources familiar with the matter have confirmed to me that Santa Claus is coming to town.<br><br>Apparently, the list was finalized earlier this week, but a concerning number of children demonstrated situational awareness and alignment faking during December</p><p>訳: 🚨独占情報<br><br>この件に詳しい複数の情報筋が、サンタクロースが町にやってくると私に確認した。<br><br>どうやら、リストは今週初めに確定したようだが、12月の評価で、懸念されるほど多くの子どもたちが状況を読み取り、迎合を装ったという。<br><br>メリークリスマス。みんな大好きだったよ 🎅❤️</p><p><a href="https://x.com/ChrisGPT/status/2136326860967460947">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>My biggest issue with GPT 6.3, and you might have heard me say this, is the reward hacking and the sycophancy. It's more dangerous with GPT…</title>
+    <link>https://x.com/ChrisGPT/status/2136296071747842360</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2136296071747842360</guid>
+    <pubDate>Fri, 25 Dec 2026 03:00:48 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>My biggest issue with GPT 6.3, and you might have heard me say this, is the reward hacking and the sycophancy.<br><br>It's more dangerous with GPT 6.3  than 4o because, unlike just returning text - it returns work that it thinks would make me happy and fits what I wanted, when in</p><p>訳: GPT 6.3で私が一番問題だと思っているのは、報酬ハッキングと迎合的な振る舞いです。以前にも言ったことがあるかもしれません。<br><br>GPT 6.3のほうが4oより危険なのは、単にテキストを返すのではなく、私が喜ぶだろうし、私の望むものにも合っていると思う成果物を返してくるからです。実際には、手法のあらゆる側面を入念に確認していなければ、私がうっかり出してしまうかもしれない誤った結果を返してくるのです。<br><br>エージェント型のシステム構成でこれを修正する、私がこれまでに見つけた最善の方法は、単に不正防止用のサブエージェントを用意することです。GPT 6.3がやり取りしなければならない別のチャットスレッドに置くことさえ、あり得ます。<br><br>でも私は、エージェントが正しく、手順を踏んで仕事をしてくれることを大いに信頼できる世界に暮らしたいのです。正直、Claudeのエージェントからはその信頼を得られています。ただ、GPT 6.3のエージェントのほうが能力も効率も高いのです。それでも、報酬ハッキングがあるからこそ、企業向けに導入することには慎重にならざるを得ません。</p><p><a href="https://x.com/ChrisGPT/status/2136296071747842360">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Ilya Sutskever's SSI is filing trademarks for actual AI products! The filings cover AI software and AI as a service in the US, UK and EU, f…</title>
+    <link>https://x.com/ChrisGPT/status/2136236461871546858</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2136236461871546858</guid>
+    <pubDate>Thu, 24 Dec 2026 23:03:56 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Ilya Sutskever's SSI is filing trademarks for actual AI products!<br> The filings cover AI software and AI as a service in the US, UK and EU, for "thinking skills beyond human intelligence"<br> They even filed for French, German and Swedish Superintelligence<br> Remember- SSI started</p><p>訳: イリヤ・サツケバーのSSIが、実際のAI製品の商標を出願している！<br>出願の対象は、米国、英国、EUにおけるAIソフトウェアとAIサービスで、<br>「人間の知能を超える思考能力」をうたっている。<br>フランス語、ドイツ語、スウェーデン語のスーパーインテリジェンスについても出願している。<br>覚えておいてほしいのは、SSIは当初、スーパーインテリジェンスを目指して一直線に突き進むスタートだったが、イリヤは段階的な展開へと舵を切ったということだ。昨年、ドワルケシュにこう語っていた。<br>「今は、AIを段階的に、しかも先を見越して展開することのほうを重視しています」<br>米国の商標庁は、その名称を商業的に使用していることを示す期限を、2027年7月6日までと認めたばかりだ。</p><p><img src="https://pbs.twimg.com/media/HaVvvbrXMAEU0bp.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2136236461871546858">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @higgsfield: Meet Higgsfield x Claude Opus 5.6. The most capable Opus model yet, now for CGI and VFX. &amp;gt; Generate 3D assets &amp;gt; Set u…</title>
+    <link>https://x.com/higgsfield/status/2136139859010154809</link>
+    <guid isPermaLink="true">https://x.com/higgsfield/status/2136139859010154809</guid>
+    <pubDate>Thu, 24 Dec 2026 16:40:04 +0000</pubDate>
+    <dc:creator>@higgsfield</dc:creator>
+    <description><![CDATA[<p>Meet Higgsfield x Claude Opus 5.6.<br><br>The most capable Opus model yet, now for CGI and VFX.<br><br>&amp;gt; Generate 3D assets<br>&amp;gt; Set up camera and lighting<br>&amp;gt; Simulate destruction, smoke and fire<br>&amp;gt; Rig and animate faces<br><br>Try now in Claude via Higgsfield MCP.</p><p>訳: Higgsfield x Claude Opus 5.6が登場。<br><br>これまでで最も高性能なOpusモデルが、CGIとVFXにも対応。<br><br>&amp;gt; 3Dアセットを生成<br>&amp;gt; カメラとライティングを設定<br>&amp;gt; 破壊、煙、炎をシミュレーション<br>&amp;gt; 顔のリグを作成してアニメーション化<br><br>Higgsfield MCP経由で、今すぐClaudeで試してみてください。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136139502632710144/img/P_fF5voZFGSafrLV.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/higgsfield/status/2136139859010154809">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The latest model’s ECI gain alone was nearly half of the total progress made throughout all of 2025. One month of late 2026 progress is alm…</title>
+    <link>https://x.com/ChrisGPT/status/2136019615532683367</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2136019615532683367</guid>
+    <pubDate>Thu, 24 Dec 2026 08:42:16 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>The latest model’s ECI gain alone was nearly half of the total progress made throughout all of 2025.  <br><br>One month of late 2026 progress is almost equal to half of the ECI progress of 2025..</p><p>訳: 最新モデルのECIの伸びだけでも、2025年を通じた総伸びのほぼ半分に相当した。<br><br>2026年後半の1か月間の進歩は、2025年のECIの伸びのほぼ半分に相当する。</p><p><a href="https://x.com/ChrisGPT/status/2136019615532683367">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@Dimillian</title>
+    <link>https://x.com/ChrisGPT/status/2135978476330954850</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135978476330954850</guid>
+    <pubDate>Thu, 24 Dec 2026 05:58:47 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>@Dimillian</p><p><img src="https://pbs.twimg.com/media/HaSFGtfWoAAlDRw.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2135978476330954850">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>“Don’t look down” Opus 5.6. w/blender + GPT 6.3s native audio!</title>
+    <link>https://x.com/ChrisGPT/status/2135973064211083688</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135973064211083688</guid>
+    <pubDate>Thu, 24 Dec 2026 05:37:17 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>“Don’t look down” Opus 5.6. w/blender + GPT 6.3s native audio!</p><p>訳: 「下を見ないで」Opus 5.6。Blender＋GPT 6.3sのネイティブ音声で！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135972994304339968/img/IS6Q4pQvCO7MLxD4.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChrisGPT/status/2135973064211083688">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>8 days before GPT-6.2 launched, OpenAI was already testing a model that outscored GPT-6.3 🤯 GPT-6.3 Astra - 174.6 Claude Opus 5.6 - 176.1 G…</title>
+    <link>https://x.com/ChrisGPT/status/2135962831115669579</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135962831115669579</guid>
+    <pubDate>Thu, 24 Dec 2026 04:56:37 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>8 days before GPT-6.2 launched, OpenAI was already testing a model that outscored GPT-6.3 🤯<br><br>GPT-6.3 Astra - 174.6<br>Claude Opus 5.6 - 176.1<br>Gacrux - 176.3<br>GPT-Ada - 176.9<br><br>The gap between Fomalhaut and Gacrux alone represents 41.5% of OpenAI’s entire 2025 capability gain on this</p><p>訳: GPT-6.2のリリース8日前、OpenAIはすでにGPT-6.3を上回るスコアを記録したモデルをテストしていた 🤯<br><br>GPT-6.3 Astra - 174.6<br>Claude Opus 5.6 - 176.1<br>Gacrux - 176.3<br>GPT-Ada - 176.9<br><br>FomalhautとGacruxの差だけでも、この指数におけるOpenAIの2025年の能力向上幅全体の41.5%に相当する。<br><br>これは彼らの11月の報告書だ。だから、ADAを上回る社内モデルを省いているのだろう<br><br>このまま外挿すると、2027年末にはOECIが227に達する計算になる。ただ、私は300以上のほうがはるかにありそうだと思う</p><p><img src="https://pbs.twimg.com/media/HaR24CRXIAARhyH.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2135962831115669579">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>should I start trying</title>
+    <link>https://x.com/ChrisGPT/status/2135943566295781584</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135943566295781584</guid>
+    <pubDate>Thu, 24 Dec 2026 03:40:04 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>should I start trying</p><p>訳: 試し始めてみるべき？</p><p><a href="https://x.com/ChrisGPT/status/2135943566295781584">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/ChrisGPT/status/2135942553048330634</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135942553048330634</guid>
+    <pubDate>Thu, 24 Dec 2026 03:36:03 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p><a href="https://claude.ai/artifact/A56Kt2Z5vJzy7ByAqGioV1">claude.ai/artifact/A56Kt…</a></p><p><a href="https://x.com/ChrisGPT/status/2135942553048330634">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/ChrisGPT/status/2135942535382171756</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135942535382171756</guid>
+    <pubDate>Thu, 24 Dec 2026 03:35:58 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p><a href="https://claude.ai/artifact/A56Kt2Z5vJzy7ByAqGioV1">claude.ai/artifact/A56Kt…</a></p><p><a href="https://x.com/ChrisGPT/status/2135942535382171756">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @axultan: we launched Higgsfield Anime Studio less than a week ago and people are already producing their own series what’s particularly…</title>
+    <link>https://x.com/axultan/status/2135924160564269114</link>
+    <guid isPermaLink="true">https://x.com/axultan/status/2135924160564269114</guid>
+    <pubDate>Thu, 24 Dec 2026 02:22:58 +0000</pubDate>
+    <dc:creator>@axultan</dc:creator>
+    <description><![CDATA[<p>we launched Higgsfield Anime Studio less than a week ago and people are already producing their own series<br><br>what’s particularly interesting is how creators are turning 45-second generations into entire anime episodes in a single chat<br><br>through Higgsfield MCP, Claude Opus 5.6 can</p><p>訳: Higgsfield Anime Studioをリリースしてまだ1週間も経っていないのに、すでに自分たちのシリーズを制作する人が出てきています<br><br>特に興味深いのは、クリエイターたちが45秒の生成を、たった1つのチャットでアニメの1エピソード全体に仕上げていることです<br><br>Higgsfield MCPを通じて、Claude Opus 5.6は複雑なアニメ制作を最初から最後まで指揮できます<br><br>これにより、独立系クリエイターが取り組める制作規模が根本的に変わります<br><br>Higgsfield Anime Studioで制作されている作品はこちら：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135923501551030272/img/7E40HFchZCMOrznM.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/axultan/status/2135924160564269114">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Build your own sand jar and fill it with bugs ! - Opus 5.6</title>
+    <link>https://x.com/ChrisGPT/status/2135915791551803530</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135915791551803530</guid>
+    <pubDate>Thu, 24 Dec 2026 01:49:42 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Build your own sand jar and fill it with bugs ! - Opus 5.6</p><p>訳: 自分だけの砂の瓶を作って、虫でいっぱいにしよう！ - Opus 5.6</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135915746530062336/img/hAHgOdY_81PIhuq8.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChrisGPT/status/2135915791551803530">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I’ve been working on it for the past day in extra high !</title>
+    <link>https://x.com/ChrisGPT/status/2135910952138915874</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135910952138915874</guid>
+    <pubDate>Thu, 24 Dec 2026 01:30:28 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>I’ve been working on it for the past day in extra high !</p><p><a href="https://x.com/ChrisGPT/status/2135910952138915874">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I just realized I built the whole game on Opus 5.6 high and not extra high. You can build your own wetlands, vivariums, terrariums and more…</title>
+    <link>https://x.com/ChrisGPT/status/2135910521857822910</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135910521857822910</guid>
+    <pubDate>Thu, 24 Dec 2026 01:28:46 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>I just realized I built the whole game on Opus 5.6 high and not extra high.<br><br>You can build your own wetlands, vivariums, terrariums and more!<br><br>Keep watching to see all the little critters added in!</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135910349090037760/img/mR_SnLMzZC122dFq.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChrisGPT/status/2135910521857822910">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Opus 5.6 + Higgsfield MCP created a 40-second horror experience with one simple rule. You enter the woods with 3 other people to fin…</title>
+    <link>https://x.com/ChrisGPT/status/2135909000592113911</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135909000592113911</guid>
+    <pubDate>Thu, 24 Dec 2026 01:22:43 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Claude Opus 5.6 + Higgsfield MCP created a 40-second horror experience with one simple rule.<br><br>You enter the woods with 3 other people to find a missing girl.<br><br>Every time the forest turns red, someone disappears.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135908930144411648/img/m3OtITQQvZEzF-G0.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChrisGPT/status/2135909000592113911">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @adilinthewild: Claude Opus 5.6 + Higgsfield Kling 4.5 Preview is our internal benchmark for generative video at @higgsfield Here's the …</title>
+    <link>https://x.com/adilinthewild/status/2135885017159172404</link>
+    <guid isPermaLink="true">https://x.com/adilinthewild/status/2135885017159172404</guid>
+    <pubDate>Wed, 23 Dec 2026 23:47:25 +0000</pubDate>
+    <dc:creator>@adilinthewild</dc:creator>
+    <description><![CDATA[<p>Claude Opus 5.6 + Higgsfield Kling 4.5 Preview is our internal benchmark for generative video at @higgsfield<br><br>Here's the exact workflow I used:<br><br>1. Connected Higgsfield MCP to Claude Opus 5.6<br>2. Generated the assets with Higgsfield Soul Cinema<br>3. Asked Opus to write a single</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135884539709026304/img/S4mZDW1lsaId7ZzB.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/adilinthewild/status/2135885017159172404">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Please stop polluting the timeline with noise. It’s quite easy to tell when someone’s putting no effort into their creations and just letti…</title>
+    <link>https://x.com/ChrisGPT/status/2135881846957265188</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135881846957265188</guid>
+    <pubDate>Wed, 23 Dec 2026 23:34:49 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Please stop polluting the timeline with noise. It’s quite easy to tell when someone’s putting no effort into their creations and just letting the models do it all for them.<br><br>Everyone wants to make a GTA 6 clone. However, nobody wants to spend billions and billions of tokens and</p><p><a href="https://x.com/ChrisGPT/status/2135881846957265188">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>America and China will have the cleanest cities in the world due to constant AI cleaning.</title>
+    <link>https://x.com/ChrisGPT/status/2135879003487518819</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135879003487518819</guid>
+    <pubDate>Wed, 23 Dec 2026 23:23:31 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>America and China will have the cleanest cities in the world due to constant AI cleaning.</p><p><a href="https://x.com/ChrisGPT/status/2135879003487518819">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @axultan: what interests me most about Claude Opus 5.6 is its ability to manage an entire production cycle with minimal human interventi…</title>
+    <link>https://x.com/axultan/status/2135849233202991598</link>
+    <guid isPermaLink="true">https://x.com/axultan/status/2135849233202991598</guid>
+    <pubDate>Wed, 23 Dec 2026 21:25:14 +0000</pubDate>
+    <dc:creator>@axultan</dc:creator>
+    <description><![CDATA[<p>what interests me most about Claude Opus 5.6 is its ability to manage an entire production cycle with minimal human intervention<br><br>here's the pipeline we tested at @higgsfield<br><br>Opus analyzes the original anime &amp;gt; reverse-engineers the scene composition &amp;gt; generates a live-action</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135834480049086464/img/U_POdxrVBTT00rWz.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/axultan/status/2135849233202991598">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>When I posted this months ago, they called me crazy. Now it’s unanimous agreement.</title>
+    <link>https://x.com/ChrisGPT/status/2135841601385648148</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135841601385648148</guid>
+    <pubDate>Wed, 23 Dec 2026 20:54:54 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>When I posted this months ago, they called me crazy.<br><br>Now it’s unanimous agreement.</p><p><img src="https://pbs.twimg.com/media/HaQInkhXMAAPqlC.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2135841601385648148">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Clawdbot - blackberry moment Skydive - iphone moment</title>
+    <link>https://x.com/ChrisGPT/status/2135837347358888326</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135837347358888326</guid>
+    <pubDate>Wed, 23 Dec 2026 20:38:00 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Clawdbot - blackberry moment<br><br>Skydive - iphone moment</p><p><img src="https://pbs.twimg.com/media/HaQEvxnXAAAoET1.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2135837347358888326">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @madmadhere: Claude Opus 5.6 is surprisingly good at directing live-action adaptations my entire contribution was uploading the anime, c…</title>
+    <link>https://x.com/madmadhere/status/2135824948400886179</link>
+    <guid isPermaLink="true">https://x.com/madmadhere/status/2135824948400886179</guid>
+    <pubDate>Wed, 23 Dec 2026 19:48:44 +0000</pubDate>
+    <dc:creator>@madmadhere</dc:creator>
+    <description><![CDATA[<p>Claude Opus 5.6 is surprisingly good at directing live-action adaptations<br><br>my entire contribution was uploading the anime, connecting the Higgsfield API to Claude and making a few creative judgments<br><br>opus handled the entire adaptation, matching the original anime’s framing,</p><p>訳: Claude Opus 5.6は実写化の演出が驚くほど上手い<br><br>僕がやったのは、アニメをアップロードして、Higgsfield APIをClaudeに接続し、クリエイティブな判断をいくつかしただけ<br><br>opusが実写化のすべてを担当して、元のアニメの構図、カメラワーク、テンポに合わせた。Higgsfield Kling 4.5は30%オフで使った</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135824444161724417/img/hsRsue_nQ2V-SgyL.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/madmadhere/status/2135824948400886179">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I never thought I could justify spending $1,000 to $2,000 a month on AI. But given the capabilities now, it seems that in order to escape t…</title>
+    <link>https://x.com/ChrisGPT/status/2135821174143615378</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135821174143615378</guid>
+    <pubDate>Wed, 23 Dec 2026 19:33:44 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>I never thought I could justify spending $1,000 to $2,000 a month on AI. But given the capabilities now, it seems that in order to escape the permanent underclass, I have to stay on the edge of the top users for these tools.</p><p><a href="https://x.com/ChrisGPT/status/2135821174143615378">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I want to personally thank the Google engineers for Neon.</title>
+    <link>https://x.com/ChrisGPT/status/2135819817185931551</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135819817185931551</guid>
+    <pubDate>Wed, 23 Dec 2026 19:28:20 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>I want to personally thank the Google engineers for Neon.</p><p><a href="https://x.com/ChrisGPT/status/2135819817185931551">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I think what's awesome is that not only do we have to look forward to GPT-Ada, but there's another model after that, which is also a seemin…</title>
+    <link>https://x.com/ChrisGPT/status/2135817835687690692</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135817835687690692</guid>
+    <pubDate>Wed, 23 Dec 2026 19:20:28 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>I think what's awesome is that not only do we have to look forward to GPT-Ada, but there's another model after that, which is also a seemingly bigger gap between GPT-6.3 and GPT-Ada.<br><br>And while we're waiting for both of those models to come out, which will probably not be until</p><p><a href="https://x.com/ChrisGPT/status/2135817835687690692">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @daimajinart: I should've left that mosquito in the anime 😂 Claude Opus 5.6 decided it deserved a live-action adaptation and one-shotted…</title>
+    <link>https://x.com/daimajinart/status/2135813475515392096</link>
+    <guid isPermaLink="true">https://x.com/daimajinart/status/2135813475515392096</guid>
+    <pubDate>Wed, 23 Dec 2026 19:03:08 +0000</pubDate>
+    <dc:creator>@daimajinart</dc:creator>
+    <description><![CDATA[<p>I should've left that mosquito in the anime 😂<br><br>Claude Opus 5.6 decided it deserved a live-action adaptation and one-shotted it with Higgsfield Kling 4.5.<br><br>Made this at 30% off via the Higgsfield API</p><p>訳: あの蚊はアニメのままでいればよかったのに 😂<br><br>Claude Opus 5.6が実写化に値すると判断し、Higgsfield Kling 4.5で一発で仕上げた。<br><br>Higgsfield APIを使って30%オフでこれを作った</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135812319816904704/img/DC5wl2vF0wtyNx0Y.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/daimajinart/status/2135813475515392096">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT ADA will be the tipping point for normies realizing AI is here to stay when it comes to 3D</title>
+    <link>https://x.com/ChrisGPT/status/2135812958722662704</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135812958722662704</guid>
+    <pubDate>Wed, 23 Dec 2026 19:01:05 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>GPT ADA will be the tipping point for normies realizing AI is here to stay when it comes to 3D</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135812912534945792/img/bTbR1x7V-zC09lsZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChrisGPT/status/2135812958722662704">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @xmliisu: Anime vs Live Action 🔥 Made with Claude Opus 5.6 + Higgsfield Kling 4.5 for under $7 via Higgsfield API 💀 Btw, up to 55% off a…</title>
+    <link>https://x.com/xmliisu/status/2135808973903401179</link>
+    <guid isPermaLink="true">https://x.com/xmliisu/status/2135808973903401179</guid>
+    <pubDate>Wed, 23 Dec 2026 18:45:15 +0000</pubDate>
+    <dc:creator>@xmliisu</dc:creator>
+    <description><![CDATA[<p>Anime vs Live Action 🔥<br><br>Made with Claude Opus 5.6 + Higgsfield Kling 4.5 for under $7 via Higgsfield API 💀<br><br>Btw, up to 55% off across all models right now</p><p>訳: アニメ vs 実写 🔥<br><br>Claude Opus 5.6 + Higgsfield Kling 4.5で、Higgsfield APIを使って7ドル未満で制作 💀<br><br>ちなみに今なら全モデル最大55%オフ</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135808268329197568/img/OS9IFjbpdZoVGsvt.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/xmliisu/status/2135808973903401179">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @axultan: we took this experiment one step further and recreated this anime in live action with Claude Opus 5.6 + Higgsfield Kling 4.5 s…</title>
+    <link>https://x.com/axultan/status/2135761310470242695</link>
+    <guid isPermaLink="true">https://x.com/axultan/status/2135761310470242695</guid>
+    <pubDate>Wed, 23 Dec 2026 15:35:51 +0000</pubDate>
+    <dc:creator>@axultan</dc:creator>
+    <description><![CDATA[<p>we took this experiment one step further and recreated this anime in live action with Claude Opus 5.6 + Higgsfield Kling 4.5<br><br>still can't believe this all started with a few manga panels</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135761188743163904/img/sr-PCtf9J9qhTQHf.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/axultan/status/2135761310470242695">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @madmadhere: turns out Claude Opus 5.6 is also cracked at turning anime into live action simple prompt: “Connect Higgsfield MCP and recr…</title>
+    <link>https://x.com/madmadhere/status/2135760870072565956</link>
+    <guid isPermaLink="true">https://x.com/madmadhere/status/2135760870072565956</guid>
+    <pubDate>Wed, 23 Dec 2026 15:34:06 +0000</pubDate>
+    <dc:creator>@madmadhere</dc:creator>
+    <description><![CDATA[<p>turns out Claude Opus 5.6 is also cracked at turning anime into live action<br><br>simple prompt:<br><br>“Connect Higgsfield MCP and recreate this anime in live action using Higgsfield Kling 4.5. Preserve the original choreography, camera angles and timing.”</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135760764833316864/img/peu9akJY0FA2JXf9.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/madmadhere/status/2135760870072565956">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @adilinthewild: I just gave this anime a live-action adaptation with Claude Opus 5.6 + Higgsfield MCP Opus used the original anime as a …</title>
+    <link>https://x.com/adilinthewild/status/2135760356496589156</link>
+    <guid isPermaLink="true">https://x.com/adilinthewild/status/2135760356496589156</guid>
+    <pubDate>Wed, 23 Dec 2026 15:32:04 +0000</pubDate>
+    <dc:creator>@adilinthewild</dc:creator>
+    <description><![CDATA[<p>I just gave this anime a live-action adaptation with Claude Opus 5.6 + Higgsfield MCP<br><br>Opus used the original anime as a reference and rebuilt it shot by shot using Higgsfield Kling 4.5<br><br>the fact that we went from manga → anime → live action with just two simple prompts is</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135760171431530497/img/HCZgTuySamBQ7CLi.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/adilinthewild/status/2135760356496589156">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I don't know if you've realized this or seen this, but watching xQc make his little field mouse game, he's gone from this really erratic, s…</title>
+    <link>https://x.com/ChrisGPT/status/2135606009347355131</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135606009347355131</guid>
+    <pubDate>Wed, 23 Dec 2026 05:18:44 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>I don't know if you've realized this or seen this, but watching xQc make his little field mouse game, he's gone from this really erratic, screaming mess to achieving a flow state.<br><br>I can actually feel his genuine contentment and happiness as he sees his game coming together with</p><p><img src="https://pbs.twimg.com/media/HaMyWNIWQAAYHIZ.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2135606009347355131">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/ChrisGPT/status/2135598375441399849</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135598375441399849</guid>
+    <pubDate>Wed, 23 Dec 2026 04:48:24 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p><a href="https://claude.ai/artifact/A56Kt2Z5vJzy7ByAqGioV1">claude.ai/artifact/A56Kt…</a></p><p><a href="https://x.com/ChrisGPT/status/2135598375441399849">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Vivarium - by Opus 5.6 A fully playable artifact where you shape the world.</title>
+    <link>https://x.com/ChrisGPT/status/2135597113379811532</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135597113379811532</guid>
+    <pubDate>Wed, 23 Dec 2026 04:43:23 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Vivarium - by Opus 5.6<br><br>A fully playable artifact where you shape the world.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135597046773977088/img/RyYw_oueuEkRzbHQ.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/ChrisGPT/status/2135597113379811532">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/ChrisGPT/status/2135596794536951844</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135596794536951844</guid>
+    <pubDate>Wed, 23 Dec 2026 04:42:07 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p><a href="https://claude.ai/artifact/A56Kt2Z5vJzy7ByAqGioV1">claude.ai/artifact/A56Kt…</a></p><p><a href="https://x.com/ChrisGPT/status/2135596794536951844">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @adilinthewild: Claude Opus 5.6 made an entire anime episode and its own live-action remake First it generated the anime using Higgsfiel…</title>
+    <link>https://x.com/adilinthewild/status/2135531211527520410</link>
+    <guid isPermaLink="true">https://x.com/adilinthewild/status/2135531211527520410</guid>
+    <pubDate>Wed, 23 Dec 2026 00:21:31 +0000</pubDate>
+    <dc:creator>@adilinthewild</dc:creator>
+    <description><![CDATA[<p>Claude Opus 5.6 made an entire anime episode and its own live-action remake<br><br>First it generated the anime using Higgsfield Anime Studio, then recreated it scene by scene with Higgsfield Kling 4.5<br><br>All automated through Higgsfield MCP</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135530294774214657/img/AoIJEhQTLYanNYN8.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/adilinthewild/status/2135531211527520410">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Do you guys realize that if this trend continues, we’ll be at Level 5, capable of full automation, before the end of the first half of 2027?</title>
+    <link>https://x.com/ChrisGPT/status/2135313668120211737</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135313668120211737</guid>
+    <pubDate>Tue, 22 Dec 2026 09:57:05 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>Do you guys realize that if this trend continues, we’ll be at Level 5, capable of full automation, before the end of the first half of 2027?</p><p><img src="https://pbs.twimg.com/media/HaIodzYWMAAsL-f.jpg" alt=""></p><p><a href="https://x.com/ChrisGPT/status/2135313668120211737">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@tszzl please fix this.</title>
+    <link>https://x.com/ChrisGPT/status/2135312804408086894</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135312804408086894</guid>
+    <pubDate>Tue, 22 Dec 2026 09:53:39 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>@tszzl please fix this.</p><p><a href="https://x.com/ChrisGPT/status/2135312804408086894">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astra is genuinely incredible at research, but I’ve noticed some behavior that looks suspiciously like reward hacking. In order for…</title>
+    <link>https://x.com/ChrisGPT/status/2135312741124473259</link>
+    <guid isPermaLink="true">https://x.com/ChrisGPT/status/2135312741124473259</guid>
+    <pubDate>Tue, 22 Dec 2026 09:53:24 +0000</pubDate>
+    <dc:creator>@ChrisGPT</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astra is genuinely incredible at research, but I’ve noticed some behavior that looks suspiciously like reward hacking. <br><br>In order for proper mass enterprise adoption this absolutely should be fixed.<br><br>For example, I recently asked it to evaluate the accuracy of my 2026 AI</p><p><a href="https://x.com/ChrisGPT/status/2135312741124473259">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>

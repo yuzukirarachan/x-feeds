@@ -1,11 +1,323 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @SuguruKun_ai</title>
-  <link>https://x.com/SuguruKun_ai</link>
+  <title>X: @sugurukun_ai</title>
+  <link>https://x.com/sugurukun_ai</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/sugurukun_ai.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @SuguruKun_ai on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:36:30 +0000</lastBuildDate>
+  <description>Posts from @sugurukun_ai on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 07:19:26 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>始め方はこんな感じです。 ㅤ ・Projects：デスクトップアプリのCodeタブから作る（個人プランは順番に開放中） ・オートモード：止められすぎる時は「/permissions」で許可を足す ・verify：.claude/skills/ に、動作の確かめ方を書いて置く ・…</title>
+    <link>https://x.com/SuguruKun_ai/status/2136270712625410379</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2136270712625410379</guid>
+    <pubDate>Fri, 25 Dec 2026 01:20:02 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>始め方はこんな感じです。<br>ㅤ<br>・Projects：デスクトップアプリのCodeタブから作る（個人プランは順番に開放中）<br>・オートモード：止められすぎる時は「/permissions」で許可を足す<br>・verify：.claude/skills/ に、動作の確かめ方を書いて置く<br>・考え方のファイル：docs/ に</p><p><a href="https://x.com/SuguruKun_ai/status/2136270712625410379">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>そのまま真似できる頼み方はこの3つです。 ㅤ ⑥ まとめて直してほしい時 「不安定なテストを全部、根本原因から直して。CIのデータを使って見つけて。徹底的に。週1でやって」 ㅤ ⑩ 速くしたい時 「青いボタンを押したら、0.5秒未満でページが開くようにして。届くまで直して試し続…</title>
+    <link>https://x.com/SuguruKun_ai/status/2136270700419985793</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2136270700419985793</guid>
+    <pubDate>Fri, 25 Dec 2026 01:19:59 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>そのまま真似できる頼み方はこの3つです。<br>ㅤ<br>⑥ まとめて直してほしい時<br>「不安定なテストを全部、根本原因から直して。CIのデータを使って見つけて。徹底的に。週1でやって」<br>ㅤ<br>⑩ 速くしたい時<br>「青いボタンを押したら、0.5秒未満でページが開くようにして。届くまで直して試し続けて」<br>ㅤ<br>④</p><p><img src="https://pbs.twimg.com/media/HaWO4aHaIAAmwwS.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2136270700419985793">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Codeを製作者本人が公開した「今の使い方」12個が有益すぎた。 ㅤ ① 仕事の95%はProjectsで進める ② ほぼ全部クラウドで動かす（PCを閉じても進む） ③ 「実行していい？」はオートモードに任せる ④ Claudeが自分で確かめられるようにしておく …</title>
+    <link>https://x.com/SuguruKun_ai/status/2136270685173579782</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2136270685173579782</guid>
+    <pubDate>Fri, 25 Dec 2026 01:19:55 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>Claude Codeを製作者本人が公開した「今の使い方」12個が有益すぎた。<br>ㅤ<br>① 仕事の95%はProjectsで進める<br>② ほぼ全部クラウドで動かす（PCを閉じても進む）<br>③ 「実行していい？」はオートモードに任せる<br>④ Claudeが自分で確かめられるようにしておく<br>⑤ 毎週の手入れは定期実行にする<br>⑥</p><p><img src="https://pbs.twimg.com/media/HaWO3jNbsAA3HZu.png" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2136270685173579782">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>コピペ用のプロンプトです。【 】の中を替えれば、他の街や時間帯にも使えるはずです（PLATEAUにデータがある街なら）。 今回やった手順を1つにまとめ直した物なので、この文のままではまだ回してないです。描き出しに数時間かかるので、寝る前に投げるのがよさそう。</title>
+    <link>https://x.com/SuguruKun_ai/status/2135384873296920682</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2135384873296920682</guid>
+    <pubDate>Tue, 22 Dec 2026 14:40:01 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>コピペ用のプロンプトです。【 】の中を替えれば、他の街や時間帯にも使えるはずです（PLATEAUにデータがある街なら）。<br>今回やった手順を1つにまとめ直した物なので、この文のままではまだ回してないです。描き出しに数時間かかるので、寝る前に投げるのがよさそう。</p><p><a href="https://x.com/SuguruKun_ai/status/2135384873296920682">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>1〜3枚目が同じ場所で「建物だけ→看板→人と車」と足していった様子で、4枚目は同じ街を上から見たところです。 看板が付いた瞬間に、急に渋谷になるんですよね...</title>
+    <link>https://x.com/SuguruKun_ai/status/2135384860290429182</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2135384860290429182</guid>
+    <pubDate>Tue, 22 Dec 2026 14:39:58 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>1〜3枚目が同じ場所で「建物だけ→看板→人と車」と足していった様子で、4枚目は同じ街を上から見たところです。<br>看板が付いた瞬間に、急に渋谷になるんですよね...</p><p><img src="https://pbs.twimg.com/media/HaJpNBvbkAESrWj.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaJpNPVaoAE5DX2.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaJpNcxaMAA66fS.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaJpNrxaoAAqaJm.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2135384860290429182">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Opus 5.6とBlenderで渋谷スクランブル交差点の動画作ってみた！ 動画生成AIじゃなくて、Blenderで街を丸ごと3Dで組んで撮ってる。ほぼひと言で頼んだだけでこれが音つきで出てくるのすごいな.... ㅤ ・街の形は国の無料3Dデータ「PLATEAU」…</title>
+    <link>https://x.com/SuguruKun_ai/status/2135384831404233142</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2135384831404233142</guid>
+    <pubDate>Tue, 22 Dec 2026 14:39:51 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>Claude Opus 5.6とBlenderで渋谷スクランブル交差点の動画作ってみた！<br>動画生成AIじゃなくて、Blenderで街を丸ごと3Dで組んで撮ってる。ほぼひと言で頼んだだけでこれが音つきで出てくるのすごいな....<br>ㅤ<br>・街の形は国の無料3Dデータ「PLATEAU」の渋谷、横断歩道の位置はOpenStreetMapを使う</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135384764219850752/img/6WLZtNhyD0e3153Z.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/SuguruKun_ai/status/2135384831404233142">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraのプロンプトガイドは、こちらで解説してます：</title>
+    <link>https://x.com/SuguruKun_ai/status/2135185684227097025</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2135185684227097025</guid>
+    <pubDate>Tue, 22 Dec 2026 01:28:31 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraのプロンプトガイドは、こちらで解説してます：</p><p><a href="https://x.com/SuguruKun_ai/status/2135185684227097025">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>公式のガイドとブログはこちらです（英語）： ㅤ Opus 5.6 ㅤ Sonnet 5.6 ㅤ Opus 5.6の使いこなし（Claude Codeの例が多め） ㅤ チャットで使うなら、②〜⑤は依頼文かプロジェクトの指示に入れて試すのが良さそうです。</title>
+    <link>https://x.com/SuguruKun_ai/status/2135185672332083325</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2135185672332083325</guid>
+    <pubDate>Tue, 22 Dec 2026 01:28:28 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>公式のガイドとブログはこちらです（英語）：<br>ㅤ<br>Opus 5.6<br><br>ㅤ<br>Sonnet 5.6<br><br>ㅤ<br>Opus 5.6の使いこなし（Claude Codeの例が多め）<br><br>ㅤ<br>チャットで使うなら、②〜⑤は依頼文かプロジェクトの指示に入れて試すのが良さそうです。</p><p><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6">platform.claude.com/docs/en/build-…</a></p><p><a href="https://x.com/SuguruKun_ai/status/2135185672332083325">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Anthropicが新モデルと一緒に公開した 「Claude Opus 5.6・Sonnet 5.6プロンプトガイド」が有益。 ㅤㅤ ①見た目を良くしたい時は4語だけ足す ②文字数は上限の7割を狙わせる ③質問しただけの時は何も変えさせない ④調べ物は根拠がそろったら止める ⑤…</title>
+    <link>https://x.com/SuguruKun_ai/status/2135185519500038208</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2135185519500038208</guid>
+    <pubDate>Tue, 22 Dec 2026 01:27:52 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>Anthropicが新モデルと一緒に公開した<br>「Claude Opus 5.6・Sonnet 5.6プロンプトガイド」が有益。<br>ㅤㅤ<br>①見た目を良くしたい時は4語だけ足す<br>②文字数は上限の7割を狙わせる<br>③質問しただけの時は何も変えさせない<br>④調べ物は根拠がそろったら止める<br>⑤報告に失敗・仮定・読んでない物を書かせる</p><p><img src="https://pbs.twimg.com/media/HaGz6iHaIAAVYb6.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2135185519500038208">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>うちのAI社員「オーくん」の作り方は、こちらの記事にまとめてます：</title>
+    <link>https://x.com/SuguruKun_ai/status/2132331058054201836</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132331058054201836</guid>
+    <pubDate>Mon, 14 Dec 2026 04:25:15 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>うちのAI社員「オーくん」の作り方は、こちらの記事にまとめてます：</p><p><a href="https://x.com/SuguruKun_ai/status/2132331058054201836">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ガイドはこちら（英語・2026年11月13日公開）：</title>
+    <link>https://x.com/SuguruKun_ai/status/2132331046335344965</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132331046335344965</guid>
+    <pubDate>Mon, 14 Dec 2026 04:25:12 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>ガイドはこちら（英語・2026年11月13日公開）：</p><p><a href="https://claude.com/resources/articles/building-always-on-agents">claude.com/resources/arti…</a></p><p><a href="https://x.com/SuguruKun_ai/status/2132331046335344965">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>あと「24時間動く」の正体の話も面白くて、 ㅤ 実際はずっと動いてるわけじゃなく、 知らせが来る → 短く動く → 結果を届けて眠る の繰り返しです。 ㅤ 1回の実行の終わり方も 「送る」「何も送らない」「人に聞く」の3つだけです。 ㅤ 大事な判断は実行をいったん終えて人に聞き、</title>
+    <link>https://x.com/SuguruKun_ai/status/2132331034117370297</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132331034117370297</guid>
+    <pubDate>Mon, 14 Dec 2026 04:25:09 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>あと「24時間動く」の正体の話も面白くて、<br>ㅤ<br>実際はずっと動いてるわけじゃなく、<br>知らせが来る → 短く動く → 結果を届けて眠る<br>の繰り返しです。<br>ㅤ<br>1回の実行の終わり方も<br>「送る」「何も送らない」「人に聞く」の3つだけです。<br>ㅤ<br>大事な判断は実行をいったん終えて人に聞き、</p><p><img src="https://pbs.twimg.com/media/HZePxptaQAABZJ_.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2132331034117370297">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>個人的に刺さったのが 「記憶には調べ直せないことだけ残す」という話で、 ㅤ 課題管理ツールとかにすでにある情報は写さず、 どこにあるかだけ残しておきます。 ㅤ 残すのはこの4種類：＝ ㅤ ① ユーザーからの指示（毎回の実行の最初に読む） ②</title>
+    <link>https://x.com/SuguruKun_ai/status/2132331019194007553</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132331019194007553</guid>
+    <pubDate>Mon, 14 Dec 2026 04:25:06 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>個人的に刺さったのが<br>「記憶には調べ直せないことだけ残す」という話で、<br>ㅤ<br>課題管理ツールとかにすでにある情報は写さず、<br>どこにあるかだけ残しておきます。<br>ㅤ<br>残すのはこの4種類：＝<br>ㅤ<br>① ユーザーからの指示（毎回の実行の最初に読む）<br>②</p><p><img src="https://pbs.twimg.com/media/HZePwyaaoAAQ8iD.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2132331019194007553">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Anthropicが公開した「24時間動くAIエージェントの作り方」ガイドが有益だった。知らせを貯める受信箱やタイマーから、記憶に残すべき4種類、さらには鍵をAIに持たせない権限の設計などセキュリティの話まで5つの項目で体系的に解説してくれてる。AIを常駐させて回したい人は全員…</title>
+    <link>https://x.com/SuguruKun_ai/status/2132331004337733687</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132331004337733687</guid>
+    <pubDate>Mon, 14 Dec 2026 04:25:02 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>Anthropicが公開した「24時間動くAIエージェントの作り方」ガイドが有益だった。知らせを貯める受信箱やタイマーから、記憶に残すべき4種類、さらには鍵をAIに持たせない権限の設計などセキュリティの話まで5つの項目で体系的に解説してくれてる。AIを常駐させて回したい人は全員読んだ方がいい👇🧵</p><p><img src="https://pbs.twimg.com/media/HZePvgMbUAAQ_7N.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZePvpqacAIYrZ3.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZePvzjagAApbvQ.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZePv70awAA8TTe.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2132331004337733687">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Codex Astra 6で企業サイトを作った時の流れはこちらにも書いてます：</title>
+    <link>https://x.com/SuguruKun_ai/status/2132303064082366871</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132303064082366871</guid>
+    <pubDate>Mon, 14 Dec 2026 02:34:01 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>Codex Astra 6で企業サイトを作った時の流れはこちらにも書いてます：</p><p><a href="https://x.com/SuguruKun_ai/status/2132303064082366871">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>できたサイトはこちらから触れます。スマホでも動きます！</title>
+    <link>https://x.com/SuguruKun_ai/status/2132303052468330874</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132303052468330874</guid>
+    <pubDate>Mon, 14 Dec 2026 02:33:58 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>できたサイトはこちらから触れます。スマホでも動きます！</p><p><a href="https://uravation.com/ai-flight/?utm_source=x&amp;utm_medium=social&amp;utm_campaign=ai_flight">uravation.com/ai-flight/?utm…</a></p><p><a href="https://x.com/SuguruKun_ai/status/2132303052468330874">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 AstraのCodexに、うちの会社のサイトを作ってもらったらかなり良かった！！ 正直本当にただ感想を何個か入力しただけでここまで来た... ㅤ ① まず会社のサイトを作ってもらう ② 「もっといい感じに、もっとすごく」で作り直し ③</title>
+    <link>https://x.com/SuguruKun_ai/status/2132303018859397300</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132303018859397300</guid>
+    <pubDate>Mon, 14 Dec 2026 02:33:50 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 AstraのCodexに、うちの会社のサイトを作ってもらったらかなり良かった！！<br>正直本当にただ感想を何個か入力しただけでここまで来た...<br>ㅤ<br>① まず会社のサイトを作ってもらう<br>② 「もっといい感じに、もっとすごく」で作り直し<br>③</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132302988098371584/img/uSSOu26vdtkBbGB_.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/SuguruKun_ai/status/2132303018859397300">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraを使うなら公式プロンプトガイドをまとめたこちらもオススメです：</title>
+    <link>https://x.com/SuguruKun_ai/status/2132050057444905293</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132050057444905293</guid>
+    <pubDate>Sun, 13 Dec 2026 09:48:39 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraを使うなら公式プロンプトガイドをまとめたこちらもオススメです：</p><p><a href="https://x.com/SuguruKun_ai/status/2132050057444905293">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>④ モデルを問わないなら無料で使えるAI APIを89社分まとめたGitHubの一覧があります ㅤ 「awesome-free-ai-apis」の中身： ・89社のうち82社はカード登録なし ・無料で使えるモデルは260種類以上 ・Claude Codeにそのままつなげる所が1…</title>
+    <link>https://x.com/SuguruKun_ai/status/2132050045361123725</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132050045361123725</guid>
+    <pubDate>Sun, 13 Dec 2026 09:48:37 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>④ モデルを問わないなら無料で使えるAI APIを89社分まとめたGitHubの一覧があります<br>ㅤ<br>「awesome-free-ai-apis」の中身：<br>・89社のうち82社はカード登録なし<br>・無料で使えるモデルは260種類以上<br>・Claude Codeにそのままつなげる所が10社<br>・上限に当たったら別の会社へ切り替える仕組みつき</p><p><img src="https://pbs.twimg.com/media/HZaQN8iaMAAvgB4.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2132050045361123725">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraをコスパよく試す方法4選： ㅤ ① OpenAIのTiboさんがProの1か月無料コード500個を配布してるのでとりあえずDMしておく ② ChatGPT Businessの1か月トライアル（5席まで） ③ Plus以上ならdotに任せるとCodexの…</title>
+    <link>https://x.com/SuguruKun_ai/status/2132049986825388305</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132049986825388305</guid>
+    <pubDate>Sun, 13 Dec 2026 09:48:23 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraをコスパよく試す方法4選：<br>ㅤ<br>① OpenAIのTiboさんがProの1か月無料コード500個を配布してるのでとりあえずDMしておく<br>② ChatGPT Businessの1か月トライアル（5席まで）<br>③ Plus以上ならdotに任せるとCodexの枠が減らなかったという報告あり<br>④ モデルを問わないなら無料のAI</p><p><img src="https://pbs.twimg.com/media/HZaQKFYakAAn0bq.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZaQKPQaUAANcdV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZaQKZAbQAA-7D_.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZaQKiuasAAVRDZ.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2132049986825388305">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>このMCPを使ったらもっとリアルになりました オススメ</title>
+    <link>https://x.com/SuguruKun_ai/status/2132019399867724146</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132019399867724146</guid>
+    <pubDate>Sun, 13 Dec 2026 07:46:50 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>このMCPを使ったらもっとリアルになりました<br>オススメ</p><p><a href="https://x.com/SuguruKun_ai/status/2132019399867724146">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraで渋谷版GTAを作った元の投稿はこちらです：</title>
+    <link>https://x.com/SuguruKun_ai/status/2132018802204508282</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132018802204508282</guid>
+    <pubDate>Sun, 13 Dec 2026 07:44:28 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraで渋谷版GTAを作った元の投稿はこちらです：</p><p><a href="https://x.com/SuguruKun_ai/status/2132018802204508282">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>こちらから使えます！</title>
+    <link>https://x.com/SuguruKun_ai/status/2132018790569582628</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132018790569582628</guid>
+    <pubDate>Sun, 13 Dec 2026 07:44:25 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>こちらから使えます！</p><p><a href="https://github.com/kanaworksai-hue/audio-studio-mcp">github.com/kanaworksai-hu…</a></p><p><a href="https://x.com/SuguruKun_ai/status/2132018790569582628">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「Audio Studio MCP」がかなり良い。Astara 6.3とかOpsu5.5とかでショート動画やゲームを作るなら絶対入れた方がいいです！オススメ ㅤ ・BGMも効果音も一文で頼める（日本語OK・1回で最大4候補） ・中身はStable Audio 3。クラウドもAP…</title>
+    <link>https://x.com/SuguruKun_ai/status/2132018761138057512</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2132018761138057512</guid>
+    <pubDate>Sun, 13 Dec 2026 07:44:18 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>「Audio Studio MCP」がかなり良い。Astara 6.3とかOpsu5.5とかでショート動画やゲームを作るなら絶対入れた方がいいです！オススメ<br>ㅤ<br>・BGMも効果音も一文で頼める（日本語OK・1回で最大4候補）<br>・中身はStable Audio 3。クラウドもAPIキーも要らず何度作っても無料<br>・Claude</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132018728258936832/img/C8QC7VJL0GZsMAV0.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/SuguruKun_ai/status/2132018761138057512">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ここから遊べます！ 多分遊んだ方が凄さ伝わると思います笑 他の車にアタックした時の挙動とかかなりすごいです</title>
+    <link>https://x.com/SuguruKun_ai/status/2131956135406236043</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131956135406236043</guid>
+    <pubDate>Sun, 13 Dec 2026 03:35:27 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>ここから遊べます！<br>多分遊んだ方が凄さ伝わると思います笑<br><br>他の車にアタックした時の挙動とかかなりすごいです</p><p><img src="https://pbs.twimg.com/media/HZY6ueXbwAA5wEY.jpg" alt=""></p><p><a href="https://sites.uravation.com/shibuya-afterglow/">sites.uravation.com/shibuya-afterg…</a></p><p><a href="https://x.com/SuguruKun_ai/status/2131956135406236043">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraの「Persistentモード」で渋谷版GTA作ってみた！ このモードにするかどうかで性能がかなり違う気がする。とてもオススメ。 ㅤ ・Codexの設定でPersistentモードをオンにする（最大24時間、試しては直すを続けるモード） ・「6時間かけ…</title>
+    <link>https://x.com/SuguruKun_ai/status/2131953259095204072</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131953259095204072</guid>
+    <pubDate>Sun, 13 Dec 2026 03:24:01 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraの「Persistentモード」で渋谷版GTA作ってみた！<br>このモードにするかどうかで性能がかなり違う気がする。とてもオススメ。<br>ㅤ<br>・Codexの設定でPersistentモードをオンにする（最大24時間、試しては直すを続けるモード）<br>・「6時間かけて、できる限り良い物に」と時間を書く</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2131953215507927041/img/BcopvcAuiC-Wjs-5.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraの公式プロンプトガイドの解説もオススメです：</title>
+    <link>https://x.com/SuguruKun_ai/status/2131696477596729478</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131696477596729478</guid>
+    <pubDate>Sat, 12 Dec 2026 10:23:39 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraの公式プロンプトガイドの解説もオススメです：</p><p><a href="https://x.com/SuguruKun_ai/status/2131696477596729478">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>使い方はこの3ステップです： ㅤ 1. {{ }}の所を埋める（{{STUDIO}}＝リポジトリ、道具はRemotion・After Effects・Lottieから1つ、{{RENDER_CMD}}＝書き出しのコマンド） 2. Codexの/modelでGPT-6.3 Ast…</title>
+    <link>https://x.com/SuguruKun_ai/status/2131696465139638562</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131696465139638562</guid>
+    <pubDate>Sat, 12 Dec 2026 10:23:36 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>使い方はこの3ステップです：<br>ㅤ<br>1. {{ }}の所を埋める（{{STUDIO}}＝リポジトリ、道具はRemotion・After Effects・Lottieから1つ、{{RENDER_CMD}}＝書き出しのコマンド）<br>2. Codexの/modelでGPT-6.3 Astraを選び、プロンプトを貼ってから「これを元にモーション動画のスタジオを組んで」と頼む<br>3.</p><p><img src="https://pbs.twimg.com/media/HZVOoz0a0AAaTRt.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2131696465139638562">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraでモーション動画を作るならこのプロンプトでめちゃくちゃレベルが上がったのでオススメ。 ①最初に絵コンテ（STORYBOARD. md）を書かせて、OKが出るまで止める ②動かす前に、方向性3つ×要のコマ3枚を静止画で出させて、人が1つ選ぶ</title>
+    <link>https://x.com/SuguruKun_ai/status/2131696412610248958</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131696412610248958</guid>
+    <pubDate>Sat, 12 Dec 2026 10:23:24 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraでモーション動画を作るならこのプロンプトでめちゃくちゃレベルが上がったのでオススメ。<br><br>①最初に絵コンテ（STORYBOARD. md）を書かせて、OKが出るまで止める<br>②動かす前に、方向性3つ×要のコマ3枚を静止画で出させて、人が1つ選ぶ</p><p><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/SuguruKun_ai/status/2131696412610248958">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>てかこれ、使ってますが persistent がかなりすごいですね これあるかないかで大きめなタスクは別モデルと思うほどレベルが違います あとでこれはまた成果物ポストします！</title>
+    <link>https://x.com/SuguruKun_ai/status/2131659829697757230</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131659829697757230</guid>
+    <pubDate>Sat, 12 Dec 2026 07:58:02 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>てかこれ、使ってますが<br>persistent がかなりすごいですね<br><br>これあるかないかで大きめなタスクは別モデルと思うほどレベルが違います<br><br>あとでこれはまた成果物ポストします！</p><p><a href="https://x.com/SuguruKun_ai/status/2131659829697757230">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>前のGPT-6 Astra版の解説はこちらです。並べると違いがよく分かります：</title>
+    <link>https://x.com/SuguruKun_ai/status/2131645445911028007</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131645445911028007</guid>
+    <pubDate>Sat, 12 Dec 2026 07:00:53 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>前のGPT-6 Astra版の解説はこちらです。並べると違いがよく分かります：</p><p><a href="https://x.com/SuguruKun_ai/status/2131645445911028007">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>8. APIの新機能3つ ㅤ ガイドの冒頭で紹介されている新機能はこちらです： ㅤ ・Persistentモード：1で書いた、1つの依頼に最大24時間かけるモード（CodexとResponses API） ・音声の理解：文字起こしなしで直接聞き取り、声の調子の変化や背景の音まで…</title>
+    <link>https://x.com/SuguruKun_ai/status/2131645406652281302</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131645406652281302</guid>
+    <pubDate>Sat, 12 Dec 2026 07:00:43 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>8. APIの新機能3つ<br>ㅤ<br>ガイドの冒頭で紹介されている新機能はこちらです：<br>ㅤ<br>・Persistentモード：1で書いた、1つの依頼に最大24時間かけるモード（CodexとResponses API）<br>・音声の理解：文字起こしなしで直接聞き取り、声の調子の変化や背景の音まで拾う</p><p><img src="https://pbs.twimg.com/media/HZUgM0cb0AAp-zP.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2131645406652281302">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>7. コードで作るアニメのコツ ㅤ 押さえるポイントはこの3つです： ・どう動くかを言葉で書く ・WebGLやBlenderなどの制作ツールは「例」として伝え、必須にしない ・書き出した映像を見られるなら、コマとコマの間の動きを確かめさせる（次の一歩まで足が地面に着いたままか、…</title>
+    <link>https://x.com/SuguruKun_ai/status/2131645390403551671</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131645390403551671</guid>
+    <pubDate>Sat, 12 Dec 2026 07:00:39 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>7. コードで作るアニメのコツ<br>ㅤ<br>押さえるポイントはこの3つです：<br>・どう動くかを言葉で書く<br>・WebGLやBlenderなどの制作ツールは「例」として伝え、必須にしない<br>・書き出した映像を見られるなら、コマとコマの間の動きを確かめさせる（次の一歩まで足が地面に着いたままか、など）</p><p><img src="https://pbs.twimg.com/media/HZUgL8eaMAAq1XS.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2131645390403551671">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAIがひっそり公開した 「GPT-6.3 Astraプロンプトガイド」が有益すぎた。 ㅤ 新しいPersistentモードから、Codexのシステムプロンプトの指示文まで載ってます： ㅤ ①Persistentモードで1つのタスクに最大24時間かけさせる ②反論されたら…</title>
+    <link>https://x.com/SuguruKun_ai/status/2131645282484150643</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2131645282484150643</guid>
+    <pubDate>Sat, 12 Dec 2026 07:00:14 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>OpenAIがひっそり公開した<br>「GPT-6.3 Astraプロンプトガイド」が有益すぎた。<br>ㅤ<br>新しいPersistentモードから、Codexのシステムプロンプトの指示文まで載ってます：<br>ㅤ<br>①Persistentモードで1つのタスクに最大24時間かけさせる<br>②反論されたら中身で判断する</p><p><img src="https://pbs.twimg.com/media/HZUgFmTacAATtQa.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2131645282484150643">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Codeで3Dのサイトを作るやり方はこちらにまとめています：</title>
+    <link>https://x.com/SuguruKun_ai/status/2129601880988975326</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2129601880988975326</guid>
+    <pubDate>Sun, 06 Dec 2026 15:40:29 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>Claude Codeで3Dのサイトを作るやり方はこちらにまとめています：</p><p><a href="https://x.com/SuguruKun_ai/status/2129601880988975326">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>PCのブラウザでそのまま遊べます（WASDで移動・Eで会話・Mで海図）： ㅤ ちなみにSonnet 5.6はまだ公式の発表がなく、Claude CodeでSonnet 5.5を選んだ一部の人に新しいモデルが流れていると言われている状況です。 ㅤ 個人的に、Sonnet 5.5は…</title>
+    <link>https://x.com/SuguruKun_ai/status/2129601868401930486</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2129601868401930486</guid>
+    <pubDate>Sun, 06 Dec 2026 15:40:26 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>PCのブラウザでそのまま遊べます（WASDで移動・Eで会話・Mで海図）：<br><br>ㅤ<br>ちなみにSonnet 5.6はまだ公式の発表がなく、Claude CodeでSonnet 5.5を選んだ一部の人に新しいモデルが流れていると言われている状況です。<br>ㅤ<br>個人的に、Sonnet 5.5は3Dやゲームを作らせるとFable</p><p><img src="https://pbs.twimg.com/media/HY3dnQRa0AEu825.jpg" alt=""></p><p><a href="https://brickflag.dummerspast39.chatgpt.site/">brickflag.dummerspast39.chatgpt.site</a></p><p><a href="https://x.com/SuguruKun_ai/status/2129601868401930486">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>未発表の「Sonnet 5.6」が3時間で作ったというオープンワールドゲーム、プレイしたらわかるけど、これやばい、、、 ・ブラウザだけで動き、3Dモデルも絵も音もすべてコードで生成 ・船で海に出て、島を自由に探索できる ・街の住人と話してクエストを進められる</title>
+    <link>https://x.com/SuguruKun_ai/status/2129601850269966714</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2129601850269966714</guid>
+    <pubDate>Sun, 06 Dec 2026 15:40:21 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>未発表の「Sonnet 5.6」が3時間で作ったというオープンワールドゲーム、プレイしたらわかるけど、これやばい、、、<br><br>・ブラウザだけで動き、3Dモデルも絵も音もすべてコードで生成<br>・船で海に出て、島を自由に探索できる<br>・街の住人と話してクエストを進められる</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2129532481242079235/img/Nlj15WKq-ohWOcmf.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/SuguruKun_ai/status/2129601850269966714">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>投票ページはこちらです（12/6（日）締切）： ㅤ 1枚目が実際の入力画面です。迷いやすいのは赤枠の2か所、ISBNの欄と推薦部門だけです（2枚目に締切と冊数の条件があります）</title>
+    <link>https://x.com/SuguruKun_ai/status/2128806819225329742</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2128806819225329742</guid>
+    <pubDate>Fri, 04 Dec 2026 11:01:11 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>投票ページはこちらです（12/6（日）締切）：<br><br>ㅤ<br>1枚目が実際の入力画面です。迷いやすいのは赤枠の2か所、ISBNの欄と推薦部門だけです（2枚目に締切と冊数の条件があります）</p><p><img src="https://pbs.twimg.com/media/HYsKhOMaEAAlAGq.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HYsKhX6bsAEgMZw.jpg" alt=""></p><p><a href="https://www.shoeisha.co.jp/campaign/award/vote/">shoeisha.co.jp/campaign/award…</a></p><p><a href="https://x.com/SuguruKun_ai/status/2128806819225329742">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>12/6（日）まで！『Claude仕事術』を読んでくれた方、1票もらえると嬉しいです ㅤ 「ITエンジニア本大賞2027」のWeb投票、やり方は4つだけです： ㅤ ① 投票ページの「ISBNを入力して選択」に4815645304を入れて「選択」 ② 出てきた『Claude仕事術…</title>
+    <link>https://x.com/SuguruKun_ai/status/2128806801063948542</link>
+    <guid isPermaLink="true">https://x.com/SuguruKun_ai/status/2128806801063948542</guid>
+    <pubDate>Fri, 04 Dec 2026 11:01:07 +0000</pubDate>
+    <dc:creator>@SuguruKun_ai</dc:creator>
+    <description><![CDATA[<p>12/6（日）まで！『Claude仕事術』を読んでくれた方、1票もらえると嬉しいです<br>ㅤ<br>「ITエンジニア本大賞2027」のWeb投票、やり方は4つだけです：<br>ㅤ<br>① 投票ページの「ISBNを入力して選択」に4815645304を入れて「選択」<br>② 出てきた『Claude仕事術』の推薦部門を「ビジネス書」に（コメントは任意）</p><p><img src="https://pbs.twimg.com/media/HYsKgLLaQAAfEFJ.jpg" alt=""></p><p><a href="https://x.com/SuguruKun_ai/status/2128806801063948542">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>

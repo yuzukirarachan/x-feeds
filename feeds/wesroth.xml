@@ -1,20 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @WesRoth</title>
-  <link>https://x.com/WesRoth</link>
+  <title>X: @wesroth</title>
+  <link>https://x.com/wesroth</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/wesroth.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @WesRoth on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 07:15:57 +0000</lastBuildDate>
+  <description>Posts from @wesroth on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 07:19:47 +0000</lastBuildDate>
   <language>ja</language>
-  <item>
-    <title>Here is something I’d happily hand over to my AI agent: “move my hotel stay back a week, but first check whether I’ll lose my rate.” Mindtr…</title>
-    <link>https://x.com/WesRoth/status/2135501775344116141</link>
-    <guid isPermaLink="true">https://x.com/WesRoth/status/2135501775344116141</guid>
-    <pubDate>Tue, 22 Dec 2026 22:24:33 +0000</pubDate>
-    <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>Here is something I’d happily hand over to my AI agent:<br><br>“move my hotel stay back a week, but first check whether I’ll lose my rate.”<br><br>Mindtrip goes to the hotel’s site, compares cash vs. points, and works through the change in your own account.<br><br>When the hotel asks for a login</p><p>訳: これは、自分のAIエージェントに喜んで任せられる仕事です：<br><br>「ホテルの宿泊日を1週間後ろにずらして。でも、その前に今の料金が維持できるか確認して。」<br><br>Mindtripはホテルのサイトにアクセスし、現金払いとポイント払いを比較して、あなたのアカウントで予約変更の手続きを進めます。<br><br>ホテルがログインコードを求めてきたら、iPhoneで入力すれば、エージェントが中断したところから再開します。<br><br>新しい日程が割に合わないことが分かっても大丈夫。最終的にあなたが承認しない限り、何も変わりません。<br><br>料金が表示され、あなたがゴーサインを出すまでは、予約はそのまま残ります。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135497766264778752/img/SViJ-G2ZaJINO5Q3.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/WesRoth/status/2135501775344116141">Xで見る</a></p>]]></description>
-  </item>
   <item>
     <title>Boris and software's "Singularity Moment"</title>
     <link>https://x.com/WesRoth/status/2135163186106282357</link>
@@ -93,7 +85,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134770348654756327</guid>
     <pubDate>Sun, 20 Dec 2026 21:58:07 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>this would make a lot more sense if they used humans as compute, not as a battery<br><br>but this was a lot easier for people to understand back in 1999</p><p><a href="https://x.com/WesRoth/status/2134770348654756327">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>this would make a lot more sense if they used humans as compute, not as a battery<br><br>but this was a lot easier for people to understand back in 1999</p><p>訳: 人間をバッテリーとしてではなく、計算資源として使っていたら、もっと筋が通るのに<br><br>でも、1999年当時は、こう描いたほうが人々にはずっとわかりやすかったんだよね</p><p><a href="https://x.com/WesRoth/status/2134770348654756327">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>wild take "it's not solved until the beauracracy catches up" no, that's not how any of this works the baby is not born when the birth certi…</title>
@@ -101,7 +93,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134767626366927000</guid>
     <pubDate>Sun, 20 Dec 2026 21:47:18 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>wild take<br><br>"it's not solved until the beauracracy catches up"<br><br>no, that's not how any of this works <br><br>the baby is not born when the birth certificate is issued<br><br>a person doesnt die when the coroner signs the report<br><br>a crime isn't committed when the verdict is read<br><br>it's solved</p><p><a href="https://x.com/WesRoth/status/2134767626366927000">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>wild take<br><br>"it's not solved until the beauracracy catches up"<br><br>no, that's not how any of this works <br><br>the baby is not born when the birth certificate is issued<br><br>a person doesnt die when the coroner signs the report<br><br>a crime isn't committed when the verdict is read<br><br>it's solved</p><p>訳: とんでもない意見<br><br>「官僚の手続きが追いつくまで、解決したことにはならない」<br><br>いや、そんな理屈はどこにも通用しない<br><br>出生証明書が発行されたからといって、赤ちゃんが生まれたわけじゃない<br><br>検視官が報告書に署名したからといって、人が亡くなったわけじゃない<br><br>判決が読み上げられたからといって、犯罪が起きたわけじゃない<br><br>解決した時点で解決したんだ。あとは賞金を受け取るための手続きにすぎない<br><br>しかも、彼らは賞金を請求しようとしてすらいない<br><br>EUの人たちは、書類を提出することの重要性を異常に重視しているように見える<br><br>@initjean に失礼な言い方をするつもりはないけど、文化の違いなのかもしれないけど、これ、文字どおり @compliantvc みたいに読める<br><br>（念のため言うと、@compliantvc はパロディアカウントだ）</p><p><a href="https://x.com/WesRoth/status/2134767626366927000">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>AI now has 50% on Millennium Prize Bench Up from 33% Humans were stuck at 14% for a loooong time</title>
@@ -109,7 +101,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134760495769129003</guid>
     <pubDate>Sun, 20 Dec 2026 21:18:58 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>AI now has 50% on Millennium Prize Bench<br><br>Up from 33%<br><br>Humans were stuck at 14% for a loooong time</p><p><a href="https://x.com/WesRoth/status/2134760495769129003">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>AI now has 50% on Millennium Prize Bench<br><br>Up from 33%<br><br>Humans were stuck at 14% for a loooong time</p><p>訳: AIがミレニアム賞問題のベンチマークで50%を達成<br><br>33%から上昇<br><br>人間は長いこと14%で頭打ちだった</p><p><a href="https://x.com/WesRoth/status/2134760495769129003">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>I'm sure this is 100% organic lol also, no one goes "off-script" when a large number of politicians, actors and media outlets all say the s…</title>
@@ -117,7 +109,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134758246082912389</guid>
     <pubDate>Sun, 20 Dec 2026 21:10:02 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>I'm sure this is 100% organic lol<br><br>also, no one goes "off-script"<br><br>when a large number of politicians, actors and media outlets all say the same exact thing, the are *exactly* "on script"</p><p><img src="https://pbs.twimg.com/media/HaAvT21bkAAomyh.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134758246082912389">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I'm sure this is 100% organic lol<br><br>also, no one goes "off-script"<br><br>when a large number of politicians, actors and media outlets all say the same exact thing, the are *exactly* "on script"</p><p>訳: これ、100%オーガニックなのは間違いないよね笑<br><br>それに、誰も「台本から外れる」なんてことはしない<br><br>大勢の政治家や俳優、メディアが全員まったく同じことを言うとき、彼らはまさに「台本どおり」に動いている</p><p><img src="https://pbs.twimg.com/media/HaAvT21bkAAomyh.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134758246082912389">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Apple seems to be collecting whatever person info it can about you using your own device there doesn't seem to be a way to prevent this</title>
@@ -125,7 +117,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134754337066987940</guid>
     <pubDate>Sun, 20 Dec 2026 20:54:30 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>Apple seems to be collecting whatever person info it can about you using your own device<br><br>there doesn't seem to be a way to prevent this</p><p><a href="https://x.com/WesRoth/status/2134754337066987940">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Apple seems to be collecting whatever person info it can about you using your own device<br><br>there doesn't seem to be a way to prevent this</p><p>訳: Appleは、あなたのデバイスを使って、あなたに関するあらゆる個人情報を収集しているようだ<br><br>これを防ぐ方法はないようだ</p><p><a href="https://x.com/WesRoth/status/2134754337066987940">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>300 mathematicians signed a paper today to "boycott" Levent Alpöge 100 years ago a book was released called "One Hundred Authors Against Ei…</title>
@@ -133,7 +125,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134176100255424560</guid>
     <pubDate>Sat, 19 Dec 2026 06:36:48 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>300 mathematicians signed a paper today to "boycott" Levent Alpöge<br><br>100 years ago a book was released called "One Hundred Authors Against Einstein"<br><br>that book had the names of 1 genius and 100 fools<br><br>the signed paper today has the names of 1 genius and 300 fools<br><br>everyone knows</p><p><img src="https://pbs.twimg.com/media/HZ4ZW0-bwAAOzoE.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134176100255424560">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>300 mathematicians signed a paper today to "boycott" Levent Alpöge<br><br>100 years ago a book was released called "One Hundred Authors Against Einstein"<br><br>that book had the names of 1 genius and 100 fools<br><br>the signed paper today has the names of 1 genius and 300 fools<br><br>everyone knows</p><p>訳: 今日、数学者300人が「ボイコット」を表明する文書に署名した。対象はLevent Alpöge<br><br>100年前に『アインシュタインに反対する100人の著者』という本が出版された<br><br>その本には、1人の天才と100人の愚か者の名前が載っていた<br><br>今日署名された文書には、1人の天才と300人の愚か者の名前が載っている<br><br>誰もが「アインシュタイン」という名前を知っているが、彼に反対した間抜けたちの名前を知っている人はいない<br><br>では、今日はどうなると思う？<br><br>まったく同じことが起きる<br><br>Leventは、その功績によって歴史書に名を残す<br><br>名もなき300人のバカどもは、脚注に載るだけだ</p><p><img src="https://pbs.twimg.com/media/HZ4ZW0-bwAAOzoE.jpg" alt=""></p><p><a href="https://x.com/WesRoth/status/2134176100255424560">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>more JEPA rumors when you hear them, just do a 360 turn and walk away</title>
@@ -141,7 +133,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134019295797748186</guid>
     <pubDate>Fri, 18 Dec 2026 20:13:42 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>more JEPA rumors<br><br>when you hear them, just do a 360 turn and walk away</p><p><a href="https://x.com/WesRoth/status/2134019295797748186">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>more JEPA rumors<br><br>when you hear them, just do a 360 turn and walk away</p><p>訳: またJEPAの噂<br><br>そんな噂を聞いたら、くるっと360度回って立ち去って</p><p><a href="https://x.com/WesRoth/status/2134019295797748186">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>I'm in</title>
@@ -149,7 +141,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2134018580157194551</guid>
     <pubDate>Fri, 18 Dec 2026 20:10:52 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>I'm in</p><p><a href="https://x.com/WesRoth/status/2134018580157194551">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I'm in</p><p>訳: 参加する</p><p><a href="https://x.com/WesRoth/status/2134018580157194551">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>on pausing AI and banning Germans:</title>
@@ -157,7 +149,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2133968236756828462</guid>
     <pubDate>Fri, 18 Dec 2026 16:50:49 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>on pausing AI and banning Germans:</p><p><a href="https://x.com/WesRoth/status/2133968236756828462">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>on pausing AI and banning Germans:</p><p>訳: AIの一時停止とドイツ人の禁止について：</p><p><a href="https://x.com/WesRoth/status/2133968236756828462">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>OpenAI has reportedly pushed back the launch of its first AI speaker from February to March or April 2027 at the earliest. The device is ex…</title>
@@ -165,7 +157,7 @@
     <guid isPermaLink="true">https://x.com/WesRoth/status/2133940351891284343</guid>
     <pubDate>Fri, 18 Dec 2026 15:00:01 +0000</pubDate>
     <dc:creator>@WesRoth</dc:creator>
-    <description><![CDATA[<p>OpenAI has reportedly pushed back the launch of its first AI speaker from February to March or April 2027 at the earliest.<br><br>The device is expected to feature a donut-shaped design, no screen and a price tag exceeding $300.</p><p><img src="https://pbs.twimg.com/media/HZxoemZbAAA-Pjk.png" alt=""></p><p><a href="https://x.com/WesRoth/status/2133940351891284343">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>OpenAI has reportedly pushed back the launch of its first AI speaker from February to March or April 2027 at the earliest.<br><br>The device is expected to feature a donut-shaped design, no screen and a price tag exceeding $300.</p><p>訳: OpenAIは、初のAIスピーカーの発売を2月から2027年3月または4月以降に延期したと報じられている。<br><br>このデバイスは、ドーナツ型のデザインで、画面はなく、価格は300ドルを超えるとみられている。</p><p><img src="https://pbs.twimg.com/media/HZxoemZbAAA-Pjk.png" alt=""></p><p><a href="https://x.com/WesRoth/status/2133940351891284343">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>[投稿]</title>
