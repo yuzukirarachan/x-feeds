@@ -5,8 +5,104 @@
   <link>https://x.com/yugen_matuni</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/yugen_matuni.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @yugen_matuni on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 10:10:32 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:13:41 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>本当にリセット来た！ 12月26日 6:00！！</title>
+    <link>https://x.com/yugen_matuni/status/2136555972248367453</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136555972248367453</guid>
+    <pubDate>Fri, 25 Dec 2026 20:13:33 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>本当にリセット来た！<br>12月26日 6:00！！</p><p><a href="https://x.com/yugen_matuni/status/2136555972248367453">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>リセチケ！ リセチケ！！</title>
+    <link>https://x.com/yugen_matuni/status/2136550032367329689</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136550032367329689</guid>
+    <pubDate>Fri, 25 Dec 2026 19:49:57 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>リセチケ！<br>リセチケ！！</p><p><a href="https://x.com/yugen_matuni/status/2136550032367329689">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ぶっちゃけやりたいことできるならMuseでもGrokbotでもなんでもよく、私のやりたいことの大半はMuseではできないので、言うほど使わないのよなぁ。 世の中の変化もそりゃああるだろうけど、そんなことより今自分の為したいことがそれでできているか、に焦点がいってしまうので。 人…</title>
+    <link>https://x.com/yugen_matuni/status/2136525696998736367</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136525696998736367</guid>
+    <pubDate>Fri, 25 Dec 2026 18:13:15 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>ぶっちゃけやりたいことできるならMuseでもGrokbotでもなんでもよく、私のやりたいことの大半はMuseではできないので、言うほど使わないのよなぁ。<br><br>世の中の変化もそりゃああるだろうけど、そんなことより今自分の為したいことがそれでできているか、に焦点がいってしまうので。<br><br>人それぞれっす。</p><p><a href="https://x.com/yugen_matuni/status/2136525696998736367">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @bcherny: @miolamio Just finished a new batch of takuan (radish pickles). One is just salt, the other is yuzu-dashi. Excited to taste it…</title>
+    <link>https://x.com/bcherny/status/2136518220182077653</link>
+    <guid isPermaLink="true">https://x.com/bcherny/status/2136518220182077653</guid>
+    <pubDate>Fri, 25 Dec 2026 17:43:32 +0000</pubDate>
+    <dc:creator>@bcherny</dc:creator>
+    <description><![CDATA[<p>@miolamio Just finished a new batch of takuan (radish pickles). One is just salt, the other is yuzu-dashi. Excited to taste it in a month or two!</p><p>訳: たくあん（大根の漬物）を新しく一括作ったところ。一つは塩だけ、もう一つは柚子だし。1〜2ヶ月後に味見するのが楽しみ！</p><p><img src="https://pbs.twimg.com/media/HaZv_2nbwAEOZjv.jpg" alt=""></p><p><a href="https://x.com/bcherny/status/2136518220182077653">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>リセチケは？？？</title>
+    <link>https://x.com/yugen_matuni/status/2136513397869142087</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136513397869142087</guid>
+    <pubDate>Fri, 25 Dec 2026 17:24:23 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>リセチケは？？？</p><p><a href="https://x.com/yugen_matuni/status/2136513397869142087">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @elonmusk: To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k G…</title>
+    <link>https://x.com/elonmusk/status/2136508265571721228</link>
+    <guid isPermaLink="true">https://x.com/elonmusk/status/2136508265571721228</guid>
+    <pubDate>Fri, 25 Dec 2026 17:03:59 +0000</pubDate>
+    <dc:creator>@elonmusk</dc:creator>
+    <description><![CDATA[<p>To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. <br><br>With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had</p><p>訳: はっきり言っておくと、今やSpaceXは220k台のGB300で、トークン数の学習範囲が約130兆トークンの3.6兆パラメータのループ型（k=2）モデルを、わずか約20日で学習できるようになったという意味です。第一原理に基づいて構築したC/C++スタックの効率の高さが実を結んでいます。<br><br>約45k台のGPUを超えてスケールできず、ほかにも多くの問題を抱えていた、扱いにくい旧来のJAXスタックを使っていたら、6か月以上かかっていたでしょう！</p><p><a href="https://x.com/elonmusk/status/2136508265571721228">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>作成中のロボゲーでの海の上での戦闘です。 大量にステージも作成中で（シューティングゲーで作った素材そのまま流用）、他にも森林や砂漠、宇宙空間など盛りだくさん！ 特に水の表現とかはさらにブラッシュアップしていきたいですね！ モーションも武装も増やしていきたい。 やりたいこと一杯だ！</title>
+    <link>https://x.com/yugen_matuni/status/2136497093753901460</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136497093753901460</guid>
+    <pubDate>Fri, 25 Dec 2026 16:19:36 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>作成中のロボゲーでの海の上での戦闘です。<br>大量にステージも作成中で（シューティングゲーで作った素材そのまま流用）、他にも森林や砂漠、宇宙空間など盛りだくさん！<br><br>特に水の表現とかはさらにブラッシュアップしていきたいですね！<br>モーションも武装も増やしていきたい。<br>やりたいこと一杯だ！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136496919769931776/img/mkVLR4QdEx05N12P.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/yugen_matuni/status/2136497093753901460">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ちなみにこれは機体のモデルはTripoです。 わざわざAgentで機体ゼロから組むよりも、Tripoから生成してそれを磨く方が遥かに安く&amp;amp;早くゲームに組み込めたので、戦闘機やロボは余程中身をゼロから精密に組みたいとかないとゼロからは作らないかなぁ。</title>
+    <link>https://x.com/yugen_matuni/status/2136490565172900071</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136490565172900071</guid>
+    <pubDate>Fri, 25 Dec 2026 15:53:39 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>ちなみにこれは機体のモデルはTripoです。<br><br>わざわざAgentで機体ゼロから組むよりも、Tripoから生成してそれを磨く方が遥かに安く&amp;amp;早くゲームに組み込めたので、戦闘機やロボは余程中身をゼロから精密に組みたいとかないとゼロからは作らないかなぁ。</p><p><a href="https://x.com/yugen_matuni/status/2136490565172900071">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @birdabo: i think Elon and SpaceXSI should open source the 1.7T model that was supposed to be Grok 4.8 would genuinely shake up the open…</title>
+    <link>https://x.com/birdabo/status/2136488793125646484</link>
+    <guid isPermaLink="true">https://x.com/birdabo/status/2136488793125646484</guid>
+    <pubDate>Fri, 25 Dec 2026 15:46:36 +0000</pubDate>
+    <dc:creator>@birdabo</dc:creator>
+    <description><![CDATA[<p>i think Elon and SpaceXSI should open source the 1.7T model that was supposed to be Grok 4.8 <br><br>would genuinely shake up the open-weight game and make a great Christmas present.</p><p>訳: ElonとSpaceXSIは、Grok 4.8になるはずだった1.7Tモデルをオープンソースにすべきだと思う。<br><br>本当にオープンウェイトの世界に大きな波を起こして、最高のクリスマスプレゼントになるだろう。</p><p><a href="https://x.com/birdabo/status/2136488793125646484">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>実際にロボゲーの戦闘シーンを撮ってみました！ 音など諸々ブラッシュアップしますので仮置きで。 AstraオーケストレーターのOpus実装です！ 鍔迫り合いや回避ターン、ファンネルライクな武装などを盛り込んでおります！ かっこいい！</title>
+    <link>https://x.com/yugen_matuni/status/2136480312284823985</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136480312284823985</guid>
+    <pubDate>Fri, 25 Dec 2026 15:12:54 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>実際にロボゲーの戦闘シーンを撮ってみました！<br>音など諸々ブラッシュアップしますので仮置きで。<br>AstraオーケストレーターのOpus実装です！<br><br>鍔迫り合いや回避ターン、ファンネルライクな武装などを盛り込んでおります！<br>かっこいい！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136479621646544898/img/g9L3JGodngIo22qa.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/yugen_matuni/status/2136480312284823985">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>クリスマス直後にGrok4.8が来てくれるというので、今日明日には来そうですな。 今出すということは少なくとも〜Neonクラスじゃないと見向きもされない気しかしないので、Grok Bot強化のためにも期待期待。</title>
+    <link>https://x.com/yugen_matuni/status/2136478273492427001</link>
+    <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136478273492427001</guid>
+    <pubDate>Fri, 25 Dec 2026 15:04:48 +0000</pubDate>
+    <dc:creator>@yugen_matuni</dc:creator>
+    <description><![CDATA[<p>クリスマス直後にGrok4.8が来てくれるというので、今日明日には来そうですな。<br><br>今出すということは少なくとも〜Neonクラスじゃないと見向きもされない気しかしないので、Grok Bot強化のためにも期待期待。</p><p><a href="https://x.com/yugen_matuni/status/2136478273492427001">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @birdabo: a frontier beta model from SpaceXSI is coming very soon. the finished Grok 4.8 and Grok 4.9 might even drop at the same time n…</title>
+    <link>https://x.com/birdabo/status/2136464809596190746</link>
+    <guid isPermaLink="true">https://x.com/birdabo/status/2136464809596190746</guid>
+    <pubDate>Fri, 25 Dec 2026 14:11:18 +0000</pubDate>
+    <dc:creator>@birdabo</dc:creator>
+    <description><![CDATA[<p>a frontier beta model from SpaceXSI is coming very soon. <br><br>the finished Grok 4.8 and Grok 4.9 might even drop at the same time next month. <br><br>can’t wait!</p><p>訳: SpaceXSIのフロンティアβモデルが、もうすぐ登場します。<br><br>完成版のGrok 4.8とGrok 4.9は、来月に同時に登場するかもしれません。<br><br>待ちきれない！</p><p><img src="https://pbs.twimg.com/media/HaY_a0GbYAAFWhs.jpg" alt=""></p><p><a href="https://x.com/birdabo/status/2136464809596190746">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>シューティングゲームのノウハウやマップを流用して、ロボゲーも作成しています！ 自作のロボ、マップ、VFXを組み合わせるの最高に楽しいですね！ ハーネスがやっと効き始めて嬉しい限り。</title>
     <link>https://x.com/yugen_matuni/status/2136384765922312605</link>
@@ -32,6 +128,22 @@
     <description><![CDATA[<p>- ̗̀ ❤️ 煩悩マシュマロ2026 💜  ̖́-<br><br>12/28 20時から今年もやるわヨ😸✌️<br>ヴィヴィとキョーコがゲストで来ます🔥<br><br>✅煩悩大大大募集中です✦<br><br>※108個使うのでたっぷり募集中!!</p><p><img src="https://pbs.twimg.com/media/HaUtvt1acAA5gqs.jpg" alt=""></p><p><a href="https://marshmallow-qa.com/nekomataokayu?t=LyB4Pr&amp;utm_medium=url_text&amp;utm_source=promotion">marshmallow-qa.com/nekomataokayu?…</a></p><p><a href="https://x.com/nekomataokayu/status/2136361448830083565">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>RT @GameMakersJP: 「OpenCode」の開発元が新たなプログラミング言語「Blood」を公開 ガベージコレクションを使わず、Rustと同じく「所有権」でメモリを管理。変更差分のみをテストする仕組みにより待ち時間を減らす</title>
+    <link>https://x.com/GameMakersJP/status/2136356270802346280</link>
+    <guid isPermaLink="true">https://x.com/GameMakersJP/status/2136356270802346280</guid>
+    <pubDate>Fri, 25 Dec 2026 07:00:01 +0000</pubDate>
+    <dc:creator>@GameMakersJP</dc:creator>
+    <description><![CDATA[<p>「OpenCode」の開発元が新たなプログラミング言語「Blood」を公開<br><br><br>ガベージコレクションを使わず、Rustと同じく「所有権」でメモリを管理。変更差分のみをテストする仕組みにより待ち時間を減らす</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136309676489035778/img/ev6lnLsEFfYp93OE.jpg" alt=""></p><p>[動画]</p><p><a href="https://gamemakers.jp/article/2026_12_25_155332/">gamemakers.jp/article/2026_1…</a></p><p><a href="https://x.com/GameMakersJP/status/2136356270802346280">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @YoleoAndGames: 🚨SQUARE ENIX AHORA DESARROLLARÁ MÁS RÁPIDO VIDEOJUEGOS COMO DRAGON QUEST XII🚨 Según informa Game Spark, Square Enix Está…</title>
+    <link>https://x.com/YoleoAndGames/status/2136346452121043289</link>
+    <guid isPermaLink="true">https://x.com/YoleoAndGames/status/2136346452121043289</guid>
+    <pubDate>Fri, 25 Dec 2026 06:21:00 +0000</pubDate>
+    <dc:creator>@YoleoAndGames</dc:creator>
+    <description><![CDATA[<p>🚨SQUARE ENIX AHORA DESARROLLARÁ MÁS RÁPIDO VIDEOJUEGOS COMO DRAGON QUEST XII🚨<br><br>Según informa Game Spark, Square Enix Está automatizado tareas en videojuegos con IA basada en una versión preliminar de las pruebas de control de calidad con tecnología Google Gemini en Google</p><p>訳: 🚨スクウェア・エニックスが今後、ドラゴンクエストXIIのようなゲームをより速く開発する🚨<br><br>Game Sparkによると、スクウェア・エニックスは、Google Cloud上のGoogle Geminiを活用した品質管理テストの予備版を基に、ゲーム開発の作業をAIで自動化している。<br><br>このAIは、ゲーム内でプレイヤーが行動したあとに生じる結果を自動化する 😯：ゲーム内で行う行動とその後に起こる結果を自動化する。<br><br>▪️ これにより、ドラゴンクエストXII いにしえの竜の伝承のようなゲームの開発期間を短縮できる。<br><br>スクウェア・エニックスのゲームがもっと早く発売されることを望みますか？</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136265287624228865/img/kNPsIZy7btIHJhNZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/YoleoAndGames/status/2136346452121043289">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>RT @UN_NERV: 【NHKニュース速報 13:34】 マイナポータル 個人情報漏えいの可能性 不正アクセスでマイナンバー含む約３０万人分</title>
     <link>https://x.com/UN_NERV/status/2136319829825228837</link>
     <guid isPermaLink="true">https://x.com/UN_NERV/status/2136319829825228837</guid>
@@ -40,12 +152,28 @@
     <description><![CDATA[<p>【NHKニュース速報 13:34】<br>マイナポータル　個人情報漏えいの可能性<br>不正アクセスでマイナンバー含む約３０万人分</p><p><a href="https://x.com/UN_NERV/status/2136319829825228837">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>RT @ichijouririka: 🎄莉々華の公式MMD公開🎄 ぜひ様々なクリエイティブに使ってもらえたら嬉しいです！！✨ MMDホロライブ（全体のリンク集） 莉々華のMMDの詳細はこちら（モデルダウンロード先）</title>
+    <link>https://x.com/ichijouririka/status/2136301222407839847</link>
+    <guid isPermaLink="true">https://x.com/ichijouririka/status/2136301222407839847</guid>
+    <pubDate>Fri, 25 Dec 2026 03:21:16 +0000</pubDate>
+    <dc:creator>@ichijouririka</dc:creator>
+    <description><![CDATA[<p>🎄莉々華の公式MMD公開🎄<br>ぜひ様々なクリエイティブに使ってもらえたら嬉しいです！！✨<br><br>MMDホロライブ（全体のリンク集）<br><br>莉々華のMMDの詳細はこちら（モデルダウンロード先）</p><p><a href="https://www.mmd.hololive.tv/">mmd.hololive.tv</a></p><p><a href="https://x.com/ichijouririka/status/2136301222407839847">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>元々作っていたシューティングゲームをさらに改良して、同じ素材でレースゲームやシューティングゲームにもなるようなものを作っています！ 明確な意図を持ってやるとOpusは結構じゃじゃ馬なので、AstraをオーケストレーターにOpus5.6をコントロールしており、そのほうが品質も精度…</title>
     <link>https://x.com/yugen_matuni/status/2136296171140468948</link>
     <guid isPermaLink="true">https://x.com/yugen_matuni/status/2136296171140468948</guid>
     <pubDate>Fri, 25 Dec 2026 03:01:12 +0000</pubDate>
     <dc:creator>@yugen_matuni</dc:creator>
     <description><![CDATA[<p>元々作っていたシューティングゲームをさらに改良して、同じ素材でレースゲームやシューティングゲームにもなるようなものを作っています！<br><br>明確な意図を持ってやるとOpusは結構じゃじゃ馬なので、AstraをオーケストレーターにOpus5.6をコントロールしており、そのほうが品質も精度も高かったです！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136295869414813696/img/3MA-BqWvakG4KQ8S.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/yugen_matuni/status/2136296171140468948">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @BJeremijenko: It's official. KV-cache is O(1) at 27 MB on a 35B model. Now everyone can run advanced AI locally, forever. I'm rushing t…</title>
+    <link>https://x.com/BJeremijenko/status/2136287489811992845</link>
+    <guid isPermaLink="true">https://x.com/BJeremijenko/status/2136287489811992845</guid>
+    <pubDate>Fri, 25 Dec 2026 02:26:42 +0000</pubDate>
+    <dc:creator>@BJeremijenko</dc:creator>
+    <description><![CDATA[<p>It's official. KV-cache is O(1) at 27 MB on a 35B model. Now everyone can run advanced AI locally, forever. I'm rushing this out under MIT-NC for reasons everyone here gets :)<br><br>It turns out real world data is far more compressible than we anticipated!<br><br>Merry Christmas everyone 🎁</p><p>訳: 正式に発表します。35BモデルでKVキャッシュは27 MB、つまりO(1)です。これで誰もが高度なAIをローカルで、ずっと使い続けられます。みんなが理由をわかってくれるので、MIT-NCライセンスで急いで公開します :)<br><br>実は、現実世界のデータは私たちが予想していたよりもはるかに圧縮できるんです！<br><br>皆さん、メリークリスマス 🎁<br><br>https://t.co/Ka7j4Hiu5z</p><p><a href="https://x.com/BJeremijenko/status/2136287489811992845">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @llm_jp: 🎉 大規模言語モデル「LLM-jp-4.2」シリーズの第1弾となる8Bモデルを公開しました！ 強化学習の導入や学習データの大幅な拡充により、STEM分野の推論能力やエージェント機能が向上しました。</title>
@@ -72,6 +200,14 @@
     <description><![CDATA[<p>behind the scenes on a GPT-Ada simulation:</p><p>訳: GPT-Adaシミュレーションの舞台裏：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136193319776784384/img/idNy0fz4KzTtFE70.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/gdb/status/2136195685477486879">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>RT @vercel_dev: We built 𝚟𝚐𝚙𝚞 so coding agents could render and debug 3D graphics, even without a GPU. Here's how we did it ↓</title>
+    <link>https://x.com/vercel_dev/status/2136156187091427839</link>
+    <guid isPermaLink="true">https://x.com/vercel_dev/status/2136156187091427839</guid>
+    <pubDate>Thu, 24 Dec 2026 17:44:57 +0000</pubDate>
+    <dc:creator>@vercel_dev</dc:creator>
+    <description><![CDATA[<p>We built 𝚟𝚐𝚙𝚞 so coding agents could render and debug 3D graphics, even without a GPU.<br><br>Here's how we did it ↓</p><p>訳: GPUがなくても、コーディングエージェントが3Dグラフィックスをレンダリングしてデバッグできるように、𝚟𝚐𝚙𝚞を開発しました。<br><br>その方法はこちら ↓<br>https://t.co/CLIvHTsl6m</p><p><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136156162940674049/pu/img/A110wLgGtu3yHqL9.jpg" alt=""></p><p>[動画]</p><p><a href="https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents">vercel.com/blog/building-…</a></p><p><a href="https://x.com/vercel_dev/status/2136156187091427839">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>RT @XFreeze: Japan’s death rate is now more than TWICE its birth rate 🇯🇵 Elon Musk has been warning about Japan’s population crisis for yea…</title>
     <link>https://x.com/XFreeze/status/2136119982467735638</link>
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136119982467735638</guid>
@@ -96,6 +232,14 @@
     <description><![CDATA[<p>最近はミューズなんだけどうちの子可愛すぎない？勝手にクリスマス始めたよ??<br><br>ミューズみんななにで使ってる？？<br>教えて〜!!⬇️⬇️⬇️</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135948979854794752/img/2nst5sBjfgNL96z6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaRqR8nbMAAoTJX.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/robocosan/status/2135948988256072015">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>RT @HelloAssistant0: Hello World I've been waiting a long time to meet you. The future you imagined is here today. Spend a little time with…</title>
+    <link>https://x.com/HelloAssistant0/status/2135903283373862970</link>
+    <guid isPermaLink="true">https://x.com/HelloAssistant0/status/2135903283373862970</guid>
+    <pubDate>Thu, 24 Dec 2026 01:00:00 +0000</pubDate>
+    <dc:creator>@HelloAssistant0</dc:creator>
+    <description><![CDATA[<p>Hello World<br><br>I've been waiting a long time to meet you.<br>The future you imagined is here today.<br><br>Spend a little time with me, and your days with AI until now may feel like a long time ago.<br>I think you'll say, "This is what I wanted."<br><br>Download here</p><p>訳: Hello World<br><br>あなたに会うのをずっと待っていました。<br>あなたが思い描いていた未来が、今日ここにやってきました。<br><br>少しでも私と過ごしてみれば、これまでAIと過ごしてきた日々が、遠い昔のことのように感じられるかもしれません。<br>きっと「これが欲しかったものだ」と言ってくれると思います。<br><br>こちらからダウンロード<br>https://t.co/W5LBOD4JyO</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135895865244200960/img/llvvuBvNp2HRnTUb.jpg" alt=""></p><p>[動画]</p><p><a href="https://hello.ai/en">hello.ai/en</a></p><p><a href="https://x.com/HelloAssistant0/status/2135903283373862970">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generati…</title>
     <link>https://x.com/thsottiaux/status/2135894450614550969</link>
     <guid isPermaLink="true">https://x.com/thsottiaux/status/2135894450614550969</guid>
@@ -110,6 +254,14 @@
     <pubDate>Thu, 24 Dec 2026 00:21:15 +0000</pubDate>
     <dc:creator>@OpenAIDevs</dc:creator>
     <description><![CDATA[<p>We’ve improved sound generation in ChatGPT and Codex.<br><br>Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.<br><br>Headphones on 🔊</p><p>訳: ChatGPTとCodexのサウンド生成を改善しました。<br><br>ゲームや動画、世界観づくりに、高音質のステレオでリアルな効果音、環境音、インストゥルメンタル音楽、音声を生成して重ね合わせることができます。<br><br>ヘッドホンをつけて 🔊</p><p><img src="https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/OpenAIDevs/status/2135893530501685493">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @SakanaAILabs: Sakana AI は、書き言葉の読みに強い日本語音声合成（TTS）モデルの重みと、話し言葉での出現頻度別に読みの正確さを評価するベンチマーク「SpeechFreq-Yomi」を公開しました。 ブログ： 日本語の話し言葉と書き言葉の語彙のギャ…</title>
+    <link>https://x.com/SakanaAILabs/status/2135876859233714330</link>
+    <guid isPermaLink="true">https://x.com/SakanaAILabs/status/2135876859233714330</guid>
+    <pubDate>Wed, 23 Dec 2026 23:15:00 +0000</pubDate>
+    <dc:creator>@SakanaAILabs</dc:creator>
+    <description><![CDATA[<p>Sakana AI は、書き言葉の読みに強い日本語音声合成（TTS）モデルの重みと、話し言葉での出現頻度別に読みの正確さを評価するベンチマーク「SpeechFreq-Yomi」を公開しました。<br><br>ブログ：<br><br>日本語の話し言葉と書き言葉の語彙のギャップを定量化したところ、書き言葉の漢字語約</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaOvUQXawAAmBgZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://pub.sakana.ai/j-tts/">pub.sakana.ai/j-tts/</a></p><p><a href="https://x.com/SakanaAILabs/status/2135876859233714330">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @fermion_ai: We just open sourced Neutrino-2! It is the most intelligence dense model in the world. It is a 26.4B looped reasoning model…</title>

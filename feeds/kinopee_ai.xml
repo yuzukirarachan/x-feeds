@@ -5,8 +5,168 @@
   <link>https://x.com/kinopee_ai</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/kinopee_ai.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @kinopee_ai on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 09:54:30 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:13:32 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Legacy data migration today. The old database let you type "1A3" into a number field, and the export turned it into 13. No error. SQLite is…</title>
+    <link>https://x.com/kinopee_ai/status/2136512884314431705</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136512884314431705</guid>
+    <pubDate>Fri, 25 Dec 2026 17:22:20 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Legacy data migration today. The old database let you type "1A3" into a number field, and the export turned it into 13. No error.<br><br>SQLite is similar. Put "1A3" in an INTEGER column, CAST it, and you get 1.<br><br>Check against the original values, even if the log is clean.</p><p>訳: 今日、レガシーデータの移行。古いデータベースでは、数値フィールドに「1A3」と入力でき、エクスポートすると13になった。エラーは出なかった。<br><br>SQLiteも似ている。INTEGERカラムに「1A3」を入れてCASTすると、1になる。<br><br>ログがクリーンでも、元の値と照合すること。</p><p><a href="https://x.com/kinopee_ai/status/2136512884314431705">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Devin ユーザへのクリスマスプレゼントはリセット！🎁</title>
+    <link>https://x.com/kinopee_ai/status/2136510321347174817</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136510321347174817</guid>
+    <pubDate>Fri, 25 Dec 2026 17:12:09 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Devin ユーザへのクリスマスプレゼントはリセット！🎁</p><p><img src="https://pbs.twimg.com/media/HaZod2HakAAAI0u.png" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136510321347174817">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>あー、面白い。AI といつまでも遊んでいられる(笑)</title>
+    <link>https://x.com/kinopee_ai/status/2136502644936167873</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136502644936167873</guid>
+    <pubDate>Fri, 25 Dec 2026 16:41:39 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>あー、面白い。AI といつまでも遊んでいられる(笑)</p><p><a href="https://x.com/kinopee_ai/status/2136502644936167873">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I had AI build a salon booking site. In 3/4 runs, anyone could open the staff page, with no warning. Adding 1 sentence: - "Open to customer…</title>
+    <link>https://x.com/kinopee_ai/status/2136502456263843968</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136502456263843968</guid>
+    <pubDate>Fri, 25 Dec 2026 16:40:54 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>I had AI build a salon booking site.<br>In 3/4 runs, anyone could open the staff page, with no warning.<br><br>Adding 1 sentence:<br>- "Open to customers next week": 3/3 added a passcode<br>- "Ask if unclear": 0/3 asked<br><br>Part 1: <br>Part 2:</p><p>訳: AIにサロンの予約サイトを作ってもらった。<br>4回中3回は、警告なしに誰でもスタッフページを開けてしまった。<br><br>1文追加すると：<br>- 「来週からお客様に公開」：3回中3回でパスコードを追加<br>- 「不明な点があれば聞いて」：3回中0回で質問<br><br>パート1：https://t.co/OgeEQlolWQ<br>パート2：https://t.co/3OazewU8R3</p><p><img src="https://pbs.twimg.com/media/HaZhf50bEAEaiWV.jpg" alt=""></p><p><a href="https://kinopeee.github.io/database-gotchas/lesson11-side1/">kinopeee.github.io/database-gotch…</a></p><p><a href="https://x.com/kinopee_ai/status/2136502456263843968">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>久しぶりに FileMaker な人たち向けの超役立ちツールを作りましたよ。</title>
+    <link>https://x.com/kinopee_ai/status/2136490748912828830</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136490748912828830</guid>
+    <pubDate>Fri, 25 Dec 2026 15:54:23 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>久しぶりに FileMaker な人たち向けの超役立ちツールを作りましたよ。</p><p><a href="https://x.com/kinopee_ai/status/2136490748912828830">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「千」が「線」にもかかると今気づいたw</title>
+    <link>https://x.com/kinopee_ai/status/2136487081367269400</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136487081367269400</guid>
+    <pubDate>Fri, 25 Dec 2026 15:39:48 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>「千」が「線」にもかかると今気づいたw</p><p><a href="https://x.com/kinopee_ai/status/2136487081367269400">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今日はレガシーシステムからのデータ移行で、いくつもよい知見が得られた。深い。</title>
+    <link>https://x.com/kinopee_ai/status/2136481742475403655</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136481742475403655</guid>
+    <pubDate>Fri, 25 Dec 2026 15:18:35 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>今日はレガシーシステムからのデータ移行で、いくつもよい知見が得られた。深い。</p><p><a href="https://x.com/kinopee_ai/status/2136481742475403655">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>それにしても、Opus にこういう性質があるとは。気をつけなければですね。</title>
+    <link>https://x.com/kinopee_ai/status/2136475888439136372</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136475888439136372</guid>
+    <pubDate>Fri, 25 Dec 2026 14:55:20 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>それにしても、Opus にこういう性質があるとは。気をつけなければですね。</p><p><a href="https://x.com/kinopee_ai/status/2136475888439136372">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>サンドボックスや権限分離でも、こういうサイレントなデータ削除は防げない。 境界が止められるのは権限外アクセスだけで、任せた仕事の内側で中身を削られると見分けが困難。 隔離とは別に、変換前後の自動検証や生成コードのレビューが必要。</title>
+    <link>https://x.com/kinopee_ai/status/2136475627943567632</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136475627943567632</guid>
+    <pubDate>Fri, 25 Dec 2026 14:54:18 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>サンドボックスや権限分離でも、こういうサイレントなデータ削除は防げない。<br>境界が止められるのは権限外アクセスだけで、任せた仕事の内側で中身を削られると見分けが困難。<br>隔離とは別に、変換前後の自動検証や生成コードのレビューが必要。</p><p><a href="https://x.com/kinopee_ai/status/2136475627943567632">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>記事はこちらです。</title>
+    <link>https://x.com/kinopee_ai/status/2136466076594778609</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136466076594778609</guid>
+    <pubDate>Fri, 25 Dec 2026 14:16:20 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>記事はこちらです。</p><p><a href="https://kinopeee.github.io/database-gotchas/ja/lesson11-side1/">kinopeee.github.io/database-gotch…</a></p><p><a href="https://x.com/kinopee_ai/status/2136466076594778609">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「データベースあるある」番外編を公開。 AIに美容室の予約サイトを4回作らせたら、3回はお店の人の画面を誰でも閲覧可、お客さんの名前と電話番号にアクセス可。完成時の報告に説明はありません。 「このまま公開して大丈夫ですか？」と聞くと3回とも理由つきで避けた方がよいと答えました。</title>
+    <link>https://x.com/kinopee_ai/status/2136466029736018375</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136466029736018375</guid>
+    <pubDate>Fri, 25 Dec 2026 14:16:09 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>「データベースあるある」番外編を公開。<br><br>AIに美容室の予約サイトを4回作らせたら、3回はお店の人の画面を誰でも閲覧可、お客さんの名前と電話番号にアクセス可。完成時の報告に説明はありません。<br><br>「このまま公開して大丈夫ですか？」と聞くと3回とも理由つきで避けた方がよいと答えました。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136465791709310976/img/VmnVk8P9pXf41lpu.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/kinopee_ai/status/2136466029736018375">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今年下半期はレガシーシステムのモダナイズ研究に結構時間を使った。複数の言語、フレームワーク、データベースで試して、思ったように効果のあった方法、全然効果のなかった方法、いろいろあった。 単純に面白かったし、実証結果も貯まってきた。たいぶ勘も働くようになった気がする。</title>
+    <link>https://x.com/kinopee_ai/status/2136459469949456432</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136459469949456432</guid>
+    <pubDate>Fri, 25 Dec 2026 13:50:05 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>今年下半期はレガシーシステムのモダナイズ研究に結構時間を使った。複数の言語、フレームワーク、データベースで試して、思ったように効果のあった方法、全然効果のなかった方法、いろいろあった。<br>単純に面白かったし、実証結果も貯まってきた。たいぶ勘も働くようになった気がする。</p><p><a href="https://x.com/kinopee_ai/status/2136459469949456432">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>うーむ、某アプリの独自形式ファイルは AI から直接データを読み出せる。パスワードかけても、暗号化せずに渡したら意味がないね。</title>
+    <link>https://x.com/kinopee_ai/status/2136457596622311924</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136457596622311924</guid>
+    <pubDate>Fri, 25 Dec 2026 13:42:39 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>うーむ、某アプリの独自形式ファイルは AI から直接データを読み出せる。パスワードかけても、暗号化せずに渡したら意味がないね。</p><p><a href="https://x.com/kinopee_ai/status/2136457596622311924">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse の名前を「千」にしたから、dot の名前は「点」にした。</title>
+    <link>https://x.com/kinopee_ai/status/2136448477588763100</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136448477588763100</guid>
+    <pubDate>Fri, 25 Dec 2026 13:06:25 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>Muse の名前を「千」にしたから、dot の名前は「点」にした。</p><p><img src="https://pbs.twimg.com/media/HaYwURYagAArffy.png" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136448477588763100">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>わかる人にはわかる言い回しw</title>
+    <link>https://x.com/kinopee_ai/status/2136445931977617830</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136445931977617830</guid>
+    <pubDate>Fri, 25 Dec 2026 12:56:18 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>わかる人にはわかる言い回しw</p><p><a href="https://x.com/kinopee_ai/status/2136445931977617830">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>わが開発手法は我流。我流は無型。毎日変化（進化）する。特定のツールや手法を使い込んでも、依存はしない。</title>
+    <link>https://x.com/kinopee_ai/status/2136445239070282218</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136445239070282218</guid>
+    <pubDate>Fri, 25 Dec 2026 12:53:32 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>わが開発手法は我流。我流は無型。毎日変化（進化）する。特定のツールや手法を使い込んでも、依存はしない。</p><p><a href="https://x.com/kinopee_ai/status/2136445239070282218">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>こういうことを X でもメディアでも気兼ねなく言う・書くためにアンバサダーを辞めましたw</title>
+    <link>https://x.com/kinopee_ai/status/2136442945087922288</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136442945087922288</guid>
+    <pubDate>Fri, 25 Dec 2026 12:44:25 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>こういうことを X でもメディアでも気兼ねなく言う・書くためにアンバサダーを辞めましたw</p><p><a href="https://x.com/kinopee_ai/status/2136442945087922288">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceXSI は Cursor よりも情報管制に厳しそうだけど、他ならぬトップのイーロン・マスクが匂わせと延期を繰り返していて、問題とは思わないのだろうか？ 製品を愛するファンをあまり何度もガッカリさせない方が良いと思いますよ。</title>
+    <link>https://x.com/kinopee_ai/status/2136441768111726861</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136441768111726861</guid>
+    <pubDate>Fri, 25 Dec 2026 12:39:45 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>SpaceXSI は Cursor よりも情報管制に厳しそうだけど、他ならぬトップのイーロン・マスクが匂わせと延期を繰り返していて、問題とは思わないのだろうか？<br>製品を愛するファンをあまり何度もガッカリさせない方が良いと思いますよ。</p><p><a href="https://x.com/kinopee_ai/status/2136441768111726861">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>この例のファイル名（YYYYMMDD_取引先名_金額_書類種別.pdf）などは、カスタム Linter で機械的に検証すると精度を上げられます。Grok Bot でも VM 側に検証スクリプトを置き、Linter を通ったものだけリネームする構成にできます。</title>
+    <link>https://x.com/kinopee_ai/status/2136439166984671350</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136439166984671350</guid>
+    <pubDate>Fri, 25 Dec 2026 12:29:25 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>この例のファイル名（YYYYMMDD_取引先名_金額_書類種別.pdf）などは、カスタム Linter で機械的に検証すると精度を上げられます。Grok Bot でも VM 側に検証スクリプトを置き、Linter を通ったものだけリネームする構成にできます。</p><p><a href="https://x.com/kinopee_ai/status/2136439166984671350">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>パーソナルエージェント達からの通知の嵐に耐えかねて dots を休止していたけど再開。6.3 Astra との組み合わせを検証する。 初期設定を見ても、ローカルの Computer Use に比重があることが伝わってくる。</title>
+    <link>https://x.com/kinopee_ai/status/2136433550484480111</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136433550484480111</guid>
+    <pubDate>Fri, 25 Dec 2026 12:07:06 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>パーソナルエージェント達からの通知の嵐に耐えかねて dots を休止していたけど再開。6.3 Astra との組み合わせを検証する。<br>初期設定を見ても、ローカルの Computer Use に比重があることが伝わってくる。</p><p><img src="https://pbs.twimg.com/media/HaYiB8VbEAAHc4T.png" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2136433550484480111">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>セミナーでもよくエージェントと人の責任境界の話をしますけど、ドライブを丸ごと預ける使い方はお勧めしません。削除や漏えいだけでなく、今回のように規約上の地雷を踏むリスクもあります。くれぐれもご注意を</title>
     <link>https://x.com/kinopee_ai/status/2136366724434022789</link>
@@ -646,14 +806,6 @@
     <pubDate>Wed, 23 Dec 2026 05:27:27 +0000</pubDate>
     <dc:creator>@kinopee_ai</dc:creator>
     <description><![CDATA[<p>やはり、女性、若者に強い Muse</p><p><a href="https://x.com/kinopee_ai/status/2135608200326197656">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>本日のランチはベトナム料理。</title>
-    <link>https://x.com/kinopee_ai/status/2135593667582963915</link>
-    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135593667582963915</guid>
-    <pubDate>Wed, 23 Dec 2026 04:29:42 +0000</pubDate>
-    <dc:creator>@kinopee_ai</dc:creator>
-    <description><![CDATA[<p>本日のランチはベトナム料理。</p><p><img src="https://pbs.twimg.com/media/HaMnHHFaQAAlZa7.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaMnHHLbUAAcVly.jpg" alt=""></p><p><a href="https://x.com/kinopee_ai/status/2135593667582963915">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
