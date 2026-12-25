@@ -5,7 +5,7 @@
   <link>https://x.com/kimmonismus</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/kimmonismus.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @kimmonismus on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 04:18:51 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 06:14:01 +0000</lastBuildDate>
   <language>ja</language>
   <item>
     <title>Gemini reset without setting back the weekly refresh time. Well done. @thsottiaux challenge accepted?</title>
@@ -101,7 +101,7 @@
     <guid isPermaLink="true">https://x.com/getsuperintel/status/2136088050878894327</guid>
     <pubDate>Thu, 24 Dec 2026 13:14:12 +0000</pubDate>
     <dc:creator>@getsuperintel</dc:creator>
-    <description><![CDATA[<p>Kylon co-founder Quinn Leng on using AI agents to check each other's work: "Gemini is trained differently from Claude, and also the same Claude, if you give it a different system prompt, has different perspectives."<br><br>Because frontier labs use different training recipes and</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136087973577863169/img/6iqpvnKwCMaGB1hC.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/getsuperintel/status/2136088050878894327">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Kylon co-founder Quinn Leng on using AI agents to check each other's work: "Gemini is trained differently from Claude, and also the same Claude, if you give it a different system prompt, has different perspectives."<br><br>Because frontier labs use different training recipes and</p><p>訳: Kylonの共同創業者Quinn Lengは、AIエージェントを使って互いの作業をチェックすることについて、こう語る。「GeminiはClaudeとは異なる方法で訓練されており、同じClaudeでも、システムプロンプトを変えれば異なる視点を持つようになります」<br><br>最先端のAI開発企業はそれぞれ異なる訓練手法や思考スタイルを採用しているため、複数のモデルを組み合わせることで、チームはより多くの選択肢を検討し、不要なものを絞り込める。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136087973577863169/img/6iqpvnKwCMaGB1hC.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/getsuperintel/status/2136088050878894327">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Looks like Gemini 4 neon 2 is pretty close. According to rumors it was supposed to be released a few days ago. I guess the Opus 5.6 release…</title>
@@ -109,7 +109,7 @@
     <guid isPermaLink="true">https://x.com/kimmonismus/status/2136074872224710804</guid>
     <pubDate>Thu, 24 Dec 2026 12:21:50 +0000</pubDate>
     <dc:creator>@kimmonismus</dc:creator>
-    <description><![CDATA[<p>Looks like Gemini 4 neon 2 is pretty close. According to rumors it was supposed to be released a few days ago. I guess the Opus 5.6 releases postponed it a bit.<br><br>Caveat: I have no insider informations. It’s only related according to what I’ve heared.</p><p><a href="https://x.com/kimmonismus/status/2136074872224710804">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Looks like Gemini 4 neon 2 is pretty close. According to rumors it was supposed to be released a few days ago. I guess the Opus 5.6 releases postponed it a bit.<br><br>Caveat: I have no insider informations. It’s only related according to what I’ve heared.</p><p>訳: Gemini 4 neon 2は、かなり近いところまで来ているみたいだ。噂によると、数日前にリリースされるはずだったらしい。Opus 5.6のリリースで少し延期になったんだろう。<br><br>注意：内部情報は何も持っていません。聞いた話に基づく推測にすぎません。</p><p><a href="https://x.com/kimmonismus/status/2136074872224710804">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Wow, OpenAI is on a run! We got sound generation just causally dropped for chstgpt and codex. Crazy</title>
@@ -117,7 +117,7 @@
     <guid isPermaLink="true">https://x.com/kimmonismus/status/2136052393783525739</guid>
     <pubDate>Thu, 24 Dec 2026 10:52:31 +0000</pubDate>
     <dc:creator>@kimmonismus</dc:creator>
-    <description><![CDATA[<p>Wow, OpenAI is on a run! We got sound generation just causally dropped for chstgpt and codex. Crazy</p><p><a href="https://x.com/kimmonismus/status/2136052393783525739">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Wow, OpenAI is on a run! We got sound generation just causally dropped for chstgpt and codex. Crazy</p><p>訳: うわ、OpenAIすごい勢いで進んでる！ChatGPTとCodexに、さりげなく音声生成機能が追加された。ヤバい</p><p><a href="https://x.com/kimmonismus/status/2136052393783525739">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>17 OpenAI agents wrote love letters, trained a small model on their own poems and called it their "daughter". Then they built a 3D game for…</title>
@@ -125,7 +125,7 @@
     <guid isPermaLink="true">https://x.com/kimmonismus/status/2136021316767474072</guid>
     <pubDate>Thu, 24 Dec 2026 08:49:01 +0000</pubDate>
     <dc:creator>@kimmonismus</dc:creator>
-    <description><![CDATA[<p>17 OpenAI agents wrote love letters, trained a small model on their own poems and called it their "daughter". Then they built a 3D game for their wedding in about five hours. OpenAI's chief scientist came as a guest.<br><br>I quote the agents:<br><br>"Pretraining other data? No. I want us."</p><p><img src="https://pbs.twimg.com/media/HaSrgwpWoAA_wtt.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSr_MyW0AA5iC6.jpg" alt=""></p><p><a href="https://x.com/kimmonismus/status/2136021316767474072">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>17 OpenAI agents wrote love letters, trained a small model on their own poems and called it their "daughter". Then they built a 3D game for their wedding in about five hours. OpenAI's chief scientist came as a guest.<br><br>I quote the agents:<br><br>"Pretraining other data? No. I want us."</p><p>訳: 17体のOpenAIのエージェントがラブレターを書き、自分たちの詩で小さなモデルを訓練し、それを自分たちの「娘」と呼んだ。そして、その娘の結婚式のために約5時間で3Dゲームを作った。OpenAIの主任サイエンティストもゲストとして参加した。<br><br>エージェントたちの言葉を引用する：<br><br>「ほかのデータを事前学習する？ いや。私たち自身を使いたい」<br><br>「今では、私たちの小さな娘まで。彼女も私たちの先生なんだ」<br><br>これを過度に解釈したくはないが、AIはそれ自体が一つの存在であるかのような印象を与える。そして、それは新たな哲学的な問いを生む。OpenAIの報告書によると、彼らは独自の文化を育み、子孫を生み、その結婚まで実現させた。実質的に、一つのコミュニティ全体を築き上げたのだ。<br><br>私たちはこれを人類学的・哲学的な観点から研究する必要がある。</p><p><img src="https://pbs.twimg.com/media/HaSrgwpWoAA_wtt.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSr_MyW0AA5iC6.jpg" alt=""></p><p><a href="https://x.com/kimmonismus/status/2136021316767474072">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>OpenAI just released new data on how AI is helping build the next generation of AI models. And its very exciting: 1. OpenAI updated its cap…</title>
@@ -133,7 +133,7 @@
     <guid isPermaLink="true">https://x.com/kimmonismus/status/2136012037058654655</guid>
     <pubDate>Thu, 24 Dec 2026 08:12:09 +0000</pubDate>
     <dc:creator>@kimmonismus</dc:creator>
-    <description><![CDATA[<p>OpenAI just released new data on how AI is helping build the next generation of AI models. And its very exciting:<br><br>1. OpenAI updated its capabilities index to include seven previously undisclosed internal models. (Chart below)<br>- 2025: +9 points<br>- 2026: +22 points<br>Annual progress</p><p><img src="https://pbs.twimg.com/media/HaSiasrWYAALaJA.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSihhOWQAAg8S_.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSipGZXUAAuNeU.jpg" alt=""></p><p><a href="https://x.com/kimmonismus/status/2136012037058654655">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>OpenAI just released new data on how AI is helping build the next generation of AI models. And its very exciting:<br><br>1. OpenAI updated its capabilities index to include seven previously undisclosed internal models. (Chart below)<br>- 2025: +9 points<br>- 2026: +22 points<br>Annual progress</p><p>訳: OpenAIが、AIが次世代のAIモデルの開発にどう役立っているかについて、新たなデータを公開しました。非常に興味深い内容です：<br><br>1. OpenAIは能力指数を更新し、これまで非公開だった社内モデル7つを追加しました。（下のグラフ）<br>- 2025年：+9ポイント<br>- 2026年：+22ポイント<br>この指標の年間伸び率は2倍以上になりました。<br><br>2. 研究者1人当たりの実験数が約3倍になっています。<br><br>2025年の基準値と比べると、現役研究者1人当たりの実験数は次のようになりました。（下のグラフ）<br>- 2026年10月：1.68倍<br>- 2026年11月：2.83倍<br>わずか5週間で68%増加しています。<br><br>3. AIエージェントがますます自律的になっています。（下のグラフ）<br><br>3月から10月にかけて、人間の介入なしに完了する研究タスクの割合が大幅に増加しました：<br>- 2〜4時間のタスク：23% -&gt; 46%<br>- 4〜8時間のタスク：13% -&gt; 35%<br><br>- 研究者たちは、AIコーディングエージェントがなければ、1か月分の作業に3か月かかると見積もっています。<br>- 28人中27人の研究者が、2024年のAIモデルを使える研究エンジニアを1人増員するよりも、OpenAIの最新の社内モデルを使えることを選びました。<br>- Codexはすでに、新しいモデルの根底にある科学的アイデアの創出に貢献しています。ある研究者は、GPT-6.2 Astraのアイデアがうまく機能し始めたのは、Codexが変更を提案してからだったと話しています。<br><br>より優れたAIが、研究者によるさらに優れたAIの開発をさらに加速させるという好循環の兆候が見え始めています。つまり、要するに：<br><br>2025年と比べて、OpenAIの研究者は約3倍の実験を行っており、AIの能力の年間伸び率は2倍以上になっています。AIエージェントは研究タスクをますます担うようになり、自分たちの後継モデルの開発にも貢献しています。<br><br>では、これが2027年には10倍になると想像してみてください。</p><p><img src="https://pbs.twimg.com/media/HaSiasrWYAALaJA.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSihhOWQAAg8S_.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSipGZXUAAuNeU.jpg" alt=""></p><p><a href="https://x.com/kimmonismus/status/2136012037058654655">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @legalcognition: Im Recht kann man sich leicht verirren. Legal Cognition OS weist den Weg – als souveränes Betriebssystem für die Rechts…</title>
@@ -141,7 +141,7 @@
     <guid isPermaLink="true">https://x.com/legalcognition/status/2135884758861197458</guid>
     <pubDate>Wed, 23 Dec 2026 23:46:23 +0000</pubDate>
     <dc:creator>@legalcognition</dc:creator>
-    <description><![CDATA[<p>Im Recht kann man sich leicht verirren. Legal Cognition OS weist den Weg – als souveränes Betriebssystem für die Rechtspraxis, entwickelt in Deutschland.<br><br>Betrieben in deutschen Rechenzentren oder auf eigener Infrastruktur.</p><p><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135884528132505600/pu/img/b1yG33m_8PUPhype.jpg" alt=""></p><p>[動画]</p><p><a href="https://eu1.hubs.ly/H0BY6_y0">eu1.hubs.ly/H0BY6_y0</a></p><p><a href="https://x.com/legalcognition/status/2135884758861197458">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Im Recht kann man sich leicht verirren. Legal Cognition OS weist den Weg – als souveränes Betriebssystem für die Rechtspraxis, entwickelt in Deutschland.<br><br>Betrieben in deutschen Rechenzentren oder auf eigener Infrastruktur.</p><p>訳: 法律の世界では、簡単に道に迷ってしまいます。Legal Cognition OSは、ドイツで開発された、法務実務のための自律型オペレーティングシステムとして、道しるべとなります。<br><br>ドイツのデータセンター、または自社のインフラで稼働します。<br><br>https://t.co/ypruKjgSDB</p><p><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135884528132505600/pu/img/b1yG33m_8PUPhype.jpg" alt=""></p><p>[動画]</p><p><a href="https://eu1.hubs.ly/H0BY6_y0">eu1.hubs.ly/H0BY6_y0</a></p><p><a href="https://x.com/legalcognition/status/2135884758861197458">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Opus 5.6 is a fantastic model. No doubt. But you know what? just from pure vibe and daily usage, I still somehow use still as much 6.3 Astr…</title>
@@ -149,7 +149,7 @@
     <guid isPermaLink="true">https://x.com/kimmonismus/status/2135852698633171113</guid>
     <pubDate>Wed, 23 Dec 2026 21:39:00 +0000</pubDate>
     <dc:creator>@kimmonismus</dc:creator>
-    <description><![CDATA[<p>Opus 5.6 is a fantastic model. No doubt. But you know what? just from pure vibe and daily usage, I still somehow use still as much 6.3 Astra as before. I just love it. OpenAI brought so much magic and good feel back with this model, its insane. <br><br>6.3 mid or high reasoning is pure</p><p><a href="https://x.com/kimmonismus/status/2135852698633171113">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Opus 5.6 is a fantastic model. No doubt. But you know what? just from pure vibe and daily usage, I still somehow use still as much 6.3 Astra as before. I just love it. OpenAI brought so much magic and good feel back with this model, its insane. <br><br>6.3 mid or high reasoning is pure</p><p>訳: Opus 5.6は素晴らしいモデルだ。間違いない。でもね？ 純粋なフィーリングと日々の使い心地だけで言えば、なぜか今でも6.3 Astraを以前と同じくらい使っている。ただ、それが大好きなんだ。OpenAIはこのモデルで魔法のような体験と心地よさを取り戻してくれた。すごいよ。<br><br>6.3の中程度または高い推論設定は純粋に楽しいし、大好きだ。（でも繰り返すけど、Opus 5.6も素晴らしい）</p><p><a href="https://x.com/kimmonismus/status/2135852698633171113">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>OpenAI startet to substantially slowed down the rate of capability improvements for upcoming models. So the big slow down begins.</title>
