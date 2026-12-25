@@ -1,12 +1,332 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>X: @XFreeze</title>
-  <link>https://x.com/XFreeze</link>
+  <title>X: @xfreeze</title>
+  <link>https://x.com/xfreeze</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/xfreeze.xml" rel="self" type="application/rss+xml"/>
-  <description>Posts from @XFreeze on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:36:13 +0000</lastBuildDate>
+  <description>Posts from @xfreeze on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 25 Dec 2026 04:19:51 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Elon Musk just confirmed that training has officially begun on Grok’s massive 3.6 TRILLION parameter looped model That's TWICE the number o…</title>
+    <link>https://x.com/XFreeze/status/2136242519746953344</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136242519746953344</guid>
+    <pubDate>Thu, 24 Dec 2026 23:28:00 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Elon Musk just confirmed that training has officially begun on Grok’s massive 3.6 TRILLION parameter looped model<br><br>That's TWICE the number of parameters powering the upcoming Grok 4.8<br><br>• Grok 4.8 — 1.8 trillion parameters<br>• Next-generation Grok — 3.6 trillion parameters<br>•</p><p>訳: イーロン・マスクが、Grokの巨大な3.6兆パラメータのループ型モデルの学習が正式に開始されたことを確認した<br><br>これは、近日公開予定のGrok 4.8を動かすパラメータ数の2倍だ<br><br>• Grok 4.8 — 1.8兆パラメータ<br>• 次世代Grok — 3.6兆パラメータ<br>• より多くの多様な学習データ<br>• 学習完了まであと約20日<br><br>学習は2027年1月中旬ごろに完了する見込みだ<br><br>イーロンはまた、3.6兆パラメータのモデルは大きすぎて効率的にサービス提供するには不向きだが、より小さなモデルに知識を教えたり、強化学習中の性能を評価したりするうえで特に役立つと明かした<br><br>つまり、Grokの最大モデルが、より小さく効率的なモデルをさらに賢くする手助けをするということだ</p><p><img src="https://pbs.twimg.com/media/HaV1Ptia4AAObi5.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136242519746953344">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We're getting a much more capable Grok model much sooner than expected Elon Musk just confirmed that the 1.8 trillion parameter looped mode…</title>
+    <link>https://x.com/XFreeze/status/2136235782620987556</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136235782620987556</guid>
+    <pubDate>Thu, 24 Dec 2026 23:01:14 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>We're getting a much more capable Grok model much sooner than expected<br><br>Elon Musk just confirmed that the 1.8 trillion parameter looped model originally intended for Grok 4.9 will now power Grok 4.8<br><br>The model significantly outperformed the 1.7T unlooped model, beating its final</p><p>訳: 予想よりずっと早く、はるかに高性能なGrokモデルが登場する<br><br>イーロン・マスクが、もともとGrok 4.9向けに開発されていたパラメータ数1.8兆のループ型モデルが、今度はGrok 4.8を動かすことになると、たった今確認した<br><br>このモデルは、パラメータ数1.7兆の非ループ型モデルを大幅に上回り、学習のわずか42%の段階で、その最終的なコーディング損失を下回った<br><br>すでに強化学習を進めており、性能は向上し続けている。クリスマスの直後にはベータ版が公開される見込みだ<br><br>実質的に、Grok 4.9が丸1バージョン早く手に入るということだ</p><p><a href="https://x.com/XFreeze/status/2136235782620987556">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Elon Musk just confirmed that the model originally intended for Grok 4.9 will now be released as Grok 4.8 We're essentially getting a signi…</title>
+    <link>https://x.com/XFreeze/status/2136233775071961427</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136233775071961427</guid>
+    <pubDate>Thu, 24 Dec 2026 22:53:15 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Elon Musk just confirmed that the model originally intended for Grok 4.9 will now be released as Grok 4.8<br><br>We're essentially getting a significantly more powerful model much sooner than expected, an ENTIRE version early<br><br>Just days ago, the release roadmap looked like this:<br><br>•</p><p>訳: イーロン・マスクが、もともとGrok 4.9向けに開発されていたモデルが、今度はGrok 4.8としてリリースされると確認しました<br><br>つまり、予想よりずっと早く、丸1バージョン分も前倒しで、大幅に高性能なモデルを手に入れることになります<br><br>ほんの数日前まで、リリースのロードマップはこうなっていました：<br><br>• Grok 4.8 — 1.7兆パラメータ、ループなし<br>• Grok 4.9 — 1.8兆パラメータ、ループあり<br><br>ところが、1.8兆パラメータのループありモデルが1.7兆パラメータのモデルを大幅に上回ったため、チームはこのリリースで1.7兆パラメータのモデルを完全にスキップすることにしました<br><br>1.8兆パラメータのモデルはすでに強化学習を受けており、性能を高め続けています<br><br>Grok 4.8のベータ版は、クリスマスの直後に公開される見込みです<br><br>このモデルを搭載することで、Grok Botがどれほど高性能になるか、想像してみてください</p><p><img src="https://pbs.twimg.com/media/HaVtS1dbIAAaBKQ.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136233775071961427">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>China’s solar revolution is literally visible from space 🇨🇳 These satellite images show the exact same stretch of the Kubuqi Desert in Inne…</title>
+    <link>https://x.com/XFreeze/status/2136225409893368201</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136225409893368201</guid>
+    <pubDate>Thu, 24 Dec 2026 22:20:01 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>China’s solar revolution is literally visible from space 🇨🇳<br><br>These satellite images show the exact same stretch of the Kubuqi Desert in Inner Mongolia, just nine years apart<br><br>December 2017 vs December 2026<br><br>Those enormous dark blocks spreading across the desert are solar panels</p><p>訳: 中国の太陽光革命は、文字どおり宇宙から見える 🇨🇳<br><br>これらの衛星画像は、内モンゴルのクブチ砂漠のまったく同じ場所を、わずか9年の隔たりで捉えたもの<br><br>2017年12月と2026年12月<br><br>砂漠に広がる巨大な黒いブロックは、ソーラーパネルです<br><br>これは、全長400キロメートル、幅5キロメートルに及ぶ壮大な「太陽光の長城」プロジェクトの一部で、2030年までに発電容量100ギガワットを目指しています<br><br>中国はすでに、この回廊沿いの太陽光発電設備の導入容量を2倍以上に増やしています<br><br>• 2024年 — 5.4ギガワット<br>• 2026年 — 12.84ギガワット<br><br>よく見ると、ソーラーパネルだけで作られた駆ける馬の姿さえ見えます<br><br>ジュンマ太陽光発電所だけで、すでに50億キロワット時を超える電力を生み出しています<br><br>中国は広大な砂漠を、世界最大級の太陽光発電所へと変えています。文字どおり、砂漠の一部を緑に変えながら発電しているのです</p><p><img src="https://pbs.twimg.com/media/HaVlr4Pa4AADg3w.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136225409893368201">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Did I just wake up in a parallel universe? Wasn’t really expecting this from Forbes 😂</title>
+    <link>https://x.com/XFreeze/status/2136216162300236206</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136216162300236206</guid>
+    <pubDate>Thu, 24 Dec 2026 21:43:16 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Did I just wake up in a parallel universe?<br>Wasn’t really expecting this from Forbes 😂</p><p>訳: 今、平行世界に目覚めたの？<br>Forbesからこんな反応が来るとは思ってなかった 😂</p><p><a href="https://x.com/XFreeze/status/2136216162300236206">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tesla just unveiled an incredible new feature coming to FSD v15.2 Simply tap anywhere in Reality View and FSD will follow your instructions…</title>
+    <link>https://x.com/XFreeze/status/2136193022371193074</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136193022371193074</guid>
+    <pubDate>Thu, 24 Dec 2026 20:11:19 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Tesla just unveiled an incredible new feature coming to FSD v15.2<br><br>Simply tap anywhere in Reality View and FSD will follow your instructions<br><br>• Park in a specific parking spot<br>• Pull over at the curb<br>• Exit a garage<br>• Choose which direction your Tesla faces when parked<br><br>A</p><p>訳: Teslaが、FSD v15.2に搭載される驚くべき新機能を公開しました<br><br>Reality Viewの好きな場所をタップするだけで、FSDが指示どおりに動きます<br><br>• 指定した駐車スペースに駐車<br>• 路肩に寄せて停車<br>• ガレージから出る<br>• 駐車時にTeslaが向く方向を選ぶ<br><br>ホログラムのTeslaが、駐車したい場所にぴったり表示され、タップするだけで向きを切り替えられます<br><br>まもなくFSD v15.2とともに提供開始<br><br>Teslaの運転は、行きたい場所を指差すだけで済むほど簡単になりつつあります</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136192925516402688/img/Ukpo8I372Tamvnmu.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2136193022371193074">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Zelenskyy himself admitted right here on 𝕏 that Ukraine was using Starlink for "mid-range strikes against enemy military targets" They were…</title>
+    <link>https://x.com/XFreeze/status/2136176829778243676</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136176829778243676</guid>
+    <pubDate>Thu, 24 Dec 2026 19:06:59 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Zelenskyy himself admitted right here on 𝕏 that Ukraine was using Starlink for "mid-range strikes against enemy military targets"<br><br>They were literally using a civilian service to kill people, which it was never meant or allowed to be used for<br><br>There's a completely separate</p><p>訳: ゼレンスキー自身が、まさにこの𝕏上で、ウクライナが「敵の軍事目標への中距離攻撃」にStarlinkを使っていたと認めた<br><br>文字どおり、民間向けサービスを人を殺すために使っていたわけで、そもそもその用途で設計されたものでも、使用が許可されていたものでもない<br><br>その用途にはStarshieldというまったく別のシステムがあり、これはすべてが国防総省の管理下にある軍事向けサービスだ。稼働開始まで時間がかかった唯一の理由は、議会が資金提供を遅らせたからにすぎない</p><p><img src="https://pbs.twimg.com/media/HaU5gBgacAAHJUH.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136176829778243676">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hard to argue he's not on somebody else's payroll at this point SpaceX has already laid out its exact role in this conflict and briefed Con…</title>
+    <link>https://x.com/XFreeze/status/2136169482389471426</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136169482389471426</guid>
+    <pubDate>Thu, 24 Dec 2026 18:37:47 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Hard to argue he's not on somebody else's payroll at this point<br><br>SpaceX has already laid out its exact role in this conflict and briefed Congress, and Ukraine's own defense minister has publicly thanked Elon and SpaceX over and over again<br><br>Fact is, Elon and SpaceX have done more</p><p>訳: この時点で、彼が誰か別の組織から金をもらっているとは言えないなんて、反論しにくい<br><br>SpaceXはすでにこの紛争における自社の具体的な役割を明らかにし、米議会にも説明している。ウクライナの国防相自身も、イーロンとSpaceXに何度も公に感謝を述べている<br><br>事実として、イーロンとSpaceXは地球上のどの民間企業よりもウクライナのために貢献してきた。Starlinkが立ち上がっていなければ、ウクライナは何年も前にロシアに完全に蹂躙されていたはずだ<br><br>良心のかけらでもあり、道徳的な良識が少しでもあれば、イーロンに感謝するはずだ<br><br>それなのに、この道化は軽蔑をむき出しにし、自分でリンクした記事のうち、SpaceXの契約上の立場やウクライナの民間人を守るための取り組みを説明している部分を都合よく省いている<br><br>頭の悪い奴に、誰を殺すかの判断はイーロンの権限じゃないとどうやって伝えるんだ？<br><br>またしても、誰かのために魔女狩りをやっている操り人形だ</p><p><img src="https://pbs.twimg.com/media/HaUy0UaaEAADLeG.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136169482389471426">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tesla is opening a new Supercharger stall every 45 minutes Tesla has already opened 2,663 new Supercharger stalls in Q4 alone, averaging 32…</title>
+    <link>https://x.com/XFreeze/status/2136160857881288811</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136160857881288811</guid>
+    <pubDate>Thu, 24 Dec 2026 18:03:31 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Tesla is opening a new Supercharger stall every 45 minutes<br><br>Tesla has already opened 2,663 new Supercharger stalls in Q4 alone, averaging 32 new stalls every single day<br><br>Tesla is also expanding charging capacity for the holiday travel rush:<br><br>• 38 Mobile Supercharger stalls</p><p>訳: テスラは45分ごとに新しいスーパーチャージャーの充電スポットを1基ずつ開設している<br><br>テスラは第4四半期だけですでに2,663基の新しいスーパーチャージャーの充電スポットを開設し、毎日平均32基を追加している<br><br>テスラは年末年始の旅行ラッシュに向けて、充電容量の拡大も進めている：<br><br>• 38基のモバイルスーパーチャージャーを配備。オーストラリアではテスラ初のモバイル型設備を導入<br>• 仮想待機リストの対象を550か所以上に拡大<br>• 予防保全の実施と、より迅速なサービス対応<br>• 最も混雑するステーションでは、現場スタッフが車両の流れを管理<br><br>38基のモバイル型充電スポットのうち、22基はカリフォルニア州の5か所に、16基はオーストラリアのオルベリーに配備された<br><br>テスラは世界中のEVドライバーが年末年始に車で旅行しやすくしている</p><p><img src="https://pbs.twimg.com/media/HaUq-Zna0AApAsM.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136160857881288811">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>18 years ago, on Christmas Eve 2008, Elon Musk saved Tesla from the brink of bankruptcy at the very last hour At 6 PM that evening, Tesla c…</title>
+    <link>https://x.com/XFreeze/status/2136155179930255572</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136155179930255572</guid>
+    <pubDate>Thu, 24 Dec 2026 17:40:57 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>18 years ago, on Christmas Eve 2008, Elon Musk saved Tesla from the brink of bankruptcy at the very last hour<br><br>At 6 PM that evening, Tesla closed a critical financing round<br><br>Without that funding, Tesla would have missed payroll just two days after Christmas<br><br>“We actually closed</p><p>訳: 18年前の2008年クリスマスイブ、イーロン・マスクは、破産の瀬戸際に立たされていたテスラを、まさに最後の瞬間に救った<br><br>その日の午後6時、テスラは極めて重要な資金調達ラウンドを成立させた<br><br>その資金がなければ、テスラはクリスマスのわずか2日後に給与を支払えなくなっていた<br><br>「実際、その資金調達は、成立させることができた最後の日の最後の1時間に成立したんだ」<br><br>18年後の今、テスラは電気自動車、自律走行するロボタクシー、ヒューマノイドロボット、そして世界中の電力網を支える大規模な蓄電システムを開発している<br><br>彼は最後の瞬間でさえ諦めることを拒み、今や世界は彼の技術によって豊かに発展している ❤️</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2113503182349611008/img/Sen8ukBkP6hjsyQ8.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2136155179930255572">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>58 years ago on Christmas Eve, humanity went to explore the Moon and discovered a whole new perspective of Earth 🌎 On December 24, 1968, Ap…</title>
+    <link>https://x.com/XFreeze/status/2136153896708087817</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136153896708087817</guid>
+    <pubDate>Thu, 24 Dec 2026 17:35:51 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>58 years ago on Christmas Eve, humanity went to explore the Moon and discovered a whole new perspective of Earth 🌎<br><br>On December 24, 1968, Apollo 8 astronauts Frank Borman, Jim Lovell and Bill Anders became the first humans to orbit the Moon<br><br>During their fourth orbit, Bill</p><p><img src="https://pbs.twimg.com/media/HaUkpIgbsAE7TC4.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136153896708087817">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceX is preparing to launch Starship from Florida for the FIRST time as early as January 2027 Starship will lift off from historic Launch…</title>
+    <link>https://x.com/XFreeze/status/2136141961665126572</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136141961665126572</guid>
+    <pubDate>Thu, 24 Dec 2026 16:48:25 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>SpaceX is preparing to launch Starship from Florida for the FIRST time as early as January 2027<br><br>Starship will lift off from historic Launch Complex 39A at NASA’s Kennedy Space Center, the same launch complex that sent Apollo 11 to the Moon in 1969<br><br>All 16 Starship flights so far</p><p><img src="https://pbs.twimg.com/media/HaUZyTub0AAPUMC.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136141961665126572">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>They're literally feeding them poison</title>
+    <link>https://x.com/XFreeze/status/2136137640034668862</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136137640034668862</guid>
+    <pubDate>Thu, 24 Dec 2026 16:31:15 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>They're literally feeding them poison</p><p><a href="https://x.com/XFreeze/status/2136137640034668862">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Japan’s death rate is now more than TWICE its birth rate 🇯🇵 Elon Musk has been warning about Japan’s population crisis for years Back in Ma…</title>
+    <link>https://x.com/XFreeze/status/2136119982467735638</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136119982467735638</guid>
+    <pubDate>Thu, 24 Dec 2026 15:21:05 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Japan’s death rate is now more than TWICE its birth rate 🇯🇵<br><br>Elon Musk has been warning about Japan’s population crisis for years<br><br>Back in May 2022, Elon warned:<br><br>“Unless something changes to cause the birth rate to exceed the death rate, Japan will eventually cease to exist”</p><p>訳: 日本の死亡率は現在、出生率の2倍以上に達している 🇯🇵<br><br>イーロン・マスクは長年、日本の人口危機について警告してきた<br><br>2022年5月、イーロンはこう警告した：<br><br>「出生率が死亡率を上回るよう何らかの変化が起きない限り、日本はいずれ消滅するだろう」<br><br>4年後、日本の最新の公式統計が、この危機の規模を明らかにしている<br><br>1月から10月までの出生数：<br><br>• 2016年 → 848,233人<br>• 2021年 → 703,698人<br>• 2025年 → 588,274人<br>• 2026年 → 583,728人<br><br>わずか10年で出生数が264,505人減り、31.2%減少した<br><br>2026年の最初の10か月だけで：<br><br>• 出生数 — 583,728人<br>• 死亡数 — 1,276,640人<br>• 自然減 — 692,912人<br><br>日本では出生100人当たり219人の死亡が記録され、自然減は10年でほぼ3倍になった</p><p><img src="https://pbs.twimg.com/media/HaUFzJkaYAIx4aa.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136119982467735638">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tesla Model Y has outsold Norway’s THREE most popular non-Tesla EVs combined in 2026 🇳🇴 EV registrations through December 23: • Tesla Model…</title>
+    <link>https://x.com/XFreeze/status/2136112728205148515</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136112728205148515</guid>
+    <pubDate>Thu, 24 Dec 2026 14:52:16 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Tesla Model Y has outsold Norway’s THREE most popular non-Tesla EVs combined in 2026 🇳🇴<br><br>EV registrations through December 23:<br><br>• Tesla Model Y — 24,181<br>• Toyota bZ4X — 7,219<br>• Volkswagen ID.4 — 5,738<br>• Tesla Model 3 — 5,551<br>• Toyota Urban Cruiser — 5,404<br><br>The three</p><p><img src="https://pbs.twimg.com/media/HaT_MuEbgAApx0b.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136112728205148515">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>People who say "Happy Holidays" instead of "Merry Christmas" 🎄</title>
+    <link>https://x.com/XFreeze/status/2136110329113579893</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136110329113579893</guid>
+    <pubDate>Thu, 24 Dec 2026 14:42:44 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>People who say "Happy Holidays" instead of "Merry Christmas" 🎄</p><p><img src="https://pbs.twimg.com/media/HaT9BWEbIAABJE6.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136110329113579893">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Insane that the UAE celebrates Christmas while very Christian countries in Europe slap you with a "racist" label for doing the exact same t…</title>
+    <link>https://x.com/XFreeze/status/2136109542597685334</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136109542597685334</guid>
+    <pubDate>Thu, 24 Dec 2026 14:39:36 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Insane that the UAE celebrates Christmas while very Christian countries in Europe slap you with a "racist" label for doing the exact same thing 🎄</p><p><a href="https://x.com/XFreeze/status/2136109542597685334">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Stops caring the “human rights” of violent criminals over the safety of innocent citizens Your Country turns into a paradise practically ov…</title>
+    <link>https://x.com/XFreeze/status/2136092765574590614</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136092765574590614</guid>
+    <pubDate>Thu, 24 Dec 2026 13:32:56 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Stops caring the “human rights” of violent criminals over the safety of innocent citizens<br>Your Country turns into a paradise practically overnight<br><br>Take notes, world</p><p><img src="https://pbs.twimg.com/media/HaTtC4UaEAAt5PO.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136092765574590614">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok ranks #1 in Scope’s real-world food delivery benchmark, and it’s not even close Scope conducted 750 tests across DoorDash, Uber Eats, …</title>
+    <link>https://x.com/XFreeze/status/2136026543872684329</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136026543872684329</guid>
+    <pubDate>Thu, 24 Dec 2026 09:09:48 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Grok ranks #1 in Scope’s real-world food delivery benchmark, and it’s not even close<br><br>Scope conducted 750 tests across DoorDash, Uber Eats, Grubhub and Postmates<br><br>Grok successfully placed orders in 69.7% of attempts, while every other agent finished below 30%<br><br>Grok also recorded</p><p><img src="https://pbs.twimg.com/media/HaSwyplbcAAAq8k.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136026543872684329">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Starlink will help keep two of Japan’s national medical centers connected during major disasters and pandemics 🇯🇵 Starting January 1, 2027,…</title>
+    <link>https://x.com/XFreeze/status/2136021353543389387</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136021353543389387</guid>
+    <pubDate>Thu, 24 Dec 2026 08:49:10 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Starlink will help keep two of Japan’s national medical centers connected during major disasters and pandemics 🇯🇵<br><br>Starting January 1, 2027, hospitals in Tokyo and Chiba will begin operating a new emergency communications system built by SoftBank<br><br>• Starlink Business provides</p><p><img src="https://pbs.twimg.com/media/HaSsFxfbgAA8PUx.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136021353543389387">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Not a single outlet in the fcking fake media ever reports on how deeply wrong things are over there They're the worst, legacy media is a co…</title>
+    <link>https://x.com/XFreeze/status/2136015193922482432</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136015193922482432</guid>
+    <pubDate>Thu, 24 Dec 2026 08:24:42 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Not a single outlet in the fcking fake media ever reports on how deeply wrong things are over there<br><br>They're the worst, legacy media is a complete scam, and everything they push is pure propaganda</p><p><a href="https://x.com/XFreeze/status/2136015193922482432">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Back in 2013, Elon Musk predicted that solar would eventually become humanity’s primary source of electricity “I'm confident that solar wil…</title>
+    <link>https://x.com/XFreeze/status/2136013960868770119</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136013960868770119</guid>
+    <pubDate>Thu, 24 Dec 2026 08:19:48 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Back in 2013, Elon Musk predicted that solar would eventually become humanity’s primary source of electricity<br><br>“I'm confident that solar will beat everything, hands down, including natural gas”<br><br>“We've got this giant fusion generator in the sky called the Sun, and we just need to</p><p><img src="https://pbs.twimg.com/ext_tw_video_thumb/2012122269808779264/pu/img/_-MsEd4oClxY-ts9.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2136013960868770119">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Anthropic and OpenAI have some incredible models, but when it comes to personal SI agents, Grok Bot is in a league of its own Claude Duet g…</title>
+    <link>https://x.com/XFreeze/status/2136010526115393693</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136010526115393693</guid>
+    <pubDate>Thu, 24 Dec 2026 08:06:09 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Anthropic and OpenAI have some incredible models, but when it comes to personal SI agents, Grok Bot is in a league of its own<br><br>Claude Duet gets so frustrating to use that you’ll find yourself switching back to Grok Bot almost immediately<br><br>I've had so many people tell me the same</p><p><a href="https://x.com/XFreeze/status/2136010526115393693">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I told my friend to try Grok Bot just once, and she was a little hesitant at first Now she absolutely loves it and uses it everywhere she g…</title>
+    <link>https://x.com/XFreeze/status/2136007907976319390</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136007907976319390</guid>
+    <pubDate>Thu, 24 Dec 2026 07:55:45 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>I told my friend to try Grok Bot just once, and she was a little hesitant at first<br><br>Now she absolutely loves it and uses it everywhere she goes, even at McDonald’s 😂<br><br>She’s using Grok Bot for her day-to-day work, doing things she previously thought were impossible<br><br>She’s even</p><p><img src="https://pbs.twimg.com/media/HaSfx7vbMAAe5Rc.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136007907976319390">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceX, then and now Imagine showing this to the team back in 2002</title>
+    <link>https://x.com/XFreeze/status/2136003950625386890</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136003950625386890</guid>
+    <pubDate>Thu, 24 Dec 2026 07:40:01 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>SpaceX, then and now<br><br>Imagine showing this to the team back in 2002</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136003539705188353/img/VC43MXFYZKvyHjBC.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2136003950625386890">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Elon Musk started SpaceX knowing insane risk with extreme possibility that it would not survive "A small chance of success is better than n…</title>
+    <link>https://x.com/XFreeze/status/2136000585061236790</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136000585061236790</guid>
+    <pubDate>Thu, 24 Dec 2026 07:26:39 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Elon Musk started SpaceX knowing insane risk with extreme possibility that it would not survive<br><br>"A small chance of success is better than no chance of success<br><br>I started that in mid-2002 expecting to fail. I said probably 90% chance of failing”<br><br>24 years later, SpaceX became the</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2010665642672652288/img/QD_UlhMSHnRJor58.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2136000585061236790">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered to orbit The …</title>
+    <link>https://x.com/XFreeze/status/2135980620589510731</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135980620589510731</guid>
+    <pubDate>Thu, 24 Dec 2026 06:07:19 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered to orbit<br><br>The only rocket ahead of it is SpaceX’s own Falcon 9, with 132 successful launches<br><br>And Starship did it carrying roughly HALF its designed</p><p><img src="https://pbs.twimg.com/media/HaSG_aZbUAAyvCF.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135980620589510731">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tesla Cybercab is officially the most energy-efficient EV in America 🇺🇸 With an incredible EPA combined rating of 176 MPGe, Cybercab travel…</title>
+    <link>https://x.com/XFreeze/status/2135979137798132054</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135979137798132054</guid>
+    <pubDate>Thu, 24 Dec 2026 06:01:25 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Tesla Cybercab is officially the most energy-efficient EV in America 🇺🇸<br><br>With an incredible EPA combined rating of 176 MPGe, Cybercab travels over 20% farther than the Lucid Air Pure using the same amount of electricity<br><br>EPA combined efficiency ratings<br><br>• Tesla Cybercab → 176</p><p><img src="https://pbs.twimg.com/media/HaSFs1Wb0AAq7Dg.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135979137798132054">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Construction is progressing incredibly fast at Tesla’s massive $10.1 BILLION solar manufacturing factory in Texas 🇺🇸 Just four months after…</title>
+    <link>https://x.com/XFreeze/status/2135975271429964053</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135975271429964053</guid>
+    <pubDate>Thu, 24 Dec 2026 05:46:03 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Construction is progressing incredibly fast at Tesla’s massive $10.1 BILLION solar manufacturing factory in Texas 🇺🇸<br><br>Just four months after Tesla’s project application became public, foundation work is already underway, with crews expanding construction across both sides of the</p><p><img src="https://pbs.twimg.com/media/HaSCJSMbcAAArL6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSCKEiaQAALL7e.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSCK7DbQAAXHSw.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaSCLpEaQAAuiPV.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135975271429964053">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Elon Musk predicted that Starship would eventually deliver cargo to orbit at a lower cost per ton than a Boeing 747 flying cargo across the…</title>
+    <link>https://x.com/XFreeze/status/2135970603186499662</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135970603186499662</guid>
+    <pubDate>Thu, 24 Dec 2026 05:27:30 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Elon Musk predicted that Starship would eventually deliver cargo to orbit at a lower cost per ton than a Boeing 747 flying cargo across the world<br><br>Back in November 2025, Elon said<br><br>“I see a path to Starship cost per ton to orbit being lower than air flight.”<br><br>Just 13 months</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2051306630478761985/img/hnxIesUu7kRp6ESS.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2135970603186499662">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceX’s Starlink is helping turn a bus into a mobile emergency relief center in Ukraine 🇺🇦 The city of Kamianske has received a bus from i…</title>
+    <link>https://x.com/XFreeze/status/2135969745006719230</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135969745006719230</guid>
+    <pubDate>Thu, 24 Dec 2026 05:24:06 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>SpaceX’s Starlink is helping turn a bus into a mobile emergency relief center in Ukraine 🇺🇦<br><br>The city of Kamianske has received a bus from its German partner city, Wuppertal, equipped with Starlink and a generator<br><br>During emergencies, the bus can be deployed anywhere in the city</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135969558561492992/img/ptMMh903w_JODeDH.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2135969745006719230">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Many doubted Tesla could pull this off, especially on Elon Musk’s timeline Today, a Cybercab with no steering wheel or pedals drove itself …</title>
+    <link>https://x.com/XFreeze/status/2135836707048345719</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135836707048345719</guid>
+    <pubDate>Wed, 23 Dec 2026 20:35:27 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Many doubted Tesla could pull this off, especially on Elon Musk’s timeline<br><br>Today, a Cybercab with no steering wheel or pedals drove itself straight to its new owner<br><br>Before 2027, just as Elon promised<br><br>First, SpaceX caught both stages of Starship on a single mission. Now, Tesla</p><p><a href="https://x.com/XFreeze/status/2135836707048345719">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>NASA’s Curiosity rover just became the longest-operating spacecraft on the surface of another planet, more than 14 YEARS after landing on M…</title>
+    <link>https://x.com/XFreeze/status/2135835034938695984</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135835034938695984</guid>
+    <pubDate>Wed, 23 Dec 2026 20:28:48 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>NASA’s Curiosity rover just became the longest-operating spacecraft on the surface of another planet, more than 14 YEARS after landing on Mars 🚀<br><br>The entire rover weighs just 899 kg<br><br>SpaceX is designing a SINGLE Starship to deliver several hundred metric tons of cargo to Mars</p><p><img src="https://pbs.twimg.com/media/HaQCpDGbsAAJB5M.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135835034938695984">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Starship accounted for just 3% of Starlink launches in 2026 but delivered 26% of all new Starlink bandwidth to orbit The numbers are absolu…</title>
+    <link>https://x.com/XFreeze/status/2135810693043745015</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135810693043745015</guid>
+    <pubDate>Wed, 23 Dec 2026 18:52:05 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Starship accounted for just 3% of Starlink launches in 2026 but delivered 26% of all new Starlink bandwidth to orbit<br><br>The numbers are absolutely insane<br><br>• Falcon 9 → 85 launches, 216 Tbps<br>• Starship → 3 launches, 76 Tbps<br><br>A single Starship launch delivered nearly 10 times as</p><p><img src="https://pbs.twimg.com/media/HaPsgMVbkAE44Mn.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135810693043745015">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceX just released stunning HD images of Super Heavy Booster 23 descending into Mechazilla’s arms at Starbase during Starship Flight 16 W…</title>
+    <link>https://x.com/XFreeze/status/2135807274904121408</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135807274904121408</guid>
+    <pubDate>Wed, 23 Dec 2026 18:38:30 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>SpaceX just released stunning HD images of Super Heavy Booster 23 descending into Mechazilla’s arms at Starbase during Starship Flight 16<br><br>Watching a rocket the size of a building fall from the sky and get caught with such precision will never get old</p><p><img src="https://pbs.twimg.com/media/HaPpZJpbQAATpi_.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135807274904121408">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Woke up to see that Tesla registered another 416 Cybercabs in Texas in just ONE DAY 🤯 Can you imagine that? Tesla increased its entire Texa…</title>
+    <link>https://x.com/XFreeze/status/2135804569729007791</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135804569729007791</guid>
+    <pubDate>Wed, 23 Dec 2026 18:27:45 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Woke up to see that Tesla registered another 416 Cybercabs in Texas in just ONE DAY 🤯<br><br>Can you imagine that?<br>Tesla increased its entire Texas Cybercab fleet by 24.3% overnight<br><br>That brings Tesla Robotaxi’s total in Texas to 2,862 vehicles<br>• 2,128 Cybercabs<br>• 734 Model Ys<br><br>Just</p><p><img src="https://pbs.twimg.com/media/HaPm7u2aYAAuubJ.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135804569729007791">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>MKBHD bet his hair that Tesla wouldn't deliver a Cybercab for $30,000 or less before 2027 Back in February, Elon Musk responded with just t…</title>
+    <link>https://x.com/XFreeze/status/2135802793839755765</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135802793839755765</guid>
+    <pubDate>Wed, 23 Dec 2026 18:20:42 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>MKBHD bet his hair that Tesla wouldn't deliver a Cybercab for $30,000 or less before 2027<br><br>Back in February, Elon Musk responded with just two words<br><br>“Gonna happen”<br><br>Today, Tesla's first customer-owned Cybercab drove itself to its owner in Austin, with a starting price of $29,990</p><p><img src="https://pbs.twimg.com/media/HaPlUNFbIAAO7-B.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135802793839755765">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>This is how the U.S. military really feels about Elon Musk 🇺🇸</title>
+    <link>https://x.com/XFreeze/status/2135775291440304298</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135775291440304298</guid>
+    <pubDate>Wed, 23 Dec 2026 16:31:24 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>This is how the U.S. military really feels about Elon Musk 🇺🇸</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2007528754177028096/img/HLUzWFLZ1FV-sq46.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2135775291440304298">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SpaceX just released a major update detailing the extraordinary lengths it has gone to support Ukraine since Russia’s invasion in February …</title>
+    <link>https://x.com/XFreeze/status/2135774690765644238</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135774690765644238</guid>
+    <pubDate>Wed, 23 Dec 2026 16:29:01 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>SpaceX just released a major update detailing the extraordinary lengths it has gone to support Ukraine since Russia’s invasion in February 2022 🇺🇦<br><br>“No corporation in the world has done more to support Ukraine than SpaceX.”<br><br>For nearly five years, SpaceX has kept Ukraine</p><p><img src="https://pbs.twimg.com/media/HaPLwhoaUAAMsf0.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2135774690765644238">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Starlink is helping protect industrial workers in South Korea 🇰🇷 SK Telink and KEPCO Research Institute have partnered to combine Starlink …</title>
+    <link>https://x.com/XFreeze/status/2135765166977699870</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2135765166977699870</guid>
+    <pubDate>Wed, 23 Dec 2026 15:51:11 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Starlink is helping protect industrial workers in South Korea 🇰🇷<br><br>SK Telink and KEPCO Research Institute have partnered to combine Starlink satellite connectivity with SI-powered accident prevention technology<br><br>• Automatically stops equipment when workers enter danger zones near</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135765142302556160/img/100S1vB0I0L79oku.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/XFreeze/status/2135765166977699870">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>123 years ago, humanity was figuring out how to leave the ground Today, we’re figuring out how to leave the planet</title>
     <link>https://x.com/XFreeze/status/2135709083608985849</link>

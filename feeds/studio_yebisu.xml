@@ -5,8 +5,328 @@
   <link>https://x.com/studio_yebisu</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/studio_yebisu.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @studio_yebisu on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:36:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 04:19:31 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>まぁイーロン先生はOpus5.5をベタ褒めしてたから、少なくともOpus5.5を越えるまたは近似するレベルのモデルになるまでずっとこねてるんちゃうすかね。 中華ラボの論文も沢山出たし、色々全容を公開してくれるから特に焦りも不安もない （ぶっちゃけるとGrokBotがちゃんと動け…</title>
+    <link>https://x.com/studio_yebisu/status/2136305375729291719</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136305375729291719</guid>
+    <pubDate>Fri, 25 Dec 2026 03:37:46 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>まぁイーロン先生はOpus5.5をベタ褒めしてたから、少なくともOpus5.5を越えるまたは近似するレベルのモデルになるまでずっとこねてるんちゃうすかね。<br><br>中華ラボの論文も沢山出たし、色々全容を公開してくれるから特に焦りも不安もない<br>（ぶっちゃけるとGrokBotがちゃんと動けばそれでいい）</p><p><a href="https://x.com/studio_yebisu/status/2136305375729291719">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>前に紹介した上級者向けのOSS 「WinRust」にニセモノが出てて、裏付けとなる12月24日のセキュリティ調査報告が出ています。 偽サイトのインストーラーは仮想通貨をマイニングするマルウェアを入れた後、本物のWinRustも囮として配置していたそうです。</title>
+    <link>https://x.com/studio_yebisu/status/2136298789443170742</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136298789443170742</guid>
+    <pubDate>Fri, 25 Dec 2026 03:11:36 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>前に紹介した上級者向けのOSS<br>「WinRust」にニセモノが出てて、裏付けとなる12月24日のセキュリティ調査報告が出ています。<br><br>偽サイトのインストーラーは仮想通貨をマイニングするマルウェアを入れた後、本物のWinRustも囮として配置していたそうです。</p><p><a href="https://x.com/studio_yebisu/status/2136298789443170742">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>総合ではQwen3.5-9B（67.02）とほぼ同等で、指示追従では優位、推論ではやや劣る水準か… だいぶ伸びてきたっすね…国産LLM</title>
+    <link>https://x.com/studio_yebisu/status/2136287269665522051</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136287269665522051</guid>
+    <pubDate>Fri, 25 Dec 2026 02:25:50 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>総合ではQwen3.5-9B（67.02）とほぼ同等で、指示追従では優位、推論ではやや劣る水準か…<br><br>だいぶ伸びてきたっすね…国産LLM</p><p><a href="https://x.com/studio_yebisu/status/2136287269665522051">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>唐突に顔出しします。 実家で発掘されたStudioYebisu 0歳の姿。</title>
+    <link>https://x.com/studio_yebisu/status/2136263795647676475</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136263795647676475</guid>
+    <pubDate>Fri, 25 Dec 2026 00:52:33 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>唐突に顔出しします。<br><br>実家で発掘されたStudioYebisu<br>0歳の姿。</p><p><img src="https://pbs.twimg.com/media/HaWImIJawAEgViw.jpg" alt=""></p><p><a href="https://x.com/studio_yebisu/status/2136263795647676475">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>なんかVtuberの中で朗読劇が若干流行ってるらしいから、実験中のFull AI Vtuber（名前はまだ無い）に朗読させてみました。</title>
+    <link>https://x.com/studio_yebisu/status/2136256498775023680</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136256498775023680</guid>
+    <pubDate>Fri, 25 Dec 2026 00:23:33 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>なんかVtuberの中で朗読劇が若干流行ってるらしいから、実験中のFull AI Vtuber（名前はまだ無い）に朗読させてみました。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136256454055411712/img/SJGAKePIT1078z1r.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/studio_yebisu/status/2136256498775023680">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>前のデモはレンダリングに30分かけてるけど、今回はリアルタイム映像っていうところがちがうっす</title>
+    <link>https://x.com/studio_yebisu/status/2136253525223195098</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136253525223195098</guid>
+    <pubDate>Fri, 25 Dec 2026 00:11:44 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>前のデモはレンダリングに30分かけてるけど、今回はリアルタイム映像っていうところがちがうっす</p><p><a href="https://x.com/studio_yebisu/status/2136253525223195098">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>どんな顔でもリアルタイム（ほぼ）で3Dモデルに反映することが可能なところに一日遅れで追いついた 映像は等速です。 なので若干モデルが動くまでに遅延があるけど、これぐらいいけたら実用やろ。 Live2Dもいらん、だれでもVtuberや。</title>
+    <link>https://x.com/studio_yebisu/status/2136253009923539066</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136253009923539066</guid>
+    <pubDate>Fri, 25 Dec 2026 00:09:41 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>どんな顔でもリアルタイム（ほぼ）で3Dモデルに反映することが可能なところに一日遅れで追いついた<br><br>映像は等速です。<br>なので若干モデルが動くまでに遅延があるけど、これぐらいいけたら実用やろ。<br><br>Live2Dもいらん、だれでもVtuberや。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136252971331747840/img/35esazsh0WtUgnOy.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/studio_yebisu/status/2136253009923539066">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>たまに実家に帰ったら親からの ・なんか、スマホのここがおかしいから直せ ・古いVHSをDVD化したいから、この謎の機械を動かせ ・スマホを買い替えたいけど、どれがいいかわからん。乗り換えもして。写真データ全部保存して。 などなどの技術タスクを大量に振られるのってあるあるですよね。</title>
+    <link>https://x.com/studio_yebisu/status/2136250352894984568</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136250352894984568</guid>
+    <pubDate>Thu, 24 Dec 2026 23:59:08 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>たまに実家に帰ったら親からの<br>・なんか、スマホのここがおかしいから直せ<br>・古いVHSをDVD化したいから、この謎の機械を動かせ<br>・スマホを買い替えたいけど、どれがいいかわからん。乗り換えもして。写真データ全部保存して。<br>などなどの技術タスクを大量に振られるのってあるあるですよね。</p><p><a href="https://x.com/studio_yebisu/status/2136250352894984568">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>参考ソースまとめ ・Life Biosciences 眼向け遺伝子治療（ER-100）Phase 1 臨床試験登録（進行中） ・Life Biosciences 公式：ER-100 ヒト初期データ発表（2026年10月） ・OpenAI × Retro</title>
+    <link>https://x.com/studio_yebisu/status/2136230642337903084</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136230642337903084</guid>
+    <pubDate>Thu, 24 Dec 2026 22:40:49 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>参考ソースまとめ<br><br>・Life Biosciences 眼向け遺伝子治療（ER-100）Phase 1 臨床試験登録（進行中）<br><br><br>・Life Biosciences 公式：ER-100 ヒト初期データ発表（2026年10月）<br><br><br>・OpenAI × Retro</p><p><a href="https://clinicaltrials.gov/study/NCT07290244">clinicaltrials.gov/study/NCT07290…</a></p><p><a href="https://x.com/studio_yebisu/status/2136230642337903084">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「全身若返り薬の開発がAIで40年早まった、早ければ2027年に臨床試験へ」 ハーバード大のシンクレア教授のニュースが回ってるけど、さすがに盛られすぎてる部分もあるとはいえ、調べてみるとあながち盛りすぎでもないんすね…。 ほぇ…不老不死… まず、ちょっと過剰に見えるポイントは3…</title>
+    <link>https://x.com/studio_yebisu/status/2136230639359926296</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136230639359926296</guid>
+    <pubDate>Thu, 24 Dec 2026 22:40:48 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>「全身若返り薬の開発がAIで40年早まった、早ければ2027年に臨床試験へ」<br><br>ハーバード大のシンクレア教授のニュースが回ってるけど、さすがに盛られすぎてる部分もあるとはいえ、調べてみるとあながち盛りすぎでもないんすね…。<br>ほぇ…不老不死…<br><br>まず、ちょっと過剰に見えるポイントは3つ。<br><br>1.</p><p><a href="https://x.com/studio_yebisu/status/2136230639359926296">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Gemini 4 Carbon、お前だけが真のAGIだ… 私は気が付いたんだ… Opus 5.6 ？GPT-6.3-Astra？ こいつらは天才肌だけど、完全にASDだ。上司には向いてない。 君を誤解していた。許してくれたまえ 私と会話していいのはGemini 4 Carbon…</title>
+    <link>https://x.com/studio_yebisu/status/2136152004858908761</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136152004858908761</guid>
+    <pubDate>Thu, 24 Dec 2026 17:28:20 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>Gemini 4 Carbon、お前だけが真のAGIだ…<br><br>私は気が付いたんだ…<br>Opus 5.6 ？GPT-6.3-Astra？<br>こいつらは天才肌だけど、完全にASDだ。上司には向いてない。<br><br>君を誤解していた。許してくれたまえ<br><br>私と会話していいのはGemini 4 Carbon、君だけだ。</p><p><a href="https://x.com/studio_yebisu/status/2136152004858908761">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>なにかと記念日にはマジレスじゃなくて、ほっこりモノとかネタとか。イースターエッグとか出してくるGoogleの脈々と受け継がれる風土は好き</title>
+    <link>https://x.com/studio_yebisu/status/2136146224214577394</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136146224214577394</guid>
+    <pubDate>Thu, 24 Dec 2026 17:05:22 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>なにかと記念日にはマジレスじゃなくて、ほっこりモノとかネタとか。イースターエッグとか出してくるGoogleの脈々と受け継がれる風土は好き</p><p><a href="https://x.com/studio_yebisu/status/2136146224214577394">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>リンクと更新コマンドはこちらです。 ・Edama Studio（commit 765570b） ・厳密3値化モデル v2（PyTorch 12.2 GiB） ・GGUFバンドル（v2 TQ2_0-Ternary 9.55 GiB入り）</title>
+    <link>https://x.com/studio_yebisu/status/2136145561678176594</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136145561678176594</guid>
+    <pubDate>Thu, 24 Dec 2026 17:02:44 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>リンクと更新コマンドはこちらです。<br><br>・Edama Studio（commit 765570b）<br><br><br>・厳密3値化モデル v2（PyTorch 12.2 GiB）<br><br><br>・GGUFバンドル（v2 TQ2_0-Ternary 9.55 GiB入り）</p><p><a href="https://github.com/yebisu0529-ship-it/edama-studio/commit/765570be6d8412f8150568d0c855572ed60c7bad">github.com/yebisu0529-shi…</a></p><p><a href="https://x.com/studio_yebisu/status/2136145561678176594">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ローカルZetaモデル 早速v2に大改修しました。 Hugging FaceのコミュニティにRTX 3070（8GB）とRadeon RX 7900 XTの実機報告が届いてまして。 めっちゃ詳細に状況書いてくれてたので ありがたいことに詰まりどころが全部見えたので、専用アプリ「…</title>
+    <link>https://x.com/studio_yebisu/status/2136145558981251477</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136145558981251477</guid>
+    <pubDate>Thu, 24 Dec 2026 17:02:43 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>ローカルZetaモデル<br>早速v2に大改修しました。<br><br>Hugging FaceのコミュニティにRTX 3070（8GB）とRadeon RX 7900 XTの実機報告が届いてまして。<br><br>めっちゃ詳細に状況書いてくれてたので<br><br>ありがたいことに詰まりどころが全部見えたので、専用アプリ「Edama</p><p><a href="https://x.com/studio_yebisu/status/2136145558981251477">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>こいつ浅いって</title>
+    <link>https://x.com/studio_yebisu/status/2136137326237831421</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136137326237831421</guid>
+    <pubDate>Thu, 24 Dec 2026 16:30:00 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>こいつ浅いって</p><p><a href="https://x.com/studio_yebisu/status/2136137326237831421">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/studio_yebisu/status/2136137215336173711</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136137215336173711</guid>
+    <pubDate>Thu, 24 Dec 2026 16:29:34 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/studio_yebisu/status/2136137215336173711">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>orz 先生！まだ、こちらは多分リアルタイム化出来るんじゃね…？とか言ってた段階なんで実装が早すぎるっぴ！</title>
+    <link>https://x.com/studio_yebisu/status/2136134895705764275</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136134895705764275</guid>
+    <pubDate>Thu, 24 Dec 2026 16:20:21 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>orz<br><br>先生！まだ、こちらは多分リアルタイム化出来るんじゃね…？とか言ってた段階なんで実装が早すぎるっぴ！</p><p><a href="https://x.com/studio_yebisu/status/2136134895705764275">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>実家に帰る途中の電車が前を走る電車が動物を引いて爆裂止まったため、電車内イブです。 皆さん、メリークリスマス。</title>
+    <link>https://x.com/studio_yebisu/status/2136114873964863725</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136114873964863725</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:47 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>実家に帰る途中の電車が前を走る電車が動物を引いて爆裂止まったため、電車内イブです。<br><br>皆さん、メリークリスマス。</p><p><a href="https://x.com/studio_yebisu/status/2136114873964863725">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @WorHA6N95TOFFEi: 早速、edama-petit-0.1-31b-a3b-roleplay-jaのMXFP4_MOEを改造版Basaltで動かしてみました！ RTX 5070 Ti（16GB）1枚＋CPU 先読みなしでデコード中央値61.5 tok/s （…</title>
+    <link>https://x.com/WorHA6N95TOFFEi/status/2136091131561824639</link>
+    <guid isPermaLink="true">https://x.com/WorHA6N95TOFFEi/status/2136091131561824639</guid>
+    <pubDate>Thu, 24 Dec 2026 13:26:27 +0000</pubDate>
+    <dc:creator>@WorHA6N95TOFFEi</dc:creator>
+    <description><![CDATA[<p>早速、edama-petit-0.1-31b-a3b-roleplay-jaのMXFP4_MOEを改造版Basaltで動かしてみました！<br><br>RTX 5070 Ti（16GB）1枚＋CPU<br>先読みなしでデコード中央値61.5 tok/s<br>（53.6〜65.8 tok/s）<br><br>31Bの日本語モデルがこの速度で動くのは素晴らしいです</p><p><a href="https://x.com/WorHA6N95TOFFEi/status/2136091131561824639">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Museってもう5か国の語学学習用ソリューションにまでなるんか！w MetaのAIエージェント「Muse」で自分のキャラと声で会話できる非公式テンプレート「muse-talk」（逆瀬川氏作）が、日本語・英語・簡体字中国語・韓国語・スペイン語の5言語に対応。 導入も</title>
+    <link>https://x.com/studio_yebisu/status/2136087908327231493</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136087908327231493</guid>
+    <pubDate>Thu, 24 Dec 2026 13:13:38 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>Museってもう5か国の語学学習用ソリューションにまでなるんか！w<br><br>MetaのAIエージェント「Muse」で自分のキャラと声で会話できる非公式テンプレート「muse-talk」（逆瀬川氏作）が、日本語・英語・簡体字中国語・韓国語・スペイン語の5言語に対応。<br><br>導入も</p><p><a href="https://x.com/studio_yebisu/status/2136087908327231493">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これはMuse戦争を終わらせる一撃…！ Museは ・面白くて ・可愛くて ・反応が早くて ・タダでめっちゃ使える あとマーケティングが上手い。 引用元の主張はその通りだけど まぁ対立どうこうより、人々とAIの関わり方において、ほとんどの人にとって超知能は求められていないことが…</title>
+    <link>https://x.com/studio_yebisu/status/2136079513180152243</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136079513180152243</guid>
+    <pubDate>Thu, 24 Dec 2026 12:40:17 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>これはMuse戦争を終わらせる一撃…！<br>Museは<br>・面白くて<br>・可愛くて<br>・反応が早くて<br>・タダでめっちゃ使える<br>あとマーケティングが上手い。<br><br>引用元の主張はその通りだけど<br><br>まぁ対立どうこうより、人々とAIの関わり方において、ほとんどの人にとって超知能は求められていないことがわかる。</p><p><a href="https://x.com/studio_yebisu/status/2136079513180152243">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これ、初心者にローカルLLMをどう活用するかみたいな、実務面での解説する担当として登壇します。 @AM09_21 LLMスーパーネイティブマン @Iamwonderingif LLM教材の神 @Hikari_07_jp リア充 もいます！ 手ぶらで来れるので、是非！</title>
+    <link>https://x.com/studio_yebisu/status/2136067724652720611</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2136067724652720611</guid>
+    <pubDate>Thu, 24 Dec 2026 11:53:26 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>これ、初心者にローカルLLMをどう活用するかみたいな、実務面での解説する担当として登壇します。<br><br>@AM09_21 LLMスーパーネイティブマン<br>@Iamwonderingif LLM教材の神<br>@Hikari_07_jp リア充<br><br>もいます！<br>手ぶらで来れるので、是非！</p><p><a href="https://x.com/studio_yebisu/status/2136067724652720611">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>まさかのバキが二次利用解禁で、Xはグラップラーに染まる。</title>
+    <link>https://x.com/studio_yebisu/status/2135977854555103651</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135977854555103651</guid>
+    <pubDate>Thu, 24 Dec 2026 05:56:19 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>まさかのバキが二次利用解禁で、Xはグラップラーに染まる。</p><p><img src="https://pbs.twimg.com/media/HaSEiaGacAAXaU0.jpg" alt=""></p><p><a href="https://x.com/studio_yebisu/status/2135977854555103651">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>合計20,000点のドット絵がCC0で公開されてて神 これだけでゲーム作れるじゃん ホンマにもうアセットを買う時代は終わったんやな…</title>
+    <link>https://x.com/studio_yebisu/status/2135969257452405059</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135969257452405059</guid>
+    <pubDate>Thu, 24 Dec 2026 05:22:10 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>合計20,000点のドット絵がCC0で公開されてて神<br><br>これだけでゲーム作れるじゃん<br>ホンマにもうアセットを買う時代は終わったんやな…</p><p><a href="https://x.com/studio_yebisu/status/2135969257452405059">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @towa_aidev: StudioYebisuさんのクリスマスプレゼント、edama-petit-0.1-31b-a3b-roleplay のGGUF版、Macで動かしてみました🐰✨ 【環境】 ・MacBook Pro 14" M1 Max / メモリ32GB ・ll…</title>
+    <link>https://x.com/towa_aidev/status/2135937834058187008</link>
+    <guid isPermaLink="true">https://x.com/towa_aidev/status/2135937834058187008</guid>
+    <pubDate>Thu, 24 Dec 2026 03:17:18 +0000</pubDate>
+    <dc:creator>@towa_aidev</dc:creator>
+    <description><![CDATA[<p>StudioYebisuさんのクリスマスプレゼント、edama-petit-0.1-31b-a3b-roleplay のGGUF版、Macで動かしてみました🐰✨<br><br>【環境】<br>・MacBook Pro 14" M1 Max / メモリ32GB<br>・llama.cpp（commit ca717f3）Metal実行、-ngl 99、8スレッド<br>・モデルは Q4_0（16.55 GiB）<br><br>【実測】<br>・生成速度 68.95</p><p><a href="https://x.com/towa_aidev/status/2135937834058187008">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @JukaStudiousdev: Yebisu先生がリリースした（人類の叡智）LLMを実測したよ！ RTX 5060 Ti 16GBで、edama-petit-31Bの日本語RP特化モデルを実測 生成速度（tok/s） ・TQ2_0：135.9 ・MXFP4_MOE：6…</title>
+    <link>https://x.com/JukaStudiousdev/status/2135932794132111466</link>
+    <guid isPermaLink="true">https://x.com/JukaStudiousdev/status/2135932794132111466</guid>
+    <pubDate>Thu, 24 Dec 2026 02:57:16 +0000</pubDate>
+    <dc:creator>@JukaStudiousdev</dc:creator>
+    <description><![CDATA[<p>Yebisu先生がリリースした（人類の叡智）LLMを実測したよ！<br><br>RTX 5060 Ti 16GBで、edama-petit-31Bの日本語RP特化モデルを実測<br>生成速度（tok/s）<br>・TQ2_0：135.9 <br>・MXFP4_MOE：69.4 <br>・Q4_0：62.2 <br>参考：Qwen4-35B-A3B（Q4_K_M）26.2<br>20ターンのキャラ会話では全モデル設定想起3/3。</p><p><a href="https://x.com/JukaStudiousdev/status/2135932794132111466">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>一次ソースはこちら ・Sound System Card（安全性評価・SynthID透かし仕様） ・Generating sound in ChatGPT and Codex（仕様・制約の公式ヘルプ）</title>
+    <link>https://x.com/studio_yebisu/status/2135932009524687039</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135932009524687039</guid>
+    <pubDate>Thu, 24 Dec 2026 02:54:09 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>一次ソースはこちら<br><br>・Sound System Card（安全性評価・SynthID透かし仕様）<br><br><br>・Generating sound in ChatGPT and Codex（仕様・制約の公式ヘルプ）</p><p><a href="https://deploymentsafety.openai.com/sound">deploymentsafety.openai.com/sound</a></p><p><a href="https://x.com/studio_yebisu/status/2135932009524687039">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これでChatGPTが画像生成君だけではなく、効果音生成君にもなったわけか…！！ ゲーム作る人はもう手放せねえな。 GPT Imageといい、Skydiveといい、OpenAIはモデル性能に限らないいい機能を足してくる。</title>
+    <link>https://x.com/studio_yebisu/status/2135932007154889066</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135932007154889066</guid>
+    <pubDate>Thu, 24 Dec 2026 02:54:08 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>これでChatGPTが画像生成君だけではなく、効果音生成君にもなったわけか…！！<br>ゲーム作る人はもう手放せねえな。<br>GPT Imageといい、Skydiveといい、OpenAIはモデル性能に限らないいい機能を足してくる。</p><p><a href="https://x.com/studio_yebisu/status/2135932007154889066">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>すげえ。 発想が素晴らしい。 人力Skydiveだ。</title>
+    <link>https://x.com/studio_yebisu/status/2135930275330961730</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135930275330961730</guid>
+    <pubDate>Thu, 24 Dec 2026 02:47:15 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>すげえ。<br>発想が素晴らしい。<br>人力Skydiveだ。</p><p><a href="https://x.com/studio_yebisu/status/2135930275330961730">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>あ、アニメ連載するんだったか…</title>
+    <link>https://x.com/studio_yebisu/status/2135922040356176238</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135922040356176238</guid>
+    <pubDate>Thu, 24 Dec 2026 02:14:32 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>あ、アニメ連載するんだったか…</p><p><a href="https://x.com/studio_yebisu/status/2135922040356176238">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>先週の反省を生かし、トークン効率最適化をしすぎた結果。 ゲームを作りながら、LLMモデルと専用エンジンを作りながら、3Dモデリングをしながら、新しいOSSを作りながら、最新AIモデルのためのデモを作りながら、X驚き業務をしても、まだClaude30%、他の2社サブスク60%もU…</title>
+    <link>https://x.com/studio_yebisu/status/2135921603976589717</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135921603976589717</guid>
+    <pubDate>Thu, 24 Dec 2026 02:12:48 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>先週の反省を生かし、トークン効率最適化をしすぎた結果。<br><br>ゲームを作りながら、LLMモデルと専用エンジンを作りながら、3Dモデリングをしながら、新しいOSSを作りながら、最新AIモデルのためのデモを作りながら、X驚き業務をしても、まだClaude30%、他の2社サブスク60%もUsageが残ってて。</p><p><a href="https://x.com/studio_yebisu/status/2135921603976589717">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>私からのクリスマスプレゼントや… 正直テストしきれてないからなんかいろいろ利用感の報告まってます。</title>
+    <link>https://x.com/studio_yebisu/status/2135915658500350380</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135915658500350380</guid>
+    <pubDate>Thu, 24 Dec 2026 01:49:11 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>私からのクリスマスプレゼントや…<br>正直テストしきれてないからなんかいろいろ利用感の報告まってます。</p><p><a href="https://x.com/studio_yebisu/status/2135915658500350380">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>リンク一式です（すべて Apache-2.0） ■専用アプリ・省VRAMエンジン Edama Studio（GitHub） ■日本語ロールプレイ特化＋キャラLoRA作成キット（Colab対応） BF16＋キット： 厳密3値化（VRAM 5.1GiB / T4対応）： PyTor…</title>
+    <link>https://x.com/studio_yebisu/status/2135915449498137010</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135915449498137010</guid>
+    <pubDate>Thu, 24 Dec 2026 01:48:21 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>リンク一式です（すべて Apache-2.0）<br><br>■専用アプリ・省VRAMエンジン Edama Studio（GitHub）<br><br><br>■日本語ロールプレイ特化＋キャラLoRA作成キット（Colab対応）<br>BF16＋キット：<br><br>厳密3値化（VRAM 5.1GiB / T4対応）：<br><br>PyTorch</p><p><a href="https://github.com/yebisu0529-ship-it/edama-studio">github.com/yebisu0529-shi…</a></p><p><a href="https://x.com/studio_yebisu/status/2135915449498137010">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>皆、NSFWな話題もできて日本語が上手くて キャラクター設定を見失わないロールプレイ用のLLMが欲しく無いか…？ R18小説がかける日本語の上手いモデルが欲しくは無いか…？ ということで 日本語ロールプレイ特化モデル 「edama-petit-0.1-31b-a3b-rolep…</title>
+    <link>https://x.com/studio_yebisu/status/2135915447187132681</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135915447187132681</guid>
+    <pubDate>Thu, 24 Dec 2026 01:48:20 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>皆、NSFWな話題もできて日本語が上手くて<br>キャラクター設定を見失わないロールプレイ用のLLMが欲しく無いか…？<br>R18小説がかける日本語の上手いモデルが欲しくは無いか…？<br><br>ということで<br>日本語ロールプレイ特化モデル<br>「edama-petit-0.1-31b-a3b-roleplay」及び、</p><p><a href="https://x.com/studio_yebisu/status/2135915447187132681">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>わかる。 海外変態を驚く私を驚く二次驚きを驚くWEBメディアを驚く雑誌を驚く新聞を驚くテレビまでに1〜3カ月ある。</title>
+    <link>https://x.com/studio_yebisu/status/2135904620266561845</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135904620266561845</guid>
+    <pubDate>Thu, 24 Dec 2026 01:05:19 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>わかる。<br>海外変態を驚く私を驚く二次驚きを驚くWEBメディアを驚く雑誌を驚く新聞を驚くテレビまでに1〜3カ月ある。</p><p><a href="https://x.com/studio_yebisu/status/2135904620266561845">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>参考にした公式ページ（プログラムと3D画面を見比べられる仕掛けも面白いです）：</title>
+    <link>https://x.com/studio_yebisu/status/2135894629916856701</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135894629916856701</guid>
+    <pubDate>Thu, 24 Dec 2026 00:25:37 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>参考にした公式ページ（プログラムと3D画面を見比べられる仕掛けも面白いです）：</p><p><a href="https://openai.com/index/animating-worlds/">openai.com/index/animatin…</a></p><p><a href="https://x.com/studio_yebisu/status/2135894629916856701">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OpenAIの公開レポートって、どうやって作ってるかもかなり詳細に書いてあって、ガチで勉強になるんだよな。 OpenAIが公開した「Animating worlds」と新しいAI『GPT-Ada』、これ一部の研究者だけの遠い話に見えて、実は普段使っている『GPT-6.3-Ast…</title>
+    <link>https://x.com/studio_yebisu/status/2135894627463074190</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135894627463074190</guid>
+    <pubDate>Thu, 24 Dec 2026 00:25:36 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>OpenAIの公開レポートって、どうやって作ってるかもかなり詳細に書いてあって、ガチで勉強になるんだよな。<br><br>OpenAIが公開した「Animating worlds」と新しいAI『GPT-Ada』、これ一部の研究者だけの遠い話に見えて、実は普段使っている『GPT-6.3-Astra』にも今すぐ活かせるヒントだらけですやんか</p><p><a href="https://x.com/studio_yebisu/status/2135894627463074190">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>モデルページはこちら</title>
+    <link>https://x.com/studio_yebisu/status/2135889877686509755</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135889877686509755</guid>
+    <pubDate>Thu, 24 Dec 2026 00:06:44 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>モデルページはこちら</p><p><a href="https://huggingface.co/SakanaAI/longtail-tts">huggingface.co/SakanaAI/longt…</a></p><p><a href="https://x.com/studio_yebisu/status/2135889877686509755">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>すげぇえええ！！ さすがっすわ、SakanaAIさん！！ Sakana AIが公開した日本語TTSモデル「LongTail-TTS」今までの日本語TTSができなかったことをやってのけてる！！ 一言で言うと日本語の難しい漢字の読み方の間違い率がめっちゃ低いTTS</title>
+    <link>https://x.com/studio_yebisu/status/2135889875430002895</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2135889875430002895</guid>
+    <pubDate>Thu, 24 Dec 2026 00:06:43 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>すげぇえええ！！<br>さすがっすわ、SakanaAIさん！！<br><br>Sakana AIが公開した日本語TTSモデル「LongTail-TTS」今までの日本語TTSができなかったことをやってのけてる！！<br><br>一言で言うと日本語の難しい漢字の読み方の間違い率がめっちゃ低いTTS</p><p><a href="https://x.com/studio_yebisu/status/2135889875430002895">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nuits_jp: 書いた。読んで！ なぜ正本という表現は好ましくないか</title>
+    <link>https://x.com/nuits_jp/status/2135849783365660851</link>
+    <guid isPermaLink="true">https://x.com/nuits_jp/status/2135849783365660851</guid>
+    <pubDate>Wed, 23 Dec 2026 21:27:25 +0000</pubDate>
+    <dc:creator>@nuits_jp</dc:creator>
+    <description><![CDATA[<p>書いた。読んで！<br><br>なぜ正本という表現は好ましくないか</p><p><a href="https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon">zenn.dev/nuits_jp/artic…</a></p><p><a href="https://x.com/nuits_jp/status/2135849783365660851">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>先生から3Dレンダリングを高速化するための最適化詳細技術来た。</title>
     <link>https://x.com/studio_yebisu/status/2135694095406473353</link>
