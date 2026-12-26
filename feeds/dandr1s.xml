@@ -5,8 +5,16 @@
   <link>https://x.com/dandr1s</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/dandr1s.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @dandr1s on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 10:26:49 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 01:32:15 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>34 stars already, thank you everyone ❤️ Just shipped Savrion 0.2.0! Fixed freezes, reduced memory usage on Linux and added side chats, file…</title>
+    <link>https://x.com/DanDr1s/status/2136568846072922347</link>
+    <guid isPermaLink="true">https://x.com/DanDr1s/status/2136568846072922347</guid>
+    <pubDate>Fri, 25 Dec 2026 21:04:43 +0000</pubDate>
+    <dc:creator>@DanDr1s</dc:creator>
+    <description><![CDATA[<p>34 stars already, thank you everyone ❤️<br><br>Just shipped Savrion 0.2.0!<br><br>Fixed freezes, reduced memory usage on Linux and added side chats, file previews and AI code reviews.<br><br>My goal is to build the fastest, lightest free open-source app for running all your coding agents with your</p><p>訳: すでにスター34個、皆さんありがとうございます ❤️<br><br>Savrion 0.2.0をリリースしました！<br><br>フリーズを修正し、Linuxでのメモリ使用量を削減。サイドチャット、ファイルプレビュー、AIコードレビューも追加しました。<br><br>目標は、既存のサブスクリプションを使って、あらゆるコーディングエージェントを動かせる、最速かつ最軽量の無料オープンソースアプリを作ることです。<br><br>私が作っているものが気に入ったら、スターを付けてもらえるととても嬉しいです。<br><br>⭐</p><p><img src="https://pbs.twimg.com/media/HaaeBlQW4AAfgqx.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2136568846072922347">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>Some absolutely insane rumors about the big three AI labs. Anthropic: • Model 9 begins training in January, targeting AGI. • Model 8 is bei…</title>
     <link>https://x.com/DanDr1s/status/2136219127299572156</link>
@@ -285,7 +293,7 @@
     <guid isPermaLink="true">https://x.com/DanDr1s/status/2133977602909966620</guid>
     <pubDate>Fri, 18 Dec 2026 17:28:02 +0000</pubDate>
     <dc:creator>@DanDr1s</dc:creator>
-    <description><![CDATA[<p>Google might have just dropped the most underrated AI model of the year.<br><br>Gemini 4 Helium destroys GPT-6.1 Terra on every single comparable benchmark and Claude Sonnet 5.5 on all but one.<br><br>• 86.8% on GraphWalks<br>• 74.3% on Agents’ Last Exam<br>• 64.7% on HLE-Diamond<br>• 55 on the</p><p><img src="https://pbs.twimg.com/media/HZ1pUW7XYAAzdf0.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2133977602909966620">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Google might have just dropped the most underrated AI model of the year.<br><br>Gemini 4 Helium destroys GPT-6.1 Terra on every single comparable benchmark and Claude Sonnet 5.5 on all but one.<br><br>• 86.8% on GraphWalks<br>• 74.3% on Agents’ Last Exam<br>• 64.7% on HLE-Diamond<br>• 55 on the</p><p>訳: Googleは、今年最も過小評価されているAIモデルを発表したのかもしれない。<br><br>Gemini 4 Heliumは、比較可能なすべてのベンチマークでGPT-6.1 Terraを圧倒し、1つを除くすべてのベンチマークでClaude Sonnet 5.5を上回っている。<br><br>• GraphWalksで86.8%<br>• Agents’ Last Examで74.3%<br>• HLE-Diamondで64.7%<br>• AA Intelligence Indexで55<br><br>しかも、これはGoogleのフラッグシップモデルですらない。<br><br>ただただ、すごい。</p><p><img src="https://pbs.twimg.com/media/HZ1pUW7XYAAzdf0.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2133977602909966620">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>This has been my exact experience with GPT-6.3 Astra. Every time I give it a long list of requirements/tasks, I have to constantly check wh…</title>
@@ -293,7 +301,7 @@
     <guid isPermaLink="true">https://x.com/DanDr1s/status/2133656791208604067</guid>
     <pubDate>Thu, 17 Dec 2026 20:13:15 +0000</pubDate>
     <dc:creator>@DanDr1s</dc:creator>
-    <description><![CDATA[<p>This has been my exact experience with GPT-6.3 Astra.<br><br>Every time I give it a long list of requirements/tasks, I have to constantly check whether it actually completed everything<br><br>It completely forgets and skips half of what you tell it to do.<br><br>With Claude, I can walk away for</p><p><img src="https://pbs.twimg.com/media/HZxFinqWsAAnjce.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2133656791208604067">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>This has been my exact experience with GPT-6.3 Astra.<br><br>Every time I give it a long list of requirements/tasks, I have to constantly check whether it actually completed everything<br><br>It completely forgets and skips half of what you tell it to do.<br><br>With Claude, I can walk away for</p><p>訳: GPT-6.3 Astraを使っていて、まさに同じ経験をしています。<br><br>要件やタスクの長いリストを渡すたびに、本当に全部やり終えたのか、何度も確認しなければなりません。<br><br>言われたことの半分を完全に忘れ、飛ばしてしまいます。<br><br>Claudeなら、何時間も離席しても、仕事をやり遂げるのを信頼して任せられます。</p><p><img src="https://pbs.twimg.com/media/HZxFinqWsAAnjce.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2133656791208604067">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Is this Tibo indirectly confirming that he's scared of the next Claude Opus and Fable models?</title>
@@ -301,7 +309,7 @@
     <guid isPermaLink="true">https://x.com/DanDr1s/status/2132584458528096521</guid>
     <pubDate>Mon, 14 Dec 2026 21:12:11 +0000</pubDate>
     <dc:creator>@DanDr1s</dc:creator>
-    <description><![CDATA[<p>Is this Tibo indirectly confirming that he's scared of the next Claude Opus and Fable models?</p><p><img src="https://pbs.twimg.com/media/HZh2Qt9XUAA8bP2.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2132584458528096521">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Is this Tibo indirectly confirming that he's scared of the next Claude Opus and Fable models?</p><p>訳: これってTiboが、次のClaude OpusとFableのモデルを恐れていることを間接的に認めているってこと？</p><p><img src="https://pbs.twimg.com/media/HZh2Qt9XUAA8bP2.jpg" alt=""></p><p><a href="https://x.com/DanDr1s/status/2132584458528096521">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>xQc slowly losing his sanity every time @theo mentions T3 Code is killing me 😭</title>
@@ -309,7 +317,7 @@
     <guid isPermaLink="true">https://x.com/DanDr1s/status/2132423603501051977</guid>
     <pubDate>Mon, 14 Dec 2026 10:33:00 +0000</pubDate>
     <dc:creator>@DanDr1s</dc:creator>
-    <description><![CDATA[<p>xQc slowly losing his sanity every time @theo mentions T3 Code is killing me 😭</p><p><a href="https://x.com/DanDr1s/status/2132423603501051977">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>xQc slowly losing his sanity every time @theo mentions T3 Code is killing me 😭</p><p>訳: @theo がT3 Codeに触れるたびにxQcの正気が一歩ずつ削られていくの、死ぬほど笑える 😭</p><p><a href="https://x.com/DanDr1s/status/2132423603501051977">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Exactly one month ago I said frontier AI needed to properly hear and see the world. Today OpenAI shipped GPT-6.3 Astra with native audio an…</title>
@@ -317,7 +325,7 @@
     <guid isPermaLink="true">https://x.com/DanDr1s/status/2131483717264879684</guid>
     <pubDate>Fri, 11 Dec 2026 20:18:13 +0000</pubDate>
     <dc:creator>@DanDr1s</dc:creator>
-    <description><![CDATA[<p>Exactly one month ago I said frontier AI needed to properly hear and see the world.<br><br>Today OpenAI shipped GPT-6.3 Astra with native audio and video understanding.<br><br>Looks like someone at OpenAI was listening 👀<br><br>Anthropic, your turn. Give the next Claude models eyes and ears too</p><p><a href="https://x.com/DanDr1s/status/2131483717264879684">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Exactly one month ago I said frontier AI needed to properly hear and see the world.<br><br>Today OpenAI shipped GPT-6.3 Astra with native audio and video understanding.<br><br>Looks like someone at OpenAI was listening 👀<br><br>Anthropic, your turn. Give the next Claude models eyes and ears too</p><p>訳: ちょうど1か月前、最先端のAIには世界の音と映像をきちんと聞き取り、見ることが必要だと私は言いました。<br><br>今日、OpenAIはネイティブで音声と映像を理解できるGPT-6.3 Astraをリリースしました。<br><br>OpenAIの誰かが耳を傾けていたようですね 👀<br><br>Anthropic、次はあなたの番です。次のClaudeモデルにも目と耳をつけてください 🙏 。</p><p><a href="https://x.com/DanDr1s/status/2131483717264879684">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>GPT-6.3 Astra is the most overhyped launch of the year OpenAI's brand-new model is only a few points ahead of Claude Fable 5.2 on benchmark…</title>

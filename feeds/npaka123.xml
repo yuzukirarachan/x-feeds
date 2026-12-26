@@ -5,8 +5,152 @@
   <link>https://x.com/npaka123</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/npaka123.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @npaka123 on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 10:10:41 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 01:32:04 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @tks: これ面白いな 中国のロボット業界志望学部生が、冬休み40日でやるなら A. ROS 2と経路計画を深く学ぶ B. STM32でクローズドループ制御システムを一式作る C. 視覚言語行動モデルを研究し、身体性知能の論文を再現する</title>
+    <link>https://x.com/tks/status/2136614910721495393</link>
+    <guid isPermaLink="true">https://x.com/tks/status/2136614910721495393</guid>
+    <pubDate>Sat, 26 Dec 2026 00:07:45 +0000</pubDate>
+    <dc:creator>@tks</dc:creator>
+    <description><![CDATA[<p>これ面白いな　中国のロボット業界志望学部生が、冬休み40日でやるなら<br>A. ROS 2と経路計画を深く学ぶ<br>B. STM32でクローズドループ制御システムを一式作る<br>C. 視覚言語行動モデルを研究し、身体性知能の論文を再現する</p><p><a href="https://x.com/tks/status/2136614910721495393">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @MLBear2: [投稿]</title>
+    <link>https://x.com/MLBear2/status/2136591239252439334</link>
+    <guid isPermaLink="true">https://x.com/MLBear2/status/2136591239252439334</guid>
+    <pubDate>Fri, 25 Dec 2026 22:33:42 +0000</pubDate>
+    <dc:creator>@MLBear2</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/MLBear2/status/2136591239252439334">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @thsottiaux: Reset lands before 1pm PST today. Hope you have a fabulous day.</title>
+    <link>https://x.com/thsottiaux/status/2136547424890200433</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136547424890200433</guid>
+    <pubDate>Fri, 25 Dec 2026 19:39:35 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Reset lands before 1pm PST today. Hope you have a fabulous day.</p><p>訳: リセットは今日の太平洋標準時午後1時より前に行われます。素敵な一日をお過ごしください。</p><p><a href="https://x.com/thsottiaux/status/2136547424890200433">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @oitan125: 元旦てす。よろしかったら。</title>
+    <link>https://x.com/oitan125/status/2136488673868919032</link>
+    <guid isPermaLink="true">https://x.com/oitan125/status/2136488673868919032</guid>
+    <pubDate>Fri, 25 Dec 2026 15:46:08 +0000</pubDate>
+    <dc:creator>@oitan125</dc:creator>
+    <description><![CDATA[<p>元旦てす。よろしかったら。</p><p><a href="https://x.com/oitan125/status/2136488673868919032">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @OsoneHiroyuki: 久々にnote書きました Vibe Codingの次はVibe設計。モーター2個で跳ねて回るAIロボットを作る｜大曽根宏幸 @OsoneHiroyuki</title>
+    <link>https://x.com/OsoneHiroyuki/status/2136486953650659510</link>
+    <guid isPermaLink="true">https://x.com/OsoneHiroyuki/status/2136486953650659510</guid>
+    <pubDate>Fri, 25 Dec 2026 15:39:18 +0000</pubDate>
+    <dc:creator>@OsoneHiroyuki</dc:creator>
+    <description><![CDATA[<p>久々にnote書きました<br><br>Vibe Codingの次はVibe設計。モーター2個で跳ねて回るAIロボットを作る｜大曽根宏幸 @OsoneHiroyuki</p><p><a href="https://note.com/soneo/n/nb884a1110765?sub_rt=share_pb">note.com/soneo/n/nb884a…</a></p><p><a href="https://x.com/OsoneHiroyuki/status/2136486953650659510">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Lain_Ego0: As a robotics engineer, I couldn't agree more. I'm genuinely sick of seeing people chase benchmark scores in highly controll…</title>
+    <link>https://x.com/Lain_Ego0/status/2136472531544502614</link>
+    <guid isPermaLink="true">https://x.com/Lain_Ego0/status/2136472531544502614</guid>
+    <pubDate>Fri, 25 Dec 2026 14:41:59 +0000</pubDate>
+    <dc:creator>@Lain_Ego0</dc:creator>
+    <description><![CDATA[<p>As a robotics engineer, I couldn't agree more.<br>I'm genuinely sick of seeing people chase benchmark scores in highly controlled environments and present them as breakthroughs in robotics.<br>I care about what happens when you move the camera, change the lighting, introduce an</p><p>訳: ロボット工学のエンジニアとして、まったく同感です。<br>厳しく条件を管理した環境でベンチマークのスコアを追い求め、それをロボット工学の画期的な進歩として発表する人たちを見るのには、本当にうんざりしています。<br>私が気にしているのは、カメラを動かしたり、照明を変えたり、見慣れない物体を置いたり、あるいは何かが必ず起こるような不具合が起きたときに、どうなるかです。ロボットは自力で立て直せるのでしょうか。人の介入なしでどれくらい稼働し続けられるのでしょうか。大規模に導入する際の実際のコストはどれくらいなのでしょうか。<br>都合よく選んだデモからは、そうしたことについてほとんど何もわかりません。<br>仕事を任せて、その場を離れても大丈夫なロボットを見せてください。私が重視するのは、そういう進歩です。</p><p><a href="https://x.com/Lain_Ego0/status/2136472531544502614">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hy4.1-flash Sakana AI 日本語TTS LLM-jp-4.2-8B-Thinking LLM-jp-Live 追加 ローカルLLM のリリース年表｜npaka @npaka123</title>
+    <link>https://x.com/npaka123/status/2136470152824905952</link>
+    <guid isPermaLink="true">https://x.com/npaka123/status/2136470152824905952</guid>
+    <pubDate>Fri, 25 Dec 2026 14:32:32 +0000</pubDate>
+    <dc:creator>@npaka123</dc:creator>
+    <description><![CDATA[<p>Hy4.1-flash<br>Sakana AI 日本語TTS<br>LLM-jp-4.2-8B-Thinking<br>LLM-jp-Live<br>追加<br><br>ローカルLLM のリリース年表｜npaka @npaka123</p><p><a href="https://note.com/npaka/n/n1d99253ae2cf?sub_rt=share_pw">note.com/npaka/n/n1d992…</a></p><p><a href="https://x.com/npaka123/status/2136470152824905952">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @abfly: 長らくお待たせいたしました！SIGMAカメラ漫画『飛びこめ！！沼 SIGMA FP2編』です。勢いに任せてめちゃくちゃです。 冬コミ、今回初めて2日間参加します。12/30水曜2日目、東ア-34a,b 12/31木曜3日目、東Q-12a,b。どちらもサーク…</title>
+    <link>https://x.com/abfly/status/2136447433886630105</link>
+    <guid isPermaLink="true">https://x.com/abfly/status/2136447433886630105</guid>
+    <pubDate>Fri, 25 Dec 2026 13:02:16 +0000</pubDate>
+    <dc:creator>@abfly</dc:creator>
+    <description><![CDATA[<p>長らくお待たせいたしました！SIGMAカメラ漫画『飛びこめ！！沼 SIGMA FP2編』です。勢いに任せてめちゃくちゃです。<br>冬コミ、今回初めて2日間参加します。12/30水曜2日目、東ア-34a,b 12/31木曜3日目、東Q-12a,b。どちらもサークル名『むてけいロマンス』です。よろしくお願いいたします。</p><p><img src="https://pbs.twimg.com/media/HaYvnMAaIAEiVue.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaYvnMDb0AEmnFu.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaYvnMDacAAGnkd.jpg" alt=""></p><p><a href="https://x.com/abfly/status/2136447433886630105">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @03nova: 2027年度GENIACロボット基盤モデルの研究開発（補助）の公募は2027年2月以降に開始予定とアナウンス</title>
+    <link>https://x.com/03nova/status/2136439921267417355</link>
+    <guid isPermaLink="true">https://x.com/03nova/status/2136439921267417355</guid>
+    <pubDate>Fri, 25 Dec 2026 12:32:25 +0000</pubDate>
+    <dc:creator>@03nova</dc:creator>
+    <description><![CDATA[<p>2027年度GENIACロボット基盤モデルの研究開発（補助）の公募は2027年2月以降に開始予定とアナウンス</p><p><img src="https://pbs.twimg.com/media/HaYoyQbbYAEFxvH.jpg" alt=""></p><p><a href="https://x.com/03nova/status/2136439921267417355">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Ninagawa123: 明っ日！！！</title>
+    <link>https://x.com/Ninagawa123/status/2136431904962531570</link>
+    <guid isPermaLink="true">https://x.com/Ninagawa123/status/2136431904962531570</guid>
+    <pubDate>Fri, 25 Dec 2026 12:00:33 +0000</pubDate>
+    <dc:creator>@Ninagawa123</dc:creator>
+    <description><![CDATA[<p>明っ日！！！</p><p><a href="https://x.com/Ninagawa123/status/2136431904962531570">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ohtake_i: 年に2回の AIRoA Open Lab、今年も開催します！🤖🔥 前回よりディープに技術の核心に踏み込んだ解説と実機デモをたっぷりお届けします！ 基盤モデルの現在地やロボットが暮らしの中で動き始めた「今」を、ぜひ現地で体感してください。AIRoA で…</title>
+    <link>https://x.com/ohtake_i/status/2136428225668731296</link>
+    <guid isPermaLink="true">https://x.com/ohtake_i/status/2136428225668731296</guid>
+    <pubDate>Fri, 25 Dec 2026 11:45:56 +0000</pubDate>
+    <dc:creator>@ohtake_i</dc:creator>
+    <description><![CDATA[<p>年に2回の AIRoA Open Lab、今年も開催します！🤖🔥<br>前回よりディープに技術の核心に踏み込んだ解説と実機デモをたっぷりお届けします！<br>基盤モデルの現在地やロボットが暮らしの中で動き始めた「今」を、ぜひ現地で体感してください。AIRoA で働くことに興味がある方のご参加をお待ちしています！🚀</p><p><a href="https://x.com/ohtake_i/status/2136428225668731296">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @MLBear2: [投稿]</title>
+    <link>https://x.com/MLBear2/status/2136409976839299356</link>
+    <guid isPermaLink="true">https://x.com/MLBear2/status/2136409976839299356</guid>
+    <pubDate>Fri, 25 Dec 2026 10:33:25 +0000</pubDate>
+    <dc:creator>@MLBear2</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/MLBear2/status/2136409976839299356">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @robostadion_sin: 秋葉原から港区に攻撃します！ 宣伝してと言われたのでします！ あ、あの界隈が関わってるのか・・・。 港区オープンイノベーションフェア2026 アニものづくりアワードとかなんか知ってる人がいるので何で港区でアニメや年！てツッコミを入れてこ…</title>
+    <link>https://x.com/robostadion_sin/status/2136404011947598001</link>
+    <guid isPermaLink="true">https://x.com/robostadion_sin/status/2136404011947598001</guid>
+    <pubDate>Fri, 25 Dec 2026 10:09:43 +0000</pubDate>
+    <dc:creator>@robostadion_sin</dc:creator>
+    <description><![CDATA[<p>秋葉原から港区に攻撃します！<br>宣伝してと言われたのでします！<br><br>あ、あの界隈が関わってるのか・・・。<br><br>港区オープンイノベーションフェア2026<br>アニものづくりアワードとかなんか知ってる人がいるので何で港区でアニメや年！てツッコミを入れてこようと思います。あと秋葉原観光推進協会・・・。</p><p><a href="https://x.com/robostadion_sin/status/2136404011947598001">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @tetsuyaogata1: 1月13日、AIRoAのOpen Labのイベント開催予定です。</title>
+    <link>https://x.com/tetsuyaogata1/status/2136402618671088049</link>
+    <guid isPermaLink="true">https://x.com/tetsuyaogata1/status/2136402618671088049</guid>
+    <pubDate>Fri, 25 Dec 2026 10:04:11 +0000</pubDate>
+    <dc:creator>@tetsuyaogata1</dc:creator>
+    <description><![CDATA[<p>1月13日、AIRoAのOpen Labのイベント開催予定です。</p><p><a href="https://x.com/tetsuyaogata1/status/2136402618671088049">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @gothix: 【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ</title>
+    <link>https://x.com/gothix/status/2136400510756548985</link>
+    <guid isPermaLink="true">https://x.com/gothix/status/2136400510756548985</guid>
+    <pubDate>Fri, 25 Dec 2026 09:55:48 +0000</pubDate>
+    <dc:creator>@gothix</dc:creator>
+    <description><![CDATA[<p>【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ</p><p><a href="https://www.rakuten-wallet.co.jp/news/2026/122404/">rakuten-wallet.co.jp/news/2026/1224…</a></p><p><a href="https://x.com/gothix/status/2136400510756548985">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @OsoneHiroyuki: NTTPCコミュニケーションズ様の共創パートナー企業になりました</title>
+    <link>https://x.com/OsoneHiroyuki/status/2136396855676441022</link>
+    <guid isPermaLink="true">https://x.com/OsoneHiroyuki/status/2136396855676441022</guid>
+    <pubDate>Fri, 25 Dec 2026 09:41:17 +0000</pubDate>
+    <dc:creator>@OsoneHiroyuki</dc:creator>
+    <description><![CDATA[<p>NTTPCコミュニケーションズ様の共創パートナー企業になりました</p><p><a href="https://www.nttpc.co.jp/innovationlab/partners/emplifai.html">nttpc.co.jp/innovationlab/…</a></p><p><a href="https://x.com/OsoneHiroyuki/status/2136396855676441022">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @eternalfriend17: 今年も会社のアドカレ滑り込み... Unitree J288サーボ with 10.8VバッテリでBAMのモデルパラメータ同定 #Qiita</title>
+    <link>https://x.com/eternalfriend17/status/2136390966361964930</link>
+    <guid isPermaLink="true">https://x.com/eternalfriend17/status/2136390966361964930</guid>
+    <pubDate>Fri, 25 Dec 2026 09:17:53 +0000</pubDate>
+    <dc:creator>@eternalfriend17</dc:creator>
+    <description><![CDATA[<p>今年も会社のアドカレ滑り込み...<br><br> Unitree J288サーボ with 10.8VバッテリでBAMのモデルパラメータ同定  #Qiita</p><p><a href="https://qiita.com/B-SKY-Lab/items/4d57c01e729fe9f4e121">qiita.com/B-SKY-Lab/item…</a></p><p><a href="https://x.com/eternalfriend17/status/2136390966361964930">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @RoboParty_DEV: 🎄 MERRY CHRISTMAS FROM ROBOPARTY! Every great idea sparks a new possibility. Every innovation brings us closer to the fu…</title>
+    <link>https://x.com/RoboParty_DEV/status/2136386971333271791</link>
+    <guid isPermaLink="true">https://x.com/RoboParty_DEV/status/2136386971333271791</guid>
+    <pubDate>Fri, 25 Dec 2026 09:02:00 +0000</pubDate>
+    <dc:creator>@RoboParty_DEV</dc:creator>
+    <description><![CDATA[<p>🎄 MERRY CHRISTMAS FROM ROBOPARTY! <br>Every great idea sparks a new possibility. <br>Every innovation brings us closer to the future. <br>This Christmas, let's celebrate creativity, embrace possibilities, and keep exploring what comes next. Thank you for being part of our journey.</p><p>訳: 🎄 ロボパーティーからメリークリスマス！<br>素晴らしいアイデアは、どれも新たな可能性を生み出します。<br>あらゆるイノベーションが、私たちを未来へと近づけてくれます。<br>このクリスマスは、創造性を祝い、可能性を受け入れ、次に何が待っているのかを探求し続けましょう。私たちの歩みに加わってくださり、ありがとうございます。<br>楽しいクリスマスと素晴らしい新年をお迎えください！<br>ロボパーティー — 可能性に満ちた未来を創造する。<br>#RoboParty</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136384608296169472/img/ybIov2HbAxHcLf2M.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/RoboParty_DEV/status/2136386971333271791">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @hamazi__: スピンオフ二本始まります‼️‼️ 深酒日記と一緒にこちら２本も超絶クオリティでお届けしますので是非お楽しみください‼️‼️✨</title>
     <link>https://x.com/hamazi__/status/2136379402049208454</link>
@@ -32,12 +176,52 @@
     <description><![CDATA[<p>🤖 エンジニア・研究者向け「Open Lab」を1月13日（水）に平和島オフィスで開催します！<br><br>ロボット基盤モデル「AIRoA-0（A-0）」の実機デモをはじめ、AIRoAの研究開発の現場を、研究者・エンジニア自身による説明とデモでご紹介します。<br><br>🦾 A-0を使ったロボット実機デモ<br>📦</p><p><a href="https://x.com/airoa_jp/status/2136371366395818344">Xで見る</a></p>]]></description>
   </item>
   <item>
+    <title>RT @odashi_t: LLM-jp-4.2では会津大学との提携によりAOJのデータセットを明示的な許諾の範囲で使用しています。渡部先生と10年近く共同研究しており、それが結実したものでもあります。</title>
+    <link>https://x.com/odashi_t/status/2136344392386453887</link>
+    <guid isPermaLink="true">https://x.com/odashi_t/status/2136344392386453887</guid>
+    <pubDate>Fri, 25 Dec 2026 06:12:49 +0000</pubDate>
+    <dc:creator>@odashi_t</dc:creator>
+    <description><![CDATA[<p>LLM-jp-4.2では会津大学との提携によりAOJのデータセットを明示的な許諾の範囲で使用しています。渡部先生と10年近く共同研究しており、それが結実したものでもあります。</p><p><a href="https://x.com/odashi_t/status/2136344392386453887">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nejumi_dqx: 次回W&amp;amp;Bミートアップを1/28に行います。今度のテーマはビジネス向けAI最前線ということで、Fundamental Technologiesの詹金さんからテーブル基盤モデルについて、Liquid AIのDaiki Akasakaさんから…</title>
+    <link>https://x.com/nejumi_dqx/status/2136343898448675154</link>
+    <guid isPermaLink="true">https://x.com/nejumi_dqx/status/2136343898448675154</guid>
+    <pubDate>Fri, 25 Dec 2026 06:10:51 +0000</pubDate>
+    <dc:creator>@nejumi_dqx</dc:creator>
+    <description><![CDATA[<p>次回W&amp;amp;Bミートアップを1/28に行います。今度のテーマはビジネス向けAI最前線ということで、Fundamental Technologiesの詹金さんからテーブル基盤モデルについて、Liquid AIのDaiki Akasakaさんから意思決定モデルについてご講演いただきます。ぜひお越しください！ #wandb</p><p><a href="https://site.wandb.ai/resources/events/tokyo-meetup-2027-01/">site.wandb.ai/resources/even…</a></p><p><a href="https://x.com/nejumi_dqx/status/2136343898448675154">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @llm_jp: 【プレスリリース】 国立情報学研究所（NII）とSakana AIがAI開発に向けた協定書を締結しました。両機関の強みを生かし、AIの研究開発に向けた連携を推進します。 詳細はこちら</title>
+    <link>https://x.com/llm_jp/status/2136328674169561432</link>
+    <guid isPermaLink="true">https://x.com/llm_jp/status/2136328674169561432</guid>
+    <pubDate>Fri, 25 Dec 2026 05:10:21 +0000</pubDate>
+    <dc:creator>@llm_jp</dc:creator>
+    <description><![CDATA[<p>【プレスリリース】<br>国立情報学研究所（NII）とSakana AIがAI開発に向けた協定書を締結しました。両機関の強みを生かし、AIの研究開発に向けた連携を推進します。<br><br>詳細はこちら</p><p><a href="https://www.nii.ac.jp/news/release/2026/1225-1.html">nii.ac.jp/news/release/2…</a></p><p><a href="https://x.com/llm_jp/status/2136328674169561432">Xで見る</a></p>]]></description>
+  </item>
+  <item>
     <title>RT @sald_ra: ローカルAIに超向き合う展示会、50人予約突破！！ めちゃめちゃ熱いこのイベントを見逃すな！！ 2027/1/9 (土) 12:30より！</title>
     <link>https://x.com/sald_ra/status/2136313449399640543</link>
     <guid isPermaLink="true">https://x.com/sald_ra/status/2136313449399640543</guid>
     <pubDate>Fri, 25 Dec 2026 04:09:51 +0000</pubDate>
     <dc:creator>@sald_ra</dc:creator>
     <description><![CDATA[<p>ローカルAIに超向き合う展示会、50人予約突破！！<br>めちゃめちゃ熱いこのイベントを見逃すな！！<br>2027/1/9 (土) 12:30より！</p><p><img src="https://pbs.twimg.com/media/HaW1j-jakAImgT4.jpg" alt=""></p><p><a href="https://forms.genai-expo.com/events/local-ai-vol3">forms.genai-expo.com/events/local-a…</a></p><p><a href="https://x.com/sald_ra/status/2136313449399640543">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @chibaminato_jp: 千葉中央で主に1990〜2000年代のエモいぃ〜アイテムを展示している、 千葉市初のサブカル系私設ミニ博物館✨️ 🎮 ちばみなとEミュージアム 2026年12月25日（金） 13時30分〜18時30分 ※入館は17時30分まで ☔️ 本日…</title>
+    <link>https://x.com/chibaminato_jp/status/2136311150119985181</link>
+    <guid isPermaLink="true">https://x.com/chibaminato_jp/status/2136311150119985181</guid>
+    <pubDate>Fri, 25 Dec 2026 04:00:43 +0000</pubDate>
+    <dc:creator>@chibaminato_jp</dc:creator>
+    <description><![CDATA[<p>千葉中央で主に1990〜2000年代のエモいぃ〜アイテムを展示している、<br>千葉市初のサブカル系私設ミニ博物館✨️<br><br>🎮 ちばみなとEミュージアム<br>2026年12月25日（金）<br>13時30分〜18時30分<br>※入館は17時30分まで<br><br>☔️ 本日開館してます<br><br>懐かしのCDジャケットや書籍に囲まれて<br>おくつろぎいただく場です。</p><p><img src="https://pbs.twimg.com/media/HaWzmc0aAAAUZyP.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmc1bYAA54ho.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmcyaoAA1geu.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmczaEAA1LuI.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmczbAAAuDBi.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmcub0AARZCB.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmc2bwAAKYS3.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmeLbYAAk805.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaWzmc0bsAAgfUt.jpg" alt=""></p><p><a href="https://x.com/chibaminato_jp/status/2136311150119985181">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @tetsuyaogata1: 改めて"YUBI A-0 16K"データセットの宣伝。商用目的でも利用できる条件で提供しています。</title>
+    <link>https://x.com/tetsuyaogata1/status/2136293992543429099</link>
+    <guid isPermaLink="true">https://x.com/tetsuyaogata1/status/2136293992543429099</guid>
+    <pubDate>Fri, 25 Dec 2026 02:52:32 +0000</pubDate>
+    <dc:creator>@tetsuyaogata1</dc:creator>
+    <description><![CDATA[<p>改めて"YUBI A-0 16K"データセットの宣伝。商用目的でも利用できる条件で提供しています。</p><p><a href="https://x.com/tetsuyaogata1/status/2136293992543429099">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @bocchi_goods: 2027年1月13日登場予定 アニメ「ぼっち・ざ・ろっく！」 後藤ひとりフィギュア～クイーンオブウェイの名を我が物にする女～ 明るい人間になりきった後藤ひとりが印象的なシーンを再現したフィギュアです。</title>
@@ -606,6 +790,14 @@
     <pubDate>Tue, 22 Dec 2026 03:29:09 +0000</pubDate>
     <dc:creator>@hikomaru_ease</dc:creator>
     <description><![CDATA[<p>昨日、スマホの不正利用被害に遭いました。<br><br>被害総額は464,200円。<br><br>公的機関を装ったメールからアプリをインストールした後、アップデート中という画面が表示されてスマホが操作できなくなり、何度も「ペイペイ！」という決済音が…。<br><br>現在、警察への相談を済ませています。</p><p><img src="https://pbs.twimg.com/media/HaHO2mKbkAA5gDh.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaHO2SXasAAB09t.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaHO3MDbYAAAEMK.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaHO3dfa4AAZXjU.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaHO3v8bIAAMvvc.jpg" alt=""></p><p><a href="https://x.com/hikomaru_ease/status/2135216044142973051">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @thsottiaux: For Codex users, to thank you all for the fun we've had over the last months, our first gift is that we have **reset rate l…</title>
+    <link>https://x.com/thsottiaux/status/2004100061933064395</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2004100061933064395</guid>
+    <pubDate>Thu, 25 Dec 2025 08:01:03 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>For Codex users, to thank you all for the fun we've had over the last months, our first gift is that we have **reset rate limits and are lifting the usage limits to 2X the usual limits until the 1st of Jan**. Wish you all a merry holiday and lots of coding!!<br><br>Spread the word 👀</p><p>訳: Codexユーザーの皆さん、この数か月間、一緒に楽しく過ごしてくれてありがとう。その感謝の気持ちを込めて、最初のプレゼントとして、**レート制限をリセットし、1月1日まで利用上限を通常の2倍に引き上げます**。皆さんに楽しいホリデーと、たくさんコーディングする時間が訪れますように！！<br><br>みんなに広めてね 👀</p><p><img src="https://pbs.twimg.com/media/G8_9JJkacAAJGhH.png" alt=""></p><p><a href="https://x.com/thsottiaux/status/2004100061933064395">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
