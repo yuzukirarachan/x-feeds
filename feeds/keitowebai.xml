@@ -5,8 +5,40 @@
   <link>https://x.com/keitowebai</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/keitowebai.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @keitowebai on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 26 Dec 2026 06:02:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 22:59:28 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>AIでサムネイルを作るとクリック率が上がる傾向にあるんだけど、どうしても顔が崩れるのが気になっていた。いろいろ検証した結果、タイポグラフィだけAIで生成し、それ以外は実際の写真や画像を使って手作業で仕上げるのが、クリック率を高めつつ、違和感もなく、効率的に制作できるベストな方法…</title>
+    <link>https://x.com/keitowebai/status/2136787550597423315</link>
+    <guid isPermaLink="true">https://x.com/keitowebai/status/2136787550597423315</guid>
+    <pubDate>Sat, 26 Dec 2026 11:33:46 +0000</pubDate>
+    <dc:creator>@keitowebai</dc:creator>
+    <description><![CDATA[<p>AIでサムネイルを作るとクリック率が上がる傾向にあるんだけど、どうしても顔が崩れるのが気になっていた。いろいろ検証した結果、タイポグラフィだけAIで生成し、それ以外は実際の写真や画像を使って手作業で仕上げるのが、クリック率を高めつつ、違和感もなく、効率的に制作できるベストな方法だと結</p><p><img src="https://pbs.twimg.com/media/Hadk8yBbwAAK87R.jpg" alt=""></p><p><a href="https://x.com/keitowebai/status/2136787550597423315">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>記事にもまとめました。 7本の正解数、待ち時間、使うメモリを図解13枚で整理してます。ペリカンや花火、ゲームを作らせた指示文も載せといたので、自分のPCで同じお題を試したい人は↓</title>
+    <link>https://x.com/keitowebai/status/2136751908622913539</link>
+    <guid isPermaLink="true">https://x.com/keitowebai/status/2136751908622913539</guid>
+    <pubDate>Sat, 26 Dec 2026 09:12:08 +0000</pubDate>
+    <dc:creator>@keitowebai</dc:creator>
+    <description><![CDATA[<p>記事にもまとめました。<br><br>7本の正解数、待ち時間、使うメモリを図解13枚で整理してます。ペリカンや花火、ゲームを作らせた指示文も載せといたので、自分のPCで同じお題を試したい人は↓</p><p><a href="https://ktlog.net/posts/local-llm-comparison">ktlog.net/posts/local-ll…</a></p><p><a href="https://x.com/keitowebai/status/2136751908622913539">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>【動画の中身】 ・自転車に乗るペリカンの描き比べ ・コードだけで打ち上げ花火 ・売上の表→1枚のスライド ・果物キャッチゲームを実際にプレイ ・19問全問正解はMuseとClaude ・Museの圧縮版と無圧縮版の違い ・画像、動画、3D、声もローカルで（おまけ） 詳しくは↓</title>
+    <link>https://x.com/keitowebai/status/2136751848447177172</link>
+    <guid isPermaLink="true">https://x.com/keitowebai/status/2136751848447177172</guid>
+    <pubDate>Sat, 26 Dec 2026 09:11:54 +0000</pubDate>
+    <dc:creator>@keitowebai</dc:creator>
+    <description><![CDATA[<p>【動画の中身】<br>・自転車に乗るペリカンの描き比べ<br>・コードだけで打ち上げ花火<br>・売上の表→1枚のスライド<br>・果物キャッチゲームを実際にプレイ<br>・19問全問正解はMuseとClaude<br>・Museの圧縮版と無圧縮版の違い<br>・画像、動画、3D、声もローカルで（おまけ）<br><br>詳しくは↓</p><p><img src="https://pbs.twimg.com/media/HadEetdbQAEtQeb.jpg" alt=""></p><p><a href="https://youtu.be/ULojUPS-O_U">youtu.be/ULojUPS-O_U</a></p><p><a href="https://x.com/keitowebai/status/2136751848447177172">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ローカルLLMを7本比べたら、Museが圧倒的すぎた。 自分のPCで動くAIに同じ34題。Muse Glimmer 1.5の圧縮版は答えのある19問全問正解で、クラウドのClaude Fable 5.2と並んだ。メモリも26GBで一番軽い。 ただ1題に平均2分半待つので、速さな…</title>
+    <link>https://x.com/keitowebai/status/2136751509408993287</link>
+    <guid isPermaLink="true">https://x.com/keitowebai/status/2136751509408993287</guid>
+    <pubDate>Sat, 26 Dec 2026 09:10:33 +0000</pubDate>
+    <dc:creator>@keitowebai</dc:creator>
+    <description><![CDATA[<p>ローカルLLMを7本比べたら、Museが圧倒的すぎた。<br><br>自分のPCで動くAIに同じ34題。Muse Glimmer 1.5の圧縮版は答えのある19問全問正解で、クラウドのClaude Fable 5.2と並んだ。メモリも26GBで一番軽い。<br><br>ただ1題に平均2分半待つので、速さならQwen4、長い資料ならGemma 4かな。<br><br>動画はリプ欄↓</p><p><img src="https://pbs.twimg.com/media/HadEEv3a8AAQCu7.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HadEGWHaoAAOELs.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HadEH8vbEAALXKT.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HadEJIPaMAAumTI.jpg" alt=""></p><p><a href="https://x.com/keitowebai/status/2136751509408993287">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>受け取りは上の投稿を【いいね】【リポスト(RT)】してから、下記リンクからお願いします！ クリスマス企画、今日が最終日です！</title>
     <link>https://x.com/keitowebai/status/2136645080039727231</link>

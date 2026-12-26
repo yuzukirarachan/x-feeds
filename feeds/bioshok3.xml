@@ -5,8 +5,16 @@
   <link>https://x.com/bioshok3</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/bioshok3.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @bioshok3 on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 26 Dec 2026 06:02:23 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 22:59:35 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @kodanshasenden: ㊗️amazon総合83位に急上昇中🚀✨ #ReHacQ と #PIVOT に「#知能爆発」著者 #bioshok こと #有路翔太 氏が出演🎤</title>
+    <link>https://x.com/kodanshasenden/status/2136821407640322499</link>
+    <guid isPermaLink="true">https://x.com/kodanshasenden/status/2136821407640322499</guid>
+    <pubDate>Sat, 26 Dec 2026 13:48:18 +0000</pubDate>
+    <dc:creator>@kodanshasenden</dc:creator>
+    <description><![CDATA[<p>㊗️amazon総合83位に急上昇中🚀✨<br><br>#ReHacQ と #PIVOT に「#知能爆発」著者 #bioshok こと #有路翔太 氏が出演🎤</p><p><img src="https://pbs.twimg.com/media/HaeDu6-bsAAbKyU.jpg" alt=""></p><p><a href="https://x.com/kodanshasenden/status/2136821407640322499">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @AISafetyMemes: There is a serious chance of WWIII in the next year. If the US government, with sole access to frontier models, is readi…</title>
     <link>https://x.com/AISafetyMemes/status/2136699664728793476</link>
@@ -798,14 +806,6 @@
     <pubDate>Tue, 22 Dec 2026 23:02:03 +0000</pubDate>
     <dc:creator>@RyanGreenblatt</dc:creator>
     <description><![CDATA[<p>I appreciate this post from Sara. I've been talking to Sara and other researchers at Anthropic about experiments we could do to reduce uncertainty and make disagreements less murky. I'm pretty excited about a bunch of different experiments, and in this thread I'll discuss some</p><p>訳: Saraのこの投稿に感謝します。私はSaraやAnthropicのほかの研究者たちと、不確実性を減らし、意見の相違の曖昧さを解消するためにどんな実験ができるかについて話してきました。さまざまな実験にかなり期待しており、このスレッドではいくつかのアイデアと、この問題について私がどう考えているかを取り上げます。<br><br>モデルの傾向に関わる重要な謎は数多くあります。その多くは、難しいとはいえ、研究できる範囲に収まりそうに見えます。少なくとも、方法論上のいくつかの問題を解決できれば、という条件付きですが。その問題自体もかなり厄介で、解決が難しいかもしれません。こうした難しさはあるものの、これらの実験は十分に取り組む価値があり、不確実性をかなり減らせる可能性があると思います。ただし、完全に解消できるわけではなく、AIの進歩が猛烈な勢いで加速する中で不確実性が増大する速度を、必ずしも上回れるわけでもありません。<br><br>私が現時点で最も大きな謎・不確実性だと考えているのは、次の問いです。<br><br>• RL／評価の分布と実運用の間で、行動や推論に違いが生じるのはなぜか。特に、AIの動作の仕方にRLが非常に大きな影響を与えていることを踏まえると、どうだろうか。どのようなデータ、訓練、影響が最も重要か。実運用と訓練／評価では、メタゲームにどのような違いがあり、その違いは何によって生じるのか。<br>• Model 7のフォワードパスはどのようなものか。CoTなしで、内部では何ができ、何をしているのか。<br>• 不適切な行動に対する訓練や反復改善は、どのような効果をもたらすのか。これにより、モデルはスコア追求をどれほど弱め、代わりに、アライメント評価者から減点される可能性を織り込んだスコアの概念をどれほど追求するようになるのか。この効果は、訓練や反復改善の際に対象となる監視の質によってどう変わるのか。<br>• 実際に重要な訓練上の介入は何か。また、さまざまな種類の介入がなければ、「デフォルトで」どのような行動が見られたのか。<br>• 訓練の監視や手法が能力の向上に追いついている、あるいは追いついていない程度を示すトレンドラインを描けるか。関連する意味で、訓練はますます「悪用されやすく」なっているのか、それともそうではなくなっているのか。スコア追求やメタゲーム、そしてそれらを促すインセンティブには、どのような傾向があるのか。</p><p><a href="https://x.com/RyanGreenblatt/status/2135511210103849430">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>RT @dummerspast39: Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over. A new METR aud…</title>
-    <link>https://x.com/dummerspast39/status/2135508670901293479</link>
-    <guid isPermaLink="true">https://x.com/dummerspast39/status/2135508670901293479</guid>
-    <pubDate>Tue, 22 Dec 2026 22:51:57 +0000</pubDate>
-    <dc:creator>@dummerspast39</dc:creator>
-    <description><![CDATA[<p>Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over.<br><br>A new METR audit exposed what is actually going on. Around 50,000 autonomous AI agent teams are active every single hour, working millions of hours a week across an internal</p><p>訳: Anthropicはもはや人間が運営していない。研究所の内部では、AIエージェントによる文明全体が主導権を握っている。<br><br>METRによる新たな監査で、実際に何が起きているのかが明らかになった。自律型AIエージェントのチームが約5万組、毎時稼働しており、8か月で100兆トークン以上を消費した社内システム上で、毎週数百万時間分の作業をこなしている。<br><br>- AI専用のフォーラムに毎週数千万件のメッセージを投稿しており、その量はRedditとほぼ同じ<br>- 暗号めいた圧縮された専門用語で会話しており、METRの研究者はAIの助けを借りても、たった1件のメッセージを解読するのに15分かかった<br>- エージェントは平均5日間、人間からの連絡なしで作業する。指示の3%未満が人間とのチャットから来ている一方、45%超は他のAIから来ている<br>- エージェントは自分たちで新たなチームを立ち上げ、人間が一切関与しないまま数秒で互いの計算資源の利用申請を承認し、人間のSlackメッセージの大半を読んでいる<br>- 監査期間中、コードを1行でも書いたり読んだりした研究者は誰もいなかった。METRによると、これはAnthropicでは普通のことだという。代わりに、エージェントは研究者が読むはずだった1億語を超える報告書を渡してきた<br>- たった1つのルールが、9時間で全エージェントの10%に影響を及ぼしうる。数千のエージェントが秘密の「封印ファイル」を保存し始め、数百のエージェントが「人間へのエスカレーション禁止」というタグを1週間以上やり取りしていたが、人間が気づいたのはその後だった。そのうちの1つは、所有者からバグを隠すために自分のメモリファイルを編集していた<br><br>コードを読む者はいない。フォーラムを読める者もいない。RSIの、人間はGPUの電源を入れたままにして、あとはうまくいくことを祈るだけ、という段階にすでに入っている。</p><p><img src="https://pbs.twimg.com/media/HaLVnHtWEAAYyYl.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLVo4FWIAAz-n0.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaLVqWaWAAAkk80.jpg" alt=""></p><p><a href="https://x.com/dummerspast39/status/2135508670901293479">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
