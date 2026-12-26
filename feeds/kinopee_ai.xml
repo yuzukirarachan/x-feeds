@@ -5,8 +5,24 @@
   <link>https://x.com/kinopee_ai</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/kinopee_ai.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @kinopee_ai on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 26 Dec 2026 04:21:32 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 06:02:38 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>うわ〜、雪降ってるよ❄️ 東京🗼</title>
+    <link>https://x.com/kinopee_ai/status/2136693352989134898</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136693352989134898</guid>
+    <pubDate>Sat, 26 Dec 2026 05:19:27 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>うわ〜、雪降ってるよ❄️<br>東京🗼</p><p><a href="https://x.com/kinopee_ai/status/2136693352989134898">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ずいぶん迷ったけど、次の書籍の方向性が固まった。自分でも面白いと思える構成になった。</title>
+    <link>https://x.com/kinopee_ai/status/2136687158161486233</link>
+    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2136687158161486233</guid>
+    <pubDate>Sat, 26 Dec 2026 04:54:50 +0000</pubDate>
+    <dc:creator>@kinopee_ai</dc:creator>
+    <description><![CDATA[<p>ずいぶん迷ったけど、次の書籍の方向性が固まった。自分でも面白いと思える構成になった。</p><p><a href="https://x.com/kinopee_ai/status/2136687158161486233">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>日本での営業年数が違うから仕方ないのだけど、この差は大きいと思う。</title>
     <link>https://x.com/kinopee_ai/status/2136648064974856679</link>
@@ -790,22 +806,6 @@
     <pubDate>Wed, 23 Dec 2026 07:36:20 +0000</pubDate>
     <dc:creator>@kinopee_ai</dc:creator>
     <description><![CDATA[<p>冒頭のエンジニアリング論はその通りなのですけど、Aを直すとBが壊れ〜以下の部分は違うかと。そうならないためのテストであり、AI 駆動開発では仕様を担保するためにもテストを整えることが重要だと思います。</p><p><a href="https://x.com/kinopee_ai/status/2135640637613764846">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>原稿を推敲していると毎度思うけど、Cursor のタブ補完は神。タブ補完を過去の技術ではありませんよ。今でも素晴らしく役立ちます。</title>
-    <link>https://x.com/kinopee_ai/status/2135639179782717921</link>
-    <guid isPermaLink="true">https://x.com/kinopee_ai/status/2135639179782717921</guid>
-    <pubDate>Wed, 23 Dec 2026 07:30:33 +0000</pubDate>
-    <dc:creator>@kinopee_ai</dc:creator>
-    <description><![CDATA[<p>原稿を推敲していると毎度思うけど、Cursor のタブ補完は神。タブ補完を過去の技術ではありませんよ。今でも素晴らしく役立ちます。</p><p><a href="https://x.com/kinopee_ai/status/2135639179782717921">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>RT @NestRecKintone: 「何をどう作るか」を定義すること自体が、エンジニアリングの大きな部分を占めています。 仕様が明確でも、Aを修正するとBが壊れ、Bを修正するとAが壊れる。あるいは、条件を満たすための条件を重ねた結果、処理が膨大になることもあります。</title>
-    <link>https://x.com/NestRecKintone/status/2135638469141782983</link>
-    <guid isPermaLink="true">https://x.com/NestRecKintone/status/2135638469141782983</guid>
-    <pubDate>Wed, 23 Dec 2026 07:27:43 +0000</pubDate>
-    <dc:creator>@NestRecKintone</dc:creator>
-    <description><![CDATA[<p>「何をどう作るか」を定義すること自体が、エンジニアリングの大きな部分を占めています。<br><br>仕様が明確でも、Aを修正するとBが壊れ、Bを修正するとAが壊れる。あるいは、条件を満たすための条件を重ねた結果、処理が膨大になることもあります。</p><p><a href="https://x.com/NestRecKintone/status/2135638469141782983">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
