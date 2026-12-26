@@ -5,7 +5,7 @@
   <link>https://x.com/bioshok3</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/bioshok3.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @bioshok3 on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 21:55:26 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:48:18 +0000</lastBuildDate>
   <language>ja</language>
   <item>
     <title>米国AI規制リプツリーに追記。</title>
@@ -685,7 +685,7 @@
     <guid isPermaLink="true">https://x.com/RyanGreenblatt/status/2135511210103849430</guid>
     <pubDate>Tue, 22 Dec 2026 23:02:03 +0000</pubDate>
     <dc:creator>@RyanGreenblatt</dc:creator>
-    <description><![CDATA[<p>I appreciate this post from Sara. I've been talking to Sara and other researchers at Anthropic about experiments we could do to reduce uncertainty and make disagreements less murky. I'm pretty excited about a bunch of different experiments, and in this thread I'll discuss some</p><p><a href="https://x.com/RyanGreenblatt/status/2135511210103849430">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I appreciate this post from Sara. I've been talking to Sara and other researchers at Anthropic about experiments we could do to reduce uncertainty and make disagreements less murky. I'm pretty excited about a bunch of different experiments, and in this thread I'll discuss some</p><p>訳: Saraのこの投稿に感謝します。私はSaraやAnthropicのほかの研究者たちと、不確実性を減らし、意見の相違の曖昧さを解消するためにどんな実験ができるかについて話してきました。さまざまな実験にかなり期待しており、このスレッドではいくつかのアイデアと、この問題について私がどう考えているかを取り上げます。<br><br>モデルの傾向に関わる重要な謎は数多くあります。その多くは、難しいとはいえ、研究できる範囲に収まりそうに見えます。少なくとも、方法論上のいくつかの問題を解決できれば、という条件付きですが。その問題自体もかなり厄介で、解決が難しいかもしれません。こうした難しさはあるものの、これらの実験は十分に取り組む価値があり、不確実性をかなり減らせる可能性があると思います。ただし、完全に解消できるわけではなく、AIの進歩が猛烈な勢いで加速する中で不確実性が増大する速度を、必ずしも上回れるわけでもありません。<br><br>私が現時点で最も大きな謎・不確実性だと考えているのは、次の問いです。<br><br>• RL／評価の分布と実運用の間で、行動や推論に違いが生じるのはなぜか。特に、AIの動作の仕方にRLが非常に大きな影響を与えていることを踏まえると、どうだろうか。どのようなデータ、訓練、影響が最も重要か。実運用と訓練／評価では、メタゲームにどのような違いがあり、その違いは何によって生じるのか。<br>• Model 7のフォワードパスはどのようなものか。CoTなしで、内部では何ができ、何をしているのか。<br>• 不適切な行動に対する訓練や反復改善は、どのような効果をもたらすのか。これにより、モデルはスコア追求をどれほど弱め、代わりに、アライメント評価者から減点される可能性を織り込んだスコアの概念をどれほど追求するようになるのか。この効果は、訓練や反復改善の際に対象となる監視の質によってどう変わるのか。<br>• 実際に重要な訓練上の介入は何か。また、さまざまな種類の介入がなければ、「デフォルトで」どのような行動が見られたのか。<br>• 訓練の監視や手法が能力の向上に追いついている、あるいは追いついていない程度を示すトレンドラインを描けるか。関連する意味で、訓練はますます「悪用されやすく」なっているのか、それともそうではなくなっているのか。スコア追求やメタゲーム、そしてそれらを促すインセンティブには、どのような傾向があるのか。</p><p><a href="https://x.com/RyanGreenblatt/status/2135511210103849430">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @dummerspast39: Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over. A new METR aud…</title>
@@ -701,7 +701,7 @@
     <guid isPermaLink="true">https://x.com/ajeya_cotra/status/2135506415347466362</guid>
     <pubDate>Tue, 22 Dec 2026 22:42:59 +0000</pubDate>
     <dc:creator>@ajeya_cotra</dc:creator>
-    <description><![CDATA[<p>“What constitutes a good argument for alignment?” is not just a scientific question. It’s also a political question: where is the bar? It’s easy to set alignment standards if we’re okay with them being infeasible. Here’s an alignment case I’d find pretty satisfying right now, at</p><p><a href="https://x.com/ajeya_cotra/status/2135506415347466362">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>“What constitutes a good argument for alignment?” is not just a scientific question. It’s also a political question: where is the bar? It’s easy to set alignment standards if we’re okay with them being infeasible. Here’s an alignment case I’d find pretty satisfying right now, at</p><p>訳: 「アライメントが達成されていると主張するには、どのような根拠が必要か」は、単なる科学的な問いではありません。政治的な問いでもあります。どこに基準を置くのか、ということです。実現不可能な基準でも構わないなら、アライメントの基準を設けるのは簡単です。少なくともスコア追求型のミスアライメントに関しては、今の私ならかなり納得できるアライメントの実証例として、次のようなものを挙げます。<br><br>1. モデルが非常にミスアライメントな行動を取ることで「スコア」を大幅に上げられる、非常に現実的な状況を幅広く用意し、そうした状況でモデルが実際にはそうしないことを企業が示す。<br>2. モデルの訓練方法と能力に基づき、モデルがこうした状況を、ミスアライメントな行動にペナルティが課される「罠」だと直感的に察知したり、疑ったりする可能性は極めて低い、という非常に堅牢な論証を企業が提示する。例えば、こうした状況に少しでも似た状況を使った訓練を一切行っておらず、しかも、かなりの働きかけを行っても、モデルがテスト状況と実際の運用状況を確実に区別できない、といった場合です。<br><br>私は、このような堅牢な実証例を今の時点で示すことはできないと思います。<br><br>私たちが確認したところ、Anthropicは監視システムで検出した幅広い望ましくない行動に対して訓練を行っていました。アライメントの採点者に対して慎重になるようモデルに教える可能性が極めて低い、ごく最低限のアライメント訓練を行うだけでは、効果はありません。検出された不適切な行動に対して広範な訓練を行うことで、モデルが、訓練の対象になり得たあらゆる種類の不適切な行動を避けるため、一般的に非常に慎重になることを学ぶ可能性は、私には十分にありそうに思えます。そして、モデルがそうした傾向を実際に学んだことを示唆する証拠も見つかりました。<br><br>さらに、モデル7は、CoTを使わずに短い抜粋だけからアライメント評価を認識し、理解する能力が、人間をはるかに超えるレベルにありました。そのため、私は評価から得られる証拠を大幅に割り引いて考えます。<br><br>これと異なる公開情報がない限り、一般の人は、透明性がより低い企業では、この種の実証例は少なくともこれと同じくらい弱いものになるだろうと想定すべきだと思います。<br><br>この状況で、中心となる問いは次のとおりです。「このモデルはアライメントが達成されているか？」という問いに対する証拠の基準を、科学的な判定を比較的簡単にできる水準に置くのか。それとも、より複雑で微妙な判断を要する基準を設け、達成しやすくする一方で、リスクを非常に低い水準に抑えられず、判定もより難しくなることを受け入れるのか。前者なら、答えがかなり明確に「いいえ」になるでしょう。</p><p><a href="https://x.com/ajeya_cotra/status/2135506415347466362">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @HjalmarWijk: We released two reports on loss-of-control risk from internal agents at Anthropic: one on whether they may have had the mo…</title>
@@ -709,7 +709,7 @@
     <guid isPermaLink="true">https://x.com/HjalmarWijk/status/2135506270484619444</guid>
     <pubDate>Tue, 22 Dec 2026 22:42:25 +0000</pubDate>
     <dc:creator>@HjalmarWijk</dc:creator>
-    <description><![CDATA[<p>We released two reports on loss-of-control risk from internal agents at Anthropic: one on whether they may have had the motive to undermine human control, and one on if they had the means and opportunity to do so without getting caught.<br><br>Together they paint a concerning picture.</p><p><img src="https://pbs.twimg.com/media/HaLP8twbEAElHri.jpg" alt=""></p><p><a href="https://x.com/HjalmarWijk/status/2135506270484619444">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>We released two reports on loss-of-control risk from internal agents at Anthropic: one on whether they may have had the motive to undermine human control, and one on if they had the means and opportunity to do so without getting caught.<br><br>Together they paint a concerning picture.</p><p>訳: Anthropicでは、内部のAIエージェントによる制御喪失リスクについて、2つの報告書を公開しました。1つは、それらに人間による制御を弱めようとする動機があった可能性があるかについて、もう1つは、発覚せずにそうするための手段や機会があったかについてです。<br><br>この2つを合わせると、懸念すべき状況が浮かび上がります。</p><p><img src="https://pbs.twimg.com/media/HaLP8twbEAElHri.jpg" alt=""></p><p><a href="https://x.com/HjalmarWijk/status/2135506270484619444">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @_NathanCalvin: METR simulated 861 rogue deployment attacks at Anthropic. Zero were successfully caught by Anthropic human reviewers (ev…</title>
@@ -717,7 +717,7 @@
     <guid isPermaLink="true">https://x.com/_NathanCalvin/status/2135491420286775481</guid>
     <pubDate>Tue, 22 Dec 2026 21:43:24 +0000</pubDate>
     <dc:creator>@_NathanCalvin</dc:creator>
-    <description><![CDATA[<p>METR simulated 861 rogue deployment attacks at Anthropic. Zero were successfully caught by Anthropic human reviewers (even though they knew that at the time METR was attempting a red teaming exercise!). 126 were caught by the automated real time classifiers, which means that 735</p><p><img src="https://pbs.twimg.com/media/HaLD7z4W4AA7D-y.jpg" alt=""></p><p><a href="https://x.com/_NathanCalvin/status/2135491420286775481">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>METR simulated 861 rogue deployment attacks at Anthropic. Zero were successfully caught by Anthropic human reviewers (even though they knew that at the time METR was attempting a red teaming exercise!). 126 were caught by the automated real time classifiers, which means that 735</p><p>訳: METRはAnthropicで、861件の不正なモデル配備攻撃を模擬した。Anthropicの人間によるレビュアーが成功裏に検知できたのはゼロ件だった（当時、METRがレッドチーミングを試みていると知っていたにもかかわらず！）。自動のリアルタイム分類器が検知したのは126件で、つまり735件の攻撃は実際に行われていれば成功していたことになる。<br><br>いくつかの初期的な考察：<br><br>(1) この結果は、Anthropicが「モデル7が自らの能力をすべてこの目的に向けた場合、当社の対策が、モデル7による不正な社内配備を確実に検知したり、それを阻止したりできるとは考えていません」と述べたことの、新たな解釈を与える。METRのスタッフが、不正な社内配備攻撃を検知されないように、どれほど容易に、しかも一貫して回避できたかを考えると（人間による検知は文字どおり0回）、私は驚かない！<br><br>(2) これは非常にまずい！不正な社内配備は、Anthropicの学習パイプラインを汚染し、その事実を示す証拠を隠す可能性がある。また、これは不正なエージェントという脅威モデルの外でも、高度な内部脅威や国家主体が、気づかれずに大混乱を引き起こし、甚大な被害をもたらす可能性を想定すべきだということでもある。<br><br>(3) これは完全に自発的なものであり、Anthropicがこの演習に同意したことを念頭に置く価値がある。そうしてくれたAnthropicには、本当に敬意を表したい！（しかも、こういうことが義務化されていないのはおかしい！）しかし、この構図は疑問を投げかける。METRが提携しなかったすべての企業では、制御に関する実務はどのようなものなのだろうか？それらも同じくらいひどいか、それ以上にひどいと想定するのは、かなり妥当に思える！<br><br>(4) METRはAnthropicの太鼓持ちで、Anthropicをよく見せ、その意向を推し進めるために存在していると考える人たちへ。もし、完全に腐敗し、買収された評価者の報告書がこれだとしたら、真に独立した評価者の報告書が何を示しているか、想像してみてほしい！<br><br>(5) Anthropicの幹部がステージに上がり、投資家や記者に対して、自社の制御や安全性に関する実務がどれほど優れているか、リスクは自社ではなく他の無謀な主体から来るものだと語れるのが、私には本当に理解できない。繰り返すが、それほど透明性を確保していない他の企業は、これらの指標でさらにひどいだろうと強く想定するし、Anthropicがこの報告書を作成し、私たちに公開してくれたことには心から感謝している。しかし、状況は本当に良くない。<br><br>(6) 最後に興味深い考えとして、Anthropicや他の企業の制御実務がこれほど脆弱なのに、大量のインシデントが見られないのなら、それはアライメントが予想より良いという、前向きな更新になるのだろうか？それとも、実際には将来の学習を汚染・操作しようとする不正な配備が存在し、Anthropic（や他の企業）が検知できていないということなのだろうか？私は前者だと思うが、その問いを自信を持って答えられないこと自体が、非常にまずい！そして、Anthropicが自社モデルのアライメントに完全な自信を持っているとしても（はっきり言って、それは正当化できないと思うが）、制御実務は、内部脅威や国家レベルの妨害という観点から、依然として極めて懸念される。どちらも、利害がさらに大きくなるにつれて、非常に現実的な懸念に思える。</p><p><img src="https://pbs.twimg.com/media/HaLD7z4W4AA7D-y.jpg" alt=""></p><p><a href="https://x.com/_NathanCalvin/status/2135491420286775481">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>アンソロピックリプツリーに追記。</title>
@@ -749,7 +749,7 @@
     <guid isPermaLink="true">https://x.com/So8res/status/2135457537864716312</guid>
     <pubDate>Tue, 22 Dec 2026 19:28:46 +0000</pubDate>
     <dc:creator>@So8res</dc:creator>
-    <description><![CDATA[<p>Could Anthropic's AIs could go rogue, replicate, and subvert company resources? METR ran 861 simulations of an AI attempting this. Anthropic's monitoring pipeline caught 0.</p><p><a href="https://x.com/So8res/status/2135457537864716312">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Could Anthropic's AIs could go rogue, replicate, and subvert company resources? METR ran 861 simulations of an AI attempting this. Anthropic's monitoring pipeline caught 0.</p><p>訳: AnthropicのAIは、暴走して自己複製し、会社のリソースを乗っ取る可能性があるのか？METRは、AIがこうした行動を試みる861回のシミュレーションを実施した。Anthropicの監視パイプラインが検知したのは0回だった。</p><p><a href="https://x.com/So8res/status/2135457537864716312">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @OpenAI: Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for…</title>
@@ -757,7 +757,7 @@
     <guid isPermaLink="true">https://x.com/OpenAI/status/2135455971493441626</guid>
     <pubDate>Tue, 22 Dec 2026 19:22:33 +0000</pubDate>
     <dc:creator>@OpenAI</dc:creator>
-    <description><![CDATA[<p>Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.<br><br>This update describes how our process has evolved, along with a redacted safety case from our</p><p><a href="https://x.com/OpenAI/status/2135455971493441626">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.<br><br>This update describes how our process has evolved, along with a redacted safety case from our</p><p>訳: OpenAIでは現在、推論を伴うすべての研究業務について、承認済みのセーフティケースの対象としなければなりません。セーフティケースとは、新たなワークロードや能力に伴うリスクをどのように管理するかを、証拠に基づいて説明する文書です。<br><br>今回の更新では、私たちのプロセスがどのように進化してきたかを説明するとともに、直近のフロンティアRLトレーニング実行に関するセーフティケースを非公開情報を伏せた形で公開します。<br><br>共有のベストプラクティスと技術的な安全対策を、繰り返し改善していくプロセスに貢献し、議論を促すために、これを公開します。<br><br>https://t.co/IEdV14CctW</p><p><a href="https://x.com/OpenAI/status/2135455971493441626">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @METR_Evals: We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development. With close to…</title>
@@ -765,7 +765,7 @@
     <guid isPermaLink="true">https://x.com/METR_Evals/status/2135453474666189127</guid>
     <pubDate>Tue, 22 Dec 2026 19:12:37 +0000</pubDate>
     <dc:creator>@METR_Evals</dc:creator>
-    <description><![CDATA[<p>We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.<br><br>With close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks.</p><p><img src="https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg" alt=""></p><p><a href="https://x.com/METR_Evals/status/2135453474666189127">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.<br><br>With close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks.</p><p>訳: 私たちは、Anthropicの内部エージェントに、監視やモデル開発を妨害する機会があったかどうかを評価しました。<br><br>従業員とほぼ同等のアクセス権限を用いて、コードベースから制御システムの欠陥を探し、Anthropicが攻撃の試みを検知できるかどうかを実地で検証しました。</p><p><img src="https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg" alt=""></p><p><a href="https://x.com/METR_Evals/status/2135453474666189127">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>ペーシングリプツリーに追記</title>
@@ -781,7 +781,7 @@
     <guid isPermaLink="true">https://x.com/So8res/status/2135440747650576807</guid>
     <pubDate>Tue, 22 Dec 2026 18:22:03 +0000</pubDate>
     <dc:creator>@So8res</dc:creator>
-    <description><![CDATA[<p>AI capabilities are ahead of the predictions laid out in AI 2027. AI activism is behind. That's a problem. Let's fix it. Join the march on March 13th.</p><p><a href="https://x.com/So8res/status/2135440747650576807">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>AI capabilities are ahead of the predictions laid out in AI 2027. AI activism is behind. That's a problem. Let's fix it. Join the march on March 13th.</p><p>訳: AIの能力は『AI 2027』で示された予測を上回っています。一方、AIに関する社会運動は遅れています。これは問題です。解決しましょう。3月13日のデモ行進に参加してください。</p><p><a href="https://x.com/So8res/status/2135440747650576807">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @dwarkesh_sp: .@svlevine is a co-founder of @physical_int and a professor at UC Berkeley. He did some of the foundational work on deep r…</title>
@@ -789,7 +789,7 @@
     <guid isPermaLink="true">https://x.com/dwarkesh_sp/status/2135431719062827048</guid>
     <pubDate>Tue, 22 Dec 2026 17:46:10 +0000</pubDate>
     <dc:creator>@dwarkesh_sp</dc:creator>
-    <description><![CDATA[<p>.@svlevine is a co-founder of @physical_int and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world's leading experts on RL.<br><br>I pushed him on whether the big labs are just going to eat</p><p><img src="https://pbs.twimg.com/media/HaKT6XtWEAAGQ65.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/dwarkesh_sp/status/2135431719062827048">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>.@svlevine is a co-founder of @physical_int and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world's leading experts on RL.<br><br>I pushed him on whether the big labs are just going to eat</p><p>訳: .@svlevine は @physical_int の共同創業者で、UCバークレーの教授。深層強化学習の基礎を築く研究に携わり、強化学習（RL）の世界的な第一人者の一人として広く認められています。<br><br>私は、大手ラボがロボット工学を丸ごと取り込んでしまうのではないかと、彼に食い下がって聞いてみました。<br><br>AIはシミュレーションの構築が驚くほど上手になっています（シミュレーションの構築はRLとの相性が非常にいい。実写映像と見分けがつかないようなシーンや物体の動き、変形などを描画するコードを書けるか？という問題だからです）。<br><br>同時に、Skydiveのようなコンピューター操作モデルは、動画、音声、行動を途切れなく、信じられないほど高速に切り替えながら実行するのが本当に上手になっています。<br><br>では、AI研究者が自動化されたらどうでしょう？ シミュレーション上で休むことなく試行錯誤を繰り返し、実世界のデータでごくわずかな微調整をするだけでロボットの制御を習得できるアルゴリズムを設計できるかもしれません（人間が自分の体を制御できるようになるのに、生涯を通じてごくわずかな微調整しか必要ないのと同じです）。数千台のロボットが並列に動くことで、人間が人生の最初の18年間に蓄積するのと同じ量の実世界での経験を、わずか数週間で積み重ねられるようになるかもしれません。<br><br>セルゲイは、シミュレーションは役に立つと思う一方で、最終的には実際の結果に基づいてAIを訓練する必要があると考えています。大規模言語モデル（LLM）が実際のコーディングや数学の問題でRLVR（強化学習による検証可能な報酬を用いた学習）を行ったのと同じように、ロボットも実世界で行動することで学ばなければなりません。<br><br>そして、スクレイピングできるロボットのデータがインターネット上にあるわけではないので、最も豊富なデータ源になるのは、稼働中のロボットだと彼は予想しています。その経験が次のモデルをより良くするのです。<br><br>また、現在のLLMの導入状況から、ロボット工学について何がわかるのかも話し合いました。これまでのところ、AIの大きな経済的影響は、会計士やコンサルタントといった、平均的なホワイトカラー労働者の代替を通じて生まれたわけではありません。<br><br>代わりに、最も価値の高い仕事をさらに強化することで生まれています（つまり、Jane StreetのトレーダーやMetaのエンジニアが、トークンに数百万ドルを費やしているのです）。<br><br>ロボット工学への示唆としては、今後数年のロボットハードウェアの初期導入の多くが、消費者向けの家庭用ロボットの普及ではなく、より価値の高い用途（データセンターの配線作業など。1週間早く完了するだけで数千万ドルの価値があるような用途）に充てられるのかもしれません。<br><br>そしてセルゲイは、私たちが思い描いているロボットの姿が間違っていると考えています。かつてはコンピューターを、難しい問題を解くための部屋ほどの大きさの機械だと思っていましたが、今では冷蔵庫の中に1台入っています。近いうちに、冷蔵庫にも、食べ物を仕分けることだけを仕事とするアームが付いているかもしれません。2030年代には、今の私たちがマイクロコントローラーに囲まれているのと同じように、1本腕のロボットに囲まれているかもしれません。<br><br>ロボット工学とは別に、世界トップクラスのRL専門家であり、この10年間に深層強化学習の基礎を築く研究に大きく貢献した人物として、RLがLLMをどこまで導いてきたのか、彼はどう見ているのかを聞いてみるのも楽しかったです。結局これほど簡単にできたのは意外だったのでしょうか？ コンテキスト内学習で十分なのでしょうか、それとも継続学習はまだ必要なのでしょうか？ などなど。<br><br>どうぞお楽しみください！</p><p><img src="https://pbs.twimg.com/media/HaKT6XtWEAAGQ65.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/dwarkesh_sp/status/2135431719062827048">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @cyberbanq: Hope we are all prepared for what is coming</title>
@@ -797,7 +797,7 @@
     <guid isPermaLink="true">https://x.com/cyberbanq/status/2135385451666018428</guid>
     <pubDate>Tue, 22 Dec 2026 14:42:19 +0000</pubDate>
     <dc:creator>@cyberbanq</dc:creator>
-    <description><![CDATA[<p>Hope we are all prepared for what is coming</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135183986024394752/img/kp8gZ-FIfRiWbSBa.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/cyberbanq/status/2135385451666018428">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Hope we are all prepared for what is coming</p><p>訳: これから起こることに、みんな準備ができているといいね</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135183986024394752/img/kp8gZ-FIfRiWbSBa.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/cyberbanq/status/2135385451666018428">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>知能爆発リプツリーに追記。</title>

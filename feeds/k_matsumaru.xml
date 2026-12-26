@@ -5,8 +5,16 @@
   <link>https://x.com/k_matsumaru</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/k_matsumaru.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @k_matsumaru on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 21:56:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:48:25 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @theo: T3 Code 0.1.18 is now live! Over 2,300 changes in this release, including: - T3 Code Wrapped (see below) - Massive reductions in …</title>
+    <link>https://x.com/theo/status/2136624883949842679</link>
+    <guid isPermaLink="true">https://x.com/theo/status/2136624883949842679</guid>
+    <pubDate>Sat, 26 Dec 2026 00:47:23 +0000</pubDate>
+    <dc:creator>@theo</dc:creator>
+    <description><![CDATA[<p>T3 Code 0.1.18 is now live! Over 2,300 changes in this release, including:<br><br>- T3 Code Wrapped (see below)<br>- Massive reductions in RAM usage with Claude, less CPU overall, and over 390 additional perf wins<br>- Complete overhaul of Copilot integration<br>- "Close to tray" to let agents</p><p>訳: T3 Code 0.1.18がリリースされました！今回のリリースでは2,300件以上の変更を加えました。主な内容はこちら：<br><br>- T3 Code Wrapped（下記参照）<br>- Claude使用時のRAM使用量を大幅削減、全体的なCPU使用量も削減、さらに390件以上のパフォーマンス改善<br>- Copilot連携を全面刷新<br>- エージェントをバックグラウンドで実行できる「トレイに格納」機能<br>- リモート環境のファイルを右クリックで正しく「コピー」できるように<br>- シークレットをエージェントに渡せる /secret（1password連携付き！）<br>- その他、2,300件以上の変更・修正など<br><br>皆さん、メリークリスマス 🫡</p><p><a href="https://x.com/theo/status/2136624883949842679">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>これこわ……なにがまずかったのか分からんのも再発しそうだし… こういうことも想定してローカルLLM使える環境作っとく必要あんだろうなあ</title>
     <link>https://x.com/k_matsumaru/status/2136369913333678331</link>
