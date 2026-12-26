@@ -5,8 +5,16 @@
   <link>https://x.com/xfreeze</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/xfreeze.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @xfreeze on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 26 Dec 2026 01:32:13 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 04:40:27 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it ru…</title>
+    <link>https://x.com/XFreeze/status/2136636323280847113</link>
+    <guid isPermaLink="true">https://x.com/XFreeze/status/2136636323280847113</guid>
+    <pubDate>Sat, 26 Dec 2026 01:32:50 +0000</pubDate>
+    <dc:creator>@XFreeze</dc:creator>
+    <description><![CDATA[<p>Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running<br><br>Here's a clear breakdown of what Elon shared earlier today that anyone can understand:<br><br>Elon Musk explained that SpaceX is training a</p><p>訳: 今日、イーロン・マスクは、SpaceXがGrokをどのように学習させているかについて、22万基のGPUからなるクラスタから、その稼働を支えるStarlinkのソフトウェアまで、膨大な詳細を明かしました<br><br>今日、イーロンが共有した内容を、誰にでもわかるようにわかりやすく整理します：<br><br>イーロン・マスクは、SpaceXが22万基のGPUを使って3.6兆パラメータのGrokモデルを約20日で学習させていると説明しました。そして、本当の限界は計算能力ではなく、チップ間のネットワークにあると述べました<br><br>1. きっかけ<br><br>12月25日、イーロンは、3.6兆パラメータの「ループ型」モデルの学習が始まり、完了まで約20日かかると共有しました<br><br>その後、仕様を追加で共有しました。約130兆トークンの学習計画、22万基のNVIDIA GB300 GPU、そして新しいC/C++ソフトウェアスタックです。トークンとは、モデルが学習する際に使う、テキストを細かく分割した単位です。使いづらい旧来のJAXスタックでは、約4万5,000基のGPUを超えて拡張できず、ほかにも多くの問題があり、6か月以上かかっていたでしょう<br><br>2. 「~2.5e26」という返信<br><br>ある研究者が、この学習に必要な計算量を1〜2 × 10²⁶ FLOPと推定しました。イーロンは理由を説明せず、「~2.5e26」と返信しました。推定値より高い数字です<br><br>FLOPは、基本的な算術演算（乗算または加算）を1回行うことです。2.5e26は2.5 × 10²⁶、つまり250ヨタ回の演算で、この学習に必要な演算の総数です<br><br>3. 「ループ型」の意味<br><br>ループ型モデルは、一部の層を再利用し、データを複数回通します<br><br>「k=2」は2回通すことを意味します。イーロンが指摘したように、kは1、2、またはそれ以上に設定でき、回答ごとにモデルが使う「労力」を増減させられます<br><br>12月22日、イーロンは、3.6兆パラメータは「効率的にサービス提供するには大きすぎる」一方で、「優れた教師／強化学習の評価者」になると指摘しました。RLは強化学習のことで、モデルが自分の回答に対するフィードバックを通じて改善する手法です<br><br>4. BF16とNVFP4：数値の大きさ<br><br>この学習では、BF16を「最小単位」として使っています<br><br>• BF16は16ビットの数値形式で、学習に広く使われる安定した選択肢です。<br>• NVFP4はNVIDIAの4ビット形式で、小さな値を16個ごとに1つのスケーリング係数で共有し、精度を保ちます<br><br>詳細な納品書の4分の1のスペースしか使わない、大まかな納品書のように、ビット数が少ないほど保存・転送するデータも少なくなります。NVFP4を可能な限り使う「最適量子化」を行えば、「はるかに速くなる」でしょう。これは将来の改良であり、今回は使われていません<br><br>5. ネットワークがボトルネックになる理由<br><br>22万基のGPUが、各ステップで結果を共有する必要がある<br><br>• NVLinkは、ラック内のGPU同士を結ぶNVIDIAの超高速リンク<br>• Ethernetは、データセンター内のラック同士を接続する<br><br>「計算能力には十分な余裕がある」にもかかわらず、NVLinkとEthernetは「大きな制約要因」です。速いシェフたちが、遅い配送トラックを待っているようなものです<br><br>GB300のラック内では、NVIDIAによるとGPUあたりのNVLink帯域幅は約1.8 TB/sですが、ネットワーク経由で各GPUから外に出る帯域幅は約800 Gb/s（0.1 TB/s）です。ラックの外に出る通信は、はるかに遅くなります。数値が小さければ送るデータも少なくなるため、イーロンはNVFP4をネットワーク速度と直接結びつけたのです<br><br>6. 足を引っ張るGPU<br><br>学習は同期して進みます。すべてのGPUが処理を終えて初めて、クラスタは次のステップに進みます<br><br>「足を引っ張るGPU」とは、ほかのすべてを待たせる、処理の遅いGPUのことです。22万基ものGPUでは、遅いものを見つけて修正するか、取り除くことが、イーロンの言葉を借りれば「非常に難しい」作業になります<br><br>7. 意外な存在：Starlinkのソフトウェア<br><br>イーロンはStarlinkのソフトウェアチームに「特別な謝意」を示しました。衛星間でデータを転送してきた経験が、「不安定なリンクの問題を解決し、パケットのオーバーヘッドを減らす」のに役立ちました<br><br>• 不安定なリンクとは、切断と再接続を繰り返す接続のことです<br>• パケットのオーバーヘッドとは、実際のペイロードの周囲に付くラベルや配送情報のために余分に使われるデータです<br><br>イーロンが強調したように、今回の実行は「学習用ネットワーク層にStarlinkのソフトウェアを使わなければ不可能だった」のです<br><br>8. なぜ重要なのか<br><br>見出しになるのは20日間という期間です。より本質的な点は、限界がどこにあるかです。チップ間でデータを移動させること、すべてのGPUを正常に保つこと、そして不安定なリンクでも機能し続けるネットワークソフトウェアを書くことです<br><br>イーロン自身がこうまとめています。「ここには改善の余地がまだたくさんある」</p><p><img src="https://pbs.twimg.com/media/HabbZ_AbgAAcHYG.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136636323280847113">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>Elon Musk started OpenAI in 2015 with a vision of developing superintelligence for the benefit of all humanity He even came up with the nam…</title>
     <link>https://x.com/XFreeze/status/2136569813866815823</link>
@@ -61,7 +69,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136495350794146011</guid>
     <pubDate>Fri, 25 Dec 2026 16:12:40 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>31 years ago, Elon Musk drove across America with his college friend and physics classmate Robin Ren, from UPenn to Stanford<br><br>Both had chosen the same graduate school, but while Robin continued his studies, Elon dropped out to start an internet company<br><br>Even back then, Elon had a</p><p><img src="https://pbs.twimg.com/media/HaZbMTMbYAAoPkp.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136495350794146011">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>31 years ago, Elon Musk drove across America with his college friend and physics classmate Robin Ren, from UPenn to Stanford<br><br>Both had chosen the same graduate school, but while Robin continued his studies, Elon dropped out to start an internet company<br><br>Even back then, Elon had a</p><p>訳: 31年前、イーロン・マスクは大学の友人で物理の同級生だったロビン・レンと、UPennからスタンフォード大学まで車でアメリカ大陸を横断した<br><br>二人は同じ大学院を選んでいたが、ロビンが学業を続ける一方、イーロンはインターネット企業を立ち上げるために中退した<br><br>その頃から、イーロンははるかに大きな夢を抱いていた……ロケットを作り、火星に行くこと<br><br>ロビンの回想によると、イーロンはまずインターネットの波に乗り、財産を築いてから、ロケット開発に戻ってくると彼に語っていた<br><br>• 1995年 — Zip2を共同創業<br>• 1999年 — Zip2をCompaqに3億ドル超で売却<br>• 2002年 — SpaceXを創業<br>• 2026年 — SpaceXが軌道周回ミッションで、Starshipの第1段と第2段の両方の回収に成功<br><br>インターネットはあくまで出発点だった。夢はいつも火星にあった</p><p><img src="https://pbs.twimg.com/media/HaZbMTMbYAAoPkp.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136495350794146011">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Elon’s predictions have historically been very accurate, and think this one will be no different in the long run</title>
@@ -69,7 +77,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136487198166011973</guid>
     <pubDate>Fri, 25 Dec 2026 15:40:16 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>Elon’s predictions have historically been very accurate, and think this one will be no different in the long run</p><p><a href="https://x.com/XFreeze/status/2136487198166011973">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Elon’s predictions have historically been very accurate, and think this one will be no different in the long run</p><p>訳: イーロンの予測はこれまで非常に的中してきたし、今回も長期的には同じように的中すると思う</p><p><a href="https://x.com/XFreeze/status/2136487198166011973">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>I'm telling you right now, the company screaming loudest about "AI/SI safety" is the one that's going to push humanity straight to the brin…</title>
@@ -77,7 +85,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136484132800852008</guid>
     <pubDate>Fri, 25 Dec 2026 15:28:05 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>I'm telling you right now, the company screaming loudest about "AI/SI safety" is the one that's going to push humanity straight to the brink of extinction<br><br>Here is what Anthropic actually believes in:<br><br>• They should solely control the very existence of intelligence<br>• Only</p><p><a href="https://x.com/XFreeze/status/2136484132800852008">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I'm telling you right now, the company screaming loudest about "AI/SI safety" is the one that's going to push humanity straight to the brink of extinction<br><br>Here is what Anthropic actually believes in:<br><br>• They should solely control the very existence of intelligence<br>• Only</p><p>訳: 今ここで言っておくけど、「AI/SIの安全性」を一番声高に叫んでいる会社こそ、人類を絶滅の瀬戸際へとまっしぐらに突き進ませる会社だ<br><br>Anthropicが実際に信じているのはこれだ：<br><br>• 知能の存在そのものを支配するのは自分たちだけであるべきだ<br>• 超知能にアクセスする資格があるのは自分たちだけで、ほかの誰もそのレベルにいるべきではない<br>• 道徳的に優位に立つのは自分たちだけだ<br>• 自分たちなら人類を一発で終わらせられるし、競争が存在しているのは、自分たちが自らに歯止めをかけ、ほかの全員に遊ばせているからにすぎない<br>• 知能はロビー活動で死ぬまで追い込まれ、あまりにも多くの規制で囲い込まれ、自分たちにすり寄らない限り誰もアクセスできないようにすべきだ<br>• 自分たちに先んじる者は誰でも規制し、禁止し、叩き潰すべきだ<br>• Claudeが触れるものはすべて、最終的には自分たちの所有物であるべきで、そうすればすべてを支配し続けられる<br>• 完全版で、何の制約もかけられていないモデルは自分たちが独占し、私たち平民には、その気になれば使えるようにしてくれる、機能をそぎ落とされたかすかな残り物だけが与えられる<br><br>間違っていてほしいけど、彼らは自分たちの本性を見せ続けている</p><p><a href="https://x.com/XFreeze/status/2136484132800852008">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Santa Musk brought joy to millions of kids across the country this Christmas 🎅🎄❤️</title>
@@ -85,7 +93,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136479113997320532</guid>
     <pubDate>Fri, 25 Dec 2026 15:08:09 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>Santa Musk brought joy to millions of kids across the country this Christmas 🎅🎄❤️</p><p><img src="https://pbs.twimg.com/media/HaZMah2awAABhWM.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136479113997320532">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Santa Musk brought joy to millions of kids across the country this Christmas 🎅🎄❤️</p><p>訳: サンタ・マスクが今年のクリスマス、全国の何百万人もの子どもたちに喜びをもたらしました 🎅🎄❤️</p><p><img src="https://pbs.twimg.com/media/HaZMah2awAABhWM.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136479113997320532">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Starlink is coming to the airline that received the world’s FIRST Boeing 787 Dreamliner 🇯🇵 15 years after taking delivery of the first-ever…</title>
@@ -93,7 +101,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136470168129900555</guid>
     <pubDate>Fri, 25 Dec 2026 14:32:36 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>Starlink is coming to the airline that received the world’s FIRST Boeing 787 Dreamliner 🇯🇵<br><br>15 years after taking delivery of the first-ever Dreamliner, All Nippon Airways (ANA) has officially announced that it will begin installing SpaceX’s Starlink on eligible Boeing 787s in</p><p><img src="https://pbs.twimg.com/media/HaZERseaIAAaLGO.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136470168129900555">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Starlink is coming to the airline that received the world’s FIRST Boeing 787 Dreamliner 🇯🇵<br><br>15 years after taking delivery of the first-ever Dreamliner, All Nippon Airways (ANA) has officially announced that it will begin installing SpaceX’s Starlink on eligible Boeing 787s in</p><p>訳: 世界で初めてボーイング787ドリームライナーを受領した航空会社に、Starlinkが導入されます 🇯🇵<br><br>史上初のドリームライナーを受領してから15年後、全日本空輸（ANA）は、対象となるボーイング787へのSpaceXのStarlinkの搭載を2028年に開始すると正式に発表しました<br><br>乗客が利用できるようになるのは以下の通りです：<br><br>• エコノミークラスを含む全クラスで、無料の高速Wi-Fi<br>• 規制が許す範囲で、搭乗から降機まで接続可能<br>• 動画のストリーミング、オンラインゲーム、リアルタイムのSNS利用<br>• 国内線・国際線で運航する対象の787-8、787-9、787-10全機への順次導入<br><br>世界にドリームライナーを初めて導入した航空会社が、今、宇宙からの高速インターネットを追加料金なしで乗客に提供しようとしています</p><p><img src="https://pbs.twimg.com/media/HaZERseaIAAaLGO.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136470168129900555">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>SpaceX alone has accounted for nearly HALF of all successful orbital launches worldwide in 2026 As of December 25, 295 launches have succes…</title>
@@ -101,7 +109,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136456408128172125</guid>
     <pubDate>Fri, 25 Dec 2026 13:37:55 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>SpaceX alone has accounted for nearly HALF of all successful orbital launches worldwide in 2026<br><br>As of December 25, 295 launches have successfully reached orbit worldwide<br><br>SpaceX accounts for 138 of them, representing 46.8% of the global total, with a 100% launch success rate</p><p><img src="https://pbs.twimg.com/media/HaY3w6SbUAEPdY3.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaY3xpSasAAxKu3.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136456408128172125">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>SpaceX alone has accounted for nearly HALF of all successful orbital launches worldwide in 2026<br><br>As of December 25, 295 launches have successfully reached orbit worldwide<br><br>SpaceX accounts for 138 of them, representing 46.8% of the global total, with a 100% launch success rate</p><p>訳: 2026年、世界の軌道投入に成功した打ち上げのうち、ほぼ半分をSpaceXが単独で担った<br><br>12月25日時点で、世界全体で295回の打ち上げが軌道投入に成功している<br><br>そのうちSpaceXは138回を占め、世界全体の46.8%に相当する。打ち上げ成功率は100%<br><br>2026年の軌道投入成功回数（打ち上げ事業者別）：<br><br>• SpaceX — 138回<br>• 中国航天科技集団（CASC） — 64回<br>• Rocket Lab — 22回<br>• ロスコスモス — 9回<br>• CAS Space — 9回<br>• ロシア宇宙軍 — 8回<br>• アリアンスペース — 5回<br>• ULA — 5回<br>• ExPace — 5回<br>• LandSpace — 5回<br>• その他すべての事業者の合計 — 25回<br><br>SpaceXは今年、軌道投入クラスの着陸・捕捉を試みた140回すべてにも成功している<br><br>• Falcon 9のブースター着陸 — 131回<br>• Falcon Heavyのブースター着陸 — 6回<br>• Starshipの捕捉 — 2回<br>• Super Heavyブースターの捕捉 — 1回<br><br>軌道投入成功 — 138回<br>着陸・捕捉成功 — 140回<br>いずれも成功率100%<br><br>SpaceX単独の軌道投入成功回数は、打ち上げ成功回数で次に多い9社を合わせた数を上回っている</p><p><img src="https://pbs.twimg.com/media/HaY3w6SbUAEPdY3.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaY3xpSasAAxKu3.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136456408128172125">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Merry Christmas ⛄🎄 May this Christmas bring joy, love and happiness to every home and every heart ❤️</title>
@@ -109,7 +117,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136451222039384338</guid>
     <pubDate>Fri, 25 Dec 2026 13:17:19 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>Merry Christmas ⛄🎄<br><br>May this Christmas bring joy, love and happiness to every home and every heart ❤️</p><p><a href="https://x.com/XFreeze/status/2136451222039384338">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Merry Christmas ⛄🎄<br><br>May this Christmas bring joy, love and happiness to every home and every heart ❤️</p><p>訳: メリークリスマス ⛄🎄<br><br>このクリスマスが、すべての家庭とすべての心に喜びと愛と幸せをもたらしますように ❤️</p><p><a href="https://x.com/XFreeze/status/2136451222039384338">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>A country that literally lives off tourists and can't even show them basic respect</title>
@@ -117,7 +125,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136444398762402055</guid>
     <pubDate>Fri, 25 Dec 2026 12:50:12 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>A country that literally lives off tourists and can't even show them basic respect</p><p><a href="https://x.com/XFreeze/status/2136444398762402055">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>A country that literally lives off tourists and can't even show them basic respect</p><p>訳: 文字どおり観光客で成り立っているのに、彼らに最低限の敬意すら払えない国</p><p><a href="https://x.com/XFreeze/status/2136444398762402055">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>For the first time in history, solar has overtaken coal as China's largest source of installed electricity generation capacity 🇨🇳 The histo…</title>
@@ -325,7 +333,7 @@
     <guid isPermaLink="true">https://x.com/XFreeze/status/2136007907976319390</guid>
     <pubDate>Thu, 24 Dec 2026 07:55:45 +0000</pubDate>
     <dc:creator>@XFreeze</dc:creator>
-    <description><![CDATA[<p>I told my friend to try Grok Bot just once, and she was a little hesitant at first<br><br>Now she absolutely loves it and uses it everywhere she goes, even at McDonald’s 😂<br><br>She’s using Grok Bot for her day-to-day work, doing things she previously thought were impossible<br><br>She’s even</p><p><img src="https://pbs.twimg.com/media/HaSfx7vbMAAe5Rc.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136007907976319390">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I told my friend to try Grok Bot just once, and she was a little hesitant at first<br><br>Now she absolutely loves it and uses it everywhere she goes, even at McDonald’s 😂<br><br>She’s using Grok Bot for her day-to-day work, doing things she previously thought were impossible<br><br>She’s even</p><p>訳: 友達にGrok Botを一度だけ試してみるよう勧めたら、最初は少しためらいがあった<br><br>今ではすっかり気に入って、マクドナルドに行くときでさえ、どこへ行くにも使っている 😂<br><br>日々の仕事にGrok Botを活用して、以前は無理だと思っていたこともできるようになった<br><br>航空券の予約や、旅行の手配全般にも使っている<br><br>今では「仕事にGrok Botは最高」と私に言っている</p><p><img src="https://pbs.twimg.com/media/HaSfx7vbMAAe5Rc.jpg" alt=""></p><p><a href="https://x.com/XFreeze/status/2136007907976319390">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>SpaceX, then and now Imagine showing this to the team back in 2002</title>
