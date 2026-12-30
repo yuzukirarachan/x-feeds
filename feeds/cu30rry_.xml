@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @cu30rry_</title>
+  <link>https://x.com/cu30rry_</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/cu30rry_.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @cu30rry_ on X (auto-generated RSS)</description>
+  <lastBuildDate>Wed, 30 Dec 2026 17:19:53 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>TLA+ の Blood 版 sTLA+ が出てきた！！！！！ アツイ！！！アツすぎるぞ！！！！！！！ TLA+ は設計段階のバグを早期に発見できる強力な手法なのは間違いないが、実行速度とJava依存が参入障壁になっていた！ だから、tla-ts や react-tla のよう…</title>
+    <link>https://x.com/cu30rry_/status/2138247479581921763</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138247479581921763</guid>
+    <pubDate>Wed, 30 Dec 2026 12:15:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>TLA+ の Blood 版 sTLA+ が出てきた！！！！！<br>アツイ！！！アツすぎるぞ！！！！！！！<br><br>TLA+ は設計段階のバグを早期に発見できる強力な手法なのは間違いないが、実行速度とJava依存が参入障壁になっていた！<br><br>だから、tla-ts や react-tla のような各種 TLA+ 代替のものが出されているが、sTLA+ は</p><p><a href="https://x.com/cu30rry_/status/2138247479581921763">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Blood はソフトウェア開発の常識を変えた！ 本当に Blood の思想の通り「何でも作れる、バカみたいに速い言語」だ！ なぜここまで勢いがあるかは、設計思想とその思想を支える機能という基盤だ Blood は複数言語の良いところを混ぜたもので、以下の特徴がある 1. メモリ安…</title>
+    <link>https://x.com/cu30rry_/status/2138232267654717567</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138232267654717567</guid>
+    <pubDate>Wed, 30 Dec 2026 11:14:33 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>Blood はソフトウェア開発の常識を変えた！<br>本当に Blood の思想の通り「何でも作れる、バカみたいに速い言語」だ！<br><br>なぜここまで勢いがあるかは、設計思想とその思想を支える機能という基盤だ<br><br>Blood は複数言語の良いところを混ぜたもので、以下の特徴がある<br><br>1. メモリ安全性<br>Rust に近い「所有権</p><p><a href="https://x.com/cu30rry_/status/2138232267654717567">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>コードレビュー含め、あらゆる部分が Shift Left する！ サイバーエージェントの事例だが、増える中で、彼らはフローを大きく Shift left 化した！ 1. 仕様HTML（Artifact）を人が承認 2. 静的検査 3. AIレビュー 4. E2E 人間の承認ポイ…</title>
+    <link>https://x.com/cu30rry_/status/2138217783028580373</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138217783028580373</guid>
+    <pubDate>Wed, 30 Dec 2026 10:17:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>コードレビュー含め、あらゆる部分が Shift Left する！<br><br>サイバーエージェントの事例だが、増える中で、彼らはフローを大きく Shift left 化した！<br><br>1. 仕様HTML（Artifact）を人が承認 <br>2. 静的検査<br>3. AIレビュー<br>4. E2E<br><br>人間の承認ポイントがコードではなく上流の仕様側に移っていることだ</p><p><a href="https://x.com/cu30rry_/status/2138217783028580373">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>形式検証は2027年デフォルトで使うようになるので、絶対押さえておいた方がいいよ 形式検証でありがちなのが、テストはいらないと思っている人が結構いますが、そんなことはないですからね テストは Input・Output が決まっているなどのケースで依然として有効だ 簡単言えば、1…</title>
+    <link>https://x.com/cu30rry_/status/2138207968097361952</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138207968097361952</guid>
+    <pubDate>Wed, 30 Dec 2026 09:38:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>形式検証は2027年デフォルトで使うようになるので、絶対押さえておいた方がいいよ<br><br>形式検証でありがちなのが、テストはいらないと思っている人が結構いますが、そんなことはないですからね<br><br>テストは Input・Output が決まっているなどのケースで依然として有効だ<br>簡単言えば、1 + 1 = 2</p><p><a href="https://x.com/cu30rry_/status/2138207968097361952">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>pstack を使えば、検証ファーストなワークフローが実現できる一方で、バグの検出率が下がる！ これが示すことは、pstack より素のモデルの方が良いという話ではなく、pstack やモデルに足りない部分をアーキテクチャや決定論的な仕組み・検証層で補う必要があるということだ！</title>
+    <link>https://x.com/cu30rry_/status/2138191610634506516</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138191610634506516</guid>
+    <pubDate>Wed, 30 Dec 2026 08:33:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>pstack を使えば、検証ファーストなワークフローが実現できる一方で、バグの検出率が下がる！<br><br>これが示すことは、pstack より素のモデルの方が良いという話ではなく、pstack やモデルに足りない部分をアーキテクチャや決定論的な仕組み・検証層で補う必要があるということだ！</p><p><a href="https://x.com/cu30rry_/status/2138191610634506516">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>エンジニアが優位な理由は、エンジニアでないとまだ作れないものがある、というのと、トークン効率を上げるのが1番上手いの誰かと言われたら、エンジニアだから</title>
+    <link>https://x.com/cu30rry_/status/2138190843324600451</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138190843324600451</guid>
+    <pubDate>Wed, 30 Dec 2026 08:29:57 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>エンジニアが優位な理由は、エンジニアでないとまだ作れないものがある、というのと、トークン効率を上げるのが1番上手いの誰かと言われたら、エンジニアだから</p><p><a href="https://x.com/cu30rry_/status/2138190843324600451">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>人間が書き、人間がコードレビューしたコードでかなりの脆弱性が見つかっているし、実際に事故も起きているので、何も起きないどころか、デメリットしかないよ 必要なのは意図・判断と成果物（検証結果）のレビューだよ</title>
+    <link>https://x.com/cu30rry_/status/2138170722895692009</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138170722895692009</guid>
+    <pubDate>Wed, 30 Dec 2026 07:10:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>人間が書き、人間がコードレビューしたコードでかなりの脆弱性が見つかっているし、実際に事故も起きているので、何も起きないどころか、デメリットしかないよ<br><br>必要なのは意図・判断と成果物（検証結果）のレビューだよ</p><p><a href="https://x.com/cu30rry_/status/2138170722895692009">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>可読性が一定有効な指標なのは理解しています ただ、どう考えても、AIが出力するコード全部を見切るのは無理なので、レビューは消えるし、可読性を気にするより、仕様と整合性が取れる・意図した結果になることの評価の部分を整えた方がいいと思うんですよね</title>
+    <link>https://x.com/cu30rry_/status/2138156629845823787</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138156629845823787</guid>
+    <pubDate>Wed, 30 Dec 2026 06:14:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>可読性が一定有効な指標なのは理解しています<br><br>ただ、どう考えても、AIが出力するコード全部を見切るのは無理なので、レビューは消えるし、可読性を気にするより、仕様と整合性が取れる・意図した結果になることの評価の部分を整えた方がいいと思うんですよね</p><p><a href="https://x.com/cu30rry_/status/2138156629845823787">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>2027年 Grok @build に Multi Projects 機能が出てくると予想します 今は単一 Project で回していますが、1つの Coordinator とやり取りするだけで楽には楽ですが、その Project 内で、実装・改善（ガーデニング）・性能改善</title>
+    <link>https://x.com/cu30rry_/status/2137879402621132838</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137879402621132838</guid>
+    <pubDate>Tue, 29 Dec 2026 11:52:24 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>2027年 Grok @build に Multi Projects 機能が出てくると予想します<br><br>今は単一 Project で回していますが、1つの Coordinator とやり取りするだけで楽には楽ですが、その Project 内で、実装・改善（ガーデニング）・性能改善</p><p><a href="https://x.com/cu30rry_/status/2137879402621132838">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>コードレビューがなくなる、あるいはもう古い仕事、と言われている中で、可読性を気にする意味が私もわからない派です</title>
+    <link>https://x.com/cu30rry_/status/2137876680773706038</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137876680773706038</guid>
+    <pubDate>Tue, 29 Dec 2026 11:41:35 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>コードレビューがなくなる、あるいはもう古い仕事、と言われている中で、可読性を気にする意味が私もわからない派です</p><p><a href="https://x.com/cu30rry_/status/2137876680773706038">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>思考停止の /poteto-mode は今すぐやめろ！ これは大真面目な話で、pstack は将来もっと縮小するし、本当に不要になる可能性がある！ というより、役割が言語やフレームワーク・ライブラリといった技術側の上位レイヤーのハーネスに移っていくと捉えた方がいい</title>
+    <link>https://x.com/cu30rry_/status/2137843315479359968</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137843315479359968</guid>
+    <pubDate>Tue, 29 Dec 2026 09:29:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>思考停止の /poteto-mode は今すぐやめろ！<br>これは大真面目な話で、pstack は将来もっと縮小するし、本当に不要になる可能性がある！<br><br>というより、役割が言語やフレームワーク・ライブラリといった技術側の上位レイヤーのハーネスに移っていくと捉えた方がいい</p><p><a href="https://x.com/cu30rry_/status/2137843315479359968">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>賛否はあるだろうが、技術に興味持たないエンジニアはこれから価値を下げると思う 今やAIのアウトプットで大差はないし、非エンジニアでもプロンプトのセンスでエンジニア相当のものができるようになってきている</title>
+    <link>https://x.com/cu30rry_/status/2137822427732168825</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137822427732168825</guid>
+    <pubDate>Tue, 29 Dec 2026 08:06:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>賛否はあるだろうが、技術に興味持たないエンジニアはこれから価値を下げると思う<br><br>今やAIのアウトプットで大差はないし、非エンジニアでもプロンプトのセンスでエンジニア相当のものができるようになってきている</p><p><a href="https://x.com/cu30rry_/status/2137822427732168825">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>日本が遅いだけで、エンジニアはVercel・OpenAI・Anthropic など海外のテック企業では「テクニカルスタッフ」と呼ばれている 日本でも1・2年後にはそうなっているだろうよ</title>
+    <link>https://x.com/cu30rry_/status/2137821497918185575</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137821497918185575</guid>
+    <pubDate>Tue, 29 Dec 2026 08:02:18 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>日本が遅いだけで、エンジニアはVercel・OpenAI・Anthropic など海外のテック企業では「テクニカルスタッフ」と呼ばれている<br><br>日本でも1・2年後にはそうなっているだろうよ</p><p><a href="https://x.com/cu30rry_/status/2137821497918185575">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>TanStack Source は私の中ではNo.1の Git Forge になった 使って、5日くらい経つけど、良すぎて、予算が許せばGitHubを本当に捨てたいと思えるレベル ・Agent Native な機能が豊富で便利 - 意図や会話履歴を Diff（PR）に紐付けられ…</title>
+    <link>https://x.com/cu30rry_/status/2137527232914669978</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137527232914669978</guid>
+    <pubDate>Mon, 28 Dec 2026 12:33:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>TanStack Source は私の中ではNo.1の Git Forge になった<br>使って、5日くらい経つけど、良すぎて、予算が許せばGitHubを本当に捨てたいと思えるレベル<br><br>・Agent Native な機能が豊富で便利<br>- 意図や会話履歴を Diff（PR）に紐付けられる<br>- リポジトリのアーキテクチャを自動生成<br>- Artifact 投稿<br>-</p><p><a href="https://x.com/cu30rry_/status/2137527232914669978">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>mutation test ツールは絶対に入れてくれ！ pstack で書いたテストですら、mutation test ライブラリで不正テストを結構検知できる 特に、mizchi/mutator はロジックの部分で正しくないテストの検知率と発見数が頭1つ抜けている！ UIやブラ…</title>
+    <link>https://x.com/cu30rry_/status/2137521445408264467</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137521445408264467</guid>
+    <pubDate>Mon, 28 Dec 2026 12:10:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>mutation test ツールは絶対に入れてくれ！<br>pstack で書いたテストですら、mutation test ライブラリで不正テストを結構検知できる<br><br>特に、mizchi/mutator はロジックの部分で正しくないテストの検知率と発見数が頭1つ抜けている！<br><br>UIやブラウザの mutation testing も必要なら、StrykerJS や</p><p><a href="https://x.com/cu30rry_/status/2137521445408264467">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude のクラウド環境だと pstack の Skill を呼べないことがありますが、以下で対応可能かと思います！ ・セットアップスクリプトで pstack を導入する ・Projects の INSTRACTION.md で /poteto-mode をスレッドで呼ぶよ…</title>
+    <link>https://x.com/cu30rry_/status/2137514901601931376</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137514901601931376</guid>
+    <pubDate>Mon, 28 Dec 2026 11:44:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>Claude のクラウド環境だと pstack の Skill を呼べないことがありますが、以下で対応可能かと思います！<br><br>・セットアップスクリプトで pstack を導入する<br>・Projects の INSTRACTION.md で /poteto-mode をスレッドで呼ぶよう設定<br>・それでも読めない場合、直接 pstack のリポジトリを読みに行かせる</p><p><a href="https://x.com/cu30rry_/status/2137514901601931376">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>手順をエージェントが飛ばさないようにするには以下の2つを徹底する必要がある 1. pstack のような厳格な仕事の進め方を教える（/poteto-mode でも可） 2. 検証ゲートを設けること 私の場合、レビューは /thermos で行わせているが、Claude Proj…</title>
+    <link>https://x.com/cu30rry_/status/2137507855330840987</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137507855330840987</guid>
+    <pubDate>Mon, 28 Dec 2026 11:16:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>手順をエージェントが飛ばさないようにするには以下の2つを徹底する必要がある<br><br>1. pstack のような厳格な仕事の進め方を教える（/poteto-mode でも可）<br>2. 検証ゲートを設けること<br><br>私の場合、レビューは /thermos で行わせているが、Claude Projects の各 Thread</p><p><a href="https://x.com/cu30rry_/status/2137507855330840987">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>私たちには、PR および、レビューの再定義が必要だ！ Diff ベースの PRは今や機能不全だし、Git の仕組みですら限界が見えてきている 実際に GitHub だけじゃなく、Gitの代替の @atomicdotdev などエージェント指向性がバージョン管理にも求められるよう…</title>
+    <link>https://x.com/cu30rry_/status/2137505073685057996</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137505073685057996</guid>
+    <pubDate>Mon, 28 Dec 2026 11:04:57 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>私たちには、PR および、レビューの再定義が必要だ！<br><br>Diff ベースの PRは今や機能不全だし、Git の仕組みですら限界が見えてきている<br><br>実際に GitHub だけじゃなく、Gitの代替の @atomicdotdev  などエージェント指向性がバージョン管理にも求められるようになっている</p><p><img src="https://pbs.twimg.com/media/Hann3rJbMAAfUFV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Hann8aSbYAAD9LT.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HanoB7ZaAAAajRI.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HanoD-uagAEA7nM.jpg" alt=""></p><p><a href="https://x.com/cu30rry_/status/2137505073685057996">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Duet で Projects が起動できるので、私のワークフローを改善した！ 使っているツールにも Grok Build を追加した ・Claude Projects・Grok Build Projects：Inner Loop ・Claude Duet・Gro…</title>
+    <link>https://x.com/cu30rry_/status/2137480927689224419</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2137480927689224419</guid>
+    <pubDate>Mon, 28 Dec 2026 09:29:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>Claude Duet で Projects が起動できるので、私のワークフローを改善した！<br><br>使っているツールにも Grok Build を追加した<br><br>・Claude Projects・Grok Build Projects：Inner Loop<br>・Claude Duet・Grok Bot：Outer Loop<br>・pstack：ハーネス<br>・TanStack Source：Git Forge</p><p><a href="https://x.com/cu30rry_/status/2137480927689224419">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

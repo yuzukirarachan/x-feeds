@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @mei_999_</title>
+  <link>https://x.com/mei_999_</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/mei_999_.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @mei_999_ on X (auto-generated RSS)</description>
+  <lastBuildDate>Wed, 30 Dec 2026 17:19:54 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Qwen-Image-3.5を100回連続編集してボコボコにした話（性能・料金・API・プロンプト付き）｜めい #zenn 記事書いた！！！！！！！！！ QwenImageやっすい・・・</title>
+    <link>https://x.com/mei_999_/status/2138286442514428182</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138286442514428182</guid>
+    <pubDate>Wed, 30 Dec 2026 14:49:49 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>Qwen-Image-3.5を100回連続編集してボコボコにした話（性能・料金・API・プロンプト付き）｜めい  #zenn <br><br>記事書いた！！！！！！！！！<br>QwenImageやっすい・・・</p><p><a href="https://zenn.dev/mei999/articles/qwen-image-3-5">zenn.dev/mei999/article…</a></p><p><a href="https://x.com/mei_999_/status/2138286442514428182">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>そろそろ2026年も終わるので メル画を作れるサイトを作りました。</title>
+    <link>https://x.com/mei_999_/status/2138240199297737064</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138240199297737064</guid>
+    <pubDate>Wed, 30 Dec 2026 11:46:04 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>そろそろ2026年も終わるので<br>メル画を作れるサイトを作りました。</p><p><a href="https://melga.maymai.dev/">melga.maymai.dev</a></p><p><a href="https://x.com/mei_999_/status/2138240199297737064">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>逃げて案件・・</title>
+    <link>https://x.com/mei_999_/status/2138211714864943377</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138211714864943377</guid>
+    <pubDate>Wed, 30 Dec 2026 09:52:53 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>逃げて案件・・</p><p><a href="https://x.com/mei_999_/status/2138211714864943377">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>わぁい</title>
+    <link>https://x.com/mei_999_/status/2138208762720870795</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138208762720870795</guid>
+    <pubDate>Wed, 30 Dec 2026 09:41:09 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>わぁい</p><p><a href="https://x.com/mei_999_/status/2138208762720870795">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Alibaba_Qwen: 🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! It supports text-to-image, image-to-im…</title>
+    <link>https://x.com/Alibaba_Qwen/status/2138184689110405281</link>
+    <guid isPermaLink="true">https://x.com/Alibaba_Qwen/status/2138184689110405281</guid>
+    <pubDate>Wed, 30 Dec 2026 08:05:30 +0000</pubDate>
+    <dc:creator>@Alibaba_Qwen</dc:creator>
+    <description><![CDATA[<p>🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! <br><br>It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.</p><p>訳: 🎨 本日、画像生成・編集モデルの新バージョン「Qwen-Image-3.5」をリリースします！<br><br>テキストから画像を生成する機能、画像から画像を生成する機能、複数回にわたる編集に対応し、視覚的な知能が大幅に向上。より深い理解力、より強力な推論力、より正確な実行力を実現します。<br><br>主な進化点：<br>- 100回以上の編集でも安定：100回の変更を重ねても、ピクセル単位の一貫性が維持されます。<br>- 最大10枚の参照画像に対応：人物、物体、シーン、スタイルを1枚の画像に融合し、指定した箇所だけを正確に編集できます。<br>- ネイティブRGBA透過対応：4チャンネルの透過画像を直接出力し、ポスターやゲームエンジンにそのまま組み込めます。<br>- 多言語対応と世界知識：数十の言語にネイティブで対応し、複数市場向けのローカライズを実現。世界知識と推論能力も強化されています。<br><br>料金：<br>- 入力：$0.008 / 画像（1K、2Kともに）<br>- 出力：$0.012 / 画像（1K）、$0.024 / 画像（2K）<br><br>Qwen-Image-3.5の詳細を確認して、ぜひお試しください！ 👀<br>- ブログ：<br>https://t.co/Gcmb2qEuZZ<br>- QwenCloud：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Alibaba_Qwen/status/2138184689110405281">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>海外の人が我々の持ってるシルバニアの袋を見て「かわいいね！そのお店どこにあるの？」って言ったんだけど 恋人は英語ができないので 「あなたのそれも可愛いね！」 で終わらせてて頭を抱えて、笑った。、来年絶対翻訳系イヤホンを買おう。</title>
+    <link>https://x.com/mei_999_/status/2138169672390619341</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138169672390619341</guid>
+    <pubDate>Wed, 30 Dec 2026 07:05:49 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>海外の人が我々の持ってるシルバニアの袋を見て「かわいいね！そのお店どこにあるの？」って言ったんだけど<br><br>恋人は英語ができないので<br><br>「あなたのそれも可愛いね！」<br><br>で終わらせてて頭を抱えて、笑った。、来年絶対翻訳系イヤホンを買おう。</p><p><a href="https://x.com/mei_999_/status/2138169672390619341">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>待って何この可愛い生き物</title>
+    <link>https://x.com/mei_999_/status/2138160329238737271</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138160329238737271</guid>
+    <pubDate>Wed, 30 Dec 2026 06:28:42 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>待って何この可愛い生き物</p><p><a href="https://x.com/mei_999_/status/2138160329238737271">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>しゃおらぁ！！！</title>
+    <link>https://x.com/mei_999_/status/2138160257897832810</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138160257897832810</guid>
+    <pubDate>Wed, 30 Dec 2026 06:28:25 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>しゃおらぁ！！！</p><p><a href="https://x.com/mei_999_/status/2138160257897832810">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>うぉおおおおおおおお A賞でたああああ シルバニアーーーーー！！！！</title>
+    <link>https://x.com/mei_999_/status/2138152592748519777</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138152592748519777</guid>
+    <pubDate>Wed, 30 Dec 2026 05:57:57 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>うぉおおおおおおおお<br>A賞でたああああ<br>シルバニアーーーーー！！！！</p><p><img src="https://pbs.twimg.com/media/Haw-cqSaIAAg-l9.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Haw-cqZagAAuYzN.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Haw-cqXbgAEh14U.jpg" alt=""></p><p><a href="https://x.com/mei_999_/status/2138152592748519777">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>休業かなしみ またここで牛乳飲もう</title>
+    <link>https://x.com/mei_999_/status/2138141243280691246</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138141243280691246</guid>
+    <pubDate>Wed, 30 Dec 2026 05:12:51 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>休業かなしみ<br>またここで牛乳飲もう</p><p><img src="https://pbs.twimg.com/media/Haw0H--aQAA4I0s.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Haw0H-8bUAEe_fM.jpg" alt=""></p><p><a href="https://x.com/mei_999_/status/2138141243280691246">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>2026年のXでの私は「みんなと交流型」でした😂 みなさんはどのタイプでしたか？ 🥇 @M1RA_A_Project 🥈 @524_party @tegnike 🥉 @kedamasuzume @nyapan_mohy @0235_jp ✨ @qoder_ai_ide @sun…</title>
+    <link>https://x.com/mei_999_/status/2138137147660280257</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138137147660280257</guid>
+    <pubDate>Wed, 30 Dec 2026 04:56:35 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>2026年のXでの私は「みんなと交流型」でした😂 みなさんはどのタイプでしたか？<br><br>🥇 @M1RA_A_Project<br>🥈 @524_party @tegnike<br>🥉 @kedamasuzume @nyapan_mohy @0235_jp<br>✨ @qoder_ai_ide @suna_gaku<br><br>あなたも作ってみて（ログイン不要）： <br>#My2026onX #2026年まとめ</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HawwYXqa4AAPYsn.jpg" alt=""></p><p>[動画]</p><p><a href="https://xcircle.me/ja/y/LMq_RMZD?w=7i">xcircle.me/ja/y/LMq_RMZD?…</a></p><p><a href="https://x.com/mei_999_/status/2138137147660280257">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ptremblay: Finally we have it. The weights for Gemini 4 hydrogen. Entirely legit. Be fast before it gets taken offline!</title>
+    <link>https://x.com/ptremblay/status/2138130236004876578</link>
+    <guid isPermaLink="true">https://x.com/ptremblay/status/2138130236004876578</guid>
+    <pubDate>Wed, 30 Dec 2026 04:29:07 +0000</pubDate>
+    <dc:creator>@ptremblay</dc:creator>
+    <description><![CDATA[<p>Finally we have it. The weights for Gemini 4 hydrogen. Entirely legit. Be fast before it gets taken offline!</p><p>訳: ついに手に入れた。Gemini 4 hydrogenの重み。完全に本物だ。オフラインにされる前に急いで！<br><br>https://t.co/EszG0gYnjS</p><p><img src="https://pbs.twimg.com/media/HawqGTqXgAA1_hb.jpg" alt=""></p><p><a href="https://shorturl.at/jseZq">shorturl.at/jseZq</a></p><p><a href="https://x.com/ptremblay/status/2138130236004876578">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>えっ閉店なの まじ？</title>
+    <link>https://x.com/mei_999_/status/2138103435123982773</link>
+    <guid isPermaLink="true">https://x.com/mei_999_/status/2138103435123982773</guid>
+    <pubDate>Wed, 30 Dec 2026 02:42:37 +0000</pubDate>
+    <dc:creator>@mei_999_</dc:creator>
+    <description><![CDATA[<p>えっ閉店なの<br>まじ？</p><p><a href="https://x.com/mei_999_/status/2138103435123982773">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @M5Stack: From Japan to the world. 🌏 In 2026, StackChan reached a milestone of 30,000+ units worldwide! Born from Japan's open-source co…</title>
+    <link>https://x.com/M5Stack/status/2138085385947562295</link>
+    <guid isPermaLink="true">https://x.com/M5Stack/status/2138085385947562295</guid>
+    <pubDate>Wed, 30 Dec 2026 01:30:54 +0000</pubDate>
+    <dc:creator>@M5Stack</dc:creator>
+    <description><![CDATA[<p>From Japan to the world. 🌏<br><br>In 2026, StackChan reached a milestone of 30,000+ units worldwide!<br><br>Born from Japan's open-source community, this little robot has found its way into the lives of makers, developers, and robot lovers around the world.<br><br>Thank you to everyone who made</p><p>訳: 日本から世界へ。 🌏<br><br>2026年、StackChanは世界で3万台以上という節目を迎えました！<br><br>日本のオープンソースコミュニティから生まれたこの小さなロボットは、世界中のメイカーや開発者、ロボット好きの皆さんの暮らしに寄り添う存在になりました。<br><br>この歩みを支えてくださったすべての皆さまに感謝します。 💙<br><br>#M5Stack #StackChan</p><p><img src="https://pbs.twimg.com/media/HawBTVla0AEqYlm.jpg" alt=""></p><p><a href="https://x.com/M5Stack/status/2138085385947562295">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @TripoAI_Japan: ＼年末年始お年玉キャンペーン🎍／ Tripo Maker Tour Japan 始動記念！ 日頃の感謝を込めて、抽選で2名様に 「Tripo Max Plan 1ヶ月分」をプレゼント！ 【応募方法】 ① @TripoAI_Japan をフォ…</title>
+    <link>https://x.com/TripoAI_Japan/status/2138078964002537701</link>
+    <guid isPermaLink="true">https://x.com/TripoAI_Japan/status/2138078964002537701</guid>
+    <pubDate>Wed, 30 Dec 2026 01:05:23 +0000</pubDate>
+    <dc:creator>@TripoAI_Japan</dc:creator>
+    <description><![CDATA[<p>＼年末年始お年玉キャンペーン🎍／<br>Tripo Maker Tour Japan 始動記念！<br>日頃の感謝を込めて、抽選で2名様に<br>「Tripo Max Plan 1ヶ月分」をプレゼント！<br>【応募方法】<br>① @TripoAI_Japan をフォロー<br>② この投稿にいいね＆リポスト<br>【締切】1/17（日）23:59まで<br><br>2027年も、アイデアを、カタチに。</p><p><img src="https://pbs.twimg.com/media/Hav7bhjbwAAoV6-.jpg" alt=""></p><p><a href="https://x.com/TripoAI_Japan/status/2138078964002537701">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @instabox_sh: Linux, macOS, Windows, Android, and GPUs whatever your agent needs to run on, we have a box for it 📦</title>
+    <link>https://x.com/instabox_sh/status/2137971932783927461</link>
+    <guid isPermaLink="true">https://x.com/instabox_sh/status/2137971932783927461</guid>
+    <pubDate>Tue, 29 Dec 2026 18:00:05 +0000</pubDate>
+    <dc:creator>@instabox_sh</dc:creator>
+    <description><![CDATA[<p>Linux, macOS, Windows, Android, and GPUs<br><br>whatever your agent needs to run on, we have a box for it 📦</p><p>訳: Linux、macOS、Windows、Android、そしてGPU<br><br>エージェントがどの環境で動く必要があっても、それに対応したマシンをご用意しています 📦</p><p><img src="https://pbs.twimg.com/media/HauaJAaXEAAdsLs.jpg" alt=""></p><p><a href="https://x.com/instabox_sh/status/2137971932783927461">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @TripoKorea: 🐑 2027 정미년 '붉은 양의 해', 새해 복 많이 받으세요! 새해를 맞아 추첨으로 3분께 선물을 드립니다. Max 플랜 1개월 1명 Pro 플랜 1개월 2명 참여 방법 1. @TripoKorea 를 팔로우해 주세요 2…</title>
+    <link>https://x.com/TripoKorea/status/2137941713683669099</link>
+    <guid isPermaLink="true">https://x.com/TripoKorea/status/2137941713683669099</guid>
+    <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+    <dc:creator>@TripoKorea</dc:creator>
+    <description><![CDATA[<p>🐑 2027 정미년 '붉은 양의 해', 새해 복 많이 받으세요!<br>새해를 맞아 추첨으로 3분께 선물을 드립니다.<br><br>Max 플랜 1개월 1명<br>Pro 플랜 1개월 2명<br><br>참여 방법<br>1. @TripoKorea 를 팔로우해 주세요<br>2. 이 글을 좋아요 해 주세요<br>3. 이 글을 리포스트해 주세요<br><br>기간: 12/30(수) ~ 1/10(일) 23:59 (한국</p><p>訳: 🐑 2027 丁未年「赤い羊の年」、明けましておめでとうございます！<br>新年を迎えて、抽選で3名様にプレゼントを差し上げます。<br><br>Maxプラン 1か月分 1名様<br>Proプラン 1か月分 2名様<br><br>参加方法<br>1. @TripoKorea をフォローしてください<br>2. この投稿にいいねをしてください<br>3. この投稿をリポストしてください<br><br>期間：12/30（水）〜1/10（日）23:59（韓国時間）<br>当選者はこちらのアカウントで発表し、DMでご案内します。<br>お一人様につき1アカウントのみ参加できます。非公開アカウントは確認が難しいため対象外となります。<br><br>新年に作りたい3Dがあれば、コメントで教えてください。2027年もTripoと一緒に作りましょう。</p><p><img src="https://pbs.twimg.com/media/Haq-bXJbQAAoQ0M.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137730350461894656/img/uQlCbKADKRpwTdBy.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TripoKorea/status/2137941713683669099">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nyapan_mohy: 結婚してるのに破天荒な方が凄いんじゃなくて それを支える奥様が一番すごいんだよな</title>
+    <link>https://x.com/nyapan_mohy/status/2137931538167939422</link>
+    <guid isPermaLink="true">https://x.com/nyapan_mohy/status/2137931538167939422</guid>
+    <pubDate>Tue, 29 Dec 2026 15:19:34 +0000</pubDate>
+    <dc:creator>@nyapan_mohy</dc:creator>
+    <description><![CDATA[<p>結婚してるのに破天荒な方が凄いんじゃなくて<br><br>それを支える奥様が一番すごいんだよな</p><p><a href="https://x.com/nyapan_mohy/status/2137931538167939422">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @monya_amase: とてもとても可愛いアロマケースが出来そうで余は満足じゃ☺️</title>
+    <link>https://x.com/monya_amase/status/2137897354296709458</link>
+    <guid isPermaLink="true">https://x.com/monya_amase/status/2137897354296709458</guid>
+    <pubDate>Tue, 29 Dec 2026 13:03:44 +0000</pubDate>
+    <dc:creator>@monya_amase</dc:creator>
+    <description><![CDATA[<p>とてもとても可愛いアロマケースが出来そうで余は満足じゃ☺️</p><p><img src="https://pbs.twimg.com/media/HatWUBIbIAAJvn2.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HatWUBfakAEGzUV.jpg" alt=""></p><p><a href="https://x.com/monya_amase/status/2137897354296709458">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
