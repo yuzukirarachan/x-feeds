@@ -5,8 +5,320 @@
   <link>https://x.com/super_bonochin</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/super_bonochin.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @super_bonochin on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 07:03:20 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 17:05:36 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @super_bonochin: @nokonoko_1203 めちゃくちゃ嬉しいです！ せっかくなので振り返ってみました。 期間は、6日と16時間（12月23日 9:45の依頼 → 30日 1:53に完成版。投稿は同日7:18） ただ、そのうち7割の110時間がレンダリ…</title>
+    <link>https://x.com/super_bonochin/status/2138299013233578084</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138299013233578084</guid>
+    <pubDate>Wed, 30 Dec 2026 15:39:47 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>@nokonoko_1203 めちゃくちゃ嬉しいです！<br>せっかくなので振り返ってみました。<br>期間は、6日と16時間（12月23日 9:45の依頼 → 30日 1:53に完成版。投稿は同日7:18）<br><br>ただ、そのうち7割の110時間がレンダリング時間でした（ここは絶対に最適化の余地がある）。<br>Google Colab の G4</p><p><a href="https://x.com/super_bonochin/status/2138299013233578084">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @pcneko_lab: 素晴らしきロボアクション ✨ これさー やはり機械物って、生成において破綻の天敵じゃん？ もうここまで表現できてしまったらさ、Movieだろうとゲームだろうと凄まじいところに我々はきたなって思うんよね。 そしてこれがまだまだ通過点なのが恐ろしいと…</title>
+    <link>https://x.com/pcneko_lab/status/2138287912227922299</link>
+    <guid isPermaLink="true">https://x.com/pcneko_lab/status/2138287912227922299</guid>
+    <pubDate>Wed, 30 Dec 2026 14:55:40 +0000</pubDate>
+    <dc:creator>@pcneko_lab</dc:creator>
+    <description><![CDATA[<p>素晴らしきロボアクション ✨<br><br>これさー <br>やはり機械物って、生成において破綻の天敵じゃん？ <br>もうここまで表現できてしまったらさ、Movieだろうとゲームだろうと凄まじいところに我々はきたなって思うんよね。<br>そしてこれがまだまだ通過点なのが恐ろしいところよな。</p><p><a href="https://x.com/pcneko_lab/status/2138287912227922299">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nokonoko_1203: どうやって作ってるんだこれ… マジでエグい。全然わからない。</title>
+    <link>https://x.com/nokonoko_1203/status/2138251626553237779</link>
+    <guid isPermaLink="true">https://x.com/nokonoko_1203/status/2138251626553237779</guid>
+    <pubDate>Wed, 30 Dec 2026 12:31:29 +0000</pubDate>
+    <dc:creator>@nokonoko_1203</dc:creator>
+    <description><![CDATA[<p>どうやって作ってるんだこれ…<br>マジでエグい。全然わからない。</p><p><a href="https://x.com/nokonoko_1203/status/2138251626553237779">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @kazuph: これはかなりクオリティ高い！ not 動画AI</title>
+    <link>https://x.com/kazuph/status/2138239532164387229</link>
+    <guid isPermaLink="true">https://x.com/kazuph/status/2138239532164387229</guid>
+    <pubDate>Wed, 30 Dec 2026 11:43:25 +0000</pubDate>
+    <dc:creator>@kazuph</dc:creator>
+    <description><![CDATA[<p>これはかなりクオリティ高い！ not 動画AI</p><p><a href="https://x.com/kazuph/status/2138239532164387229">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>自分が3D動画を作る時の指示に使う語彙がどこから来てるか、やっとわかった。 小中高生の頃に四六時中、ボロボロになるまで読んでた、解体真書とかアルティマニアの開発者インタビューだwwwww 大好きだった。</title>
+    <link>https://x.com/super_bonochin/status/2138222917381144619</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138222917381144619</guid>
+    <pubDate>Wed, 30 Dec 2026 10:37:24 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>自分が3D動画を作る時の指示に使う語彙がどこから来てるか、やっとわかった。<br>小中高生の頃に四六時中、ボロボロになるまで読んでた、解体真書とかアルティマニアの開発者インタビューだwwwww<br>大好きだった。</p><p><a href="https://x.com/super_bonochin/status/2138222917381144619">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>最終的にはそれが動画モデルでの生成なのかコードなのかを、生成するユーザーも全く意識しない世界観になるんだろうな。 言ったものが破綻なく出てくるなら何でも一緒やろ的な。</title>
+    <link>https://x.com/super_bonochin/status/2138215023847915948</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138215023847915948</guid>
+    <pubDate>Wed, 30 Dec 2026 10:06:02 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>最終的にはそれが動画モデルでの生成なのかコードなのかを、生成するユーザーも全く意識しない世界観になるんだろうな。<br>言ったものが破綻なく出てくるなら何でも一緒やろ的な。</p><p><a href="https://x.com/super_bonochin/status/2138215023847915948">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @grennoonigiri: これは、、、かっこよぎるwwww すごい迫力だし、ウズウズしてくるwwww アングルとかもこだわってて、いいなあ</title>
+    <link>https://x.com/grennoonigiri/status/2138211685576106246</link>
+    <guid isPermaLink="true">https://x.com/grennoonigiri/status/2138211685576106246</guid>
+    <pubDate>Wed, 30 Dec 2026 09:52:46 +0000</pubDate>
+    <dc:creator>@grennoonigiri</dc:creator>
+    <description><![CDATA[<p>これは、、、かっこよぎるwwww<br><br>すごい迫力だし、ウズウズしてくるwwww<br><br>アングルとかもこだわってて、いいなあ</p><p><a href="https://x.com/grennoonigiri/status/2138211685576106246">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>タスクによる、というのがワイの感覚です。 コンテキストさえあれば大体のことは上手くいくけど、それはどちらかというとビジネス的な『作業』とか『判断』であって、コンテキスト自体が先入観や固定観念としてノイズになって邪魔するようなフロンティアタスクもある。</title>
+    <link>https://x.com/super_bonochin/status/2138201846842060998</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138201846842060998</guid>
+    <pubDate>Wed, 30 Dec 2026 09:13:40 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>タスクによる、というのがワイの感覚です。<br>コンテキストさえあれば大体のことは上手くいくけど、それはどちらかというとビジネス的な『作業』とか『判断』であって、コンテキスト自体が先入観や固定観念としてノイズになって邪魔するようなフロンティアタスクもある。</p><p><a href="https://x.com/super_bonochin/status/2138201846842060998">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @_3912657840: めっちゃいいですね〜！ 狙った感じかはわからんですけど、AI制御のスラスターやブースターで人間的ではない無茶苦茶な姿勢制御でぶっ飛んでいく感じが今まで見たことない感じで好きです テスラのアレを思い出しました〜</title>
+    <link>https://x.com/_3912657840/status/2138191320250495342</link>
+    <guid isPermaLink="true">https://x.com/_3912657840/status/2138191320250495342</guid>
+    <pubDate>Wed, 30 Dec 2026 08:31:51 +0000</pubDate>
+    <dc:creator>@_3912657840</dc:creator>
+    <description><![CDATA[<p>めっちゃいいですね〜！<br>狙った感じかはわからんですけど、AI制御のスラスターやブースターで人間的ではない無茶苦茶な姿勢制御でぶっ飛んでいく感じが今まで見たことない感じで好きです<br>テスラのアレを思い出しました〜</p><p><a href="https://x.com/_3912657840/status/2138191320250495342">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @noukinseisaku: 鳥肌全開！！ エースパイロット過ぎてあっという間の1:08！！</title>
+    <link>https://x.com/noukinseisaku/status/2138191010601869799</link>
+    <guid isPermaLink="true">https://x.com/noukinseisaku/status/2138191010601869799</guid>
+    <pubDate>Wed, 30 Dec 2026 08:30:37 +0000</pubDate>
+    <dc:creator>@noukinseisaku</dc:creator>
+    <description><![CDATA[<p>鳥肌全開！！<br>エースパイロット過ぎてあっという間の1:08！！</p><p><a href="https://x.com/noukinseisaku/status/2138191010601869799">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @parrotispatriot: 今まで見たAI系の3D作品の中で1番凄いと思った</title>
+    <link>https://x.com/parrotispatriot/status/2138179182568022168</link>
+    <guid isPermaLink="true">https://x.com/parrotispatriot/status/2138179182568022168</guid>
+    <pubDate>Wed, 30 Dec 2026 07:43:37 +0000</pubDate>
+    <dc:creator>@parrotispatriot</dc:creator>
+    <description><![CDATA[<p>今まで見たAI系の3D作品の中で1番凄いと思った</p><p><a href="https://x.com/parrotispatriot/status/2138179182568022168">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ALU_DeTair: 覚えているだろうか…？soraに異様な低体温症を発動し、曲づくりは好きだけどMVつくるのがだるいと言っていたぼのちんさんを…めちゃくちゃ進化してるｗしゅごい…かっこよ…</title>
+    <link>https://x.com/ALU_DeTair/status/2138174605475156242</link>
+    <guid isPermaLink="true">https://x.com/ALU_DeTair/status/2138174605475156242</guid>
+    <pubDate>Wed, 30 Dec 2026 07:25:25 +0000</pubDate>
+    <dc:creator>@ALU_DeTair</dc:creator>
+    <description><![CDATA[<p>覚えているだろうか…？soraに異様な低体温症を発動し、曲づくりは好きだけどMVつくるのがだるいと言っていたぼのちんさんを…めちゃくちゃ進化してるｗしゅごい…かっこよ…</p><p><a href="https://x.com/ALU_DeTair/status/2138174605475156242">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>前に「6.3 Astra はすぐ局所に固執して全体を見失うから、Carbon に操縦させるといい」って書いたけど、今回の OVERDRIVE では逆のことが起きた。 全体を見失ったのは、3Dを作ってた Opus 5.6 のほう。 ダメ出しされた所だけ直して、今度は別の所がダサく…</title>
+    <link>https://x.com/super_bonochin/status/2138169762182009060</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138169762182009060</guid>
+    <pubDate>Wed, 30 Dec 2026 07:06:11 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>前に「6.3 Astra はすぐ局所に固執して全体を見失うから、Carbon に操縦させるといい」って書いたけど、今回の OVERDRIVE では逆のことが起きた。<br><br>全体を見失ったのは、3Dを作ってた Opus 5.6 のほう。<br>ダメ出しされた所だけ直して、今度は別の所がダサくなる、を4日くらい繰り返してた。<br>で、Astra</p><p><a href="https://x.com/super_bonochin/status/2138169762182009060">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @1oveWolfgirl: so cool！！ この手の動画ってだいたいいつも何やってるかわからなくて途中で閉じちゃうんだけど、すごい丁寧で細かく描写されてて最後まで見ちゃった！</title>
+    <link>https://x.com/1oveWolfgirl/status/2138166269933429065</link>
+    <guid isPermaLink="true">https://x.com/1oveWolfgirl/status/2138166269933429065</guid>
+    <pubDate>Wed, 30 Dec 2026 06:52:18 +0000</pubDate>
+    <dc:creator>@1oveWolfgirl</dc:creator>
+    <description><![CDATA[<p>so cool！！<br>この手の動画ってだいたいいつも何やってるかわからなくて途中で閉じちゃうんだけど、すごい丁寧で細かく描写されてて最後まで見ちゃった！</p><p><a href="https://x.com/1oveWolfgirl/status/2138166269933429065">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @oyagakoniosieyo: すご。 アーマードコアのOP映像がと空目した🥹</title>
+    <link>https://x.com/oyagakoniosieyo/status/2138147726273785932</link>
+    <guid isPermaLink="true">https://x.com/oyagakoniosieyo/status/2138147726273785932</guid>
+    <pubDate>Wed, 30 Dec 2026 05:38:37 +0000</pubDate>
+    <dc:creator>@oyagakoniosieyo</dc:creator>
+    <description><![CDATA[<p>すご。<br>アーマードコアのOP映像がと空目した🥹</p><p><a href="https://x.com/oyagakoniosieyo/status/2138147726273785932">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @lV8QTdVYep83611: ボトムズとマクロスを足して2で割ったような雰囲気だけど、それよりもずっとスゴい。これが個人でできる時代なんだ…。</title>
+    <link>https://x.com/lV8QTdVYep83611/status/2138138009677816027</link>
+    <guid isPermaLink="true">https://x.com/lV8QTdVYep83611/status/2138138009677816027</guid>
+    <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+    <dc:creator>@lV8QTdVYep83611</dc:creator>
+    <description><![CDATA[<p>ボトムズとマクロスを足して2で割ったような雰囲気だけど、それよりもずっとスゴい。これが個人でできる時代なんだ…。</p><p><a href="https://x.com/lV8QTdVYep83611/status/2138138009677816027">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @moltikuji: 意見出しした部分が採用されてて嬉し～と思いながら音楽を楽しんでて気が付いたんだけども、このMVちゃんと音楽のテンションにあわせて映像のシリアス度とか変わってるな⋯。ちゃんと台本設計からしっかりしてるんだ⋯。いや耳が良いのは理解してたしそりゃそうだっ…</title>
+    <link>https://x.com/moltikuji/status/2138123254036680850</link>
+    <guid isPermaLink="true">https://x.com/moltikuji/status/2138123254036680850</guid>
+    <pubDate>Wed, 30 Dec 2026 04:01:22 +0000</pubDate>
+    <dc:creator>@moltikuji</dc:creator>
+    <description><![CDATA[<p>意見出しした部分が採用されてて嬉し～と思いながら音楽を楽しんでて気が付いたんだけども、このMVちゃんと音楽のテンションにあわせて映像のシリアス度とか変わってるな⋯。ちゃんと台本設計からしっかりしてるんだ⋯。いや耳が良いのは理解してたしそりゃそうだって感じなんだけど、映像に惹かれて忘</p><p><a href="https://x.com/moltikuji/status/2138123254036680850">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @vexsrol: やはりロボはいい。後方に撃つのがいい。砲台破壊したい。</title>
+    <link>https://x.com/vexsrol/status/2138121537316442490</link>
+    <guid isPermaLink="true">https://x.com/vexsrol/status/2138121537316442490</guid>
+    <pubDate>Wed, 30 Dec 2026 03:54:33 +0000</pubDate>
+    <dc:creator>@vexsrol</dc:creator>
+    <description><![CDATA[<p>やはりロボはいい。後方に撃つのがいい。砲台破壊したい。</p><p><a href="https://x.com/vexsrol/status/2138121537316442490">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @RHT4UdFwSm8496: 凄すぎ！w このカメラワークどうやって実現したんだろ！？</title>
+    <link>https://x.com/RHT4UdFwSm8496/status/2138118267537695109</link>
+    <guid isPermaLink="true">https://x.com/RHT4UdFwSm8496/status/2138118267537695109</guid>
+    <pubDate>Wed, 30 Dec 2026 03:41:33 +0000</pubDate>
+    <dc:creator>@RHT4UdFwSm8496</dc:creator>
+    <description><![CDATA[<p>凄すぎ！w<br>このカメラワークどうやって実現したんだろ！？</p><p><a href="https://x.com/RHT4UdFwSm8496/status/2138118267537695109">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ZTH5cIxLCoUAq0J: 好きを叶えるという分野ではAIはほぼ最高到達点にきてそうだな</title>
+    <link>https://x.com/ZTH5cIxLCoUAq0J/status/2138109221422149859</link>
+    <guid isPermaLink="true">https://x.com/ZTH5cIxLCoUAq0J/status/2138109221422149859</guid>
+    <pubDate>Wed, 30 Dec 2026 03:05:37 +0000</pubDate>
+    <dc:creator>@ZTH5cIxLCoUAq0J</dc:creator>
+    <description><![CDATA[<p>好きを叶えるという分野ではAIはほぼ最高到達点にきてそうだな</p><p><a href="https://x.com/ZTH5cIxLCoUAq0J/status/2138109221422149859">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @koba0384: アーマードコアのCMかよ！レベル(アーマードコア知らんけど！) 終始「なんでこんな単騎で敵陣突っ込んでんだよ...あぶねーよ...」という気持ちで観てましたw すげーなー</title>
+    <link>https://x.com/koba0384/status/2138107837410902155</link>
+    <guid isPermaLink="true">https://x.com/koba0384/status/2138107837410902155</guid>
+    <pubDate>Wed, 30 Dec 2026 03:00:07 +0000</pubDate>
+    <dc:creator>@koba0384</dc:creator>
+    <description><![CDATA[<p>アーマードコアのCMかよ！レベル(アーマードコア知らんけど！)<br>終始「なんでこんな単騎で敵陣突っ込んでんだよ...あぶねーよ...」という気持ちで観てましたw<br>すげーなー</p><p><a href="https://x.com/koba0384/status/2138107837410902155">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ReiTukisima: NetFxxxよりずっといいわ（今日三回目 魅せ方上手いな</title>
+    <link>https://x.com/ReiTukisima/status/2138107156696354913</link>
+    <guid isPermaLink="true">https://x.com/ReiTukisima/status/2138107156696354913</guid>
+    <pubDate>Wed, 30 Dec 2026 02:57:24 +0000</pubDate>
+    <dc:creator>@ReiTukisima</dc:creator>
+    <description><![CDATA[<p>NetFxxxよりずっといいわ（今日三回目<br>魅せ方上手いな</p><p><a href="https://x.com/ReiTukisima/status/2138107156696354913">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @moltikuji: 年末年始がクソ忙しくてじっくり反芻できないのを悔しがっている</title>
+    <link>https://x.com/moltikuji/status/2138103742537007426</link>
+    <guid isPermaLink="true">https://x.com/moltikuji/status/2138103742537007426</guid>
+    <pubDate>Wed, 30 Dec 2026 02:43:50 +0000</pubDate>
+    <dc:creator>@moltikuji</dc:creator>
+    <description><![CDATA[<p>年末年始がクソ忙しくてじっくり反芻できないのを悔しがっている</p><p><a href="https://x.com/moltikuji/status/2138103742537007426">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Biz_zatukora: 何をどうやってるのかわからんが これくらいまで来たら色々と遊びじゃなくできるなー</title>
+    <link>https://x.com/Biz_zatukora/status/2138101988189762011</link>
+    <guid isPermaLink="true">https://x.com/Biz_zatukora/status/2138101988189762011</guid>
+    <pubDate>Wed, 30 Dec 2026 02:36:52 +0000</pubDate>
+    <dc:creator>@Biz_zatukora</dc:creator>
+    <description><![CDATA[<p>何をどうやってるのかわからんが<br>これくらいまで来たら色々と遊びじゃなくできるなー</p><p><a href="https://x.com/Biz_zatukora/status/2138101988189762011">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @yasumasakuwada: これはさぞかし名のある人が作ったんだろうと思ったら意外にbonochinさんだった。</title>
+    <link>https://x.com/yasumasakuwada/status/2138089312361320872</link>
+    <guid isPermaLink="true">https://x.com/yasumasakuwada/status/2138089312361320872</guid>
+    <pubDate>Wed, 30 Dec 2026 01:46:30 +0000</pubDate>
+    <dc:creator>@yasumasakuwada</dc:creator>
+    <description><![CDATA[<p>これはさぞかし名のある人が作ったんだろうと思ったら意外にbonochinさんだった。</p><p><a href="https://x.com/yasumasakuwada/status/2138089312361320872">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @hero_log_ai: えっ、個人でここまで出来ちゃうの！？すごっ、カッコ良すぎます🔥</title>
+    <link>https://x.com/hero_log_ai/status/2138085010385371501</link>
+    <guid isPermaLink="true">https://x.com/hero_log_ai/status/2138085010385371501</guid>
+    <pubDate>Wed, 30 Dec 2026 01:29:24 +0000</pubDate>
+    <dc:creator>@hero_log_ai</dc:creator>
+    <description><![CDATA[<p>えっ、個人でここまで出来ちゃうの！？すごっ、カッコ良すぎます🔥</p><p><a href="https://x.com/hero_log_ai/status/2138085010385371501">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @septentrion_twx: ほぇあー、流石だ めっちゃくちゃ格好良いわ…</title>
+    <link>https://x.com/septentrion_twx/status/2138083914694721582</link>
+    <guid isPermaLink="true">https://x.com/septentrion_twx/status/2138083914694721582</guid>
+    <pubDate>Wed, 30 Dec 2026 01:25:03 +0000</pubDate>
+    <dc:creator>@septentrion_twx</dc:creator>
+    <description><![CDATA[<p>ほぇあー、流石だ<br>めっちゃくちゃ格好良いわ…</p><p><a href="https://x.com/septentrion_twx/status/2138083914694721582">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @moriken2027: すげぇな・・・どうやって作るんだろう？ ゲームがしたくなる！</title>
+    <link>https://x.com/moriken2027/status/2138079898548019482</link>
+    <guid isPermaLink="true">https://x.com/moriken2027/status/2138079898548019482</guid>
+    <pubDate>Wed, 30 Dec 2026 01:09:06 +0000</pubDate>
+    <dc:creator>@moriken2027</dc:creator>
+    <description><![CDATA[<p>すげぇな・・・どうやって作るんだろう？<br>ゲームがしたくなる！</p><p><a href="https://x.com/moriken2027/status/2138079898548019482">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @mizukiTate0402: 「これに憧れてはいけない。これを目指したら楽しすぎて人生が終わる」と理解していたので、この手の作品からは目を背けていたんですが、とうとう見てしまいました。 衝撃でした。めっちゃかっこよかった。 今、年末年始で時間がある。Codexはしばら…</title>
+    <link>https://x.com/mizukiTate0402/status/2138079824719773712</link>
+    <guid isPermaLink="true">https://x.com/mizukiTate0402/status/2138079824719773712</guid>
+    <pubDate>Wed, 30 Dec 2026 01:08:48 +0000</pubDate>
+    <dc:creator>@mizukiTate0402</dc:creator>
+    <description><![CDATA[<p>「これに憧れてはいけない。これを目指したら楽しすぎて人生が終わる」と理解していたので、この手の作品からは目を背けていたんですが、とうとう見てしまいました。<br><br>衝撃でした。めっちゃかっこよかった。<br><br>今、年末年始で時間がある。Codexはしばらくリセットが続きそう……<br><br>じゃあ、少しだけ……</p><p><a href="https://x.com/mizukiTate0402/status/2138079824719773712">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @tetumemo: 📝炎鎮さんの新作キタっ！ 同じAIモデルを使っているのにこの素晴らしさとクオリティ まさにAIにコンテキストとして何を与えるべきか、どう組み合わせるか、そして、そのアウトプット品質を炎鎮さんがどう監督するかの集大成 ロボ好きの私にどストライク！最高で…</title>
+    <link>https://x.com/tetumemo/status/2138065323622637675</link>
+    <guid isPermaLink="true">https://x.com/tetumemo/status/2138065323622637675</guid>
+    <pubDate>Wed, 30 Dec 2026 00:11:11 +0000</pubDate>
+    <dc:creator>@tetumemo</dc:creator>
+    <description><![CDATA[<p>📝炎鎮さんの新作キタっ！<br>同じAIモデルを使っているのにこの素晴らしさとクオリティ<br><br>まさにAIにコンテキストとして何を与えるべきか、どう組み合わせるか、そして、そのアウトプット品質を炎鎮さんがどう監督するかの集大成<br><br>ロボ好きの私にどストライク！最高です！</p><p><img src="https://pbs.twimg.com/media/HavUXqLasAE3gO3.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tetumemo/status/2138065323622637675">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>技術的な詳細と制作過程、プロンプトの工夫など</title>
+    <link>https://x.com/super_bonochin/status/2138056627706298656</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138056627706298656</guid>
+    <pubDate>Tue, 29 Dec 2026 23:36:37 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>技術的な詳細と制作過程、プロンプトの工夫など</p><p><a href="https://x.com/super_bonochin/status/2138056627706298656">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @PatAndMarketing: すげぇ…！</title>
+    <link>https://x.com/PatAndMarketing/status/2138055103253000320</link>
+    <guid isPermaLink="true">https://x.com/PatAndMarketing/status/2138055103253000320</guid>
+    <pubDate>Tue, 29 Dec 2026 23:30:34 +0000</pubDate>
+    <dc:creator>@PatAndMarketing</dc:creator>
+    <description><![CDATA[<p>すげぇ…！</p><p><a href="https://x.com/PatAndMarketing/status/2138055103253000320">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @de_nier_ai: かっこいいいい！！😆</title>
+    <link>https://x.com/de_nier_ai/status/2138048536642252875</link>
+    <guid isPermaLink="true">https://x.com/de_nier_ai/status/2138048536642252875</guid>
+    <pubDate>Tue, 29 Dec 2026 23:04:28 +0000</pubDate>
+    <dc:creator>@de_nier_ai</dc:creator>
+    <description><![CDATA[<p>かっこいいいい！！😆</p><p><a href="https://x.com/de_nier_ai/status/2138048536642252875">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @PolicyPhantom: 👏 ヤバいくらい動きがヤバい(語彙力喪失 男の子の大好物ですねw</title>
+    <link>https://x.com/PolicyPhantom/status/2138048069644284021</link>
+    <guid isPermaLink="true">https://x.com/PolicyPhantom/status/2138048069644284021</guid>
+    <pubDate>Tue, 29 Dec 2026 23:02:37 +0000</pubDate>
+    <dc:creator>@PolicyPhantom</dc:creator>
+    <description><![CDATA[<p>👏<br>ヤバいくらい動きがヤバい(語彙力喪失<br>男の子の大好物ですねw</p><p><a href="https://x.com/PolicyPhantom/status/2138048069644284021">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @sunnariwakaru1: BGMと映像が想像超えてきた…っ！ 意外と音と合わせるってプロでも難しい。 それを超えてくるのは、もはや執念。。笑</title>
+    <link>https://x.com/sunnariwakaru1/status/2138046351187570726</link>
+    <guid isPermaLink="true">https://x.com/sunnariwakaru1/status/2138046351187570726</guid>
+    <pubDate>Tue, 29 Dec 2026 22:55:47 +0000</pubDate>
+    <dc:creator>@sunnariwakaru1</dc:creator>
+    <description><![CDATA[<p>BGMと映像が想像超えてきた…っ！<br><br>意外と音と合わせるってプロでも難しい。<br>それを超えてくるのは、もはや執念。。笑</p><p><a href="https://x.com/sunnariwakaru1/status/2138046351187570726">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @studio_yebisu: ガチでめちゃくちゃいい。あまりにかっこいい。</title>
+    <link>https://x.com/studio_yebisu/status/2138045681361445049</link>
+    <guid isPermaLink="true">https://x.com/studio_yebisu/status/2138045681361445049</guid>
+    <pubDate>Tue, 29 Dec 2026 22:53:08 +0000</pubDate>
+    <dc:creator>@studio_yebisu</dc:creator>
+    <description><![CDATA[<p>ガチでめちゃくちゃいい。あまりにかっこいい。</p><p><a href="https://x.com/studio_yebisu/status/2138045681361445049">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>使ったもの ・Claude Opus 5.6 ・GPT-6.3 Astra ・Blender 5.3 ・Suno v6.1 ・Codex の Sound Generation ・自宅PC の GPU + Google Colab（G4 / A100）</title>
+    <link>https://x.com/super_bonochin/status/2138042391542284582</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138042391542284582</guid>
+    <pubDate>Tue, 29 Dec 2026 22:40:03 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>使ったもの<br>・Claude Opus 5.6<br>・GPT-6.3 Astra<br>・Blender 5.3<br>・Suno v6.1<br>・Codex の Sound Generation<br>・自宅PC の GPU + Google Colab（G4 / A100）</p><p><a href="https://x.com/super_bonochin/status/2138042391542284582">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>やっとできたーーーーー！！！ Claude Opus 5.6 と GPT-6.3 Astra にワイの好きを全力で受け止めてもらったから音ありで観てくれよな！！！ --- 『OVERDRIVE』</title>
+    <link>https://x.com/super_bonochin/status/2138036920257261906</link>
+    <guid isPermaLink="true">https://x.com/super_bonochin/status/2138036920257261906</guid>
+    <pubDate>Tue, 29 Dec 2026 22:18:19 +0000</pubDate>
+    <dc:creator>@super_bonochin</dc:creator>
+    <description><![CDATA[<p>やっとできたーーーーー！！！<br>Claude Opus 5.6 と GPT-6.3 Astra にワイの好きを全力で受け止めてもらったから音ありで観てくれよな！！！<br>---<br>『OVERDRIVE』</p><p><img src="https://pbs.twimg.com/media/HavUXqLasAE3gO3.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/super_bonochin/status/2138036920257261906">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @moltikuji: まじでこの方法でGoogle AI Proでも一発でA100取れた。しゅごい…。</title>
+    <link>https://x.com/moltikuji/status/2137942164021911872</link>
+    <guid isPermaLink="true">https://x.com/moltikuji/status/2137942164021911872</guid>
+    <pubDate>Tue, 29 Dec 2026 16:01:47 +0000</pubDate>
+    <dc:creator>@moltikuji</dc:creator>
+    <description><![CDATA[<p>まじでこの方法でGoogle AI Proでも一発でA100取れた。しゅごい…。</p><p><a href="https://x.com/moltikuji/status/2137942164021911872">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>いつの間にか3万フォロー感謝！！ ずっと言いたい放題・やりたい放題やってきたアカウントだけど、応援してもらってありがたい！！ 前より多少空気を読んで、どうしても言いたいことがある場合はサブスク限定でつぶやくようにしているのでそっちもよろしくね！</title>
     <link>https://x.com/super_bonochin/status/2136311896060178536</link>
