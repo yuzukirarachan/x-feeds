@@ -5,8 +5,56 @@
   <link>https://x.com/kyoumi_ari_sub</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/kyoumi_ari_sub.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @kyoumi_ari_sub on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 26 Dec 2026 06:18:51 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 13:18:38 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>GPU→ASICの流れは必然よ。 簡単に言うと GPUは全部のせスーパー贅沢セット ASICは必要なものだけ載せた節約セット GPUの機能の使わないところを削って、必要なものだけ残したのがASIC。だから、導入GPU→最適化ASICになるのは自然な流れなの。</title>
+    <link>https://x.com/kyoumi_ari_sub/status/2137555791909675113</link>
+    <guid isPermaLink="true">https://x.com/kyoumi_ari_sub/status/2137555791909675113</guid>
+    <pubDate>Mon, 28 Dec 2026 14:26:29 +0000</pubDate>
+    <dc:creator>@kyoumi_ari_sub</dc:creator>
+    <description><![CDATA[<p>GPU→ASICの流れは必然よ。<br><br>簡単に言うと<br>GPUは全部のせスーパー贅沢セット<br>ASICは必要なものだけ載せた節約セット<br><br>GPUの機能の使わないところを削って、必要なものだけ残したのがASIC。だから、導入GPU→最適化ASICになるのは自然な流れなの。</p><p><a href="https://x.com/kyoumi_ari_sub/status/2137555791909675113">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>HBFは速度に力を入れていて、通常のSSDよりかなり速い。しかし、HBMと比較すると70倍程度レイテンシがかかる。 何度も言うけどHBMでも、メモリボトルネック起きるほどデータが来ない。パイプライン化で隠蔽はある程度できるけど、演算器が高速になるほどメモリ/通信レイテンシがボト…</title>
+    <link>https://x.com/kyoumi_ari_sub/status/2137540898456256885</link>
+    <guid isPermaLink="true">https://x.com/kyoumi_ari_sub/status/2137540898456256885</guid>
+    <pubDate>Mon, 28 Dec 2026 13:27:18 +0000</pubDate>
+    <dc:creator>@kyoumi_ari_sub</dc:creator>
+    <description><![CDATA[<p>HBFは速度に力を入れていて、通常のSSDよりかなり速い。しかし、HBMと比較すると70倍程度レイテンシがかかる。<br><br>何度も言うけどHBMでも、メモリボトルネック起きるほどデータが来ない。パイプライン化で隠蔽はある程度できるけど、演算器が高速になるほどメモリ/通信レイテンシがボトルネックになる</p><p><img src="https://pbs.twimg.com/media/HaoSHWTaMAIrfnO.jpg" alt=""></p><p><a href="https://x.com/kyoumi_ari_sub/status/2137540898456256885">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SRAMは手拍子1~3回で帰ってくるので、デコード処理周りはSRAMが沢山あるほうが嬉しい。 沢山重みを使うプリフィルはDRAM沢山重ねたHBM。 滅多に使わないコールドデータだけがSSD。</title>
+    <link>https://x.com/kyoumi_ari_sub/status/2137487141508956435</link>
+    <guid isPermaLink="true">https://x.com/kyoumi_ari_sub/status/2137487141508956435</guid>
+    <pubDate>Mon, 28 Dec 2026 09:53:41 +0000</pubDate>
+    <dc:creator>@kyoumi_ari_sub</dc:creator>
+    <description><![CDATA[<p>SRAMは手拍子1~3回で帰ってくるので、デコード処理周りはSRAMが沢山あるほうが嬉しい。<br><br>沢山重みを使うプリフィルはDRAM沢山重ねたHBM。<br><br>滅多に使わないコールドデータだけがSSD。</p><p><a href="https://x.com/kyoumi_ari_sub/status/2137487141508956435">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>世の中の人は、DRAMのレイテンシを早いと思っているかもしれませんが、DRAMでさえ全然データが帰ってきません。 手拍子100回分位帰ってきません。これをいくら積み重ねたことで沢山帰ってくるだけで手拍子100は変わらん。 SSDなんて言ったら10万～100万手拍子位帰ってこない…</title>
+    <link>https://x.com/kyoumi_ari_sub/status/2137486528020627847</link>
+    <guid isPermaLink="true">https://x.com/kyoumi_ari_sub/status/2137486528020627847</guid>
+    <pubDate>Mon, 28 Dec 2026 09:51:15 +0000</pubDate>
+    <dc:creator>@kyoumi_ari_sub</dc:creator>
+    <description><![CDATA[<p>世の中の人は、DRAMのレイテンシを早いと思っているかもしれませんが、DRAMでさえ全然データが帰ってきません。<br><br>手拍子100回分位帰ってきません。これをいくら積み重ねたことで沢山帰ってくるだけで手拍子100は変わらん。<br><br>SSDなんて言ったら10万～100万手拍子位帰ってこない。<br><br>SRAMと、DDRよ</p><p><a href="https://x.com/kyoumi_ari_sub/status/2137486528020627847">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>HBFはフラッシュを縦に重ねるので、帯域は重ねた分だけ増やすことができるけど、レイテンシはどうしようもない。 DRAMと、SSDではレイテンシは1000倍ほど違うので、そのままDRAMを置き換えると、レイテンシボトルネックとなる可能性が高い。 SSDを積層するなら、CXLでDR…</title>
+    <link>https://x.com/kyoumi_ari_sub/status/2137481119092322598</link>
+    <guid isPermaLink="true">https://x.com/kyoumi_ari_sub/status/2137481119092322598</guid>
+    <pubDate>Mon, 28 Dec 2026 09:29:45 +0000</pubDate>
+    <dc:creator>@kyoumi_ari_sub</dc:creator>
+    <description><![CDATA[<p>HBFはフラッシュを縦に重ねるので、帯域は重ねた分だけ増やすことができるけど、レイテンシはどうしようもない。<br><br>DRAMと、SSDではレイテンシは1000倍ほど違うので、そのままDRAMを置き換えると、レイテンシボトルネックとなる可能性が高い。<br><br>SSDを積層するなら、CXLでDRAM拡張が現実解だと思うな🤔</p><p><a href="https://x.com/kyoumi_ari_sub/status/2137481119092322598">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>年末にデジタルデトックスして、リアルを楽しんでると、満足度が爆上がりする。 改めて情報収集以外にSNSを見る価値はないと思った。</title>
+    <link>https://x.com/kyoumi_ari_sub/status/2137183305963565464</link>
+    <guid isPermaLink="true">https://x.com/kyoumi_ari_sub/status/2137183305963565464</guid>
+    <pubDate>Sun, 27 Dec 2026 13:46:21 +0000</pubDate>
+    <dc:creator>@kyoumi_ari_sub</dc:creator>
+    <description><![CDATA[<p>年末にデジタルデトックスして、リアルを楽しんでると、満足度が爆上がりする。<br><br>改めて情報収集以外にSNSを見る価値はないと思った。</p><p><a href="https://x.com/kyoumi_ari_sub/status/2137183305963565464">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>バリュー株投資のイメージは、半額セールしてる時に買って定価に戻る2倍をとる グロース投資のイメージは、2倍の価格が既についてるけど、利益が4倍になることで2倍をとる バリューはEPS伸びない前提だと天井が大体決まる。グロースは成長が上振れた分がそのまま利益になる 初心者には後者…</title>
     <link>https://x.com/kyoumi_ari_sub/status/2136694049520472135</link>
