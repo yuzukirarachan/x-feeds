@@ -5,8 +5,136 @@
   <link>https://x.com/thehumanoidhub</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/thehumanoidhub.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @thehumanoidhub on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 11:55:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:28:29 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Blog</title>
+    <link>https://x.com/TheHumanoidHub/status/2138193030209577200</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2138193030209577200</guid>
+    <pubDate>Wed, 30 Dec 2026 08:38:38 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Blog</p><p>訳: ブログ<br>https://t.co/EO3AFOmwin</p><p><a href="https://trinkle23897.github.io/beating-neural-nets/">trinkle23897.github.io/beating-neural…</a></p><p><a href="https://x.com/TheHumanoidHub/status/2138193030209577200">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Astra 6.3 wrote heuristic code to spin a pen in a humanoid hand with just a 365-byte Python program. An OpenAI research engineer, Jiayi Wen…</title>
+    <link>https://x.com/TheHumanoidHub/status/2138191275589529974</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2138191275589529974</guid>
+    <pubDate>Wed, 30 Dec 2026 08:31:40 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Astra 6.3 wrote heuristic code to spin a pen in a humanoid hand with just a 365-byte Python program.<br><br>An OpenAI research engineer, Jiayi Weng, built a "Heuristic Learning" loop using the Astra 6.3 coding agent. The loop rewrites the actual lines of code when the policy fails,</p><p>訳: Astra 6.3は、わずか365バイトのPythonプログラムで、ヒューマノイドの手にペンを回すヒューリスティックなコードを書いた。<br><br>OpenAIの研究エンジニア、Jiayi Wengは、Astra 6.3のコーディングエージェントを使って「ヒューリスティック学習」のループを構築した。このループは、ポリシーが失敗すると、通常のニューラルネットワークの手法のように毎回の学習で数百万の重みをごくわずかに調整するのではなく、実際のコードの行を書き換えてから、シミュレーションで再テストする。どの段階でもニューラルネットワークも勾配降下法もデータ駆動型の学習も使わない。エージェントが書き、実行し、リファクタリングする、読みやすいコードだけだ。<br><br>Unitreeが公開したペン回しシミュレーターだけを与えられ、人間の実演もリポジトリ内の報酬もなかったにもかかわらず、このループは、落ちてくるペンをつかみ、89.2%の確率で1分間回し続ける365バイトのPythonプログラムを生み出した。Unitree自身のニューラルネットワークの成功率は6.9%だった。汎化能力もあった。太さが10%増したペンでも、同じコードは85%の確率で機能し、以前の試行を1つ読んだ後には、1.3秒で新しい握り方を計算し、成功率を90%に戻した。<br><br>これは非常に狭い範囲の単一タスク用ポリシーだが、考えるきっかけにはなる。彼が「反射とは知能のキャッシュである」と捉えている点は、興味深い方向を示している。将来のロボットは、1つの大きなモデルを搭載するのではなく、再利用する小さなポリシーのキャッシュを保持し、新しい状況に直面したときに、その場で新しいポリシーを書き、シミュレーションでテストし、次に備えて保存するのかもしれない。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137789495198269440/img/GHWWu7awkxcaHfwN.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2138191275589529974">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tough love, robot edition</title>
+    <link>https://x.com/TheHumanoidHub/status/2138181614496801240</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2138181614496801240</guid>
+    <pubDate>Wed, 30 Dec 2026 07:53:17 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Tough love, robot edition</p><p>訳: スパルタ式の愛情、ロボット版</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138180482504478720/img/yxRs8vAY6oTXal2N.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2138181614496801240">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Eric on 1X dropping remote teleoperation from the core product experience:</title>
+    <link>https://x.com/TheHumanoidHub/status/2138002651707273301</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2138002651707273301</guid>
+    <pubDate>Tue, 29 Dec 2026 20:02:08 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Eric on 1X dropping remote teleoperation from the core product experience:</p><p>訳: 1XのEricが、コアとなる製品体験から遠隔操作を外すことについて：</p><p><a href="https://x.com/TheHumanoidHub/status/2138002651707273301">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>On NEO's hands in 1X's 2026 update: 1X built a production "25 DoF hand with full-force control and tactile sensing that can feel pressure a…</title>
+    <link>https://x.com/TheHumanoidHub/status/2138000484392923362</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2138000484392923362</guid>
+    <pubDate>Tue, 29 Dec 2026 19:53:32 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>On NEO's hands in 1X's 2026 update:<br><br>1X built a production "25 DoF hand with full-force control and tactile sensing that can feel pressure and slip." This is likely talking about the previous gen (v3).<br><br>The fleet has moved to V4 hands, which they call "orders of magnitude</p><p>訳: 1Xの2026年アップデートにおけるNEOの手について：<br><br>1Xは、力を完全に制御でき、圧力や滑りを感じ取れる触覚センサーを備えた「25自由度の手」を量産した。これはおそらく前世代（v3）の話だ。<br><br>フリートはすでにV4の手に移行しており、1Xはこれを「桁違いに優れている」と評している。<br>詳しくは来年。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137999761731100673/img/ivkURmYd-7HVYeOY.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2138000484392923362">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>1X built NEO on a novel tendon-driven actuator system instead of high-ratio gearboxes and harmonic drives. The reliability results from its…</title>
+    <link>https://x.com/TheHumanoidHub/status/2137990134876479813</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137990134876479813</guid>
+    <pubDate>Tue, 29 Dec 2026 19:12:24 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>1X built NEO on a novel tendon-driven actuator system instead of high-ratio gearboxes and harmonic drives.<br><br>The reliability results from its 2026 update:<br><br>Tendons made 10x more reliable this year. Run through 230,480,697 test cycles, close to a quarter billion load cycles.</p><p>訳: 1Xは、高減速比のギアボックスやハーモニックドライブではなく、革新的な腱駆動アクチュエータシステムを採用してNEOを開発した。<br><br>2026年のアップデートによる信頼性の検証結果：<br><br>腱の信頼性は今年、10倍に向上。2億3,048万697回の試験サイクルを実施し、負荷サイクル数は約2億5,000万回に達した。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137989862339096576/img/89K9V3MSOYe7EZo2.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2137990134876479813">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>1X published its 2026 year-end update, and the customer deliveries promised this year haven't begun yet. The first units were shipped to "F…</title>
+    <link>https://x.com/TheHumanoidHub/status/2137984646533316901</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137984646533316901</guid>
+    <pubDate>Tue, 29 Dec 2026 18:50:36 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>1X published its 2026 year-end update, and the customer deliveries promised this year haven't begun yet.<br><br>The first units were shipped to "Friends &amp;amp; Family" of the company, a "limited number" in the Bay Area. Developer deliveries come in 2027, and on customer deliveries: "We will</p><p>訳: 1Xが2026年の年末アップデートを公開したが、今年の顧客向け納品はまだ始まっていない。<br><br>最初の機体は、同社の「Friends &amp; Family」向けに、ベイエリアで「限られた台数」出荷された。開発者向けの納品は2027年で、顧客向け納品については「時期が近づくにつれて、より具体的なスケジュールを共有します」としている。<br><br>大きなポイントは、1Xが遠隔操縦を廃止したことだ。<br><br>遠隔操縦に「退路を断つ」ことを選び、NEOを「エンドツーエンドの自律型製品」にした。世界モデルとナビゲーションを、NEOの頭部にあるチップ上で完全に実行している。<br><br>現在の頭脳の状況：「タスクの成功率は、依然として複雑さと環境によって変動します」<br><br>工場については、垂直統合型の米国製造、2026年にNEOのボディを8バージョン製作、腱の信頼性を「10倍に向上」とある。今年を総括する言葉はこうだ。「2026年は土台を築く年でした…2027年はそれを拡大する年です」<br><br>NEOの予約購入者は、この発表に失望するだろう。技術的な難しさは想定をはるかに超えているが、物事が正しい方向に進んでいるのは喜ばしい。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137982675449430016/img/NRMiqG6Sgv72jWX0.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137982697620602880/img/yBr_yKTH6rfpwiF5.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2137984646533316901">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Elon is convinced a digital superintelligence tsunami is coming in 2027. Going all in on Optimus tooling and a 10-million-unit factory buil…</title>
+    <link>https://x.com/TheHumanoidHub/status/2137976500117016638</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137976500117016638</guid>
+    <pubDate>Tue, 29 Dec 2026 18:18:13 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Elon is convinced a digital superintelligence tsunami is coming in 2027.<br><br>Going all in on Optimus tooling and a 10-million-unit factory buildout tells you he's already frontrunning the physical superintelligence advancing in lockstep with the digital SI.<br><br>Tens of billions in</p><p>訳: イーロンは、2027年にデジタル超知能の津波が押し寄せると確信している。<br><br>オプティマスの製造設備と1,000万台規模の工場建設に全力を注いでいることから、デジタル超知能と歩調を合わせて進化する物理超知能を、すでに先取りして動いていることがわかる。<br><br>オプティマスに数百億ドルもの設備投資、研究開発費、計算資源を投じるのは、ロボットが実際に仕事をこなせる汎用的な物理知能への明確な道筋がある場合にしか意味をなさない。</p><p><img src="https://pbs.twimg.com/media/HauZ-pqbMAAsYx6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HauZ_QEasAAmtnD.jpg" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2137976500117016638">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Toby Ricco is building robot actuators in the US. Which part of the supply chain worries him most?</title>
+    <link>https://x.com/TheHumanoidHub/status/2137635474261102870</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137635474261102870</guid>
+    <pubDate>Mon, 28 Dec 2026 19:43:07 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Toby Ricco is building robot actuators in the US. Which part of the supply chain worries him most?</p><p>訳: トビー・リッコは米国でロボット用アクチュエータを製造している。サプライチェーンのどの部分が最も心配か？</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137634450121048064/img/-LkenIfLEQSC4DG3.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2137635474261102870">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Check out the full tour of @bimotal's Berkeley facility, where Toby talks about his work at Tesla, actuator trade-offs, tooling, magnets, t…</title>
+    <link>https://x.com/TheHumanoidHub/status/2137635475670347975</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137635475670347975</guid>
+    <pubDate>Mon, 28 Dec 2026 19:43:07 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Check out the full tour of @bimotal's Berkeley facility, where Toby talks about his work at Tesla, actuator trade-offs, tooling, magnets, the supply chain and humanoids.</p><p>訳: @bimotalのバークレー施設を徹底的に紹介する動画をチェック。トビーがテスラでの仕事、アクチュエーターのトレードオフ、工具、磁石、サプライチェーン、ヒューマノイドについて語っています。<br>https://t.co/NSWCG15rB9</p><p><a href="https://www.youtube.com/watch?v=Jsbut6PWBVE">youtube.com/watch?v=Jsbut6…</a></p><p><a href="https://x.com/TheHumanoidHub/status/2137635475670347975">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Amazon's new Chief Robotics Officer comes from humanoids. That tells you something. Amazon just hired Kyle Edelberg for the role (started D…</title>
+    <link>https://x.com/TheHumanoidHub/status/2137613629117849875</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137613629117849875</guid>
+    <pubDate>Mon, 28 Dec 2026 18:16:18 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Amazon's new Chief Robotics Officer comes from humanoids. That tells you something.<br><br>Amazon just hired Kyle Edelberg for the role (started Dec 2026).<br><br>He spent ~3 years at Figure, most recently as Chief Engineer owning the system-level architecture, and before that nearly 4 years</p><p><img src="https://pbs.twimg.com/media/HapSlOSaAAAMsq6.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HapSpMBbIAAF2jf.png" alt=""></p><p><a href="https://x.com/TheHumanoidHub/status/2137613629117849875">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Stunning footage of 1X NEO out on the Bonneville Salt Flats in Utah. 3 days left in the year to begin delivering the tendon-driven humanoid…</title>
+    <link>https://x.com/TheHumanoidHub/status/2137608409629499629</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2137608409629499629</guid>
+    <pubDate>Mon, 28 Dec 2026 17:55:34 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>Stunning footage of 1X NEO out on the Bonneville Salt Flats in Utah.<br><br>3 days left in the year to begin delivering the tendon-driven humanoid they promised.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137608000361881600/img/ttQsVL0Y3ELSUgW_.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2137608409629499629">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>XPeng Vice President Gu Jie has stepped down as head of its EV powertrain center to lead robotics hardware and mass production full-time. H…</title>
+    <link>https://x.com/TheHumanoidHub/status/2136687919259857074</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2136687919259857074</guid>
+    <pubDate>Sat, 26 Dec 2026 04:57:52 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>XPeng Vice President Gu Jie has stepped down as head of its EV powertrain center to lead robotics hardware and mass production full-time.<br><br>His team targets growing the robotics R&amp;amp;D team past 1,000 engineers and researchers in 2027, and the company targets IRON humanoid mass</p><p><img src="https://pbs.twimg.com/ext_tw_video_thumb/2126227250051731456/pu/img/aA6y8ioneDHh4hDU.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2136687919259857074">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>China wasn't bluffing when it laid out that humanoid master plan in 2023.</title>
+    <link>https://x.com/TheHumanoidHub/status/2136613356220166483</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2136613356220166483</guid>
+    <pubDate>Sat, 26 Dec 2026 00:01:35 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>China wasn't bluffing when it laid out that humanoid master plan in 2023.</p><p><a href="https://x.com/TheHumanoidHub/status/2136613356220166483">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>China is on track to produce 100k humanoids in 2026. In 2023, China's Ministry of Industry and Information Technology (MIIT) issued a natio…</title>
+    <link>https://x.com/TheHumanoidHub/status/2136612795244487155</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2136612795244487155</guid>
+    <pubDate>Fri, 25 Dec 2026 23:59:21 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>China is on track to produce 100k humanoids in 2026.<br> <br>In 2023, China's Ministry of Industry and Information Technology (MIIT) issued a national call to build a priority supply chain for humanoids and their brains by 2028.<br><br>In 2026, they've made amazing progress.<br><br>Alongside the</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2024208396195680258/img/77RVaETupMW9lAzL.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2136612795244487155">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>a real baller</title>
+    <link>https://x.com/TheHumanoidHub/status/2136574328246616498</link>
+    <guid isPermaLink="true">https://x.com/TheHumanoidHub/status/2136574328246616498</guid>
+    <pubDate>Fri, 25 Dec 2026 21:26:30 +0000</pubDate>
+    <dc:creator>@TheHumanoidHub</dc:creator>
+    <description><![CDATA[<p>a real baller</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136573861101793280/img/jX6gA8vlAwP733kP.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TheHumanoidHub/status/2136574328246616498">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>Elon on this news:</title>
     <link>https://x.com/TheHumanoidHub/status/2135859483587031326</link>
