@@ -5,8 +5,16 @@
   <link>https://x.com/xringx</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/xringx.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @xringx on X (auto-generated RSS)</description>
-  <lastBuildDate>Thu, 31 Dec 2026 01:42:47 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:19:50 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>[動画]</title>
+    <link>https://x.com/xRINGx/status/2138459942353072301</link>
+    <guid isPermaLink="true">https://x.com/xRINGx/status/2138459942353072301</guid>
+    <pubDate>Thu, 31 Dec 2026 02:19:15 +0000</pubDate>
+    <dc:creator>@xRINGx</dc:creator>
+    <description><![CDATA[<p><img src="https://pbs.twimg.com/tweet_video_thumb/Ha1V-sKbgAAFTRC.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/xRINGx/status/2138459942353072301">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>下げてる。。</title>
     <link>https://x.com/xRINGx/status/2138438574047736288</link>
@@ -798,14 +806,6 @@
     <pubDate>Thu, 24 Dec 2026 00:08:20 +0000</pubDate>
     <dc:creator>@xRINGx</dc:creator>
     <description><![CDATA[<p>SBG　キオクシア↓</p><p><a href="https://x.com/xRINGx/status/2135890280482246998">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>非鉄 値上がりトップ</title>
-    <link>https://x.com/xRINGx/status/2135889842697580740</link>
-    <guid isPermaLink="true">https://x.com/xRINGx/status/2135889842697580740</guid>
-    <pubDate>Thu, 24 Dec 2026 00:06:36 +0000</pubDate>
-    <dc:creator>@xRINGx</dc:creator>
-    <description><![CDATA[<p>非鉄　値上がりトップ</p><p><img src="https://pbs.twimg.com/media/HaQ0feCaAAAelBW.png" alt=""></p><p><a href="https://x.com/xRINGx/status/2135889842697580740">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
