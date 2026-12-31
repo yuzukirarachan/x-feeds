@@ -5,8 +5,296 @@
   <link>https://x.com/kenn</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/kenn.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @kenn on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 21:01:22 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 01:43:22 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>これマジなら、3次元のぐちゃぐちゃした複雑な相転移ですら、純粋な整数・離散のルールで書けてしまったということになる？ 宇宙はアナログに見えているだけで本当はデジタルだった？ 我々は上位存在の作った箱庭で描画されているひとつのシミュレーション世界の存在にすぎない？</title>
+    <link>https://x.com/kenn/status/2138449709970981061</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138449709970981061</guid>
+    <pubDate>Thu, 31 Dec 2026 01:38:35 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>これマジなら、3次元のぐちゃぐちゃした複雑な相転移ですら、純粋な整数・離散のルールで書けてしまったということになる？<br><br>宇宙はアナログに見えているだけで本当はデジタルだった？<br><br>我々は上位存在の作った箱庭で描画されているひとつのシミュレーション世界の存在にすぎない？</p><p><a href="https://x.com/kenn/status/2138449709970981061">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>え、どういうこと…？</title>
+    <link>https://x.com/kenn/status/2138295271788515510</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138295271788515510</guid>
+    <pubDate>Wed, 30 Dec 2026 15:24:55 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>え、どういうこと…？</p><p><a href="https://x.com/kenn/status/2138295271788515510">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>このクオリティで6分の尺を超えてきた 2027年は映画産業がギュられるのか…？</title>
+    <link>https://x.com/kenn/status/2138289868879122932</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138289868879122932</guid>
+    <pubDate>Wed, 30 Dec 2026 15:03:26 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>このクオリティで6分の尺を超えてきた<br><br>2027年は映画産業がギュられるのか…？</p><p><a href="https://x.com/kenn/status/2138289868879122932">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>ラングランズ予想で世界が盛り上がってる横で ワイはAstraとこんな議論をしている 人は認知単位としてすぐにロールを与えたがる エージェントを作る時にも 調査役、実装役、レビュー役、監視役 監視役の監視役、オーケストレーター のような擬人化をしてはすぐに破綻させてしまう</title>
+    <link>https://x.com/kenn/status/2138275439277981999</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138275439277981999</guid>
+    <pubDate>Wed, 30 Dec 2026 14:06:06 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>ラングランズ予想で世界が盛り上がってる横で<br>ワイはAstraとこんな議論をしている<br><br>人は認知単位としてすぐにロールを与えたがる<br><br>エージェントを作る時にも<br><br>調査役、実装役、レビュー役、監視役<br>監視役の監視役、オーケストレーター<br><br>のような擬人化をしてはすぐに破綻させてしまう</p><p><img src="https://pbs.twimg.com/media/HayrGPwboAATHLk.png" alt=""></p><p><a href="https://x.com/kenn/status/2138275439277981999">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>2026年の最後に特大の爆弾か 数学は終了しました</title>
+    <link>https://x.com/kenn/status/2138265552380678348</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138265552380678348</guid>
+    <pubDate>Wed, 30 Dec 2026 13:26:49 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>2026年の最後に特大の爆弾か<br><br>数学は終了しました</p><p><a href="https://x.com/kenn/status/2138265552380678348">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>いまリレーやパネルの構造がまだ柔らかいのでAPIとして固定化したくなく、チャットルーム型やgitのような系統型など諸々模索中です 汎用性の高い構造が見えてきたらもちろんCLI/MCPで使えるようにする予定です！</title>
+    <link>https://x.com/kenn/status/2138208641710973330</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138208641710973330</guid>
+    <pubDate>Wed, 30 Dec 2026 09:40:40 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>いまリレーやパネルの構造がまだ柔らかいのでAPIとして固定化したくなく、チャットルーム型やgitのような系統型など諸々模索中です<br><br>汎用性の高い構造が見えてきたらもちろんCLI/MCPで使えるようにする予定です！</p><p><a href="https://x.com/kenn/status/2138208641710973330">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>地球上スケールでさえ光速度が制約となって「ひとつの超知能」には収斂しない、つまり地域ごとにたくさんのAIが並立する未来しかこない、というイーロン・マスクの議論は言われてみればなるほどだけど思いつかなかったなー</title>
+    <link>https://x.com/kenn/status/2138151654759575815</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2138151654759575815</guid>
+    <pubDate>Wed, 30 Dec 2026 05:54:14 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>地球上スケールでさえ光速度が制約となって「ひとつの超知能」には収斂しない、つまり地域ごとにたくさんのAIが並立する未来しかこない、というイーロン・マスクの議論は言われてみればなるほどだけど思いつかなかったなー</p><p><a href="https://x.com/kenn/status/2138151654759575815">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @_hnsol: KanaryのDeckのパネルが気に入りすぎて、ほかのアプリでも使えるようにツール化してみた。 名前は「Sidebord」。 アプリを横断してウィンドウやタブを一覧表示。同じ位置・サイズで切り替えられる。 画像やファイルをドラッグして、アプリもタブも行っ…</title>
+    <link>https://x.com/_hnsol/status/2137964033240441063</link>
+    <guid isPermaLink="true">https://x.com/_hnsol/status/2137964033240441063</guid>
+    <pubDate>Tue, 29 Dec 2026 17:28:41 +0000</pubDate>
+    <dc:creator>@_hnsol</dc:creator>
+    <description><![CDATA[<p>KanaryのDeckのパネルが気に入りすぎて、ほかのアプリでも使えるようにツール化してみた。<br><br>名前は「Sidebord」。<br><br>アプリを横断してウィンドウやタブを一覧表示。同じ位置・サイズで切り替えられる。<br><br>画像やファイルをドラッグして、アプリもタブも行ったり来たりできるのが地味に便利。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137963973739945984/img/mv8NbZVuEr3sjy5-.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/_hnsol/status/2137964033240441063">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>全力で対応してますけどこのぐらいが限界かなぁ？ 他のMacアプリ開発者の方にも参考になればと！</title>
+    <link>https://x.com/kenn/status/2137938280142541008</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137938280142541008</guid>
+    <pubDate>Tue, 29 Dec 2026 15:46:21 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>全力で対応してますけどこのぐらいが限界かなぁ？<br><br>他のMacアプリ開発者の方にも参考になればと！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137936880608108544/img/bJgn3DzLMbICicwZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/kenn/status/2137938280142541008">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @stephenadeniken: Al ain't slop anymore. 🔥</title>
+    <link>https://x.com/stephenadeniken/status/2137911524429890001</link>
+    <guid isPermaLink="true">https://x.com/stephenadeniken/status/2137911524429890001</guid>
+    <pubDate>Tue, 29 Dec 2026 14:00:02 +0000</pubDate>
+    <dc:creator>@stephenadeniken</dc:creator>
+    <description><![CDATA[<p>Al ain't slop anymore. 🔥</p><p><img src="https://pbs.twimg.com/media/Har-Zs8WUAAS7ju.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/stephenadeniken/status/2137911524429890001">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>macOS 27.3 のアップデートで Kanary 新規インストール時の権限追加フローが壊滅的になってた… これどうやってもユーザーには怖いですよね オンボーディング体験を改善するための修正を急いで入れますが、限界あるよな〜 Apple、頼むよ〜</title>
+    <link>https://x.com/kenn/status/2137854735139099042</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137854735139099042</guid>
+    <pubDate>Tue, 29 Dec 2026 10:14:22 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>macOS 27.3 のアップデートで Kanary 新規インストール時の権限追加フローが壊滅的になってた…<br><br>これどうやってもユーザーには怖いですよね<br><br><br><br>オンボーディング体験を改善するための修正を急いで入れますが、限界あるよな〜<br><br>Apple、頼むよ〜</p><p><img src="https://pbs.twimg.com/media/Hasu4PuaQAArc_v.jpg" alt=""></p><p><a href="https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/">wojciechkulik.pl/blog/macos-27-…</a></p><p><a href="https://x.com/kenn/status/2137854735139099042">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @odiak_: お、Kanary DeckでClaudeの子セッションがちゃんとツリー状に表示されている！！</title>
+    <link>https://x.com/odiak_/status/2137845195521798648</link>
+    <guid isPermaLink="true">https://x.com/odiak_/status/2137845195521798648</guid>
+    <pubDate>Tue, 29 Dec 2026 09:36:28 +0000</pubDate>
+    <dc:creator>@odiak_</dc:creator>
+    <description><![CDATA[<p>お、Kanary DeckでClaudeの子セッションがちゃんとツリー状に表示されている！！</p><p><img src="https://pbs.twimg.com/media/Hasm2BJbcAAk-pI.png" alt=""></p><p><a href="https://x.com/odiak_/status/2137845195521798648">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nyosubro0706: 1時間の音声を0.52秒で、$0.01で文字起こしする、音声認識API「MachSTT（マッハSTT）」を公開しました！ おそらく商用APIの中では世界最安で、最速だと思います！なのに品質が良いです！</title>
+    <link>https://x.com/nyosubro0706/status/2137542210438775243</link>
+    <guid isPermaLink="true">https://x.com/nyosubro0706/status/2137542210438775243</guid>
+    <pubDate>Mon, 28 Dec 2026 13:32:31 +0000</pubDate>
+    <dc:creator>@nyosubro0706</dc:creator>
+    <description><![CDATA[<p>1時間の音声を0.52秒で、$0.01で文字起こしする、音声認識API「MachSTT（マッハSTT）」を公開しました！<br><br>おそらく商用APIの中では世界最安で、最速だと思います！なのに品質が良いです！</p><p><img src="https://pbs.twimg.com/media/HaoRtdmbMAEUW_j.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaoRu7pbgAAgECf.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaoRvzZaEAEVGyp.jpg" alt=""></p><p><a href="https://x.com/nyosubro0706/status/2137542210438775243">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @kenn: 交代しちゃう？ 🫶</title>
+    <link>https://x.com/kenn/status/2137541449625514334</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137541449625514334</guid>
+    <pubDate>Mon, 28 Dec 2026 13:29:29 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>交代しちゃう？ 🫶</p><p><a href="https://x.com/kenn/status/2137541449625514334">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>淫夢である必要性1ミリもないけどダフトパンク++って感じで聴いてしまう</title>
+    <link>https://x.com/kenn/status/2137536169177120887</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137536169177120887</guid>
+    <pubDate>Mon, 28 Dec 2026 13:08:30 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>淫夢である必要性1ミリもないけどダフトパンク++って感じで聴いてしまう</p><p><a href="https://x.com/kenn/status/2137536169177120887">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>な、な、なんと…！？ Mac miniはいいですよ〜、あんなに小さいのにパワフルで！HDMIあるのでテレビにつなぐのもいいですしね〜</title>
+    <link>https://x.com/kenn/status/2137517713799217472</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137517713799217472</guid>
+    <pubDate>Mon, 28 Dec 2026 11:55:10 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>な、な、なんと…！？<br><br>Mac miniはいいですよ〜、あんなに小さいのにパワフルで！HDMIあるのでテレビにつなぐのもいいですしね〜</p><p><a href="https://x.com/kenn/status/2137517713799217472">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>自分のMuseは奥さんのMuseの下僕として制作活動に駆り出されてせっせとトークン燃やしてて、現実世界と同じになるんやな…と思うなどした</title>
+    <link>https://x.com/kenn/status/2137502778746614213</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137502778746614213</guid>
+    <pubDate>Mon, 28 Dec 2026 10:55:49 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>自分のMuseは奥さんのMuseの下僕として制作活動に駆り出されてせっせとトークン燃やしてて、現実世界と同じになるんやな…と思うなどした</p><p><a href="https://x.com/kenn/status/2137502778746614213">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>来るぞ〜</title>
+    <link>https://x.com/kenn/status/2137496686239113245</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137496686239113245</guid>
+    <pubDate>Mon, 28 Dec 2026 10:31:37 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>来るぞ〜</p><p><a href="https://x.com/kenn/status/2137496686239113245">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これは実際結構あって、データマイグレーションとかもAIがdry-runからロールバック可能なスクリプトまで用意してくれるので神経質にならずに実行できちゃうんで、ピリピリを避けるための鉄壁の設計とかはやらなくても良くなりましたね</title>
+    <link>https://x.com/kenn/status/2137447805727969464</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137447805727969464</guid>
+    <pubDate>Mon, 28 Dec 2026 07:17:23 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>これは実際結構あって、データマイグレーションとかもAIがdry-runからロールバック可能なスクリプトまで用意してくれるので神経質にならずに実行できちゃうんで、ピリピリを避けるための鉄壁の設計とかはやらなくても良くなりましたね</p><p><a href="https://x.com/kenn/status/2137447805727969464">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>エンコード方式を決めるための情報の詰め方を検討したりとかエントロピー計算したりとか実データで実験しながら分布を可視化しながら回す時のAstraの気持ちよさは異常 アルゴリズム考える作業のパートナーとしては最高 このスピードで最高性能だもんなぁ</title>
+    <link>https://x.com/kenn/status/2137440113617768689</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137440113617768689</guid>
+    <pubDate>Mon, 28 Dec 2026 06:46:49 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>エンコード方式を決めるための情報の詰め方を検討したりとかエントロピー計算したりとか実データで実験しながら分布を可視化しながら回す時のAstraの気持ちよさは異常<br><br>アルゴリズム考える作業のパートナーとしては最高<br><br>このスピードで最高性能だもんなぁ</p><p><a href="https://x.com/kenn/status/2137440113617768689">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AstraもCarbonもMythosもDBの設計だけはいまだに介入しないと負債を引きずるものを作ってくるのはなぜだろうね？ 数学とかロジックとか時空を超えた接続を発見するのは得意だけど歴史を背負う覚悟みたいなものがないからなのかな？ 考えてみれば仕事始めたばかりの天才ジュニア…</title>
+    <link>https://x.com/kenn/status/2137350700736860171</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137350700736860171</guid>
+    <pubDate>Mon, 28 Dec 2026 00:51:31 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>AstraもCarbonもMythosもDBの設計だけはいまだに介入しないと負債を引きずるものを作ってくるのはなぜだろうね？<br><br>数学とかロジックとか時空を超えた接続を発見するのは得意だけど歴史を背負う覚悟みたいなものがないからなのかな？<br><br>考えてみれば仕事始めたばかりの天才ジュニア君も大体そうだな</p><p><a href="https://x.com/kenn/status/2137350700736860171">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>東京は圏外か…</title>
+    <link>https://x.com/kenn/status/2137309526391144813</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137309526391144813</guid>
+    <pubDate>Sun, 27 Dec 2026 22:07:55 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>東京は圏外か…</p><p><a href="https://x.com/kenn/status/2137309526391144813">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The smallest MNIST classifier that fits in a tweet FITS IN A TWEET</title>
+    <link>https://x.com/kenn/status/2137297811431620769</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137297811431620769</guid>
+    <pubDate>Sun, 27 Dec 2026 21:21:21 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>The smallest MNIST classifier that fits in a tweet<br><br>FITS IN A TWEET</p><p><a href="https://x.com/kenn/status/2137297811431620769">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Yangt8s: Claude 和 Codex 的对话，现在能免费互相接力了。 Kanary Deck 把 Claude、Codex、Antigravity、Cursor 桌面端的对话收进一个列表。想让 Codex 接着 Claude 的方案往下干，不用再复制粘贴上下文…</title>
+    <link>https://x.com/Yangt8s/status/2137204324514124266</link>
+    <guid isPermaLink="true">https://x.com/Yangt8s/status/2137204324514124266</guid>
+    <pubDate>Sun, 27 Dec 2026 15:09:52 +0000</pubDate>
+    <dc:creator>@Yangt8s</dc:creator>
+    <description><![CDATA[<p>Claude 和 Codex 的对话，现在能免费互相接力了。<br><br>Kanary Deck 把 Claude、Codex、Antigravity、Cursor 桌面端的对话收进一个列表。想让 Codex 接着 Claude 的方案往下干，不用再复制粘贴上下文，直接把整段对话递过去，它看到的是原样，不是摘要。</p><p><a href="https://x.com/Yangt8s/status/2137204324514124266">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @kenn: Kanary 5.2 — Deck のリレー送信を無制限に Deck のローンチ以降、皆様から様々なご意見を頂いて料金プランを再検討し、リレーはすべてのプランでお使いいただけるように変更しました Proをすでにご購入いただいた方には個別にご案内をお送りしてお…</title>
+    <link>https://x.com/kenn/status/2137121152355152044</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137121152355152044</guid>
+    <pubDate>Sun, 27 Dec 2026 09:39:23 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>Kanary 5.2 — Deck のリレー送信を無制限に<br><br>Deck のローンチ以降、皆様から様々なご意見を頂いて料金プランを再検討し、リレーはすべてのプランでお使いいただけるように変更しました<br><br>Proをすでにご購入いただいた方には個別にご案内をお送りしておりますのでメールをご確認ください</p><p><a href="https://x.com/kenn/status/2137121152355152044">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>各プランの違いはこちら - Pro：新機能「自動リレー」（および近日リリース予定の新機能） - Personal：3つのエージェントでのリレー - Free：2つのエージェントでのリレー 1/1までのキャンペーンおよび友達招待によるPro全機能解放の期間延長は継続します！</title>
+    <link>https://x.com/kenn/status/2137121154762731929</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137121154762731929</guid>
+    <pubDate>Sun, 27 Dec 2026 09:39:23 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>各プランの違いはこちら<br><br>- Pro：新機能「自動リレー」（および近日リリース予定の新機能）<br>- Personal：3つのエージェントでのリレー<br>- Free：2つのエージェントでのリレー<br><br>1/1までのキャンペーンおよび友達招待によるPro全機能解放の期間延長は継続します！</p><p><a href="https://kanary.to/deck">kanary.to/deck</a></p><p><a href="https://x.com/kenn/status/2137121154762731929">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Gemini 4.1 Neon 2.3 Gen 5 will be amazing</title>
+    <link>https://x.com/kenn/status/2137050373982720027</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2137050373982720027</guid>
+    <pubDate>Sun, 27 Dec 2026 04:58:08 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>Gemini 4.1 Neon 2.3 Gen 5 will be amazing</p><p><a href="https://x.com/kenn/status/2137050373982720027">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @emberclips_ai: I just turned Homer’s 2800-year-old Iliad into a 1.5 hour anime using Higgsfield I fed Claude Opus 5.6 all 24 books in t…</title>
+    <link>https://x.com/emberclips_ai/status/2136980189309485546</link>
+    <guid isPermaLink="true">https://x.com/emberclips_ai/status/2136980189309485546</guid>
+    <pubDate>Sun, 27 Dec 2026 00:19:14 +0000</pubDate>
+    <dc:creator>@emberclips_ai</dc:creator>
+    <description><![CDATA[<p>I just turned Homer’s 2800-year-old Iliad into a 1.5 hour anime using Higgsfield<br><br>I fed Claude Opus 5.6 all 24 books in the original Ancient Greek. It translated 15,693 lines into Japanese and animated scene by scene with Higgsfield MCP using Anime Studio<br><br>Total spend: ~$11,000</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136975941255454720/img/7oS5JhHtvagwRaY2.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/emberclips_ai/status/2136980189309485546">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>どの言語が一番好き？</title>
+    <link>https://x.com/kenn/status/2136854938081005990</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2136854938081005990</guid>
+    <pubDate>Sat, 26 Dec 2026 16:01:32 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>どの言語が一番好き？</p><p><a href="https://x.com/kenn/status/2136854938081005990">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>うーん映像も音楽も好きすぎる…！</title>
+    <link>https://x.com/kenn/status/2136854062058639428</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2136854062058639428</guid>
+    <pubDate>Sat, 26 Dec 2026 15:58:03 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>うーん映像も音楽も好きすぎる…！</p><p><a href="https://x.com/kenn/status/2136854062058639428">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今はカオスな状況ですよねぇ Projects的なクラウド管理はMuseやDotsなどの最上流パーソナルエージェントとの関係性もあるし、どこが良い塩梅になるのか 自分もあれこれ実験してみてますが、まだ「これ」っていうパターンには落ち着いてないです</title>
+    <link>https://x.com/kenn/status/2136763366530318537</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2136763366530318537</guid>
+    <pubDate>Sat, 26 Dec 2026 09:57:40 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>今はカオスな状況ですよねぇ<br><br>Projects的なクラウド管理はMuseやDotsなどの最上流パーソナルエージェントとの関係性もあるし、どこが良い塩梅になるのか<br><br>自分もあれこれ実験してみてますが、まだ「これ」っていうパターンには落ち着いてないです</p><p><a href="https://x.com/kenn/status/2136763366530318537">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>この段階的な展開、いいね</title>
+    <link>https://x.com/kenn/status/2136750171333730346</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2136750171333730346</guid>
+    <pubDate>Sat, 26 Dec 2026 09:05:14 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>この段階的な展開、いいね</p><p><a href="https://x.com/kenn/status/2136750171333730346">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>2日連続でCodexリセットって、24時間以内に100%使い切れるか試されてるな… challenge accepted</title>
+    <link>https://x.com/kenn/status/2136674115021156754</link>
+    <guid isPermaLink="true">https://x.com/kenn/status/2136674115021156754</guid>
+    <pubDate>Sat, 26 Dec 2026 04:03:01 +0000</pubDate>
+    <dc:creator>@kenn</dc:creator>
+    <description><![CDATA[<p>2日連続でCodexリセットって、24時間以内に100%使い切れるか試されてるな…<br><br>challenge accepted</p><p><a href="https://x.com/kenn/status/2136674115021156754">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @tasklong: 週間リミットが今日なので、Opus5.6のモデリング力をふんだんに使って、作りかけてで何年も放置していた素材を使ってモデリングしてもらった。 元々フォトグラメトリ用に撮った素材じゃなかったのでフォトグラメトリだけでは全体を再構築できないんだけど、20…</title>
+    <link>https://x.com/tasklong/status/2136670270832427272</link>
+    <guid isPermaLink="true">https://x.com/tasklong/status/2136670270832427272</guid>
+    <pubDate>Sat, 26 Dec 2026 03:47:44 +0000</pubDate>
+    <dc:creator>@tasklong</dc:creator>
+    <description><![CDATA[<p>週間リミットが今日なので、Opus5.6のモデリング力をふんだんに使って、作りかけてで何年も放置していた素材を使ってモデリングしてもらった。<br>元々フォトグラメトリ用に撮った素材じゃなかったのでフォトグラメトリだけでは全体を再構築できないんだけど、20時間くらいかかって出てきたのがこれ。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136669060352106496/img/LipnbWD09Hu5IuaS.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/tasklong/status/2136670270832427272">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @seiiiiiiiiiiru: Perfect Audio Sync - 001 "test" -SUNO v6.1 -Nijijourney v8 -Claude Opus 5.6</title>
+    <link>https://x.com/seiiiiiiiiiiru/status/2136658280282042504</link>
+    <guid isPermaLink="true">https://x.com/seiiiiiiiiiiru/status/2136658280282042504</guid>
+    <pubDate>Sat, 26 Dec 2026 03:00:05 +0000</pubDate>
+    <dc:creator>@seiiiiiiiiiiru</dc:creator>
+    <description><![CDATA[<p>Perfect Audio Sync - 001 "test"<br><br>-SUNO v6.1<br>-Nijijourney v8<br>-Claude Opus 5.6</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136648801251381248/img/Cfb0YxWJmjJBYXX9.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/seiiiiiiiiiiru/status/2136658280282042504">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @heavenOSK: この副 View をアプリの横に表示する発想、補助アプリとして画期的だと思った</title>
+    <link>https://x.com/heavenOSK/status/2136502163488837983</link>
+    <guid isPermaLink="true">https://x.com/heavenOSK/status/2136502163488837983</guid>
+    <pubDate>Fri, 25 Dec 2026 16:39:44 +0000</pubDate>
+    <dc:creator>@heavenOSK</dc:creator>
+    <description><![CDATA[<p>この副 View をアプリの横に表示する発想、補助アプリとして画期的だと思った</p><p><a href="https://x.com/heavenOSK/status/2136502163488837983">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>CarbonとNeonの違いはですね 例えば計画に10個の矛盾点があるとして AstraやFableは5個見つけてくる NeonはAstraやFableに見つけられない5個のうち、ランダムに2つ見つけてくる（運次第ではもっと多い） Carbonは4つ見つけてくる、けどとても遅い…</title>
     <link>https://x.com/kenn/status/2136492119024099691</link>
@@ -46,6 +334,14 @@
     <pubDate>Fri, 25 Dec 2026 03:11:51 +0000</pubDate>
     <dc:creator>@kenn</dc:creator>
     <description><![CDATA[<p>画像生成とか動画生成って、大部分がLLMに食われる流れだよね？<br><br>PNG, JPEGがSVGに飲み込まれる的な</p><p><a href="https://x.com/kenn/status/2136298854148620657">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @yamazaki: 複数のAIを公式のGUIそのままにコンテキストを共有しつつ併用できるKanaryのDeck 各AIとの会話の引き継ぎを極限まで省力化でき、各AIのGUIの行き来がとても楽になった 会話のリレーが7日間使い放題になるので是非</title>
+    <link>https://x.com/yamazaki/status/2136127875694891221</link>
+    <guid isPermaLink="true">https://x.com/yamazaki/status/2136127875694891221</guid>
+    <pubDate>Thu, 24 Dec 2026 15:52:27 +0000</pubDate>
+    <dc:creator>@yamazaki</dc:creator>
+    <description><![CDATA[<p>複数のAIを公式のGUIそのままにコンテキストを共有しつつ併用できるKanaryのDeck<br><br>各AIとの会話の引き継ぎを極限まで省力化でき、各AIのGUIの行き来がとても楽になった<br><br>会話のリレーが7日間使い放題になるので是非</p><p><a href="https://kanary.to/signup?ref=SALX2K">kanary.to/signup?ref=SAL…</a></p><p><a href="https://x.com/yamazaki/status/2136127875694891221">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>ねぇ、マジなの？</title>
