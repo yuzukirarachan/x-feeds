@@ -5,8 +5,16 @@
   <link>https://x.com/gunta85</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/gunta85.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @gunta85 on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 12:46:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 10:04:59 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Obsession about taste backed up by data is the moat</title>
+    <link>https://x.com/gunta85/status/2137973132053065826</link>
+    <guid isPermaLink="true">https://x.com/gunta85/status/2137973132053065826</guid>
+    <pubDate>Tue, 29 Dec 2026 18:04:50 +0000</pubDate>
+    <dc:creator>@gunta85</dc:creator>
+    <description><![CDATA[<p>Obsession about taste backed up by data is the moat</p><p>訳: データに裏打ちされた味へのこだわりこそが参入障壁だ</p><p><a href="https://x.com/gunta85/status/2137973132053065826">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>形式証明言語エンジニアのポジションない会社が多いので、 大量に退職者が出始めている模様</title>
     <link>https://x.com/gunta85/status/2132060777553264654</link>
@@ -157,7 +165,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2118654675969024351</guid>
     <pubDate>Fri, 06 Nov 2026 10:40:12 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>I approve this</p><p><a href="https://x.com/gunta85/status/2118654675969024351">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>I approve this</p><p>訳: これを承認します</p><p><a href="https://x.com/gunta85/status/2118654675969024351">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>まさかの展開 Tiboさん愛されてますね</title>
@@ -181,7 +189,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2118029584457453623</guid>
     <pubDate>Wed, 04 Nov 2026 17:16:18 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>The InstallTrust Score paper:<br>Universal Trust Metrics for Software Installation</p><p><a href="https://github.com/code-agents/installtrust/blob/main/installtrust-paper.pdf">github.com/code-agents/in…</a></p><p><a href="https://x.com/gunta85/status/2118029584457453623">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>The InstallTrust Score paper:<br>Universal Trust Metrics for Software Installation</p><p>訳: InstallTrust Score 論文：<br>ソフトウェアインストールのためのユニバーサル信頼メトリクス<br>https://t.co/Z7B2a2OrSX</p><p><a href="https://github.com/code-agents/installtrust/blob/main/installtrust-paper.pdf">github.com/code-agents/in…</a></p><p><a href="https://x.com/gunta85/status/2118029584457453623">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Max, Homebrew is the best argument against this post. Last year I wrote a paper scoring 100 install methods. On macOS: Homebrew Core: 89/10…</title>
@@ -189,7 +197,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2118029362725564582</guid>
     <pubDate>Wed, 04 Nov 2026 17:15:25 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>Max, Homebrew is the best argument against this post.<br><br>Last year I wrote a paper scoring 100 install methods. On macOS:<br><br>Homebrew Core: 89/100<br>Homebrew Cask: 84/100<br>A developer's own curl | sh: 43/100<br>A third-party curl | sh: 18/100<br><br>That's a 46 to 71 point gap on the same Mac.</p><p><a href="https://x.com/gunta85/status/2118029362725564582">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Max, Homebrew is the best argument against this post.<br><br>Last year I wrote a paper scoring 100 install methods. On macOS:<br><br>Homebrew Core: 89/100<br>Homebrew Cask: 84/100<br>A developer's own curl | sh: 43/100<br>A third-party curl | sh: 18/100<br><br>That's a 46 to 71 point gap on the same Mac.</p><p>訳: Max、Homebrewはこの投稿に対する最良の反論だ。<br><br>昨年、私は100点満点でインストール方法を評価した論文を書いた。macOSでは：<br><br>Homebrew Core: 89/100<br>Homebrew Cask: 84/100<br>開発者自身のcurl | sh: 43/100<br>サードパーティのcurl | sh: 18/100<br><br>同じMacで46から71ポイントの差が出ている。curlの一行コマンドに怯える人々は、この差に反応しているのだ。たとえそれを説明できなくても。<br><br>信頼の問題に帰着するという君の指摘は正しいし、適切なパッケージマネージャーが欲しいというのも正しい。僕らが異なるのは、信頼がベンダーに対するイエス/ノーの質問ではないと僕が思う点だと思う。curl | shを実行するとき、君はベンダー、そのドメイン、DNS、CDN、そしてインストール当日にそのGitHubトークンを持っている誰かを信頼している。君が受け取ったものを検証できないし、他のみんなが同じファイルを受け取ったかどうかも分からないし、誰もそれを撤回できないし、何が実行されたかを記録するものもない。<br><br>僕が書いた論文は6つの項目を評価している。完全性とレビュー/CIがそれぞれ25点、来歴と最小特権がそれぞれ15点、更新衛生と配布衛生がそれぞれ10点。curl | shはレビューで25点中0点、完全性で25点中1から8点だ。<br><br>君は言ったね。少なくともスクリプトを実行する前に調べられる、と。<br><br>ブラウザが表示するファイルとcurlがダウンロードするファイルは異なる可能性がある。サーバーはUser-Agentを見て、好きなものを送れる。<br><br>| shを使うとサーバーはもっとできる。シェルはスクリプトをまだダウンロード中にも実行するので、サーバーはタイミングから出力がシェルに入っていることを知り、異なるペイロードを送れる。https://t.co/nrPnlaKH9C は10年前にこれの動作デモを公開した。curlでスクリプトをまずターミナルに保存して読み、それからshにパイプする慎重なバージョンすら突破するよ。なぜならサーバーはその2つのリクエストを区別できるから。<br><br>接続が途中で切れたら、shは受け取った半分を実行する。<br><br>君が読んだ正確なスクリプトを実行するには、それをファイルに保存して読み、そのファイルを実行しなければならない。それならもう一行コマンドじゃないし、ハッシュチェックを追加したらパッケージを作ったことになる。ほとんどの人はそもそもスクリプトを読まないよ。一行コマンドが存在する理由がそのステップをスキップすることだから。<br><br>君は言ったね。.pkgも任意のスクリプトを実行できる、と。<br><br>もちろんできる。違いは、pkgが固定ファイルだということ。開発者はDeveloper IDで署名し、Appleが公証し、Gatekeeperが実行前に両方をチェックする。Suspicious Packageはインストーラーが実行するのと同じバイトを表示し、Appleはpkgがマルウェアだった場合に署名を撤回できる。<br><br>curl | shは君が入力を押した瞬間にサーバーが送るものを何でも実行する。HTTPSは正しいドメインに到達したことを教えてくれるが、誰かがそのドメインに侵入したかどうかは何も教えてくれない。これらのスクリプトの多くは途中でsudoを呼び出すので、誰も読まないスクリプトがroot権限を得る。<br><br>君は言ったね。MitMはどんなダウンロードでもリスクだ、と。<br><br>署名チェックは、誰かがトランジット中やミラー上でファイルを変更したら失敗する。それが署名が存在する理由だ。<br><br>君は言ったね。一度インストールされたら何でも任意のコードを実行できる、と。<br><br>インストール後ならそうだ。でもインストールステップが、君が他のみんなと同じファイルを得たかどうか、そしてそうでなかった場合に誰かが気づくかどうかを決める。<br><br>curl | shサーバーは、ある会社のIPレンジに一晩だけマルウェアを送り、他のみんな（チェックする研究者を含む）にはクリーンなスクリプトを送れる。公証されたpkgはAppleがファイルに持つハッシュの1つのビルドだ。Sigstoreのような透明性ログ経由で署名されたリリースはすべてのバージョンの公開記録を残すので、一過性の悪意あるビルドはそこに現れる。サプライチェーンセキュリティの大部分は、誰かが気づかれずに異なるコードを送れるかどうかについてだ。<br><br>調べる議論は、人間がスクリプトを読むことを前提としている。2026年には多くのインストールコマンドがREADMEからコピーしたものをコーディングエージェントが実行し、人間の唯一のチェックはプロンプトの承認だ。そのセットアップでは誰もスクリプトを読まないので、インストール方法自体が安全でなければならない。<br><br>HomebrewもGitHubリリースで署名され公証されたHomebrew.pkgを配布している。現在のメンテナーはcurlについて文句を言う人々が求めたものをすでに作っている。<br><br>CLIを配布してより良いスコアが欲しいなら：<br><br>- Homebrew tap、apt、winget、またはnixのようなパッケージマネージャに入れる。チェックサムとピン留めバージョンを追加作業なしで得られる。<br>- リリースに署名する。macOSではDeveloper IDプラス公証、他のプラットフォームではcosignやminisign。<br>- curlコマンドをまだ提供するなら、バージョンをピン留め、スクリプト内でハッシュか署名をチェック、ダウンロードが途切れても何も実行されないようスクリプトをmain()関数でラップ、ユーザーのホームディレクトリにインストール、sudoを使う前に尋ねる。<br>- ダウンロードの検証方法をドキュメント化する。ほとんどのユーザーはスキップするが、ツールを監査する人は使う。<br><br>一行コマンドに謝罪する必要はない。あれで多くの人が初めてターミナルを開いたし、2009年にはGatekeeper、公証、Sigstoreはまだ存在しなかった。今は存在するし、デフォルトのインストールコマンドはそれらを使うべきだ。<br><br>論文はリプライにある。君の考えを聞かせてほしい。</p><p><a href="https://x.com/gunta85/status/2118029362725564582">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>デザインで妥協する店は、味でも妥協してる説 スロップデザインはスロップビジネスの自己紹介 よって「スロップ離れ」がはじまる</title>
@@ -221,7 +229,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2117680843972051397</guid>
     <pubDate>Tue, 03 Nov 2026 18:10:32 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>Interesting pivot of licenses</p><p><a href="https://x.com/gunta85/status/2117680843972051397">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Interesting pivot of licenses</p><p>訳: ライセンスの興味深いピボット</p><p><a href="https://x.com/gunta85/status/2117680843972051397">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>Steve Aoki creating video editing AI models was not on my bingo card</title>
@@ -229,7 +237,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2117680025348792509</guid>
     <pubDate>Tue, 03 Nov 2026 18:07:17 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>Steve Aoki creating video editing AI models was not on my bingo card</p><p><a href="https://x.com/gunta85/status/2117680025348792509">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>Steve Aoki creating video editing AI models was not on my bingo card</p><p>訳: スティーヴ・アオキがビデオ編集AIモデルを作るとは、私のビンゴカードには載ってなかったわ</p><p><a href="https://x.com/gunta85/status/2117680025348792509">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>今日、防災庁の緊急要請が出ましたね。 自分も最近、水とソーラーパネルとポータブル電源は一通り揃えました。電気はまあ、これでなんとかなるかなと。 ただ、3.11の時って電気より先に携帯の電波がダメになったじゃないですか。基地局が落ちたら、電気があってもネットは使えない。</title>
@@ -253,7 +261,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2116550878018838579</guid>
     <pubDate>Sat, 31 Oct 2026 15:20:27 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>New profession: Agent Lead</p><p><a href="https://x.com/gunta85/status/2116550878018838579">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>New profession: Agent Lead</p><p>訳: 新しい職業：エージェントリード</p><p><a href="https://x.com/gunta85/status/2116550878018838579">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>間違いない。元ホストの人はEffectsについての本を書いているのに、Effectsを使ったIaCのAlchemy v2を使ったことがないだろうから、こういう発信をしているだろうけど、原理的に考えたらIaCの方が良い。</title>
@@ -285,7 +293,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2116514911216189522</guid>
     <pubDate>Sat, 31 Oct 2026 12:57:32 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>This is interesting</p><p><a href="https://x.com/gunta85/status/2116514911216189522">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>This is interesting</p><p>訳: これは面白い</p><p><a href="https://x.com/gunta85/status/2116514911216189522">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>This is a crazy wild story.</title>
@@ -293,7 +301,7 @@
     <guid isPermaLink="true">https://x.com/gunta85/status/2115726078656631148</guid>
     <pubDate>Thu, 29 Oct 2026 08:43:00 +0000</pubDate>
     <dc:creator>@gunta85</dc:creator>
-    <description><![CDATA[<p>This is a crazy wild story.</p><p><a href="https://x.com/gunta85/status/2115726078656631148">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>This is a crazy wild story.</p><p>訳: これはクレイジーでワイルドな話だ。</p><p><a href="https://x.com/gunta85/status/2115726078656631148">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @mattpocockuk: There is an absolutely WILD story in this @GergelyOrosz podcast episode 1. An unnamed CTO of a cash-flow-negative company…</title>
@@ -301,7 +309,7 @@
     <guid isPermaLink="true">https://x.com/mattpocockuk/status/2115711568524554277</guid>
     <pubDate>Thu, 29 Oct 2026 07:45:20 +0000</pubDate>
     <dc:creator>@mattpocockuk</dc:creator>
-    <description><![CDATA[<p>There is an absolutely WILD story in this @GergelyOrosz podcast episode<br><br>1. An unnamed CTO of a cash-flow-negative company was debating doing layoffs. AI <br>2. He says "I don't want to hurt morale like that, I won't do it"<br>3. A few months later, he says to @GergelyOrosz that he's</p><p><a href="https://x.com/mattpocockuk/status/2115711568524554277">Xで見る</a></p>]]></description>
+    <description><![CDATA[<p>There is an absolutely WILD story in this @GergelyOrosz podcast episode<br><br>1. An unnamed CTO of a cash-flow-negative company was debating doing layoffs. AI <br>2. He says "I don't want to hurt morale like that, I won't do it"<br>3. A few months later, he says to @GergelyOrosz that he's</p><p>訳: この@GergelyOroszのポッドキャストエピソードには、めちゃくちゃぶっ飛んだ話があります<br><br>1. キャッシュフローがマイナスの会社の名前のないCTOが、レイオフをすべきかどうか悩んでいました。AI <br>2. 彼は「そんなふうに士気を下げるのは嫌だ、やりたくないよ」と言いました<br>3. 数ヶ月後、彼は@GergelyOroszに「キャッシュフローがプラスになったよ」と話します。え、何？ どうやって？<br>4. その会社は、ビジネスに不可欠なコンポーネントをライセンス会社からライセンスしていました。<br>5. ある日、開発者が「エージェントに自分たちで作らせたらどうなるかな？」と考えます<br>6. エージェントがあまりにうまくやってくれて、ライセンスしていたコンポーネントより優れた、より速いバージョンを生み出しました。<br>7. 彼らはオープンソース化するか議論し、ライセンス会社に相談します<br>8. ライセンス会社はパニックになり、「これをオープンソースにしないでくれたらお金を払うよ」と言います<br>9. さらに「再ライセンスできるように追加でお金を払うよ」とも言います<br>10. こうして大きな支出が、定期的なボーナス収入に変わりました。すべては開発者が正しい質問をしたおかげです。<br><br>インディビジュアル・コントリビューターはこれまでになく強力です。もっと大きなことを考えましょう。<br><br>https://t.co/WtjWdFKyHf</p><p><a href="https://x.com/mattpocockuk/status/2115711568524554277">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>「MacBook PROLED XDRと私、どっちが大事なの？！」</title>
