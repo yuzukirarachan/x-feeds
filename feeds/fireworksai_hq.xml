@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @FireworksAI_HQ</title>
+  <link>https://x.com/FireworksAI_HQ</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/fireworksai_hq.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @FireworksAI_HQ on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 01 Jan 2027 22:35:49 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>2027: A new meaning to Free Cache 💴</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138748814098128960</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138748814098128960</guid>
+    <pubDate>Thu, 31 Dec 2026 21:27:07 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>2027: A new meaning to Free Cache 💴</p><p>訳: 2027年：キャッシュフリーに新たな意味が生まれる 💴</p><p><a href="https://x.com/FireworksAI_HQ/status/2138748814098128960">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>It works. Straiker post-trained a 27B open model and cut policy oversteps from 54% to 8% — below GPT-6.2 Sol’s 14%. Bring your data and you…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138726601861005525</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138726601861005525</guid>
+    <pubDate>Thu, 31 Dec 2026 19:58:52 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>It works. Straiker post-trained a 27B open model and cut policy oversteps from 54% to 8% — below GPT-6.2 Sol’s 14%.<br><br>Bring your data and your playbook.<br><br>Read more on technique: <br><br>Get training recipes:</p><p>訳: 効果がある。Straikerは27Bのオープンモデルにポストトレーニングを施し、ポリシー違反を54%から8%に削減した。GPT-6.2 Solの14%を下回る。<br><br>自分のデータとプレイブックを持ってきて。<br><br>手法の詳細はこちら：https://t.co/YKj6qtCuA8<br><br>トレーニングのレシピはこちら：https://t.co/KEtxpiRXAx</p><p><a href="https://bit.ly/newyearsinkling">bit.ly/newyearsinkling</a></p><p><a href="https://x.com/FireworksAI_HQ/status/2138726601861005525">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>3… 2… 1 week left to train Inkling 2 Small and GLM-5.3-Flash for free on Fireworks. Train for free --&amp;gt; Why small open models? They alrea…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138726597687714263</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138726597687714263</guid>
+    <pubDate>Thu, 31 Dec 2026 19:58:51 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>3… 2… 1 week left to train Inkling 2 Small and GLM-5.3-Flash for free on Fireworks.<br><br>Train for free --&amp;gt; <br><br>Why small open models? They already lead on some real work, and post-training pushes them past frontier models  🧵</p><p>訳: 3… 2… 1 週間で、FireworksでInkling 2 SmallとGLM-5.3-Flashを無料で学習できます。<br><br>無料で学習する --&amp;gt; https://t.co/B5eFe0MrGO<br><br>なぜ小型のオープンモデルなのか？ すでに一部の実務タスクで最先端を走っており、事後学習によってフロンティアモデルを上回る性能にまで押し上げられます  🧵</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138725026375577600/img/OrAC1z-Ca7iICGoo.jpg" alt=""></p><p>[動画]</p><p><a href="https://bit.ly/inklingfireworks">bit.ly/inklingfirewor…</a></p><p><a href="https://x.com/FireworksAI_HQ/status/2138726597687714263">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>How post-training closes the gap: - Run the model on your real tasks and find where it slips (a misapplied rule, a missed exception, an unc…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138726600351064114</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138726600351064114</guid>
+    <pubDate>Thu, 31 Dec 2026 19:58:51 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>How post-training closes the gap:<br><br>- Run the model on your real tasks and find where it slips (a misapplied rule, a missed exception, an unchecked claim).<br><br>- Turn each failure pattern into a training target.<br><br>- Show it how the right decision changes with context, and reward</p><p>訳: ポストトレーニングでギャップを埋める方法：<br><br>- 実際のタスクでモデルを動かし、どこでつまずくかを見つける（ルールの誤適用、例外の見落とし、検証されていない主張）。<br><br>- それぞれの失敗パターンをトレーニングの目標に変える。<br><br>- 正しい判断が文脈によってどう変わるかを示し、ポリシーに沿って最後までやり遂げることを報酬で促す。<br><br>- 学習に使っていないタスクで検証し、そうしたミスを減らしつつ、それ以外の性能は維持する。</p><p><a href="https://x.com/FireworksAI_HQ/status/2138726600351064114">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>NEW: Meta Muse Spark Open, now Ultra-fast. 600–800 TPS. Our fastest US model yet. Fast enough to count down to the new year in 8.25 vs. 181…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138444219870232804</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138444219870232804</guid>
+    <pubDate>Thu, 31 Dec 2026 01:16:47 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>NEW: Meta Muse Spark Open, now Ultra-fast. <br><br>600–800 TPS. Our fastest US model yet.<br><br>Fast enough to count down to the new year in 8.25 vs. 181.90 seconds on Claude Opus 5.6. 🎆<br><br>Try in Nexus → <br>Try via our API → <br><br>Happy building</p><p>訳: 新登場：Meta Muse Spark Open、さらに超高速に。<br><br>600〜800 TPS。米国発のモデルとして、これまでで最速です。<br><br>Claude Opus 5.6の181.90秒に対し、8.25秒で新年のカウントダウンを数えられるほどの速さ。🎆<br><br>Nexusで試す → https://t.co/dU8fAIMtnV<br>APIで試す → https://t.co/cOHShU5XOj<br><br>@AIatMeta と一緒に、開発を楽しんでください！</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138443141636317184/img/wZGccdJYkWy9ym9x.jpg" alt=""></p><p>[動画]</p><p><a href="https://nexus.fireworks.ai">nexus.fireworks.ai</a></p><p><a href="https://x.com/FireworksAI_HQ/status/2138444219870232804">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kimi K3.2 Flash from @Kimi_Moonshot is live on Fireworks 🔥 ZDR certified. Up to 270 TPS. Available in Nexus. Ultra-fast coming soon. About …</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138348133604307220</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138348133604307220</guid>
+    <pubDate>Wed, 30 Dec 2026 18:54:58 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>Kimi K3.2 Flash from @Kimi_Moonshot is live on Fireworks 🔥<br><br>ZDR certified. Up to 270 TPS. Available in Nexus. Ultra-fast coming soon.<br><br>About 1/8 the size of the 2.8T Kimi K3.1 Pro, yet on 4 of 9 benchmarks we ran, no model scored higher for less.<br><br>Highlights:<br><br>- #1 of 29 on LAB:</p><p>訳: @Kimi_Moonshot の Kimi K3.2 Flash が Fireworks で利用可能に 🔥<br><br>ZDR 認証取得済み。最大 270 TPS。Nexus で利用可能。超高速版も近日登場。<br><br>2.8T の Kimi K3.1 Pro の約 1/8 のサイズでありながら、実施した 9 つのベンチマークのうち 4 つで、これより少ないコストでより高いスコアを記録したモデルはありませんでした。<br><br>ハイライト：<br><br>- LAB: Contracts で 29 モデル中第 1 位<br>- τ³-Banking で 34 モデル中第 2 位<br>- 9 つのベンチマークのうち 7 つでトップ 7 入り<br><br>試してみてください：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138341400806834176/img/QR2mrZ_fIo5dmZmd.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/FireworksAI_HQ/status/2138348133604307220">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @227Terry: 15 post-training techniques worth knowing if you want to: - Beat frontier models on domain-specific tasks. - Get similar qual…</title>
+    <link>https://x.com/227Terry/status/2138066444193845516</link>
+    <guid isPermaLink="true">https://x.com/227Terry/status/2138066444193845516</guid>
+    <pubDate>Wed, 30 Dec 2026 00:15:38 +0000</pubDate>
+    <dc:creator>@227Terry</dc:creator>
+    <description><![CDATA[<p>15 post-training techniques worth knowing if you want to:<br><br>- Beat frontier models on domain-specific tasks.<br>- Get similar quality at fraction of the cost and latency.<br>- Demonstrate value of your data and RL envs.</p><p>訳: 次のようなことを実現したいなら、知っておく価値のある15の学習後処理テクニック：<br><br>- 特定の専門分野のタスクで最先端モデルを上回る。<br>- コストとレイテンシを大幅に抑えながら、同等の品質を得る。<br>- 自分のデータの価値とRL環境の価値を実証する。</p><p><img src="https://pbs.twimg.com/media/HavvqHUaQAANxyK.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqHVboAA69Q0.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqHSbAAARKut.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqIIa0AAj5Vn.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqIEbAAAXuVe.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqHSbUAErxxZ.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqHZaQAAxVQD.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HavvqHka0AAJ8j4.jpg" alt=""></p><p><a href="https://x.com/227Terry/status/2138066444193845516">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Reminder: There is no single best model.</title>
+    <link>https://x.com/FireworksAI_HQ/status/2138027991481668039</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2138027991481668039</guid>
+    <pubDate>Tue, 29 Dec 2026 21:42:50 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>Reminder: There is no single best model.</p><p>訳: リマインダー：唯一のベストモデルというものは存在しません。</p><p><a href="https://x.com/FireworksAI_HQ/status/2138027991481668039">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Trust is easy to claim and hard to prove. We're committed to continuous outside-in red teaming on our systems and quarterly ZDR audits with…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2137629579791802707</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2137629579791802707</guid>
+    <pubDate>Mon, 28 Dec 2026 19:19:41 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>Trust is easy to claim and hard to prove.<br><br>We're committed to continuous outside-in red teaming on our systems and quarterly ZDR audits with @ArmadinSecurity.</p><p>訳: 信頼は口にするのは簡単でも、証明するのは難しい。<br><br>私たちは、外部の視点から継続的にシステムへのレッドチーミングを実施し、@ArmadinSecurityと四半期ごとにZDR監査を行うことに取り組んでいます。</p><p><a href="https://x.com/FireworksAI_HQ/status/2137629579791802707">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @lqiao: Continuous Red Teaming, Fireworks x Armadin Continuous red teaming and independent verification is the only standard that counts…</title>
+    <link>https://x.com/lqiao/status/2137622752240837034</link>
+    <guid isPermaLink="true">https://x.com/lqiao/status/2137622752240837034</guid>
+    <pubDate>Mon, 28 Dec 2026 18:52:33 +0000</pubDate>
+    <dc:creator>@lqiao</dc:creator>
+    <description><![CDATA[<p>Continuous Red Teaming, Fireworks x Armadin<br><br>Continuous red teaming and independent verification is the only standard that counts. Beyond our daily in-house red teaming swarm, we bring in outside experts to stress-test us hard.<br><br>Excited to share that @FireworksAI_HQ  has</p><p>訳: 継続的なレッドチーミング、Fireworks x Armadin<br><br>継続的なレッドチーミングと独立した検証こそが、唯一信頼に足る基準です。社内で毎日実施している大規模なレッドチーミングに加え、外部の専門家を招き、徹底的に負荷をかけて検証しています。<br><br>@FireworksAI_HQ が @ArmadinSecurity と提携したことをお知らせできることをうれしく思います。Kevin Mandia と彼のチームは、AIネイティブのサイバーセキュリティアプリケーションの中でも、特に優れたものを開発しました。<br><br>当社のインフラは、Armadin Hyperattack によって継続的にテストされます。これは、連携するAIエージェントの群れを展開し、組織の稼働中の本番環境を外部から内部へと負荷をかけて検証する、自律型のAI駆動型攻撃的セキュリティサービスです。数千のAIエージェントを並列に連携させ、脆弱性を発見し、悪用可能な攻撃経路を検証します。Armadin はこれに加え、四半期ごとにZDR監査も実施します。<br><br>お客様のデータ、トラフィック、モデルを保護すると約束するとき、私たちは継続的な独立検証によって、その約束を裏づけています。</p><p><img src="https://pbs.twimg.com/media/HapUNlZbkAAXttJ.jpg" alt=""></p><p><a href="https://x.com/lqiao/status/2137622752240837034">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>On Fireworks, serving a LoRA fine-tune costs the same per token as serving its base model. You can keep multiple adapters loaded simultaneo…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2137604677290389663</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2137604677290389663</guid>
+    <pubDate>Mon, 28 Dec 2026 17:40:44 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>On Fireworks, serving a LoRA fine-tune costs the same per token as serving its base model.<br><br>You can keep multiple adapters loaded simultaneously, each with its own private model ID, without provisioning dedicated GPUs or paying for idle capacity.<br><br>Praetorian used Specialized</p><p><img src="https://pbs.twimg.com/media/HapMDCcbwAAhbPw.jpg" alt=""></p><p><a href="https://x.com/FireworksAI_HQ/status/2137604677290389663">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Let's keep the holiday cheer going.</title>
+    <link>https://x.com/FireworksAI_HQ/status/2137340198199721999</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2137340198199721999</guid>
+    <pubDate>Mon, 28 Dec 2026 00:09:47 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>Let's keep the holiday cheer going.</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HalbitjbMAA03zT.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/FireworksAI_HQ/status/2137340198199721999">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Friends don't let friends reason at &amp;lt;1,200 TPS.</title>
+    <link>https://x.com/FireworksAI_HQ/status/2136869402855571461</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2136869402855571461</guid>
+    <pubDate>Sat, 26 Dec 2026 16:59:01 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>Friends don't let friends reason at &amp;lt;1,200 TPS.</p><p><a href="https://x.com/FireworksAI_HQ/status/2136869402855571461">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Unwrap free training on GLM-5.3-Flash and Inkling 2 Small. What will you build?</title>
+    <link>https://x.com/FireworksAI_HQ/status/2136589197133902079</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2136589197133902079</guid>
+    <pubDate>Fri, 25 Dec 2026 22:25:35 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>Unwrap free training on GLM-5.3-Flash and Inkling 2 Small.<br><br>What will you build?</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaawdIUaUAAQN9i.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/FireworksAI_HQ/status/2136589197133902079">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @lqiao: The next unlock of 100x inference efficiency isn't computing faster. It's crafting what not to compute.</title>
+    <link>https://x.com/lqiao/status/2136228909528265073</link>
+    <guid isPermaLink="true">https://x.com/lqiao/status/2136228909528265073</guid>
+    <pubDate>Thu, 24 Dec 2026 22:33:55 +0000</pubDate>
+    <dc:creator>@lqiao</dc:creator>
+    <description><![CDATA[<p>The next unlock of 100x inference efficiency isn't computing faster. It's crafting what not to compute.</p><p><a href="https://x.com/lqiao/status/2136228909528265073">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nicolechirps: A support call comes in. Billing or tech support? Should your AI agent bring in a human? Zoom tested models on 2.9K decis…</title>
+    <link>https://x.com/nicolechirps/status/2136184249871151186</link>
+    <guid isPermaLink="true">https://x.com/nicolechirps/status/2136184249871151186</guid>
+    <pubDate>Thu, 24 Dec 2026 19:36:28 +0000</pubDate>
+    <dc:creator>@nicolechirps</dc:creator>
+    <description><![CDATA[<p>A support call comes in. Billing or tech support? Should your AI agent bring in a human? Zoom tested models on 2.9K decisions like these.<br><br>On two thirds, every model gave the same answer.<br><br>On the 818 hard ones, Zoom’s own two decision models ranked #1 and #2 of 36, per the</p><p><a href="https://x.com/nicolechirps/status/2136184249871151186">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @8090HQ: It was great to work with @FireworksAI_HQ on this and support the open model ecosystem!</title>
+    <link>https://x.com/8090HQ/status/2135893071363702957</link>
+    <guid isPermaLink="true">https://x.com/8090HQ/status/2135893071363702957</guid>
+    <pubDate>Thu, 24 Dec 2026 00:19:25 +0000</pubDate>
+    <dc:creator>@8090HQ</dc:creator>
+    <description><![CDATA[<p>It was great to work with @FireworksAI_HQ on this and support the open model ecosystem!</p><p><a href="https://x.com/8090HQ/status/2135893071363702957">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/FireworksAI_HQ/status/2135873364392824928</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2135873364392824928</guid>
+    <pubDate>Wed, 23 Dec 2026 23:01:07 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/FireworksAI_HQ/status/2135873364392824928">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>No single model wins everywhere. Across 12 benchmarks on our Specialized Intelligence Index, 10 different models took first place, and 4 of…</title>
+    <link>https://x.com/FireworksAI_HQ/status/2135865604922102211</link>
+    <guid isPermaLink="true">https://x.com/FireworksAI_HQ/status/2135865604922102211</guid>
+    <pubDate>Wed, 23 Dec 2026 22:30:17 +0000</pubDate>
+    <dc:creator>@FireworksAI_HQ</dc:creator>
+    <description><![CDATA[<p>No single model wins everywhere. Across 12 benchmarks on our Specialized Intelligence Index, 10 different models took first place, and 4 of them are open models.</p><p><a href="https://x.com/FireworksAI_HQ/status/2135865604922102211">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @dzhulgakov: The scariest privacy bug in LLM inference? Your prompt leaking into someone else’s answer. It’s happened before in the indu…</title>
+    <link>https://x.com/dzhulgakov/status/2135800262979948821</link>
+    <guid isPermaLink="true">https://x.com/dzhulgakov/status/2135800262979948821</guid>
+    <pubDate>Wed, 23 Dec 2026 18:10:38 +0000</pubDate>
+    <dc:creator>@dzhulgakov</dc:creator>
+    <description><![CDATA[<p>The scariest privacy bug in LLM inference? Your prompt leaking into someone else’s answer.<br><br>It’s happened before in the industry. And the culprit can be a subtle race condition in the KV cache that’s nearly impossible to reproduce in testing.<br><br>At @FireworksAI_HQ, we built an</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HaPhSOdbsAAUOOR.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/dzhulgakov/status/2135800262979948821">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

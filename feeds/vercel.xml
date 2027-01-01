@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @vercel</title>
+  <link>https://x.com/vercel</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/vercel.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @vercel on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 01 Jan 2027 22:35:44 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Today the NSA updated post-quantum guidance to accelerate the move off P-256, Ed25519, and old DH/DSA. Vercel already meets the standard: •…</title>
+    <link>https://x.com/vercel/status/2138453428569362532</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2138453428569362532</guid>
+    <pubDate>Thu, 31 Dec 2026 01:53:22 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Today the NSA updated post-quantum guidance to accelerate the move off P-256, Ed25519, and old DH/DSA.<br><br>Vercel already meets the standard:<br>• TLS 1.3 inbound: X25519MLKEM768<br>• ECDSA P-384 managed TLS certs<br>• OIDC moving to ML-DSA<br>• Hybrid PQC egress</p><p>訳: 本日、NSAは量子耐性移行を加速するため、ポスト量子暗号に関するガイダンスを更新しました。<br><br>Vercelはすでにこの基準を満たしています：<br>• 受信TLS 1.3：X25519MLKEM768<br>• ECDSA P-384のマネージドTLS証明書<br>• OIDCをML-DSAへ移行中<br>• ハイブリッドPQCによる送信通信<br><br>https://t.co/vSY6oTKXE0</p><p><a href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography">vercel.com/blog/vercels-r…</a></p><p><a href="https://x.com/vercel/status/2138453428569362532">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Vercel is supporting four people who started early, broke records, and still ship everyday.</title>
+    <link>https://x.com/vercel/status/2135097362888446189</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2135097362888446189</guid>
+    <pubDate>Mon, 21 Dec 2026 19:37:34 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Vercel is supporting four people who started early, broke records, and still ship everyday.</p><p>訳: Vercelは、いち早く取り組み、記録を塗り替え、今も毎日プロダクトを届けている4人を支援しています。<br><br>https://t.co/D5jjG3S4Vs</p><p><img src="https://pbs.twimg.com/media/HaFju0XXwAEMZJJ.png" alt=""></p><p><a href="https://vercel.com/extraordinary">vercel.com/extraordinary</a></p><p><a href="https://x.com/vercel/status/2135097362888446189">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Audited ZDR is now live on AI Gateway. This new tier lets you route requests only to providers with a published third-party audit of their …</title>
+    <link>https://x.com/vercel/status/2133634668465418525</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2133634668465418525</guid>
+    <pubDate>Thu, 17 Dec 2026 18:45:20 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Audited ZDR is now live on AI Gateway.<br><br>This new tier lets you route requests only to providers with a published third-party audit of their zero data retention practices.</p><p>訳: AI Gatewayで、監査済みZDRが利用可能になりました。<br><br>この新しいティアでは、ゼロデータ保持の運用について第三者監査の結果を公表しているプロバイダーにのみ、リクエストをルーティングできます。<br><br>https://t.co/Qexe0RsEYM</p><p><a href="https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway">vercel.com/changelog/audi…</a></p><p><a href="https://x.com/vercel/status/2133634668465418525">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Agent Plugins 1.1 lets you write portable hooks. Bundle them with skills and MCP configs to run checks, add context, and automate steps. Bu…</title>
+    <link>https://x.com/vercel/status/2133313310997033451</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2133313310997033451</guid>
+    <pubDate>Wed, 16 Dec 2026 21:28:23 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Agent Plugins 1.1 lets you write portable hooks. Bundle them with skills and MCP configs to run checks, add context, and automate steps.<br><br>Built with @awsdevelopers, @github, @openaidevs, @SpaceXSI, and our newest member @GoogleDeepMind.</p><p>訳: Agent Plugins 1.1では、移植性の高いフックを作成できます。スキルやMCP設定とまとめてパッケージ化し、チェックの実行、コンテキストの追加、手順の自動化を行えます。<br><br>@awsdevelopers、@github、@openaidevs、@SpaceXSI、そして新たに加わった@GoogleDeepMindと共同で開発しました。<br><br>https://t.co/mPOt2007yv</p><p><a href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents">vercel.com/changelog/agen…</a></p><p><a href="https://x.com/vercel/status/2133313310997033451">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A two-second stall in our build traces led us to a regression in the Linux kernel, so we patched it and sent the fix upstream. Builds now i…</title>
+    <link>https://x.com/vercel/status/2133257419845431649</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2133257419845431649</guid>
+    <pubDate>Wed, 16 Dec 2026 17:46:17 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>A two-second stall in our build traces led us to a regression in the Linux kernel, so we patched it and sent the fix upstream.<br><br>Builds now initialize 2.3s faster on average and 14s faster at P99.</p><p>訳: ビルドのトレースで2秒の停滞を発見し、Linuxカーネルのリグレッションだと突き止めたので、パッチを当てて上流に修正を送りました。<br><br>ビルドの初期化は、平均で2.3秒、P99で14秒速くなりました。<br><br>https://t.co/Dr66p7PwOY</p><p><a href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization">vercel.com/blog/patching-…</a></p><p><a href="https://x.com/vercel/status/2133257419845431649">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Next year is looking stacked.</title>
+    <link>https://x.com/vercel/status/2132600107203789116</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2132600107203789116</guid>
+    <pubDate>Mon, 14 Dec 2026 22:14:22 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Next year is looking stacked.</p><p>訳: 来年は充実しそうだ。<br><br>https://t.co/QLkcA9ZJa7</p><p><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132600076316925952/pu/img/JCGazwa2RB8wVbaW.jpg" alt=""></p><p>[動画]</p><p><a href="https://vercel.com/ship">vercel.com/ship</a></p><p><a href="https://x.com/vercel/status/2132600107203789116">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Inside BFCM 2026</title>
+    <link>https://x.com/vercel/status/2131069959795364136</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2131069959795364136</guid>
+    <pubDate>Thu, 10 Dec 2026 16:54:06 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Inside BFCM 2026</p><p>訳: BFCM 2026の内側 https://t.co/kO8b160cy6</p><p><a href="https://x.com/vercel/status/2131069959795364136">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The 2026 State of Production AI is live. • Anthropic's spend-share lead fell 51% • Open-weight token share grew to 62% • US hosts get 96% o…</title>
+    <link>https://x.com/vercel/status/2130724192014459174</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2130724192014459174</guid>
+    <pubDate>Wed, 09 Dec 2026 18:00:08 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>The 2026 State of Production AI is live.<br><br>• Anthropic's spend-share lead fell 51%<br>• Open-weight token share grew to 62%<br>• US hosts get 96% of Chinese open dollars<br><br>Read the report ↓</p><p>訳: 2026年版「プロダクションAIの現状」レポートが公開されました。<br><br>• Anthropicの支出シェアのリードは51%縮小<br>• オープンウェイトモデルのトークンシェアは62%に拡大<br>• 中国のオープンモデル関連支出の96%が米国のホスティング事業者に<br><br>レポートを読む ↓<br>https://t.co/D4wal19xqK</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130724139828940800/img/giTYkorZzX9kAKFx.jpg" alt=""></p><p>[動画]</p><p><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026">vercel.com/blog/the-state…</a></p><p><a href="https://x.com/vercel/status/2130724192014459174">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Race models in the Vercel Racing game ↓</title>
+    <link>https://x.com/vercel/status/2130360652489507171</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2130360652489507171</guid>
+    <pubDate>Tue, 08 Dec 2026 17:55:34 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Race models in the Vercel Racing game ↓</p><p>訳: Vercel Racingゲームのレースモデル ↓ https://t.co/VeP9uRXwTn</p><p><a href="https://vracing.vercel.app/">vracing.vercel.app</a></p><p><a href="https://x.com/vercel/status/2130360652489507171">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kimi vs Kimi. Ship fast →</title>
+    <link>https://x.com/vercel/status/2130360640661512615</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2130360640661512615</guid>
+    <pubDate>Tue, 08 Dec 2026 17:55:31 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Kimi vs Kimi.<br><br>Ship fast →</p><p>訳: Kimi vs Kimi。<br><br>速くリリース → https://t.co/h99U0xVvp3</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130360543756378112/img/bDjADGPab3GCfVcK.jpg" alt=""></p><p>[動画]</p><p><a href="https://vercel.com/ai-gateway">vercel.com/ai-gateway</a></p><p><a href="https://x.com/vercel/status/2130360640661512615">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Introducing Vercel Racing, the game. • Models train drivers in a loop in Sandboxes • Training runs use fx, Workflow &amp;amp; AI Gateway • Driv…</title>
+    <link>https://x.com/vercel/status/2128920994689454100</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2128920994689454100</guid>
+    <pubDate>Fri, 04 Dec 2026 18:34:53 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Introducing Vercel Racing, the game.<br><br>• Models train drivers in a loop in Sandboxes<br>• Training runs use fx, Workflow &amp;amp; AI Gateway<br>• Drivers compile from Rust to WASM to race<br>• Rendered in the browser with 𝚟𝚐𝚙𝚞<br><br>Try to beat them, if you can ↓</p><p><img src="https://pbs.twimg.com/media/HYtwjByXQAAl9-5.jpg" alt=""></p><p>[動画]</p><p><a href="https://vracing.vercel.app/">vracing.vercel.app</a></p><p><a href="https://x.com/vercel/status/2128920994689454100">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Vercel already follows the NSA's December 2 post-quantum guidance, with no action required by customers. Domains received hybrid post-quant…</title>
+    <link>https://x.com/vercel/status/2128575914392813741</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2128575914392813741</guid>
+    <pubDate>Thu, 03 Dec 2026 19:43:39 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Vercel already follows the NSA's December 2 post-quantum guidance, with no action required by customers.<br><br>Domains received hybrid post-quantum TLS by default on November 7, 2025, and runtimes support it for outgoing calls.<br><br>We are actively monitoring advances in cryptography and</p><p><a href="https://x.com/vercel/status/2128575914392813741">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Gemini 4 is bringing new spend to Google. 61% of Carbon's first-week spend was new to AI Gateway, and over half of Neon's came from teams t…</title>
+    <link>https://x.com/vercel/status/2127788958469816437</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2127788958469816437</guid>
+    <pubDate>Tue, 01 Dec 2026 15:36:34 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Gemini 4 is bringing new spend to Google.<br><br>61% of Carbon's first-week spend was new to AI Gateway, and over half of Neon's came from teams traditionally favoring Claude.</p><p><img src="https://pbs.twimg.com/media/HYdsx3yXMAAk7DG.png" alt=""></p><p><a href="https://x.com/vercel/status/2127788958469816437">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>There’s a custom drop hidden on the site. It will pair well with your @crocs.</title>
+    <link>https://x.com/vercel/status/2126393291663118689</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2126393291663118689</guid>
+    <pubDate>Fri, 27 Nov 2026 19:10:41 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>There’s a custom drop hidden on the site.<br><br>It will pair well with your @crocs.</p><p><img src="https://pbs.twimg.com/media/HYJ3bc7bEAA3FGP.jpg" alt=""></p><p><a href="https://x.com/vercel/status/2126393291663118689">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Black Friday is here, and teams are shipping over 100 deployments per second on Vercel. Visit the BFCM dashboard to see live data on human …</title>
+    <link>https://x.com/vercel/status/2126393272352596140</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2126393272352596140</guid>
+    <pubDate>Fri, 27 Nov 2026 19:10:37 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Black Friday is here, and teams are shipping over 100 deployments per second on Vercel.<br><br>Visit the BFCM dashboard to see live data on human and agent requests, firewall actions, and traffic in your region.</p><p><a href="https://vercel.com/bfcm">vercel.com/bfcm</a></p><p><a href="https://x.com/vercel/status/2126393272352596140">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meet the people reimagining retail on Vercel. Different disciplines. Distinct perspectives. One obsession with making every interaction ext…</title>
+    <link>https://x.com/vercel/status/2125691968407871598</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2125691968407871598</guid>
+    <pubDate>Wed, 25 Nov 2026 20:43:53 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Meet the people reimagining retail on Vercel.<br><br>Different disciplines. Distinct perspectives. One obsession with making every interaction extraordinary for humans and agents.<br><br>Their stories →</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125691946203238400/img/0Oe7CWLZXkPv6PV4.jpg" alt=""></p><p>[動画]</p><p><a href="https://vercel.com/customers/retail">vercel.com/customers/reta…</a></p><p><a href="https://x.com/vercel/status/2125691968407871598">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kazunari Hanao has joined Vercel as Country Manager for Japan. After two decades building IT and software companies in Japan, he'll lead ou…</title>
+    <link>https://x.com/vercel/status/2125056476301709669</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2125056476301709669</guid>
+    <pubDate>Tue, 24 Nov 2026 02:38:40 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Kazunari Hanao has joined Vercel as Country Manager for Japan.<br><br>After two decades building IT and software companies in Japan, he'll lead our continued growth as we expand our local team.</p><p><a href="https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan">vercel.com/blog/kazunari-…</a></p><p><a href="https://x.com/vercel/status/2125056476301709669">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Vercel日本法人の代表に花尾和成が就任いたしました。 日本のIT業界で20年以上にわたり培った経験を生かし、Vercelの日本チームを拡充するとともに、国内事業の成長を牽引します。</title>
+    <link>https://x.com/vercel/status/2125056464494727515</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2125056464494727515</guid>
+    <pubDate>Tue, 24 Nov 2026 02:38:37 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Vercel日本法人の代表に花尾和成が就任いたしました。<br><br>日本のIT業界で20年以上にわたり培った経験を生かし、Vercelの日本チームを拡充するとともに、国内事業の成長を牽引します。</p><p><a href="https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan">vercel.com/blog/ja-kazuna…</a></p><p><a href="https://x.com/vercel/status/2125056464494727515">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Introducing Audited ZDR on AI Gateway. An independent firm verifies provider claims against source code and live traffic. Reports are expec…</title>
+    <link>https://x.com/vercel/status/2124859223783727106</link>
+    <guid isPermaLink="true">https://x.com/vercel/status/2124859223783727106</guid>
+    <pubDate>Mon, 23 Nov 2026 13:34:51 +0000</pubDate>
+    <dc:creator>@vercel</dc:creator>
+    <description><![CDATA[<p>Introducing Audited ZDR on AI Gateway.<br><br>An independent firm verifies provider claims against source code and live traffic. Reports are expected from launch partners @baseten, @modal, and @wafer_ai by December 8.</p><p><a href="https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway">vercel.com/blog/introduci…</a></p><p><a href="https://x.com/vercel/status/2124859223783727106">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

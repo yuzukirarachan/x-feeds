@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @knlmsh</title>
+  <link>https://x.com/knlmsh</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/knlmsh.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @knlmsh on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 01 Jan 2027 22:34:25 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>RT @ritiksahni22: Your AI agent fails. You change some code and run it again. It passes. Did you fix it, or just get lucky? I built PromptP…</title>
+    <link>https://x.com/ritiksahni22/status/2138278174522048768</link>
+    <guid isPermaLink="true">https://x.com/ritiksahni22/status/2138278174522048768</guid>
+    <pubDate>Wed, 30 Dec 2026 14:16:58 +0000</pubDate>
+    <dc:creator>@ritiksahni22</dc:creator>
+    <description><![CDATA[<p>Your AI agent fails. You change some code and run it again. It passes.<br><br>Did you fix it, or just get lucky?<br><br>I built PromptParity. It records every run, so you can replay the exact one that failed and know for sure.<br><br>Open source.</p><p>訳: あなたのAIエージェントが失敗する。コードを少し直して、もう一度実行する。今度は成功する。<br><br>直したのか、それともただ運がよかっただけなのか？<br><br>私はPromptParityを作った。すべての実行を記録するので、失敗した実行をそのまま再現して、確実に確認できる。<br><br>オープンソース。</p><p><img src="https://pbs.twimg.com/media/HayvV8Za8AAimBC.jpg" alt=""></p><p><a href="https://x.com/ritiksahni22/status/2138278174522048768">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>everybody wins on their own benchmarks</title>
+    <link>https://x.com/knlmsh/status/2138190049166631271</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2138190049166631271</guid>
+    <pubDate>Wed, 30 Dec 2026 08:26:48 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>everybody wins on their own benchmarks</p><p>訳: 誰もが自分の基準で勝つ</p><p><img src="https://pbs.twimg.com/media/Haxgf0zbgAA7Cug.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaxggCAbIAA9ras.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaxggPMbQAAQi9Z.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaxggdDbkAAr2Av.png" alt=""></p><p><img src="https://pbs.twimg.com/media/HaxggsbaQAAJRuM.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Haxgg7-acAAEdfQ.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaxghJ0bAAIfiMl.jpg" alt=""></p><p><a href="https://x.com/knlmsh/status/2138190049166631271">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>you’ll need this when claude’s 2x usage ends on Jan 3</title>
+    <link>https://x.com/knlmsh/status/2137975010979664260</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2137975010979664260</guid>
+    <pubDate>Tue, 29 Dec 2026 18:12:18 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>you’ll need this when claude’s 2x usage ends on Jan 3</p><p>訳: 1月3日にClaudeの2倍利用枠が終了するときに、これが必要になるよ</p><p><img src="https://pbs.twimg.com/media/Hauc8QQbwAAWkYw.jpg" alt=""></p><p><a href="https://x.com/knlmsh/status/2137975010979664260">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @greggberry_: 🧵A company's MCP is now effectively its website. It's time to add: 1. Cost estimate calculators 2. Developer docs 3. Featu…</title>
+    <link>https://x.com/greggberry_/status/2137343237778018380</link>
+    <guid isPermaLink="true">https://x.com/greggberry_/status/2137343237778018380</guid>
+    <pubDate>Mon, 28 Dec 2026 00:21:52 +0000</pubDate>
+    <dc:creator>@greggberry_</dc:creator>
+    <description><![CDATA[<p>🧵A company's MCP is now effectively its website. It's time to add:<br><br>1. Cost estimate calculators<br>2. Developer docs<br>3. Feature request &amp;amp; bug reports<br><br>Stop building for human users, agents are the new super user. For most companies, pretty much all human-facing UI/UX is going to</p><p>訳: 🧵今や企業のMCPは、事実上その企業のウェブサイトです。そろそろ以下を追加する時です：<br><br>1. コスト見積もり計算機<br>2. 開発者向けドキュメント<br>3. 機能リクエスト＆バグ報告<br><br>人間のユーザー向けに作るのはやめましょう。エージェントが新たなスーパーユーザーです。ほとんどの企業では、人間向けのUI/UXはほぼすべて、サードパーティのチャットインターフェース（あるいはエージェントとユーザーの音声による会話）に抽象化されていくでしょう。特に、開発者向けの製品やサービスを販売する企業ではそうです。<br><br>開発者の皆さん、このスレッドを自分のエージェントに共有するだけでOKです。</p><p><a href="https://x.com/greggberry_/status/2137343237778018380">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @cramforce: Shu with a late entry for "craziest shit you have seen in 2026" A font that knows how to do syntax-highlighting. How you ask…</title>
+    <link>https://x.com/cramforce/status/2135161928616157346</link>
+    <guid isPermaLink="true">https://x.com/cramforce/status/2135161928616157346</guid>
+    <pubDate>Mon, 21 Dec 2026 23:54:07 +0000</pubDate>
+    <dc:creator>@cramforce</dc:creator>
+    <description><![CDATA[<p>Shu with a late entry for "craziest shit you have seen in 2026"<br><br>A font that knows how to do syntax-highlighting. How you ask? Of course, by embedding an AI-model for syntax-highlighting into the font file.<br><br>Thanks PostScript for deciding that turing complete fonts were fine</p><p>訳: Shuが「2026年に見た中で一番ヤバいクソ」に遅れて参戦<br><br>構文ハイライトができるフォント。どうやるのかって？ もちろん、構文ハイライト用のAIモデルをフォントファイルに埋め込むんだよ。<br><br>1984年に「コンピューターがやることは何でもカッコいい」という脅威モデルのもと、チューリング完全なフォントは問題ないと判断してくれてありがとう、PostScript</p><p><a href="https://x.com/cramforce/status/2135161928616157346">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>here's whats included: &amp;gt; Pi-based agent loop with tools and task graphs &amp;gt; OAuth screen to authenticate &amp;gt; deterministic framework d…</title>
+    <link>https://x.com/knlmsh/status/2133540258709189071</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2133540258709189071</guid>
+    <pubDate>Thu, 17 Dec 2026 12:30:11 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>here's whats included:<br><br>&amp;gt; Pi-based agent loop with tools and task graphs<br>&amp;gt; OAuth screen to authenticate<br>&amp;gt; deterministic framework detection (to save toks)<br>&amp;gt; interactive TUI<br>&amp;gt; AI gateway proxy<br>&amp;gt; MCP installers for cc/codex/cursor</p><p>訳: https://t.co/tLbJMiEYZ6<br><br>含まれるものはこちら：<br><br>&amp;gt; ツールとタスクグラフを備えたPiベースのエージェントループ<br>&amp;gt; 認証用のOAuth画面<br>&amp;gt; 決定論的なフレームワーク検出（トークン節約のため）<br>&amp;gt; 対話型TUI<br>&amp;gt; AIゲートウェイプロキシ<br>&amp;gt; cc/codex/cursor用のMCPインストーラー</p><p><a href="https://github.com/kunalm2345/collision">github.com/kunalm2345/col…</a></p><p><a href="https://x.com/knlmsh/status/2133540258709189071">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @knlmsh: build an agent that collision-installs your product directly in your customer's codebases like posthog's wizard. introducing Co…</title>
+    <link>https://x.com/knlmsh/status/2133540246688260491</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2133540246688260491</guid>
+    <pubDate>Thu, 17 Dec 2026 12:30:08 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>build an agent that collision-installs your product directly in your customer's codebases like posthog's wizard.<br><br>introducing Collision<br><br>a lightweight open-source agent harness that runs on your user's machines and perfectly installs your product directly on their codebase, in 1</p><p>訳: PostHogのウィザードのように、顧客のコードベースに直接、衝突を起こしながら製品をインストールするエージェントを構築しましょう。<br><br>Collisionを紹介します<br><br>ユーザーのマシン上で動作し、1つのコマンドで製品を顧客のコードベースに直接、完璧にインストールする、軽量なオープンソースのエージェントハーネスです。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133540225137995776/img/ET9sq2LX3XGSZe36.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/knlmsh/status/2133540246688260491">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>absolutely INSANE what all info you(r agent) can get from @treg_ai's Company API tools: &amp;gt; company profile ($0.00074) &amp;gt; company phone …</title>
+    <link>https://x.com/knlmsh/status/2133337689042948125</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2133337689042948125</guid>
+    <pubDate>Wed, 16 Dec 2026 23:05:15 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>absolutely INSANE what all info you(r agent) can get from @treg_ai's Company API tools:<br><br><br><br>&amp;gt; company profile ($0.00074)<br>&amp;gt; company phone number ($0.0089)<br>&amp;gt; company identity from IP ($0.01)<br>&amp;gt; company from card descriptor ($0.0253)<br><br>&amp;gt; G2 reviews ($0.0001)<br>&amp;gt;</p><p>訳: @treg_ai の企業向けAPIツールで、あなた（のエージェント）があらゆる情報を取得できるなんて、マジでヤバい：<br><br>https://t.co/mJKIhkNul8<br><br>&gt; 企業プロフィール（$0.00074）<br>&gt; 企業の電話番号（$0.0089）<br>&gt; IPアドレスから企業を特定（$0.01）<br>&gt; カード明細の摘要から企業を特定（$0.0253）<br><br>&gt; G2のレビュー（$0.0001）<br>&gt; Capterraのレビュー（$0.0009）<br>&gt; Trustpilotのレビュー（$0.00135）<br>&gt; App Storeのレビュー（$0.00015）<br>&gt; Glassdoorのレビュー（$0.00015）<br>&gt; Google Playのレビュー（$0.00015）<br><br>&gt; 配信中のMeta広告（$0.0012）<br>&gt; 配信中のGoogle広告（$0.011）<br>&gt; 配信中のLinkedIn広告（$0.0016）<br>&gt; 広告主のランディングページ（$0.0745）<br>&gt; 配信中のTikTok広告（$0.00188）<br><br>&gt; デザインシステム（$0.0253）<br>&gt; データの再委託先（$0.0253）<br>&gt; ウェブサイトのスクリーンショット（$0.00253）<br>&gt; フォントとフォントファイル（$0.0127）<br>&gt; ロゴ、カラー、背景画像（$0.0253）<br>&gt; サイトから取得した製品と価格（$0.0253）<br>&gt; ウェブサイトの時系列での変化（$0.04）<br>&gt; サイトから取得した任意のカスタムデータポイント（$0.0253）<br><br>&gt; 創業者一覧（$0.01）<br>&gt; 国別の従業員数（$0.001）<br>&gt; 勤務先メールアドレスの形式パターン（$0.0019）<br>&gt; メールアドレス付きの意思決定者（$0.04）<br>&gt; 企業への温かい紹介ルート（$0.02）<br>&gt; sales@ のような部署別メールアドレス（$0.019）<br>&gt; ドメイン内の検証済み勤務先メールアドレス（$0.02l）<br>&gt; 部門別従業員数の推移（$0.0098）<br>&gt; LinkedIn企業ページのフォロワー（$0.0245/フォロワー）<br><br>&gt; Google広告で競合する企業（$0.0002）<br>&gt; ドメインから類似企業を検索（$0.0089）<br>&gt; Google検索のオーガニック検索で競合する企業（$0.0002）<br><br>&gt; 公開されているGitHubリポジトリ（$0.04）<br>&gt; 根拠付きの技術スタック（$0.04）<br>&gt; 5分野にわたるAI導入スコア（$0.25）<br>&gt; ウェブサイトから検出した技術スタック（$0.0089）<br>&gt; 逆引き：任意のSDKを使用している企業（$0.04）<br>&gt; 求人情報から推定した技術スタック（$0.00588）<br><br>&gt; 企業による買収（$0.02）<br>&gt; 資金調達ラウンドと企業評価額（$0.01）<br>&gt; VCとアクセラレーターのポートフォリオ（$0.04）<br>&gt; 企業による対外投資（$0.01）<br>&gt; 資金調達ラウンドの背後にいる投資家（$0.06）<br>&gt; 企業の直近ニュースとセンチメント（$0.01）<br>&gt; 資金調達発表のリアルタイムフィード（$0.000855）<br>&gt; パートナー、顧客、ベンダー、投資家（$0.04）<br><br>&gt; 募集中の職種の給与ベンチマーク（$0.00588）<br>&gt; 最近終了・期限切れになった求人情報（$0）<br>&gt; 求人情報から読み取れる技術購入意向（$0.06）<br>&gt; Ashby、Greenhouse、Lever、Workableで募集中の職種（$0）<br><br>&gt; EUのVAT番号の検証（$0.05）<br>&gt; ドメインに基づくSEC提出書類の全文（$0.04）<br>&gt; 登記上の取締役・役員（$0.05）<br>&gt; 株主と実質的支配者（$0.05）<br>&gt; 公式に提出された財務諸表（$0.05）<br>&gt; 政府の公式登記簿への提出書類（$0.05）<br>&gt; 最終的な所有者までの所有構造グラフ（$0.05）</p><p><a href="https://treg.to/company-api">treg.to/company-api</a></p><p><a href="https://x.com/knlmsh/status/2133337689042948125">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @treg_ai: Introducing Company API Get verified info of any company 10x cheaper &amp;amp; faster Try it at → $0.05 per company, instead of ~$…</title>
+    <link>https://x.com/treg_ai/status/2133170631655264474</link>
+    <guid isPermaLink="true">https://x.com/treg_ai/status/2133170631655264474</guid>
+    <pubDate>Wed, 16 Dec 2026 12:01:25 +0000</pubDate>
+    <dc:creator>@treg_ai</dc:creator>
+    <description><![CDATA[<p>Introducing Company API<br><br>Get verified info of any company 10x cheaper &amp;amp; faster<br><br>Try it at <br><br>→ $0.05 per company, instead of ~$25K/yr for PitchBook<br>→ Verified company records: tech stack, decision makers, hiring...<br>→ Search by industry, size, location and</p><p>訳: Company APIのご紹介<br><br>あらゆる企業の検証済み情報を、10分の1のコストで、10倍速く取得<br><br>https://t.co/HDrBFUVRRt でお試しください<br><br>→ 1社あたり$0.05。PitchBookの年間約$25Kに代わる選択肢<br>→ 検証済みの企業データ：技術スタック、意思決定者、採用情報など<br>→ 業種、規模、所在地、技術で検索<br><br>オープンソース、上乗せ料金0%、@typesafeai が提供<br><br>Claudeで試してみてください：「現在採用中でCTOがいる、ニューヨークの従業員50〜500人の企業」<br><br>Gitリポジトリはこちら 👇</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2133134386015207424/img/ixV6cyLzt-BZuY5X.jpg" alt=""></p><p>[動画]</p><p><a href="https://treg.to/company-api">treg.to/company-api</a></p><p><a href="https://x.com/treg_ai/status/2133170631655264474">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>custom frontend is my becoming my fav feature in t3code. it basically lets you use show whatever info t3code has however you like it withou…</title>
+    <link>https://x.com/knlmsh/status/2133072127670816909</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2133072127670816909</guid>
+    <pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>custom frontend is my becoming my fav feature in t3code. <br><br>it basically lets you use show whatever info t3code has however you like it without having to fork or rebuild it.</p><p><img src="https://pbs.twimg.com/media/HZnljeaaoAAhd9b.png" alt=""></p><p><a href="https://x.com/knlmsh/status/2133072127670816909">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>if you're building a mainstream AI app, NOW is the time to add a free tier. the economics make sense now: DeepSeek V4.1 Flash 1214 @ $0.1/m…</title>
+    <link>https://x.com/knlmsh/status/2132996818556620853</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2132996818556620853</guid>
+    <pubDate>Wed, 16 Dec 2026 00:30:45 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>if you're building a mainstream AI app, NOW is the time to add a free tier.<br><br>the economics make sense now:<br><br>DeepSeek V4.1 Flash 1214 @ $0.1/million o/p tokens<br>+<br>Agent37 4vCPU+8GB RAM sandbox @ $0.01/hr</p><p><a href="https://agent37.com">agent37.com</a></p><p><a href="https://x.com/knlmsh/status/2132996818556620853">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @an_engineer_log: Freebuff switched to &amp;amp; saved 2.5 million dollars / annum. After testing our sandboxes over 2 nights, they moved th…</title>
+    <link>https://x.com/an_engineer_log/status/2132860951867138221</link>
+    <guid isPermaLink="true">https://x.com/an_engineer_log/status/2132860951867138221</guid>
+    <pubDate>Tue, 15 Dec 2026 15:30:52 +0000</pubDate>
+    <dc:creator>@an_engineer_log</dc:creator>
+    <description><![CDATA[<p>Freebuff switched to  &amp;amp; saved 2.5 million dollars / annum.<br><br>After testing our sandboxes over 2 nights, they moved their entire workload in just a week.<br><br>Find a sandbox company that saves you more &amp;amp; we'll refund the difference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132855819712557056/img/WqKHGG3OQyoJw5Hc.jpg" alt=""></p><p>[動画]</p><p><a href="https://Agent37.com">Agent37.com</a></p><p><a href="https://x.com/an_engineer_log/status/2132860951867138221">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @knlmsh: cold-emailling can solve 80% of your problems for anything i'm building, I set up a Claude Duet chat to find people I can sell …</title>
+    <link>https://x.com/knlmsh/status/2132622090599878742</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2132622090599878742</guid>
+    <pubDate>Mon, 14 Dec 2026 23:41:43 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>cold-emailling can solve 80% of your problems<br><br>for anything i'm building, I set up a Claude Duet chat to find people I can sell to and then I write a short, punchy email to them.<br><br>I have spent so much on Nyne's email lookup API to find people's emails for this.<br><br>But now you can</p><p><img src="https://pbs.twimg.com/media/HZiYfXiawAANsKE.jpg" alt=""></p><p><a href="https://x.com/knlmsh/status/2132622090599878742">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>sometimes i'm surprised how underrated Devin is.</title>
+    <link>https://x.com/knlmsh/status/2132590053838999564</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2132590053838999564</guid>
+    <pubDate>Mon, 14 Dec 2026 21:34:25 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>sometimes i'm surprised how underrated Devin is.</p><p><a href="https://x.com/knlmsh/status/2132590053838999564">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @knlmsh: DataForSEO, Ahrefs, Semrush give u exactly how many people are searching for a keyword. but doesn't only Google have this data?…</title>
+    <link>https://x.com/knlmsh/status/2132094295603859651</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2132094295603859651</guid>
+    <pubDate>Sun, 13 Dec 2026 12:44:27 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>DataForSEO, Ahrefs, Semrush give u exactly how many people are searching for a keyword.<br><br>but doesn't only Google have this data?<br><br>they mostly estimate it from 3P clickstream data, ie analytics/logs from sites/extensions.<br><br>but its concerning how confidently they show their metrics</p><p><a href="https://x.com/knlmsh/status/2132094295603859651">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>instead of giving me advice straight up, my CA writes LinkedIn posts and sends me the link :”)</title>
+    <link>https://x.com/knlmsh/status/2132026967465824756</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2132026967465824756</guid>
+    <pubDate>Sun, 13 Dec 2026 08:16:54 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>instead of giving me advice straight up, my CA writes LinkedIn posts and sends me the link :”)</p><p><a href="https://x.com/knlmsh/status/2132026967465824756">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @knlmsh: building apps for iPhone duo is such a pain in the ass. you gotta make sure your app looks nice in 6 different orientations.</title>
+    <link>https://x.com/knlmsh/status/2131486709879898606</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2131486709879898606</guid>
+    <pubDate>Fri, 11 Dec 2026 20:30:07 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>building apps for iPhone duo is such a pain in the ass.<br><br>you gotta make sure your app looks nice in 6 different orientations.</p><p><img src="https://pbs.twimg.com/media/HZSP2kgawAA3UrM.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZSP2xLakAASoMl.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZSP29SaUAAKKml.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZSP3JDbQAEhIrO.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZSP3VlawAAPc8-.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HZSP3gQaoAAnYWI.jpg" alt=""></p><p><a href="https://x.com/knlmsh/status/2131486709879898606">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I have finally found the *perfect* Arc replacement. I tried out: Zen, Helium, Dia, Ardia, Aside. But they're all different. I'd still like …</title>
+    <link>https://x.com/knlmsh/status/2131462560910319811</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2131462560910319811</guid>
+    <pubDate>Fri, 11 Dec 2026 18:54:09 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>I have finally found the *perfect* Arc replacement.<br><br>I tried out: Zen, Helium, Dia, Ardia, Aside.<br><br>But they're all different. I'd still like to just use plain Arc.<br><br>And then I found @crabrowser. And I got genuinely confused which window is Arc and which is Cra while switching.</p><p><a href="https://x.com/knlmsh/status/2131462560910319811">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>trying to max out your claude subs is actually great way to boost productivity</title>
+    <link>https://x.com/knlmsh/status/2131458841158324241</link>
+    <guid isPermaLink="true">https://x.com/knlmsh/status/2131458841158324241</guid>
+    <pubDate>Fri, 11 Dec 2026 18:39:22 +0000</pubDate>
+    <dc:creator>@knlmsh</dc:creator>
+    <description><![CDATA[<p>trying to max out your claude subs is actually great way to boost productivity</p><p><a href="https://x.com/knlmsh/status/2131458841158324241">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
