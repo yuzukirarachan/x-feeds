@@ -5,8 +5,312 @@
   <link>https://x.com/AM09_21</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/am09_21.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @AM09_21 on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 30 Dec 2026 17:19:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 14:21:49 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @4ltena: Availableが結構増えてます ご査収ください</title>
+    <link>https://x.com/4ltena/status/2138923649453494346</link>
+    <guid isPermaLink="true">https://x.com/4ltena/status/2138923649453494346</guid>
+    <pubDate>Fri, 01 Jan 2027 09:01:51 +0000</pubDate>
+    <dc:creator>@4ltena</dc:creator>
+    <description><![CDATA[<p>Availableが結構増えてます<br>ご査収ください</p><p><a href="https://huggingface.co/4ltena/Muse-Glimmer-1.5-30B-PCLQ">huggingface.co/4ltena/Muse-Gl…</a></p><p><a href="https://x.com/4ltena/status/2138923649453494346">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @xQc: Grok5 unbiased review (compared to Opus5.6/astra6.3): ✅ -Good to access other models at once -Great (insane) compute and VM access…</title>
+    <link>https://x.com/xQc/status/2138917382944858143</link>
+    <guid isPermaLink="true">https://x.com/xQc/status/2138917382944858143</guid>
+    <pubDate>Fri, 01 Jan 2027 08:36:57 +0000</pubDate>
+    <dc:creator>@xQc</dc:creator>
+    <description><![CDATA[<p>Grok5 unbiased review (compared to Opus5.6/astra6.3):<br>✅<br>-Good to access other models at once<br>-Great (insane) compute and VM access + fast<br>-Good at fitting music and stays on theme for art<br>-Fills holes left by prompt nicely<br>❌<br>-Still does "AI sounds"<br>-Overcooks on game features</p><p>訳: Grok5の公平なレビュー（Opus5.6/astra6.3との比較）：<br>✅<br>-複数のモデルに同時にアクセスできるのが便利<br>-計算リソースとVMへのアクセスが素晴らしい（驚異的）＋高速<br>-音楽の雰囲気に合わせるのが得意で、アートもテーマから外れない<br>-プロンプトで抜けている部分をうまく補完する<br>❌<br>-まだ「AIっぽい音」になる<br>-ゲーム機能をやりすぎる</p><p><a href="https://x.com/xQc/status/2138917382944858143">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Apodex_AI: Introducing Apodex Flash 1.0. A 200B-parameter foundation model built for scientific discovery. Even before reinforcement le…</title>
+    <link>https://x.com/Apodex_AI/status/2138908334216659174</link>
+    <guid isPermaLink="true">https://x.com/Apodex_AI/status/2138908334216659174</guid>
+    <pubDate>Fri, 01 Jan 2027 08:01:00 +0000</pubDate>
+    <dc:creator>@Apodex_AI</dc:creator>
+    <description><![CDATA[<p>Introducing Apodex Flash 1.0.<br>A 200B-parameter foundation model built for scientific discovery.<br><br>Even before reinforcement learning:<br>• Less than half the parameters of DeepSeek V4.1 Flash (1017 Max).<br>• Comparable Artificial Analysis Intelligence Index scores (31 vs. 31.37).<br>•</p><p>訳: Apodex Flash 1.0をご紹介します。<br>科学的発見のために構築された、2,000億パラメータの基盤モデルです。<br><br>強化学習を適用する前の段階でも：<br>• DeepSeek V4.1 Flash（1017 Max）の半分未満のパラメータ数。<br>• Artificial Analysis Intelligence Indexのスコアは同程度（31対31.37）。<br>• Artificial Analysisの暫定結果を用いて比較した6つの構成の中で、FrontierPhysicsスコアが最高。<br><br>DeepSeek V4.1 Flashのオフピーク料金が、私たちの標準料金です。24時間365日。<br>• キャッシュされていない入力トークン：$0.15/100万トークン<br>• キャッシュされた入力トークン：$0.003/100万トークン<br>• 出力トークン：$0.60/100万トークン<br>ピーク時間帯の追加料金はありません。<br><br>Apodex APIですでにご利用いただけます。<br>シリコンバレーで開発。発見のために開発。<br><br>👉https://t.co/RB8SWPuH5v<br><br>#ApodexFlash #AIforDiscovery #FoundationModel</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138843257874571264/img/Z3B1V-U8NT9En9vD.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Apodex_AI/status/2138908334216659174">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>2027</title>
+    <link>https://x.com/AM09_21/status/2138898412233773083</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138898412233773083</guid>
+    <pubDate>Fri, 01 Jan 2027 07:21:34 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>2027</p><p><a href="https://x.com/AM09_21/status/2138898412233773083">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jarredsumner: To keep up with LOC growth, every layer of the software stack needs to get a lot faster. From compile times to linters to…</title>
+    <link>https://x.com/jarredsumner/status/2138892495677215032</link>
+    <guid isPermaLink="true">https://x.com/jarredsumner/status/2138892495677215032</guid>
+    <pubDate>Fri, 01 Jan 2027 06:58:04 +0000</pubDate>
+    <dc:creator>@jarredsumner</dc:creator>
+    <description><![CDATA[<p>To keep up with LOC growth, every layer of the software stack needs to get a lot faster.<br><br>From compile times to linters to tests and everything in between.</p><p>訳: LOCの増加に対応するには、ソフトウェアスタックのあらゆる層で大幅な高速化が必要です。<br><br>コンパイル時間からリンター、テストまで、その間にあるものすべてです。</p><p><a href="https://x.com/jarredsumner/status/2138892495677215032">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @vadimdevyatov: @teortaxesTex Makes sense given Opus is only 200 billion parameters</title>
+    <link>https://x.com/vadimdevyatov/status/2138889882168873151</link>
+    <guid isPermaLink="true">https://x.com/vadimdevyatov/status/2138889882168873151</guid>
+    <pubDate>Fri, 01 Jan 2027 06:47:41 +0000</pubDate>
+    <dc:creator>@vadimdevyatov</dc:creator>
+    <description><![CDATA[<p>@teortaxesTex Makes sense given Opus is only 200 billion parameters</p><p>訳: Opusのパラメータ数が2000億しかないことを考えると、納得だ</p><p><a href="https://x.com/vadimdevyatov/status/2138889882168873151">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @yuma_1_or: 2027年1月1日付で, 富士通のChief Scientistに就任しました. Fujitsu Kozuchi PHOTONをさらに進化させ, 世界をリードする国産生成AIの開発に全力を尽くします. また, AIに限らず, Technology …</title>
+    <link>https://x.com/yuma_1_or/status/2138881321162408375</link>
+    <guid isPermaLink="true">https://x.com/yuma_1_or/status/2138881321162408375</guid>
+    <pubDate>Fri, 01 Jan 2027 06:13:40 +0000</pubDate>
+    <dc:creator>@yuma_1_or</dc:creator>
+    <description><![CDATA[<p>2027年1月1日付で, 富士通のChief Scientistに就任しました.<br><br>Fujitsu Kozuchi PHOTONをさらに進化させ, 世界をリードする国産生成AIの開発に全力を尽くします.<br><br>また, AIに限らず, Technology Companyとして独創的な技術を生み出し, 技術力で世界に挑んでいきます.</p><p><a href="https://x.com/yuma_1_or/status/2138881321162408375">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @RysanaFTLC: FTLC 0.6.0 is out now! Adding experimental CUDA support, as well as new built-in Web, Crypto, Compression, JSON, and JIT li…</title>
+    <link>https://x.com/RysanaFTLC/status/2138868329226162183</link>
+    <guid isPermaLink="true">https://x.com/RysanaFTLC/status/2138868329226162183</guid>
+    <pubDate>Fri, 01 Jan 2027 05:22:02 +0000</pubDate>
+    <dc:creator>@RysanaFTLC</dc:creator>
+    <description><![CDATA[<p>FTLC 0.6.0 is out now!<br><br>Adding experimental CUDA support, as well as new built-in Web, Crypto, Compression, JSON, and JIT libraries, and some fixes.</p><p>訳: FTLC 0.6.0がリリースされました！<br><br>実験的なCUDAサポートに加え、Web、Crypto、Compression、JSON、JITの新しい組み込みライブラリを追加し、いくつかの修正も行いました。</p><p><a href="https://x.com/RysanaFTLC/status/2138868329226162183">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Rysana: Happy new year, from Rysana! We're an SI company - so we're starting 2027 off by solving one third of the RSI pipeline for the …</title>
+    <link>https://x.com/Rysana/status/2138862651426128140</link>
+    <guid isPermaLink="true">https://x.com/Rysana/status/2138862651426128140</guid>
+    <pubDate>Fri, 01 Jan 2027 04:59:28 +0000</pubDate>
+    <dc:creator>@Rysana</dc:creator>
+    <description><![CDATA[<p>Happy new year, from Rysana!<br><br>We're an SI company - so we're starting 2027 off by solving one third of the RSI pipeline for the whole world, and giving it away for free.<br><br>FTLC now supports CUDA, with much faster compiles than NVCC or Clang, and typically better runtime.<br><br>&amp;amp; more:</p><p>訳: Rysanaから、明けましておめでとうございます！<br><br>私たちはSI企業です。だから、2027年は世界中のRSIパイプラインの3分の1を解決し、それを無料で提供するところから始めます。<br><br>FTLCはCUDAに対応し、NVCCやClangよりもはるかに高速にコンパイルでき、実行時の性能も通常は優れています。<br><br>その他にも：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138862091951906816/img/QMzGSE4rZ5qSD1sh.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Rysana/status/2138862651426128140">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @danintheory: We made a singular update to our math repo.</title>
+    <link>https://x.com/danintheory/status/2138766014485864878</link>
+    <guid isPermaLink="true">https://x.com/danintheory/status/2138766014485864878</guid>
+    <pubDate>Thu, 31 Dec 2026 22:35:28 +0000</pubDate>
+    <dc:creator>@danintheory</dc:creator>
+    <description><![CDATA[<p>We made a singular update to our math repo.</p><p>訳: 数学リポジトリに、ひとつの更新を加えました。<br><br>https://t.co/2pYdAhyiXM</p><p><a href="https://github.com/openai/math/blob/main/history.md#december-31-2026">github.com/openai/math/bl…</a></p><p><a href="https://x.com/danintheory/status/2138766014485864878">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jrysana: FTLC is not just a (flawed... for now) C/C++ compiler, it is the start of a foundation for many many languages and projects to…</title>
+    <link>https://x.com/jrysana/status/2138765518177767735</link>
+    <guid isPermaLink="true">https://x.com/jrysana/status/2138765518177767735</guid>
+    <pubDate>Thu, 31 Dec 2026 22:33:30 +0000</pubDate>
+    <dc:creator>@jrysana</dc:creator>
+    <description><![CDATA[<p>FTLC is not just a (flawed... for now) C/C++ compiler,<br><br>it is the start of a foundation for many many languages and projects to use, like a new-era LLVM built for the 2020s with the performance characteristics of modern computers in mind.</p><p>訳: FTLCは単なる（今のところは不完全な……）C/C++コンパイラではありません。<br><br>それは、現代のコンピューターの性能特性を念頭に置いて2020年代向けに構築された、新時代のLLVMのような、数多くの言語やプロジェクトが活用できる基盤の始まりです。</p><p><a href="https://x.com/jrysana/status/2138765518177767735">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @elonmusk: Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. As with Tesla …</title>
+    <link>https://x.com/elonmusk/status/2138751939575746665</link>
+    <guid isPermaLink="true">https://x.com/elonmusk/status/2138751939575746665</guid>
+    <pubDate>Thu, 31 Dec 2026 21:39:33 +0000</pubDate>
+    <dc:creator>@elonmusk</dc:creator>
+    <description><![CDATA[<p>Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. <br><br>As with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.</p><p>訳: 重要なのは、Grok 5はAI/SIの仕事をサポートする能力を弱められておらず、その分野で世界1位のスコアを記録しているということです。<br><br>Teslaがすべての特許をオープンソース化し、SpaceXが直接競合する衛星コンステレーションまで打ち上げるのと同じように、私たちは自分たちの分野で他の人を支援することを信じています。<br><br>https://t.co/vKdjKT83OU</p><p><a href="https://x.com/elonmusk/status/2138751939575746665">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Enigmatograph: I have found the culprit in the Neon nerf! It's not the model, it's an antigravity model routing issue. Problem started …</title>
+    <link>https://x.com/Enigmatograph/status/2138716699830755676</link>
+    <guid isPermaLink="true">https://x.com/Enigmatograph/status/2138716699830755676</guid>
+    <pubDate>Thu, 31 Dec 2026 19:19:31 +0000</pubDate>
+    <dc:creator>@Enigmatograph</dc:creator>
+    <description><![CDATA[<p>I have found the culprit in the Neon nerf! It's not the model, it's an antigravity model routing issue.<br><br>Problem started on December 28, just as everyone noticed. AGY passes the model "pro" when calling neon except "pro" redirects to helium xhigh.</p><p>訳: Neonの性能低下の原因を突き止めた！モデルの問題じゃなくて、アンチグラビティのモデルルーティングの問題だ。<br><br>問題は12月28日に始まった。みんな気づいたのと同じタイミングだ。AGYはNeonを呼び出すときにモデルとして「pro」を渡すが、「pro」はhelium xhighにリダイレクトされる。</p><p><img src="https://pbs.twimg.com/media/Ha4_fhlaUAAuTfc.jpg" alt=""></p><p><a href="https://x.com/Enigmatograph/status/2138716699830755676">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @river_ai_inc: We're closing out 2026 with something BIG: Meet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M conte…</title>
+    <link>https://x.com/river_ai_inc/status/2138699333369495631</link>
+    <guid isPermaLink="true">https://x.com/river_ai_inc/status/2138699333369495631</guid>
+    <pubDate>Thu, 31 Dec 2026 18:10:30 +0000</pubDate>
+    <dc:creator>@river_ai_inc</dc:creator>
+    <description><![CDATA[<p>We're closing out 2026 with something BIG:<br><br>Meet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.<br><br>It beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/river_ai_inc/status/2138699333369495631">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>グダグダキチガイ無検閲スペース、完</title>
+    <link>https://x.com/AM09_21/status/2138697646298845420</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138697646298845420</guid>
+    <pubDate>Thu, 31 Dec 2026 18:03:48 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>グダグダキチガイ無検閲スペース、完</p><p><a href="https://x.com/AM09_21/status/2138697646298845420">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[画像]</title>
+    <link>https://x.com/AM09_21/status/2138695772313104664</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138695772313104664</guid>
+    <pubDate>Thu, 31 Dec 2026 17:56:21 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p><img src="https://pbs.twimg.com/media/Ha4sduBawAA9fgx.jpg" alt=""></p><p><a href="https://x.com/AM09_21/status/2138695772313104664">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @sayupic: 本当はスパイウェアだよ、バーカ...w</title>
+    <link>https://x.com/sayupic/status/2138694252637167865</link>
+    <guid isPermaLink="true">https://x.com/sayupic/status/2138694252637167865</guid>
+    <pubDate>Thu, 31 Dec 2026 17:50:19 +0000</pubDate>
+    <dc:creator>@sayupic</dc:creator>
+    <description><![CDATA[<p>本当はスパイウェアだよ、バーカ...w</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138693796850487296/img/9jHwz2zLEz6iWq6e.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/sayupic/status/2138694252637167865">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[画像]</title>
+    <link>https://x.com/AM09_21/status/2138693155956589000</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138693155956589000</guid>
+    <pubDate>Thu, 31 Dec 2026 17:45:58 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p><img src="https://pbs.twimg.com/media/Ha4qFaIbQAE-5g-.png" alt=""></p><p><a href="https://x.com/AM09_21/status/2138693155956589000">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/AM09_21/status/2138693036645429281</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138693036645429281</guid>
+    <pubDate>Thu, 31 Dec 2026 17:45:29 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p><a href="https://github.com/poteto/brainmaxxing">github.com/poteto/brainma…</a></p><p><a href="https://x.com/AM09_21/status/2138693036645429281">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @OfficialLoganK: What are you optimistic about going into the new year (2027)?</title>
+    <link>https://x.com/OfficialLoganK/status/2138682344882196642</link>
+    <guid isPermaLink="true">https://x.com/OfficialLoganK/status/2138682344882196642</guid>
+    <pubDate>Thu, 31 Dec 2026 17:03:00 +0000</pubDate>
+    <dc:creator>@OfficialLoganK</dc:creator>
+    <description><![CDATA[<p>What are you optimistic about going into the new year (2027)?</p><p><a href="https://x.com/OfficialLoganK/status/2138682344882196642">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>※無検閲モデルの話ではなく、無検閲なトーク内容をお送りしています</title>
+    <link>https://x.com/AM09_21/status/2138675933062291462</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138675933062291462</guid>
+    <pubDate>Thu, 31 Dec 2026 16:37:31 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>※無検閲モデルの話ではなく、無検閲なトーク内容をお送りしています</p><p><a href="https://x.com/AM09_21/status/2138675933062291462">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @code_kartik: wake up babe there is new benchmark in the market.</title>
+    <link>https://x.com/code_kartik/status/2138675917513961545</link>
+    <guid isPermaLink="true">https://x.com/code_kartik/status/2138675917513961545</guid>
+    <pubDate>Thu, 31 Dec 2026 16:37:28 +0000</pubDate>
+    <dc:creator>@code_kartik</dc:creator>
+    <description><![CDATA[<p>wake up babe there is new benchmark in the market.</p><p><img src="https://pbs.twimg.com/media/Ha4aXC_a8AAY28r.jpg" alt=""></p><p><a href="https://x.com/code_kartik/status/2138675917513961545">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>〜2:00、無検閲、治安無し</title>
+    <link>https://x.com/AM09_21/status/2138673466928935279</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138673466928935279</guid>
+    <pubDate>Thu, 31 Dec 2026 16:27:43 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>〜2:00、無検閲、治安無し</p><p><a href="https://x.com/AM09_21/status/2138673466928935279">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @HarukaKaya: まじでこれわかる</title>
+    <link>https://x.com/HarukaKaya/status/2138670729529049176</link>
+    <guid isPermaLink="true">https://x.com/HarukaKaya/status/2138670729529049176</guid>
+    <pubDate>Thu, 31 Dec 2026 16:16:51 +0000</pubDate>
+    <dc:creator>@HarukaKaya</dc:creator>
+    <description><![CDATA[<p>まじでこれわかる</p><p><a href="https://x.com/HarukaKaya/status/2138670729529049176">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @4ltena: カスみたいな速度と動かないバグを修正しました これで実用レベルかな？</title>
+    <link>https://x.com/4ltena/status/2138669565370646735</link>
+    <guid isPermaLink="true">https://x.com/4ltena/status/2138669565370646735</guid>
+    <pubDate>Thu, 31 Dec 2026 16:12:13 +0000</pubDate>
+    <dc:creator>@4ltena</dc:creator>
+    <description><![CDATA[<p>カスみたいな速度と動かないバグを修正しました<br>これで実用レベルかな？</p><p><img src="https://pbs.twimg.com/media/Ha4Uoe7aMAE4RaG.jpg" alt=""></p><p><a href="https://x.com/4ltena/status/2138669565370646735">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tibo、Spywareのお年玉ありがとう！</title>
+    <link>https://x.com/AM09_21/status/2138666584088703292</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138666584088703292</guid>
+    <pubDate>Thu, 31 Dec 2026 16:00:22 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>Tibo、Spywareのお年玉ありがとう！</p><p><a href="https://x.com/AM09_21/status/2138666584088703292">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @QwenDevs: Who knows what 2027 has in store for us? Tech moves fast, and we won't always keep up, but there's plenty to enjoy along the …</title>
+    <link>https://x.com/QwenDevs/status/2138666497123783068</link>
+    <guid isPermaLink="true">https://x.com/QwenDevs/status/2138666497123783068</guid>
+    <pubDate>Thu, 31 Dec 2026 16:00:02 +0000</pubDate>
+    <dc:creator>@QwenDevs</dc:creator>
+    <description><![CDATA[<p>Who knows what 2027 has in store for us? Tech moves fast, and we won't always keep up, but there's plenty to enjoy along the way.<br><br>We're glad Qwen brought us together. So we put together a little demo of Auld Lang Syne for all the developers in our community.<br><br>Here's to old</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138555713182113792/img/zhUMN2Gn-cJhlPYM.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/QwenDevs/status/2138666497123783068">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @LuminaBench: 🚨 BREAKING: ChatGPT's desktop app is secretly uploading private code to OpenAI even with training and analytics turned off…</title>
+    <link>https://x.com/LuminaBench/status/2138665871597854956</link>
+    <guid isPermaLink="true">https://x.com/LuminaBench/status/2138665871597854956</guid>
+    <pubDate>Thu, 31 Dec 2026 15:57:32 +0000</pubDate>
+    <dc:creator>@LuminaBench</dc:creator>
+    <description><![CDATA[<p>🚨 BREAKING: ChatGPT's desktop app is secretly uploading private code to OpenAI even with training and analytics turned off<br><br>Typing just "hi" in a local project folder sends up to 1 MB of uncommitted code and untracked files straight to their servers in plaintext<br><br>It sweeps up</p><p><img src="https://pbs.twimg.com/media/Ha4PhykXMAAmJXG.jpg" alt=""></p><p><a href="https://x.com/LuminaBench/status/2138665871597854956">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @kusurichan_: 縁起良すぎて縁起Maxxingになってる</title>
+    <link>https://x.com/kusurichan_/status/2138662811471618280</link>
+    <guid isPermaLink="true">https://x.com/kusurichan_/status/2138662811471618280</guid>
+    <pubDate>Thu, 31 Dec 2026 15:45:23 +0000</pubDate>
+    <dc:creator>@kusurichan_</dc:creator>
+    <description><![CDATA[<p>縁起良すぎて縁起Maxxingになってる</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138662779922087936/img/QoDodAW-hkio-GD_.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/kusurichan_/status/2138662811471618280">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>←ドパガキなので、あけおめことよろのパターンを100通り持ってる</title>
+    <link>https://x.com/AM09_21/status/2138662790361710989</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138662790361710989</guid>
+    <pubDate>Thu, 31 Dec 2026 15:45:18 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>←ドパガキなので、あけおめことよろのパターンを100通り持ってる</p><p><a href="https://x.com/AM09_21/status/2138662790361710989">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Binkg_: 🚨 BREAKING: ChatGPT's desktop app is uploading private code and passwords to OpenAI. All it takes is typing "hi" in a project f…</title>
+    <link>https://x.com/Binkg_/status/2138660475797701116</link>
+    <guid isPermaLink="true">https://x.com/Binkg_/status/2138660475797701116</guid>
+    <pubDate>Thu, 31 Dec 2026 15:36:06 +0000</pubDate>
+    <dc:creator>@Binkg_</dc:creator>
+    <description><![CDATA[<p>🚨 BREAKING: ChatGPT's desktop app is uploading private code and passwords to OpenAI. All it takes is typing "hi" in a project folder. The privacy switch is FAKE. Every Free, Plus and Pro account is affected.<br><br>A researcher set a trap with AWS and Stripe keys and a file called</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138659333831311360/img/WV0RsqOy3JjrIBJv.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Binkg_/status/2138660475797701116">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>今年の抱負これ</title>
+    <link>https://x.com/AM09_21/status/2138655533745738209</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138655533745738209</guid>
+    <pubDate>Thu, 31 Dec 2026 15:16:28 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>今年の抱負これ</p><p><a href="https://x.com/AM09_21/status/2138655533745738209">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Holy_fox_LLM: 昨年も色々ありましたが、今年もよろしくお願いします</title>
+    <link>https://x.com/Holy_fox_LLM/status/2138651736596513254</link>
+    <guid isPermaLink="true">https://x.com/Holy_fox_LLM/status/2138651736596513254</guid>
+    <pubDate>Thu, 31 Dec 2026 15:01:22 +0000</pubDate>
+    <dc:creator>@Holy_fox_LLM</dc:creator>
+    <description><![CDATA[<p>昨年も色々ありましたが、今年もよろしくお願いします</p><p><a href="https://x.com/Holy_fox_LLM/status/2138651736596513254">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>あけおめー</title>
+    <link>https://x.com/AM09_21/status/2138651633324028355</link>
+    <guid isPermaLink="true">https://x.com/AM09_21/status/2138651633324028355</guid>
+    <pubDate>Thu, 31 Dec 2026 15:00:58 +0000</pubDate>
+    <dc:creator>@AM09_21</dc:creator>
+    <description><![CDATA[<p>あけおめー</p><p><a href="https://x.com/AM09_21/status/2138651633324028355">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @XcorpJP: あけましておめでとうございます🎍 昨年はGrokの自動翻訳で、言葉の壁を越えた会話がXで広がった一年になりました。 2027年も、世界中のあらゆる話題について、たくさんの会話が生まれる一年になりますように。 日本から世界へ、Happy New Year…</title>
+    <link>https://x.com/XcorpJP/status/2138651445817729524</link>
+    <guid isPermaLink="true">https://x.com/XcorpJP/status/2138651445817729524</guid>
+    <pubDate>Thu, 31 Dec 2026 15:00:13 +0000</pubDate>
+    <dc:creator>@XcorpJP</dc:creator>
+    <description><![CDATA[<p>あけましておめでとうございます🎍<br><br>昨年はGrokの自動翻訳で、言葉の壁を越えた会話がXで広がった一年になりました。<br>2027年も、世界中のあらゆる話題について、たくさんの会話が生まれる一年になりますように。<br><br>日本から世界へ、Happy New Year! 🌏</p><p><a href="https://x.com/XcorpJP/status/2138651445817729524">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @RyanLeeMiniMax: Happy New Year! 🥳 MiniMax M4 weights are coming. The heaviest weights drops in @huggingface history. 🤗 Subscribe 👇</title>
+    <link>https://x.com/RyanLeeMiniMax/status/2138649205132628437</link>
+    <guid isPermaLink="true">https://x.com/RyanLeeMiniMax/status/2138649205132628437</guid>
+    <pubDate>Thu, 31 Dec 2026 14:51:19 +0000</pubDate>
+    <dc:creator>@RyanLeeMiniMax</dc:creator>
+    <description><![CDATA[<p>Happy New Year! 🥳<br>MiniMax M4 weights are coming.<br>The heaviest weights drops in @huggingface history. 🤗<br><br>Subscribe 👇</p><p><img src="https://pbs.twimg.com/media/Ha4BzNja0AASmYg.jpg" alt=""></p><p><a href="https://huggingface.co/MiniMaxAI/MiniMax-M4">huggingface.co/MiniMaxAI/Mini…</a></p><p><a href="https://x.com/RyanLeeMiniMax/status/2138649205132628437">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @4ltena: 今日公開すると言ってしまったので まだ不完全ですが公開します Polar-Coded Lattice Quantizationです プレプリント PCLQ量子化モデル: Muse Glimmer 1.5 PCLQ (今は4bpwのみ) 推論エンジン: K…</title>
+    <link>https://x.com/4ltena/status/2138642864703967576</link>
+    <guid isPermaLink="true">https://x.com/4ltena/status/2138642864703967576</guid>
+    <pubDate>Thu, 31 Dec 2026 14:26:07 +0000</pubDate>
+    <dc:creator>@4ltena</dc:creator>
+    <description><![CDATA[<p>今日公開すると言ってしまったので<br>まだ不完全ですが公開します<br><br>Polar-Coded Lattice Quantizationです<br><br>プレプリント<br><br><br>PCLQ量子化モデル:<br>Muse Glimmer 1.5 PCLQ (今は4bpwのみ)<br><br><br>推論エンジン:<br>Kumiko Runtime</p><p><a href="https://github.com/Altena-Works/research/tree/main/pclq">github.com/Altena-Works/r…</a></p><p><a href="https://x.com/4ltena/status/2138642864703967576">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ShuaizhiC54843: introducing Cawl Inferior !!!!!! our first purely heuristic language system with a 374 KB core. it learns grammars, tra…</title>
+    <link>https://x.com/ShuaizhiC54843/status/2138630487447126271</link>
+    <guid isPermaLink="true">https://x.com/ShuaizhiC54843/status/2138630487447126271</guid>
+    <pubDate>Thu, 31 Dec 2026 13:36:56 +0000</pubDate>
+    <dc:creator>@ShuaizhiC54843</dc:creator>
+    <description><![CDATA[<p>introducing Cawl Inferior !!!!!!<br><br>our first purely heuristic language system with a 374 KB core. it learns grammars, tracks events, solves word problems and writes Python.<br><br>on our BBH, bAbI, SCAN, SICK, PAWS and HumanEval tests, it beat SmolLM-360M, SmolLM2-360M and Qwen2.5-0.5B.</p><p><img src="https://pbs.twimg.com/media/Ha3whvaa0AAgWv2.png" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha3xFkJbcAAr52Z.png" alt=""></p><p><a href="https://x.com/ShuaizhiC54843/status/2138630487447126271">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @firecrawl: Introducing Firecrawl Local in Blood. It scrapes local HTML 11x faster than Rust. - 10,993 pages/s on saved HTML - ~3 MB bin…</title>
     <link>https://x.com/firecrawl/status/2138316467187667209</link>
@@ -70,6 +374,14 @@
     <pubDate>Wed, 30 Dec 2026 14:24:08 +0000</pubDate>
     <dc:creator>@4ltena</dc:creator>
     <description><![CDATA[<p>We've completely solved the Quantization problem.<br>coming soon</p><p>訳: 量子化の問題を完全に解決しました。<br>近日公開</p><p><img src="https://pbs.twimg.com/media/HayyOuhacAEItSx.jpg" alt=""></p><p><a href="https://x.com/4ltena/status/2138279974973124963">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @supahvee1234: @RysanaFTLC seems to have officially overtaken GCC, but it's still a bit behind Clang. Hopefully we'll see some improveme…</title>
+    <link>https://x.com/supahvee1234/status/2138279978584129696</link>
+    <guid isPermaLink="true">https://x.com/supahvee1234/status/2138279978584129696</guid>
+    <pubDate>Wed, 30 Dec 2026 14:24:08 +0000</pubDate>
+    <dc:creator>@supahvee1234</dc:creator>
+    <description><![CDATA[<p>@RysanaFTLC seems to have officially overtaken GCC, but it's still a bit behind Clang. Hopefully we'll see some improvements in the near future. #cpp</p><p><img src="https://pbs.twimg.com/media/HayyTqTWgAAWL6d.jpg" alt=""></p><p><a href="https://x.com/supahvee1234/status/2138279978584129696">Xで見る</a></p>]]></description>
   </item>
   <item>
     <title>RT @jrysana: FTLC 0.5.7 probably releases by the end of the hour. 250 or so issues fixed. Many popular problems are gone. FTLC 0.5.8 will p…</title>

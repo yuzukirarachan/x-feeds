@@ -5,8 +5,120 @@
   <link>https://x.com/cu30rry_</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/cu30rry_.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @cu30rry_ on X (auto-generated RSS)</description>
-  <lastBuildDate>Wed, 30 Dec 2026 17:19:53 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 14:21:47 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>既存のハーネスはもう最小限でよくなった 以下の3つを徹底して、正しくすれば、AI Slop 問題を解消して爆速な開発ができる ・判断基準の用意 ・評価軸の決定 ・アーキテクチャやワークフロー・環境といった上流ハーネスの選定・整備 これを実現するには pstack</title>
+    <link>https://x.com/cu30rry_/status/2138969738881704307</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138969738881704307</guid>
+    <pubDate>Fri, 01 Jan 2027 12:05:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>既存のハーネスはもう最小限でよくなった<br>以下の3つを徹底して、正しくすれば、AI Slop 問題を解消して爆速な開発ができる<br><br>・判断基準の用意<br>・評価軸の決定<br>・アーキテクチャやワークフロー・環境といった上流ハーネスの選定・整備<br><br>これを実現するには pstack</p><p><a href="https://x.com/cu30rry_/status/2138969738881704307">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>形式検証を導入するなら、「検証モデル」と「実装コード」の「言語を揃える」ことが極めて重要です これは絶対に意識しないとダメな点です！ 言語が別々だと、エージェントがモデルを解釈してアプリ側に書き直す手動翻訳の作業が発生します</title>
+    <link>https://x.com/cu30rry_/status/2138957155814285319</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138957155814285319</guid>
+    <pubDate>Fri, 01 Jan 2027 11:15:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>形式検証を導入するなら、「検証モデル」と「実装コード」の「言語を揃える」ことが極めて重要です<br>これは絶対に意識しないとダメな点です！<br><br>言語が別々だと、エージェントがモデルを解釈してアプリ側に書き直す手動翻訳の作業が発生します</p><p><a href="https://x.com/cu30rry_/status/2138957155814285319">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>コードレビューもよく「消える」「消えない」の二元論で語られがちだが、これには注意が必要だ コードレビューは再定義されるべきものだ 私がよくレビューはなくなる、と言っているのは従来のレビューのことで、全PRを細かにレビューするのは古いという主張だ</title>
+    <link>https://x.com/cu30rry_/status/2138944571836936239</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138944571836936239</guid>
+    <pubDate>Fri, 01 Jan 2027 10:25:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>コードレビューもよく「消える」「消えない」の二元論で語られがちだが、これには注意が必要だ<br><br>コードレビューは再定義されるべきものだ<br><br>私がよくレビューはなくなる、と言っているのは従来のレビューのことで、全PRを細かにレビューするのは古いという主張だ</p><p><a href="https://x.com/cu30rry_/status/2138944571836936239">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>TanStack Source に神アプデだ〜！！！！ GitLab とも双方向同期ができるように！！ TanStack ほどエコシステムのことを考えているライブラリはあまりないので、だから私はいつもお勧めしているよ！ ただ、Form だけは Formisch が今のところ1番…</title>
+    <link>https://x.com/cu30rry_/status/2138923184431018262</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138923184431018262</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:01 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>TanStack Source に神アプデだ〜！！！！<br>GitLab とも双方向同期ができるように！！<br><br>TanStack ほどエコシステムのことを考えているライブラリはあまりないので、だから私はいつもお勧めしているよ！<br><br>ただ、Form だけは Formisch が今のところ1番気に入っていて、これは型から Form</p><p><a href="https://x.com/cu30rry_/status/2138923184431018262">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AIエージェントで自然言語で開発できるようになって言語化がかなり重要になりましたが、それでもエンジニアは理系が強いと思います どう考えても知識の差分が小さいし、キャッチアップの労力も低くなる 特に形式検証あたりは数学に理論が近い Lean</title>
+    <link>https://x.com/cu30rry_/status/2138912863008031004</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138912863008031004</guid>
+    <pubDate>Fri, 01 Jan 2027 08:19:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>AIエージェントで自然言語で開発できるようになって言語化がかなり重要になりましたが、それでもエンジニアは理系が強いと思います<br><br>どう考えても知識の差分が小さいし、キャッチアップの労力も低くなる<br><br>特に形式検証あたりは数学に理論が近い<br>Lean</p><p><a href="https://x.com/cu30rry_/status/2138912863008031004">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>明けましておめでとうございます！ 2027年もAIサバイバルしていくぜ！！！！ いきなりスタートからいいニュースで、Grok 5 Beta に早期アクセスリクエストができます！ 正真正銘の神モデルになりそうなので、ぜひリクエストしましょう！ Opus 5.6</title>
+    <link>https://x.com/cu30rry_/status/2138806663217852421</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138806663217852421</guid>
+    <pubDate>Fri, 01 Jan 2027 01:17:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>明けましておめでとうございます！<br>2027年もAIサバイバルしていくぜ！！！！<br><br>いきなりスタートからいいニュースで、Grok 5 Beta に早期アクセスリクエストができます！<br><br>正真正銘の神モデルになりそうなので、ぜひリクエストしましょう！<br><br>Opus 5.6</p><p><img src="https://pbs.twimg.com/media/Ha5awvsbgAA03OR.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha5awIgbcAAuzkl.jpg" alt=""></p><p><a href="https://x.com/cu30rry_/status/2138806663217852421">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>2026年最終日だが、振り返ると、今年は「激動」でしかなかった！ pstack がここまで連れてきてくれた！ そんな1年だった - 8月：Cloud Agents の記事がバズり、X運用再開 - 9月：SDD・VSDD・VCSDD・敵対的レビュー・Markdown を思い切って…</title>
+    <link>https://x.com/cu30rry_/status/2138625218096566643</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138625218096566643</guid>
+    <pubDate>Thu, 31 Dec 2026 13:16:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>2026年最終日だが、振り返ると、今年は「激動」でしかなかった！<br><br>pstack がここまで連れてきてくれた！<br>そんな1年だった<br><br>- 8月：Cloud Agents の記事がバズり、X運用再開<br>- 9月：SDD・VSDD・VCSDD・敵対的レビュー・Markdown を思い切って捨てて、pstack に1本化<br>- 10月：pstack の本を執筆・@poteto</p><p><img src="https://pbs.twimg.com/media/Ha3q0g2bYAALwVh.jpg" alt=""></p><p><a href="https://x.com/cu30rry_/status/2138625218096566643">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Blood が Java・Ruby の GitHub Star 数を超えた！ どちらの言語も1995年に公開されたものだが、Blood は今年の12月22日にプレα 公開なので、勢いがバグってるとしか言いようがない ただ、重要なのは Blood 以外にも将来有望な他の言語もある…</title>
+    <link>https://x.com/cu30rry_/status/2138624581325963422</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138624581325963422</guid>
+    <pubDate>Thu, 31 Dec 2026 13:13:28 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>Blood が Java・Ruby の GitHub Star 数を超えた！<br><br>どちらの言語も1995年に公開されたものだが、Blood は今年の12月22日にプレα 公開なので、勢いがバグってるとしか言いようがない<br><br>ただ、重要なのは Blood 以外にも将来有望な他の言語もあるということだ！</p><p><a href="https://x.com/cu30rry_/status/2138624581325963422">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>pstack の大部分は縮小されるし、特に決定論的・実証的にできる開発タスクにおいては、もう全部外していいと思っている 一方で、私は pstack を使い続けていくつもりだ 使うものは、/poteto-mode では呼ばれない Skill だ pstack は人間が担保・設計す…</title>
+    <link>https://x.com/cu30rry_/status/2138594515606716855</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138594515606716855</guid>
+    <pubDate>Thu, 31 Dec 2026 11:14:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>pstack の大部分は縮小されるし、特に決定論的・実証的にできる開発タスクにおいては、もう全部外していいと思っている<br><br>一方で、私は pstack を使い続けていくつもりだ<br>使うものは、/poteto-mode では呼ばれない Skill だ<br><br>pstack は人間が担保・設計すべき入り口と出口の部分の質を高める Skill</p><p><a href="https://x.com/cu30rry_/status/2138594515606716855">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>私は将来的に pstack が開発タスクにおいては不要になると思っているが、設計やプロトタイプでは、これからもかなり使うと思っている！ 最近の @poteto さんのポストを受けて、2027年は Multi Project に合わせてワークフローも以下のようにするつもりだ 1.…</title>
+    <link>https://x.com/cu30rry_/status/2138581177472618647</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138581177472618647</guid>
+    <pubDate>Thu, 31 Dec 2026 10:21:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>私は将来的に pstack が開発タスクにおいては不要になると思っているが、設計やプロトタイプでは、これからもかなり使うと思っている！<br><br>最近の @poteto さんのポストを受けて、2027年は Multi Project に合わせてワークフローも以下のようにするつもりだ<br><br>1. /in-your-own-words</p><p><a href="https://x.com/cu30rry_/status/2138581177472618647">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>これがマジなら Grok @build @bot の Outer・Inner Loop / Multi Projects・pstack を No.1 に返り咲きだ！ コストが気になるところだが、それ次第では Opus 5.6 以上の神モデルということになる 開発以外も性能が高め…</title>
+    <link>https://x.com/cu30rry_/status/2138576903925846237</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138576903925846237</guid>
+    <pubDate>Thu, 31 Dec 2026 10:04:01 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>これがマジなら Grok @build @bot の Outer・Inner Loop / Multi Projects・pstack を No.1 に返り咲きだ！<br><br>コストが気になるところだが、それ次第では Opus 5.6 以上の神モデルということになる<br><br>開発以外も性能が高めなので、パーソナルエージェントとしての Bot も圧倒的No.1 になる</p><p><a href="https://x.com/cu30rry_/status/2138576903925846237">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Noodl はスキルベースのオーケストレーションフレームワークでだけど、pstack + Grok Bot の下位互換に近いものだし、昨日、これの完全上位互換が公開されているんだよ！！ Noodle は更新があったのは9ヶ月前で、メンテもされてないので、私は、これを使うのはおす…</title>
+    <link>https://x.com/cu30rry_/status/2138564064771297457</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138564064771297457</guid>
+    <pubDate>Thu, 31 Dec 2026 09:13:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>Noodl はスキルベースのオーケストレーションフレームワークでだけど、pstack + Grok Bot の下位互換に近いものだし、昨日、これの完全上位互換が公開されているんだよ！！<br><br>Noodle は更新があったのは9ヶ月前で、メンテもされてないので、私は、これを使うのはおすすめしないかな</p><p><img src="https://pbs.twimg.com/media/Ha2G27gbcAIele-.jpg" alt=""></p><p><a href="https://x.com/cu30rry_/status/2138564064771297457">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI指向の技術で迷ったらとりあえず、TanStack エコシステムから選べば大体解決するぞ！ しかも、開発だけじゃなくバージョン管理まで TanStack でできる！ - TanStack Start × Solid 2.0 - TanStack Oracles - TanSt…</title>
+    <link>https://x.com/cu30rry_/status/2138555004906512684</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138555004906512684</guid>
+    <pubDate>Thu, 31 Dec 2026 08:37:00 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>AI指向の技術で迷ったらとりあえず、TanStack エコシステムから選べば大体解決するぞ！<br> <br>しかも、開発だけじゃなくバージョン管理まで TanStack でできる！<br><br>- TanStack Start × Solid 2.0<br>- TanStack Oracles<br>- TanStack DB<br>- TanStack AI（エージェント開発なら Flue）<br>- TanStack Source<br>-</p><p><a href="https://x.com/cu30rry_/status/2138555004906512684">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grok 4.8 でも 4.9 でもなく 5だと？！？！？！ さらに、一部のベンチマークでは、フロンティアモデルを上回り、向上し続けている これは @build @bot の構成の復権も近いし、声を大にして pstack と 新たなSkill・Multi Projects と共…</title>
+    <link>https://x.com/cu30rry_/status/2138447144768205262</link>
+    <guid isPermaLink="true">https://x.com/cu30rry_/status/2138447144768205262</guid>
+    <pubDate>Thu, 31 Dec 2026 01:28:24 +0000</pubDate>
+    <dc:creator>@cu30rry_</dc:creator>
+    <description><![CDATA[<p>Grok 4.8 でも 4.9 でもなく 5だと？！？！？！<br><br>さらに、一部のベンチマークでは、フロンティアモデルを上回り、向上し続けている<br><br>これは @build @bot の構成の復権も近いし、声を大にして pstack と 新たなSkill・Multi Projects と共に推奨できそうだ！！！！</p><p><a href="https://x.com/cu30rry_/status/2138447144768205262">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>TLA+ の Blood 版 sTLA+ が出てきた！！！！！ アツイ！！！アツすぎるぞ！！！！！！！ TLA+ は設計段階のバグを早期に発見できる強力な手法なのは間違いないが、実行速度とJava依存が参入障壁になっていた！ だから、tla-ts や react-tla のよう…</title>
     <link>https://x.com/cu30rry_/status/2138247479581921763</link>
