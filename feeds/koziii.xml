@@ -5,8 +5,16 @@
   <link>https://x.com/koziii</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/koziii.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @koziii on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 01 Jan 2027 11:54:10 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 12:14:55 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>Grok5すげええ。ブラウザ上でWebGPUを使って、3Dをリアルタイムでレンダリングしてる。強いな。</title>
+    <link>https://x.com/koziii/status/2138970801701556630</link>
+    <guid isPermaLink="true">https://x.com/koziii/status/2138970801701556630</guid>
+    <pubDate>Fri, 01 Jan 2027 12:09:13 +0000</pubDate>
+    <dc:creator>@koziii</dc:creator>
+    <description><![CDATA[<p>Grok5すげええ。ブラウザ上でWebGPUを使って、3Dをリアルタイムでレンダリングしてる。強いな。</p><p><a href="https://x.com/koziii/status/2138970801701556630">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>ドメイン移管をChatGPTのSkydiveにやってもらったら、高速に面倒な設定ぜんぶこなしてくれて、問題なく完了できた。人間より速く動いてるのを見てるだけで終わった。</title>
     <link>https://x.com/koziii/status/2138950822436442470</link>
