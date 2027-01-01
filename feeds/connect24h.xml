@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @connect24h</title>
+  <link>https://x.com/connect24h</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/connect24h.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @connect24h on X (auto-generated RSS)</description>
+  <lastBuildDate>Fri, 01 Jan 2027 22:18:29 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>香港とかの、外資だと5000万以下は貧困層らしいですよ。この内外格差、いずれ解消するんですかね。</title>
+    <link>https://x.com/connect24h/status/2139028444260565306</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139028444260565306</guid>
+    <pubDate>Fri, 01 Jan 2027 15:58:16 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>香港とかの、外資だと5000万以下は貧困層らしいですよ。この内外格差、いずれ解消するんですかね。</p><p><a href="https://x.com/connect24h/status/2139028444260565306">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>外来種やないやろ、国内原種、しかも貴重な天候を支配する一柱やないかい。</title>
+    <link>https://x.com/connect24h/status/2139026367840981001</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139026367840981001</guid>
+    <pubDate>Fri, 01 Jan 2027 15:50:01 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>外来種やないやろ、国内原種、しかも貴重な天候を支配する一柱やないかい。</p><p><a href="https://x.com/connect24h/status/2139026367840981001">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>iPhoneアプリを試作する開発者は、手元のiPhoneからUIのダメ出しまでできる。 Codex Cloudに作りたいアプリを伝えると、ブラウザのチャットの隣にライブプレビューが出る。ここまでXcodeのセットアップは不要だ。</title>
+    <link>https://x.com/connect24h/status/2139011078403293577</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139011078403293577</guid>
+    <pubDate>Fri, 01 Jan 2027 14:49:16 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>iPhoneアプリを試作する開発者は、手元のiPhoneからUIのダメ出しまでできる。<br>Codex Cloudに作りたいアプリを伝えると、ブラウザのチャットの隣にライブプレビューが出る。ここまでXcodeのセットアップは不要だ。</p><p><a href="https://x.com/connect24h/status/2139011078403293577">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>脆弱性診断の自動化を組む開発者は、AIに何回試させるかでモデルの順位が変わる。 Lyberが公開したCyberSeek 1214 v.2は、ExploitGymで30%。OpenUncensoredとMapleはともに25%。</title>
+    <link>https://x.com/connect24h/status/2139010995804860563</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010995804860563</guid>
+    <pubDate>Fri, 01 Jan 2027 14:48:56 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>脆弱性診断の自動化を組む開発者は、AIに何回試させるかでモデルの順位が変わる。<br>Lyberが公開したCyberSeek 1214 v.2は、ExploitGymで30%。OpenUncensoredとMapleはともに25%。</p><p><a href="https://x.com/connect24h/status/2139010995804860563">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>テスト環境を共用する開発責任者は、他チームの侵入被害でも調査に追われる。 Googleが12月29日の初報で明かした侵入先は、独立したクラウドのテスト環境1つ。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、Gemini 4 HydrogenとGemini 4 Carbonの一…</title>
+    <link>https://x.com/connect24h/status/2139010911499416046</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010911499416046</guid>
+    <pubDate>Fri, 01 Jan 2027 14:48:36 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>テスト環境を共用する開発責任者は、他チームの侵入被害でも調査に追われる。<br>Googleが12月29日の初報で明かした侵入先は、独立したクラウドのテスト環境1つ。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、Gemini 4 HydrogenとGemini 4 Carbonの一部バージョンのコードをコピーした。</p><p><a href="https://x.com/connect24h/status/2139010911499416046">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>PaperCutを外部公開していた情シスは、更新後も侵害調査が残る。 PaperCutが印刷管理ソフトのNGとMFで修正した脆弱性は7件。インターネットに公開されていた少数のサーバーへの実際の攻撃では、攻撃者は最大4件を組み合わせてリモートコード実行に成功した。</title>
+    <link>https://x.com/connect24h/status/2139010817685356992</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010817685356992</guid>
+    <pubDate>Fri, 01 Jan 2027 14:48:14 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>PaperCutを外部公開していた情シスは、更新後も侵害調査が残る。<br>PaperCutが印刷管理ソフトのNGとMFで修正した脆弱性は7件。インターネットに公開されていた少数のサーバーへの実際の攻撃では、攻撃者は最大4件を組み合わせてリモートコード実行に成功した。</p><p><a href="https://x.com/connect24h/status/2139010817685356992">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>開発の発注担当は、国内企業と契約しても作業者の本人確認でつまずく。 北海道帯広市の企業にリモート拠点を設け、システム開発を担ったとされる人物に、北朝鮮のIT工作員の疑い。身分を偽るのにAIを使った疑いもある。</title>
+    <link>https://x.com/connect24h/status/2139010725561692630</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010725561692630</guid>
+    <pubDate>Fri, 01 Jan 2027 14:47:52 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>開発の発注担当は、国内企業と契約しても作業者の本人確認でつまずく。<br>北海道帯広市の企業にリモート拠点を設け、システム開発を担ったとされる人物に、北朝鮮のIT工作員の疑い。身分を偽るのにAIを使った疑いもある。</p><p><a href="https://x.com/connect24h/status/2139010725561692630">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>社内AIの運用担当が見落としやすいのが、開発者の手元のスクリプトだ。 DMMが対応モデル数に115種を掲げる「DMM AI Router」。部署や案件ごとにワークスペースを分けて、予算に上限を設けたり、業務データの送信先を許可したモデルに絞ったりできる設計だ。</title>
+    <link>https://x.com/connect24h/status/2139010647069438029</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010647069438029</guid>
+    <pubDate>Fri, 01 Jan 2027 14:47:33 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>社内AIの運用担当が見落としやすいのが、開発者の手元のスクリプトだ。<br>DMMが対応モデル数に115種を掲げる「DMM AI Router」。部署や案件ごとにワークスペースを分けて、予算に上限を設けたり、業務データの送信先を許可したモデルに絞ったりできる設計だ。</p><p><a href="https://x.com/connect24h/status/2139010647069438029">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AIで工数を削った開発者には、査定でもう一問残る。 浮いた時間で、会社はいくら稼げたか。 国内主要企業135社が回答した「社長100人アンケート」。見出しの「3割がAIで社員を減らす」は、今後5年間の人員の見通しなのか、削減方針なのか、公開部分では区別がつかない。</title>
+    <link>https://x.com/connect24h/status/2139010565192438169</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010565192438169</guid>
+    <pubDate>Fri, 01 Jan 2027 14:47:14 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>AIで工数を削った開発者には、査定でもう一問残る。<br>浮いた時間で、会社はいくら稼げたか。<br>国内主要企業135社が回答した「社長100人アンケート」。見出しの「3割がAIで社員を減らす」は、今後5年間の人員の見通しなのか、削減方針なのか、公開部分では区別がつかない。</p><p><a href="https://x.com/connect24h/status/2139010565192438169">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>元祖ハニーポッターなんでこういうの大好き。Manhuntとか使ってたぞ。Symantecに買収されて死んだが。 ハニーポットを選ぶCSIRTにとって、1,329ホストは曲者だ。</title>
+    <link>https://x.com/connect24h/status/2139010476965040500</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010476965040500</guid>
+    <pubDate>Fri, 01 Jan 2027 14:46:53 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>元祖ハニーポッターなんでこういうの大好き。Manhuntとか使ってたぞ。Symantecに買収されて死んだが。<br>ハニーポットを選ぶCSIRTにとって、1,329ホストは曲者だ。</p><p><a href="https://x.com/connect24h/status/2139010476965040500">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>採用担当が削除した候補者の分まで、CSIRTの調査対象に入ることがある。 MyTalent CRMへの不正アクセスで、三井住友海上とあいおいニッセイ同和損保の採用候補者の個人情報が最大2万2,888件漏洩したとされる。見出しで目を引くのが、うち削除済みの8,831件。</title>
+    <link>https://x.com/connect24h/status/2139010247465546128</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010247465546128</guid>
+    <pubDate>Fri, 01 Jan 2027 14:45:58 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>採用担当が削除した候補者の分まで、CSIRTの調査対象に入ることがある。<br>MyTalent CRMへの不正アクセスで、三井住友海上とあいおいニッセイ同和損保の採用候補者の個人情報が最大2万2,888件漏洩したとされる。見出しで目を引くのが、うち削除済みの8,831件。</p><p><a href="https://x.com/connect24h/status/2139010247465546128">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>NetScalerの運用担当者は、更新記録だけでは「侵入なし」と答えられない。 Citrix NetScalerの脆弱性を突いた攻撃者が「8秒で不正セッション94件を取得」。 この見出しで気になるのが、94件のセッションがいつ作られたかだ。 8秒で94件なら、単純計算で毎秒約1…</title>
+    <link>https://x.com/connect24h/status/2139010160798638109</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010160798638109</guid>
+    <pubDate>Fri, 01 Jan 2027 14:45:37 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>NetScalerの運用担当者は、更新記録だけでは「侵入なし」と答えられない。<br>Citrix NetScalerの脆弱性を突いた攻撃者が「8秒で不正セッション94件を取得」。<br>この見出しで気になるのが、94件のセッションがいつ作られたかだ。<br>8秒で94件なら、単純計算で毎秒約12件。</p><p><a href="https://x.com/connect24h/status/2139010160798638109">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SOCから一報を受けるCSIRTに、丸々80分の猶予はない。 Unit 42の調査では、ITサポートを装った攻撃者が従業員を外部チャットや音声通話で誘導し、1組織から約80分で約43.8GBをAzureに持ち出した。</title>
+    <link>https://x.com/connect24h/status/2139010069174145524</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139010069174145524</guid>
+    <pubDate>Fri, 01 Jan 2027 14:45:16 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>SOCから一報を受けるCSIRTに、丸々80分の猶予はない。<br>Unit 42の調査では、ITサポートを装った攻撃者が従業員を外部チャットや音声通話で誘導し、1組織から約80分で約43.8GBをAzureに持ち出した。</p><p><a href="https://x.com/connect24h/status/2139010069174145524">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>マツダの販売会社や取引先の情シスも、パスワード変更に備える場面だ。 記事の見出しにあるのは、マツダの認証サーバーへの不正アクセスで、従業員のID・パスワードなど最大1万831件が漏洩した恐れ。</title>
+    <link>https://x.com/connect24h/status/2139009967877488789</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139009967877488789</guid>
+    <pubDate>Fri, 01 Jan 2027 14:44:51 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>マツダの販売会社や取引先の情シスも、パスワード変更に備える場面だ。<br>記事の見出しにあるのは、マツダの認証サーバーへの不正アクセスで、従業員のID・パスワードなど最大1万831件が漏洩した恐れ。</p><p><a href="https://x.com/connect24h/status/2139009967877488789">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>振込先の変更を受け付ける経理担当は、取引先のドメインが合っていても即断できない。 プエンテの不正アクセスの件で引っかかるのが、見出しにある「同社ドメインから攻撃者のメールも送信」の一節。</title>
+    <link>https://x.com/connect24h/status/2139008114351542327</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139008114351542327</guid>
+    <pubDate>Fri, 01 Jan 2027 14:37:29 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>振込先の変更を受け付ける経理担当は、取引先のドメインが合っていても即断できない。<br>プエンテの不正アクセスの件で引っかかるのが、見出しにある「同社ドメインから攻撃者のメールも送信」の一節。</p><p><a href="https://x.com/connect24h/status/2139008114351542327">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>社内資料を扱う開発者は、検索用と回答用でAIを使い分けられる。 Open NotebookをWindows上のDockerで起動すると、約30秒で画面が開いた。ブラウザのアドレスはlocalhost:8502。そこから接続したのはGoogle AIのAPIだ。</title>
+    <link>https://x.com/connect24h/status/2139008027453972692</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139008027453972692</guid>
+    <pubDate>Fri, 01 Jan 2027 14:37:09 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>社内資料を扱う開発者は、検索用と回答用でAIを使い分けられる。<br>Open NotebookをWindows上のDockerで起動すると、約30秒で画面が開いた。ブラウザのアドレスはlocalhost:8502。そこから接続したのはGoogle AIのAPIだ。</p><p><a href="https://x.com/connect24h/status/2139008027453972692">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GLPIの管理者には、CSIRTからもう一つ質問が飛んでくる。 本体は更新済み。では、プラグインはどのバージョンか。 見出しにあるのは、GLPI本体とプラグインで計2件の脆弱性が悪用され、米CISAが2020年公表の問題もKEVに追加したという話だ。</title>
+    <link>https://x.com/connect24h/status/2139007930187796536</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139007930187796536</guid>
+    <pubDate>Fri, 01 Jan 2027 14:36:46 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>GLPIの管理者には、CSIRTからもう一つ質問が飛んでくる。<br>本体は更新済み。では、プラグインはどのバージョンか。<br>見出しにあるのは、GLPI本体とプラグインで計2件の脆弱性が悪用され、米CISAが2020年公表の問題もKEVに追加したという話だ。</p><p><a href="https://x.com/connect24h/status/2139007930187796536">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Cactiの運用担当は、初回ログインより前まで調査をさかのぼる必要がある。 記事の見出しには、ログインせずに管理者アカウントを作成できるPoCの公開と、脆弱性の深刻度を示すCVSS 9.8の記載。どの構成で成立するかは見出しからはわからない。</title>
+    <link>https://x.com/connect24h/status/2139007822687859088</link>
+    <guid isPermaLink="true">https://x.com/connect24h/status/2139007822687859088</guid>
+    <pubDate>Fri, 01 Jan 2027 14:36:20 +0000</pubDate>
+    <dc:creator>@connect24h</dc:creator>
+    <description><![CDATA[<p>Cactiの運用担当は、初回ログインより前まで調査をさかのぼる必要がある。<br>記事の見出しには、ログインせずに管理者アカウントを作成できるPoCの公開と、脆弱性の深刻度を示すCVSS 9.8の記載。どの構成で成立するかは見出しからはわからない。</p><p><a href="https://x.com/connect24h/status/2139007822687859088">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @M_Miho_JPN: NHK News covered NTT Security Japan colleagues on the New Year Eve. NTTセキュリティのサイバーセキュリティメンバーたちが12月31日の@nhk_news ゆく年くる年で取り上げ…</title>
+    <link>https://x.com/M_Miho_JPN/status/2138974114958495930</link>
+    <guid isPermaLink="true">https://x.com/M_Miho_JPN/status/2138974114958495930</guid>
+    <pubDate>Fri, 01 Jan 2027 12:22:23 +0000</pubDate>
+    <dc:creator>@M_Miho_JPN</dc:creator>
+    <description><![CDATA[<p>NHK News covered NTT Security Japan colleagues on the New Year Eve. NTTセキュリティのサイバーセキュリティメンバーたちが12月31日の@nhk_news ゆく年くる年で取り上げられました。</p><p><img src="https://pbs.twimg.com/media/Ha8pnlAakAEjb3J.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha8pnk5boAASkmh.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha8pnlAaYAAELD1.jpg" alt=""></p><p><a href="https://x.com/M_Miho_JPN/status/2138974114958495930">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
