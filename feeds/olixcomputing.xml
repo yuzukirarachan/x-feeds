@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @olixcomputing</title>
+  <link>https://x.com/olixcomputing</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/olixcomputing.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @olixcomputing on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 02:07:09 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>RT @WeAreHRT: We're excited to back @OLIXComputing on their Series B. Congratulations on the raise! We're excited for what's ahead, and pro…</title>
+    <link>https://x.com/WeAreHRT/status/2084325703604895860</link>
+    <guid isPermaLink="true">https://x.com/WeAreHRT/status/2084325703604895860</guid>
+    <pubDate>Mon, 03 Aug 2026 17:09:07 +0000</pubDate>
+    <dc:creator>@WeAreHRT</dc:creator>
+    <description><![CDATA[<p>We're excited to back @OLIXComputing on their Series B. <br><br>Congratulations on the raise! We're excited for what's ahead, and proud to partner with an outstanding team.</p><p>訳: 私たちは@OLIXComputingのシリーズBラウンドを支援できることを嬉しく思います。<br><br>調達おめでとうございます！これからの展開にワクワクしており、素晴らしいチームとパートナーシップを組めることを誇りに思います。<br><br>https://t.co/jOMweGhwPv</p><p><a href="https://olix.com/news/company-raises-series-b">olix.com/news/company-r…</a></p><p><a href="https://x.com/WeAreHRT/status/2084325703604895860">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jamesdacombe: We are excited to announce OLIX's $312m Series B. OLIX's mission is to build the infrastructure for frontier AI. Instead …</title>
+    <link>https://x.com/jamesdacombe/status/2084226267008663823</link>
+    <guid isPermaLink="true">https://x.com/jamesdacombe/status/2084226267008663823</guid>
+    <pubDate>Mon, 03 Aug 2026 10:33:59 +0000</pubDate>
+    <dc:creator>@jamesdacombe</dc:creator>
+    <description><![CDATA[<p>We are excited to announce OLIX's $312m Series B.<br><br>OLIX's mission is to build the infrastructure for frontier AI. Instead of forcing a single chip to do everything, we build specialised silicon and an optical network to connect it, unrolling models across racks like an assembly</p><p>訳: 私たちは、OLIXの3億1200万ドル規模のシリーズBラウンドを発表できることを大変嬉しく思います。<br><br>OLIXのミッションは、最先端AIのためのインフラを構築することです。単一のチップにすべてを押し付けるのではなく、専門特化型のシリコンと、それを接続する光ネットワークを構築し、モデルをラック全体にアセンブリラインのように展開します。業界のサプライチェーン制約に対する異なる解決策であり、今日すでに大規模に利用可能なコンポーネントを基盤にしています。<br><br>このラウンドに合わせて、ニック・マクーオン教授を社外取締役に任命しました。ニックは現代のネットワーキングを定義づけた人物の一人で、ソフトウェア定義ネットワーキング、OpenFlow、P4の共同発明者です。彼はスタンフォード大学のコンピュータサイエンスおよび電気工学の名誉教授であり、2025年のマルコーニ賞受賞者です。彼はNicira（VMwareに買収）やBarefoot Networks（Intelに買収）など複数の企業を共同創業し、後者では同社のネットワーキング事業を率いました。<br><br>また、マット・ブライアーズを最高財務責任者（CFO）に任命しました。マットはWiseで9年間CFOを務め、2015年にGoogleから移籍した当時、同社は約50万人の顧客を抱え赤字でしたが、2021年のロンドン証券取引所での直接上場により公開企業に導きました。Wiseの直接上場はロンドンでの技術企業初のものであり、取引所最大の技術上場となり、Wiseの評価額を87億5000万ポンド（約120億ドル）としました。彼はWiseが一貫して収益性を維持しつつ、民間企業から公開市場への移行を支える財務機能を構築しました。</p><p><img src="https://pbs.twimg.com/media/HOyop00W8AABxJS.jpg" alt=""></p><p><a href="https://x.com/jamesdacombe/status/2084226267008663823">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @StevanBoljevic: The largest infrastructure build out of all time is underway to deliver the ‘AI Factories’ necessary for more powerful …</title>
+    <link>https://x.com/StevanBoljevic/status/2084132958911213681</link>
+    <guid isPermaLink="true">https://x.com/StevanBoljevic/status/2084132958911213681</guid>
+    <pubDate>Mon, 03 Aug 2026 04:23:13 +0000</pubDate>
+    <dc:creator>@StevanBoljevic</dc:creator>
+    <description><![CDATA[<p>The largest infrastructure build out of all time is underway to deliver the ‘AI Factories’ necessary for more powerful and plentiful AI.<br><br>There is one glaring problem with the current approach: The AI Factory is ignoring two centuries of lessons learned the hard way on how you</p><p>訳: 史上最大規模のインフラ構築が進行中であり、より強力で豊富なAIに必要な「AIファクトリー」を実現しようとしています。<br><br>現在のアプローチには明らかな問題があります：AIファクトリーは、工場をどのように構築し運営すべきかについて、2世紀にわたる苦い教訓を無視しています。<br><br>ますます強力な万能ワンチップソリューションを構築することは、パレートフロンティアに短期的な改善をもたらすことができますが、推論コストとパフォーマンスに変革的な飛躍をもたらすパレート最適な推論システムを生み出すことは決してありません。<br><br>『Token Factory is Missing its Production Line』では、現在のアプローチがどこで間違っているのかについての私の見解を述べ、@OLIXComputing で私たちが何を構築しているかを概説しています。<br><br>Token Factoryのためのマシン、ライン、そしてライン管理を同時に構築するのは大変な作業です。従来のAIアクセラレータ企業よりもはるかに幅広いチームと、極めて徹底したラックスケールの共同設計を必要としますが、これが勝利するための条件です。<br><br>本日、OLIXは3億1200万ドルのシリーズBを発表しました。過去2年間のチームと投資家の懸命な努力とサポートに感謝し、私たちの未来に計り知れない興奮を覚えています。</p><p><a href="https://x.com/StevanBoljevic/status/2084132958911213681">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @StevanBoljevic: [投稿]</title>
+    <link>https://x.com/StevanBoljevic/status/2084132731663851591</link>
+    <guid isPermaLink="true">https://x.com/StevanBoljevic/status/2084132731663851591</guid>
+    <pubDate>Mon, 03 Aug 2026 04:22:19 +0000</pubDate>
+    <dc:creator>@StevanBoljevic</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/StevanBoljevic/status/2084132731663851591">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jamesdacombe: Flux is now OLIX (@OLIXComputing). We are on a mission to build the infrastructure for frontier AI and hiring in London, …</title>
+    <link>https://x.com/jamesdacombe/status/2012602890783801721</link>
+    <guid isPermaLink="true">https://x.com/jamesdacombe/status/2012602890783801721</guid>
+    <pubDate>Sat, 17 Jan 2026 19:08:16 +0000</pubDate>
+    <dc:creator>@jamesdacombe</dc:creator>
+    <description><![CDATA[<p>Flux is now OLIX (@OLIXComputing).<br><br>We are on a mission to build the infrastructure for frontier AI and hiring in London, San Francisco and Austin.<br><br>Join us!</p><p>訳: Fluxは現在、OLIX（@OLIXComputing）です。<br><br>私たちは最先端AIのインフラを構築するというミッションのもと、ロンドン、サンフランシスコ、オースティンで採用を進めています。<br><br>私たちと一緒に働きませんか！<br>https://t.co/zuRAEgFpbS</p><p><a href="http://olix.com">olix.com</a></p><p><a href="https://x.com/jamesdacombe/status/2012602890783801721">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jamesdacombe: I’m hiring a Chief of Staff to work with me across @flux_computing and @CoMind_ to drive execution and alignment across b…</title>
+    <link>https://x.com/jamesdacombe/status/1985038865128902811</link>
+    <guid isPermaLink="true">https://x.com/jamesdacombe/status/1985038865128902811</guid>
+    <pubDate>Sun, 02 Nov 2025 17:38:40 +0000</pubDate>
+    <dc:creator>@jamesdacombe</dc:creator>
+    <description><![CDATA[<p>I’m hiring a Chief of Staff to work with me across @flux_computing and @CoMind_ to drive execution and alignment across both teams. We are scaling both companies rapidly - apply below.</p><p>訳: @flux_computing と @CoMind_ の両社で、実行力と両チームの足並みをそろえるために私と一緒に働くチーフ・オブ・スタッフを採用します。両社とも急速に拡大中です。以下から応募してください。<br><br>https://t.co/8vH0v8Fxum</p><p><a href="https://www.linkedin.com/jobs/view/4331729811">linkedin.com/jobs/view/4331…</a></p><p><a href="https://x.com/jamesdacombe/status/1985038865128902811">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jamesdacombe: Hiring @flux_computing At Flux we are building the infrastructure for AGI. We are developing optical tensor processing un…</title>
+    <link>https://x.com/jamesdacombe/status/1923735760072544613</link>
+    <guid isPermaLink="true">https://x.com/jamesdacombe/status/1923735760072544613</guid>
+    <pubDate>Sat, 17 May 2025 13:42:01 +0000</pubDate>
+    <dc:creator>@jamesdacombe</dc:creator>
+    <description><![CDATA[<p>Hiring @flux_computing <br><br>At Flux we are building the infrastructure for AGI. We are developing optical tensor processing units for training and inference of large AI models, with a specific focus on reasoning models and agentic workflows.<br><br>🔨 Hardware Engineering<br>Process Engineer</p><p>訳: @flux_computing で採用中<br><br>Fluxでは、AGIのためのインフラを構築しています。大規模AIモデルの学習と推論に向けた光テンソルプロセッシングユニットを開発しており、特に推論モデルとエージェント型ワークフローに注力しています。<br><br>🔨 ハードウェアエンジニアリング<br>プロセスエンジニア - ロンドン<br>シニアアナログエンジニア - ロンドン<br>アナログアーキテクト / チームリード - ロンドン<br>シニア / スタッフデジタル設計エンジニア - ロンドン<br>シニア / スタッフFPGAエンジニア - ロンドン<br>デジタル検証エンジニア - ロンドン<br><br>🖥️ ソフトウェアエンジニアリング<br>シニアソフトウェアエンジニア（コンパイラ） - ロンドン<br>スタッフソフトウェアエンジニア（コンパイラ） - ロンドン<br>コンパイラアーキテクト / チームリード - ロンドン<br><br>シニアプロダクトマネージャー - ロンドン<br>シニアタレントアクイジションマネージャー - ロンドン<br>シニアHRビジネスパートナー - ロンドン<br><br>すべての職種はロンドンのキングス・クロスを拠点とし、フルタイムのオフィス勤務です。</p><p><a href="https://x.com/jamesdacombe/status/1923735760072544613">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jamesdacombe: What startups are building AI tools for analog design, PCB layout, EMC/SI analysis, etc? If no one’s doing this well, hap…</title>
+    <link>https://x.com/jamesdacombe/status/1914313392736584058</link>
+    <guid isPermaLink="true">https://x.com/jamesdacombe/status/1914313392736584058</guid>
+    <pubDate>Mon, 21 Apr 2025 13:40:53 +0000</pubDate>
+    <dc:creator>@jamesdacombe</dc:creator>
+    <description><![CDATA[<p>What startups are building AI tools for analog design, PCB layout, EMC/SI analysis, etc? If no one’s doing this well, happy to seed a couple of people to build a demo and then trial it at CoMind and Flux.</p><p>訳: アナログ設計、PCBレイアウト、EMC/SI解析などのためのAIツールを開発しているスタートアップはありますか？ うまくやっているところがなければ、数人に資金を出してデモを作ってもらい、その後CoMindとFluxで試してみるのもいいと思います。</p><p><a href="https://x.com/jamesdacombe/status/1914313392736584058">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
