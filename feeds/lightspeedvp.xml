@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @lightspeedvp</title>
+  <link>https://x.com/lightspeedvp</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/lightspeedvp.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @lightspeedvp on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 06:45:47 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>RT @bipulsinha: The Cybersecurity Middle Has Collapsed By the time your security team opens the alert, it’s already over. In 2027, that wil…</title>
+    <link>https://x.com/bipulsinha/status/2137955990809215001</link>
+    <guid isPermaLink="true">https://x.com/bipulsinha/status/2137955990809215001</guid>
+    <pubDate>Tue, 29 Dec 2026 16:56:44 +0000</pubDate>
+    <dc:creator>@bipulsinha</dc:creator>
+    <description><![CDATA[<p>The Cybersecurity Middle Has Collapsed<br><br>By the time your security team opens the alert, it’s already over.<br><br>In 2027, that will be true for thousands of organizations at once. Welcome to the cyber hunger games.<br><br>Every organization is in the arena: multinationals, small suppliers,</p><p>訳: サイバーセキュリティの中間層は崩壊した<br><br>セキュリティチームがアラートを開く頃には、もうすべてが終わっている。<br><br>2027年には、それが何千もの組織で同時に起こる。サイバー・ハンガー・ゲームへようこそ。<br><br>すべての組織が闘技場にいる。多国籍企業も、小さなサプライヤーも、地方自治体も、近所の会社も。誰も自らの意思で入ったわけではなく、誰もそこから出られない。攻撃はあらゆる方向から、同時に押し寄せる。各組織は一つのことだけを問われる。攻撃が絶え間なく続く中、なおも踏みとどまれるかどうかだ。<br><br>AIを操る攻撃者は、数秒で未パッチのAPIを見つけ出し、過剰な権限を持つサービスアカウントと組み合わせ、データを持ち出し、業務を支えるシステムを暗号化する。最初のインシデント対応の電話が始まる前に、業務は止まっている。その過程で、人間が一つも判断を下すことはない。<br><br>これが、攻撃の新たな速度だ。そして、セキュリティ業界がなかなか認めようとしなかった事実を浮き彫りにする。サイバーセキュリティの中間層――侵入者を犯行の最中に捉えるために作られた境界防御ツール、アラートの待ち行列、検知ダッシュボード――は、すでに崩壊している。<br><br>AIによる高速化は、業界が何年も避けてきた議論に決着をつけた。すべての攻撃を食い止めること、あるいはすべての攻撃を間に合うように検知することは不可能だ。今日の侵入者は数多く、疲れを知らず、その足跡は多くの場合、誰かが目を向ける前に消えてしまうほど速い。<br><br>「AIでAIに対抗する」という言葉が、今やほぼすべての取締役会で聞かれる。多くの人は、防御システムが攻撃システムを見つけて、攻撃の最中に阻止する対決を思い浮かべる。その対決は映画向きだ。だが、戦略としては劣る。<br><br>この標語が意味するのは、もっと地味で、もっと実用的なことだ。機械の速度で行われる攻撃が成功したとき、組織は犯罪現場を再現し、何が、どのように侵害されたのかを正確に把握し、攻撃者が利用した穴を塞ぎ、事業サービスを数週間ではなく数分で復旧させなければならない。<br><br>勝つのは、攻撃を受けずに済む者ではない。最初に立ち直る者だ。<br><br>サイバーセキュリティも、現代生活の多くの分野と同じく、二極化している。攻撃の一生を一本の線で考えてみよう。侵害が起きる前のすべてが左側に、その後のすべてが右側に位置する。行動は両端に移り、真ん中は崩壊した。<br><br>一つ目は、左へのシフトだ。敵があなたを攻撃する前に、自分で自分を攻撃する。脆弱性を継続的に検査する。利用可能な最も強力な最先端モデルで、自社のシステムに対するレッドチーム攻撃を行う。敵も、そうしたモデルを使うからだ。<br><br>かつて熟練した研究者が数か月かけて見つける必要のあった弱点を、最先端モデルは今や数時間で見つけ出せる。これは両刃の剣だ。自社のシステムの穴は見つかる。問いは、それを見つけるのが自分なのか、それとも他人なのか、ただそれだけだ。年に一度のペネトレーションテストや四半期ごとのスキャンは、別の時代のものだ。攻撃者は毎日、毎分、あなたをテストしている。あなたも同じように、自分で自分をテストしなければならない。<br><br>2つ目は、右端へのシフトだ。こここそ、「AIでAIに対抗する」という考えが真価を発揮する領域である。攻撃は必ず来る。それが起きたら、ゼロデイ脆弱性を修正し、AIに重い作業を担わせて、機械の速度で事業を復旧させる。Rubrikでは、この課題に何年も取り組んできたが、そこから得られる教訓は一貫している。復旧が最も速い組織は、防御の計画と同じ真剣さで復旧の計画を立ててきた組織だ。復旧はかつて、保険のようなものだった。今や、最前線である。<br><br>その間にあるすべて、つまり過去20年間にセキュリティ支出の大半が注がれてきた領域は、崩壊した。境界防御の技術スタック。アラート駆動のセキュリティ運用センター。平均検知時間を誇示するダッシュボード。そのすべては、人間の侵入者を犯行の最中に捉えるために構築された。検知が消えるわけではない。両端に吸収され、それ自体の専門分野ではなく、復旧を自動的に開始するきっかけとなる。この競技の場では、真ん中にいるとやられてしまう。<br><br>そのためには、新たな成績表が必要だ。長年、取締役会は、自社のチームがどれほど速く侵入を検知できるかを尋ねてきた。その数字は今や、実態を伝えるというより、実態をよく見せるものになっている。取締役会が問うべきは、もっと単純だ。今朝、事業が止まってしまったら、どれほど速く復旧できるのか。復旧にかかる時間は、売上や利益率と並んで、すべてのCEOが報告すべきサイバーセキュリティの指標であるべきだ。<br><br>AIの導入に熱心な経営幹部にとって、耳の痛い真実もある。どの組織も、AIの恩恵を受ける前に、まずAIによる攻撃に耐えなければならない。恩恵も脅威も同じ技術から生まれ、同時にやって来る。脅威を生き延びられない企業は、恩恵を得ることも永遠にない。<br><br>だからこそ、2027年は試金石となる。すべての組織は、サイバーセキュリティ戦略を変革するか、滅びるかのどちらかだ。従来の戦略を小手先で修正するだけでは足りない。<br><br>この競技では、最初から有利な立場にいる者はいない。両端の準備を整えた者だけが有利になる。</p><p><a href="https://x.com/bipulsinha/status/2137955990809215001">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Who protects the AI agents we trust with our personal information? @Machiz imagines a future where phishing scams are “not geared towards y…</title>
+    <link>https://x.com/lightspeedvp/status/2135479585546649616</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135479585546649616</guid>
+    <pubDate>Tue, 22 Dec 2026 20:56:23 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>Who protects the AI agents we trust with our personal information?<br><br>@Machiz imagines a future where phishing scams are “not geared towards you and me, but they're geared to our agents.”<br><br>As we give these agents access to more of our data, he worries that we're creating new points</p><p>訳: 私たちが個人情報を託すAIエージェントを、誰が守るのでしょうか？<br><br>@Machiz は、フィッシング詐欺が「私たち個人ではなく、私たちのエージェントを狙う」未来を想像しています。<br><br>こうしたエージェントにアクセスを許可するデータを増やしていくにつれ、新たな情報漏えいの隙を生み出しているのではないかと、彼は懸念しています。<br><br>@clairejyz は、2027年には、システムの脆弱性をテストすることから、AIエージェントを「互いに戦う群れ」として配備することまで、サイバーセキュリティへのより積極的な取り組みが進む可能性があると考えています。<br><br>今年最後のLightworkエピソードで、さらに多くの予測をチェックしてください。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135478127543619584/img/QTZQxBoGWqYL3q1C.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/lightspeedvp/status/2135479585546649616">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>How are AI-native teams measuring the ROI of new tools? Join us for a discussion on measuring returns, product velocity, and the day-to-day…</title>
+    <link>https://x.com/lightspeedvp/status/2135465319267545508</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135465319267545508</guid>
+    <pubDate>Tue, 22 Dec 2026 19:59:41 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>How are AI-native teams measuring the ROI of new tools?<br><br>Join us for a discussion on measuring returns, product velocity, and the day-to-day realities of running production with leaders from @1Password, @ClickHouseDB and @ResolveAI.</p><p>訳: AIネイティブなチームは、新しいツールのROIをどのように測定しているのでしょうか？<br><br>@1Password、@ClickHouseDB、@ResolveAIのリーダーたちと、リターンの測定、プロダクト開発のスピード、本番環境の運用における日々の実態について語り合う場にご参加ください。</p><p><a href="https://x.com/lightspeedvp/status/2135465319267545508">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Machiz: “this website is designed for agents.” we launched our new website with two questions in mind. does the web still matter in the…</title>
+    <link>https://x.com/Machiz/status/2135116474855346510</link>
+    <guid isPermaLink="true">https://x.com/Machiz/status/2135116474855346510</guid>
+    <pubDate>Mon, 21 Dec 2026 20:53:30 +0000</pubDate>
+    <dc:creator>@Machiz</dc:creator>
+    <description><![CDATA[<p>“this website is designed for agents.”<br><br>we launched our new website with two questions in mind.<br><br>does the web still matter in the age of ai?<br><br>if an agent can get you the answer, what would you actually visit a website for?<br><br>today’s drop is for the humans.</p><p>訳: 「このウェブサイトはエージェント向けに設計されています。」<br><br>私たちは二つの問いを胸に、新しいウェブサイトを公開しました。<br><br>AIの時代に、ウェブはまだ意味を持つのでしょうか？<br><br>エージェントが答えを教えてくれるなら、あなたは実際に何のためにウェブサイトを訪れるのでしょうか？<br><br>今回の公開は、人間のためのものです。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135038083481358336/img/2wqhkcK3KbR9BzX3.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Machiz/status/2135116474855346510">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The drive lives on year-round. What happens on that little screen can change. Try it yourself:</title>
+    <link>https://x.com/lightspeedvp/status/2135113466184880465</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135113466184880465</guid>
+    <pubDate>Mon, 21 Dec 2026 20:41:33 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>The drive lives on year-round. What happens on that little screen can change. <br><br>Try it yourself:</p><p>訳: ドライブは一年中続きます。あの小さな画面で何が起きるかは変わります。<br><br>自分で試してみてください：https://t.co/HZFdm2n2P4</p><p><img src="https://pbs.twimg.com/media/HaFyX39bYAEOf12.png" alt=""></p><p><a href="https://lsvp.com">lsvp.com</a></p><p><a href="https://x.com/lightspeedvp/status/2135113466184880465">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>How it works: &amp;gt; Save a disk &amp;gt; Drag the file onto the desk &amp;gt; A custom page boots up per company On your phone? Search and nav are b…</title>
+    <link>https://x.com/lightspeedvp/status/2135112818672255165</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135112818672255165</guid>
+    <pubDate>Mon, 21 Dec 2026 20:38:59 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>How it works:<br><br>&amp;gt; Save a disk<br>&amp;gt; Drag the file onto the desk<br>&amp;gt; A custom page boots up per company<br><br>On your phone? Search and nav are back.</p><p>訳: 仕組み：<br><br>&amp;gt; ディスクを保存<br>&amp;gt; ファイルをデスクにドラッグ<br>&amp;gt; 会社ごとにカスタムページが起動<br><br>スマホで？検索とナビゲーションが復活しました。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135112644658876416/img/o5vKtZvrkcNc440Q.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/lightspeedvp/status/2135112818672255165">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>“The physical world is the next great frontier of intelligence.” “What if digital intelligence becomes instant? What if it becomes infinite…</title>
+    <link>https://x.com/lightspeedvp/status/2135080709274710119</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135080709274710119</guid>
+    <pubDate>Mon, 21 Dec 2026 18:31:23 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>“The physical world is the next great frontier of intelligence.”<br><br>“What if digital intelligence becomes instant? What if it becomes infinite?”<br><br>“Think about hardware. Think about drug design. Think about material design... What if design goes to zero?”<br><br>“If you can zero-shot a</p><p>訳: 「物理世界は、知能の次なる大きなフロンティアだ。」<br><br>「デジタル知能が瞬時に働くようになったら？ 無限に働くようになったら？」<br><br>「ハードウェアを考えてみて。創薬を考えてみて。材料設計を考えてみて……設計にかかる時間がゼロになったら？」<br><br>「複雑なCAD設計をゼロショットで生成でき、強力な新分子を設計でき、新しい材料を瞬時に設計できるなら、ボトルネックはどこに移るのか？」<br><br>「ボトルネックは物理世界だ。」<br><br>Lightspeedのパートナー、Jonah Cader（@jonahcader）が語るLightwork</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135080264267083776/img/u-mXBR6d2-Wle2O5.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/lightspeedvp/status/2135080709274710119">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @jonahcader: If you could design a new molecule or material in seconds, where would the bottleneck shift? To the real world. Even if des…</title>
+    <link>https://x.com/jonahcader/status/2135061390717329673</link>
+    <guid isPermaLink="true">https://x.com/jonahcader/status/2135061390717329673</guid>
+    <pubDate>Mon, 21 Dec 2026 17:14:37 +0000</pubDate>
+    <dc:creator>@jonahcader</dc:creator>
+    <description><![CDATA[<p>If you could design a new molecule or material in seconds, where would the bottleneck shift?<br><br>To the real world.<br><br>Even if design becomes instantaneous, manufacturing, testing and deployment still take time. So does collecting the real-world data needed to train intelligence for</p><p>訳: もし新しい分子や材料を数秒で設計できるようになったら、ボトルネックはどこに移るでしょうか？<br><br>現実世界です。<br><br>設計が瞬時にできるようになっても、製造、試験、導入には時間がかかります。物理世界で動くAIを学習させるために必要な現実世界のデータを集めるのにも、時間がかかります。<br><br>ロボット工学を例に取ると、大規模なデータも、異なるロボットやタスクを横断した標準化された評価も、米国で重要な部品を大量生産する製造能力も、まだ不足しています。<br><br>たとえそれらの課題が明日解決したとしても、最先端のAIを企業が実際に使えるものに変えるという、最後の一マイルが残っています。<br><br>物理AIの未来と、私たちがなぜ@MeckaAIと@westmagcoを支援したのかについて、@clairejyzと@MachizとともにLightworkでさらに詳しくお話ししています。</p><p><a href="https://x.com/jonahcader/status/2135061390717329673">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@jonahcader • YouTube: • Spotify: • Apple Podcasts:</title>
+    <link>https://x.com/lightspeedvp/status/2135057914595361213</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135057914595361213</guid>
+    <pubDate>Mon, 21 Dec 2026 17:00:48 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>@jonahcader • YouTube: <br>• Spotify: <br>• Apple Podcasts:</p><p>訳: • YouTube: https://t.co/hQL70X9adc<br>• Spotify: https://t.co/f4SCkqw3to<br>• Apple Podcasts: https://t.co/ZXJbJ3kCRM</p><p><a href="https://www.youtube.com/watch?v=jZEQLxB5z30">youtube.com/watch?v=jZEQLx…</a></p><p><a href="https://x.com/lightspeedvp/status/2135057914595361213">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The diffusion of intelligence is slowed by the frictions of the physical world. This week on Lightwork: → The Last Mile of Robotics Getting…</title>
+    <link>https://x.com/lightspeedvp/status/2135057726195568804</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2135057726195568804</guid>
+    <pubDate>Mon, 21 Dec 2026 17:00:04 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>The diffusion of intelligence is slowed by the frictions of the physical world. This week on Lightwork:<br><br>→ The Last Mile of Robotics<br><br>Getting robots from the lab to the factory floor is as much a manufacturing challenge as it is a data challenge. Lightspeed’s @jonahcader</p><p>訳: 知能の普及は、物理世界の摩擦によって遅らされます。今週のLightwork：<br><br>→ ロボットのラストワンマイル<br><br>ロボットを研究室から工場の現場へ届けることは、データ面の課題であると同時に、製造面の課題でもあります。Lightspeedの@jonahcaderが、@MeckaAIや@Westmagcoのような企業が、こうしたボトルネックをどう解消しつつあるのかを解説します。<br><br>→ 声に出して考える<br><br>音声が次のユーザーインターフェースになるかもしれません。AIエージェントが高速化するにつれ、作業の途中で割り込んで方向を変えられることが、ますます重要になります。<br><br>→ 今後の展望<br><br>@clairejyzと@Machizが、2027年の予測を共有します。話題を呼ぶAIネイティブ端末の登場、生物学分野でのAI支援による発見、自動運転車の普及などが含まれます。<br><br>00:00 Lightworkへようこそ<br>00:34 XQCとアストラ・ストリーマーの波<br>07:56 OpenAIのSkydiveローンチ<br>08:28 Skydiveと従来のComputer Use<br>11:38 コンピューターと話す<br>15:07 フィジカルAIの飛躍の年<br>17:03 MeckaとWestmagを解説<br>19:23 ロボット工学のデータが難しい理由<br>24:05 米国の製造業を再構築する<br>30:26 今年最後のLightwork<br>31:28 2027年のテクノロジー予測<br>33:26 誰もいない年<br>36:43 AIの次のブレークスルー：生物学<br>38:19 エージェントの脅威とエージェント向け広告</p><p><img src="https://pbs.twimg.com/media/HaFMtanbsAAwANh.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/lightspeedvp/status/2135057726195568804">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@Macroscope • YouTube: • Spotify:</title>
+    <link>https://x.com/lightspeedvp/status/2134054768863781010</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134054768863781010</guid>
+    <pubDate>Fri, 18 Dec 2026 22:34:40 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>@Macroscope • YouTube: <br>• Spotify:</p><p><a href="https://youtu.be/tXpg0hE48zM">youtu.be/tXpg0hE48zM</a></p><p><a href="https://x.com/lightspeedvp/status/2134054768863781010">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"The litmus test for whether you have a software factory: the work continues when your laptop closes." @Macroscope CEO Kayvon Beykpour on h…</title>
+    <link>https://x.com/lightspeedvp/status/2134054719597228432</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134054719597228432</guid>
+    <pubDate>Fri, 18 Dec 2026 22:34:28 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>"The litmus test for whether you have a software factory: the work continues when your laptop closes."<br><br>@Macroscope CEO Kayvon Beykpour on how one of their engineers can run 45 AI agents at once without having to babysit them.<br><br>“Some of them are in the planning phase. Some of</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134038915258470401/img/qEa0LRM22b6B0hpa.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/lightspeedvp/status/2134054719597228432">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>• YouTube: • Spotify:</title>
+    <link>https://x.com/lightspeedvp/status/2134037143408242899</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134037143408242899</guid>
+    <pubDate>Fri, 18 Dec 2026 21:24:38 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>• YouTube: <br>• Spotify:</p><p><a href="https://youtu.be/tXpg0hE48zM">youtu.be/tXpg0hE48zM</a></p><p><a href="https://x.com/lightspeedvp/status/2134037143408242899">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>If AI agents write, test, and ship the code, what do software engineers build? “I think that engineers of today and the future are going to…</title>
+    <link>https://x.com/lightspeedvp/status/2134036961090240552</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134036961090240552</guid>
+    <pubDate>Fri, 18 Dec 2026 21:23:54 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>If AI agents write, test, and ship the code, what do software engineers build?<br><br>“I think that engineers of today and the future are going to be not just responsible for crafting a product... They’re also going to be responsible for designing the factory that builds the product.”</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2134034521976680448/img/6h_EtlyOg3LgrBqb.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/lightspeedvp/status/2134036961090240552">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@sterlinglabs Learn more about Sterling Labs here:</title>
+    <link>https://x.com/lightspeedvp/status/2134026582381437036</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134026582381437036</guid>
+    <pubDate>Fri, 18 Dec 2026 20:42:40 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>@sterlinglabs Learn more about Sterling Labs here:</p><p><a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing">axios.com/pro/fintech-de…</a></p><p><a href="https://x.com/lightspeedvp/status/2134026582381437036">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@sterlinglabs Read more:</title>
+    <link>https://x.com/lightspeedvp/status/2134026542678425748</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134026542678425748</guid>
+    <pubDate>Fri, 18 Dec 2026 20:42:30 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>@sterlinglabs Read more:</p><p><a href="https://x.com/lightspeedvp/status/2134026542678425748">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We’re thrilled to co-lead @sterlinglabs’ $30M seed round! Sterling is changing the economics of active investing by building an investment …</title>
+    <link>https://x.com/lightspeedvp/status/2134024757313994835</link>
+    <guid isPermaLink="true">https://x.com/lightspeedvp/status/2134024757313994835</guid>
+    <pubDate>Fri, 18 Dec 2026 20:35:25 +0000</pubDate>
+    <dc:creator>@lightspeedvp</dc:creator>
+    <description><![CDATA[<p>We’re thrilled to co-lead @sterlinglabs’ $30M seed round!<br><br>Sterling is changing the economics of active investing by building an investment team out of AI agents.<br><br>Investors describe their thesis and set their own rules in plain English. Sterling agents draw on rich data spanning</p><p><img src="https://pbs.twimg.com/media/HZ2UMxvXsAAnDPL.jpg" alt=""></p><p><a href="https://x.com/lightspeedvp/status/2134024757313994835">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @katkzhang: [投稿]</title>
+    <link>https://x.com/katkzhang/status/2134023747589783745</link>
+    <guid isPermaLink="true">https://x.com/katkzhang/status/2134023747589783745</guid>
+    <pubDate>Fri, 18 Dec 2026 20:31:24 +0000</pubDate>
+    <dc:creator>@katkzhang</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/katkzhang/status/2134023747589783745">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @katkzhang: When Alek first previewed Sterling to me, I was blown away by how quickly he and the team iterated the product to what it is…</title>
+    <link>https://x.com/katkzhang/status/2134023048143458741</link>
+    <guid isPermaLink="true">https://x.com/katkzhang/status/2134023048143458741</guid>
+    <pubDate>Fri, 18 Dec 2026 20:28:37 +0000</pubDate>
+    <dc:creator>@katkzhang</dc:creator>
+    <description><![CDATA[<p>When Alek first previewed Sterling to me, I was blown away by how quickly he and the team iterated the product to what it is today. <br><br>We at @Lightspeedvp are thrilled to partner with Alek and co-lead Sterling’s $30M seed round!<br><br>@sterlinglabs is looking to change how money is</p><p><a href="https://x.com/katkzhang/status/2134023048143458741">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
