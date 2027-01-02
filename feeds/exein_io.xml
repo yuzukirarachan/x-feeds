@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @exein_io</title>
+  <link>https://x.com/exein_io</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/exein_io.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @exein_io on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 02:42:56 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Full guide here 👇</title>
+    <link>https://x.com/Exein_io/status/2138207311797583876</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2138207311797583876</guid>
+    <pubDate>Wed, 30 Dec 2026 09:35:23 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>Full guide here 👇</p><p>訳: 詳しいガイドはこちら 👇 <br>https://t.co/cpnb2UA7r6</p><p><a href="https://www.exein.io/blog/what-is-an-sbom-software-bill-of-materials-explained">exein.io/blog/what-is-a…</a></p><p><a href="https://x.com/Exein_io/status/2138207311797583876">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>When Log4Shell hit, the teams that answered "are we affected?" in hours had one thing the others didn't: a list of what was inside their so…</title>
+    <link>https://x.com/Exein_io/status/2138207273122185563</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2138207273122185563</guid>
+    <pubDate>Wed, 30 Dec 2026 09:35:14 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>When Log4Shell hit, the teams that answered "are we affected?" in hours had one thing the others didn't: a list of what was inside their software.<br><br>That list is an SBOM. Our guide covers what goes in it, SPDX vs CycloneDX, and why firmware needs one built from the binary.</p><p>訳: Log4Shellが襲ったとき、「自社は影響を受けるか？」に数時間で答えられたチームには、ほかのチームになかったものが一つあった。自社のソフトウェアに何が入っているかの一覧だ。<br><br>その一覧がSBOMだ。私たちのガイドでは、何を記載するか、SPDXとCycloneDXの違い、そしてファームウェアにバイナリから作成したSBOMが必要な理由を解説している。</p><p><img src="https://pbs.twimg.com/media/HaxwKuYXcAAd1Tq.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2138207273122185563">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Built for Zephyr RTOS devices like sensors, wearables and industrial equipment. Incidents go to Exein Runtime or straight to your SOC via A…</title>
+    <link>https://x.com/Exein_io/status/2134930447125610916</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2134930447125610916</guid>
+    <pubDate>Mon, 21 Dec 2026 08:34:18 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>Built for Zephyr RTOS devices like sensors, wearables and industrial equipment. Incidents go to Exein Runtime or straight to your SOC via APIs and webhooks. Full write-up:</p><p>訳: センサー、ウェアラブル、産業機器などのZephyr RTOS搭載デバイス向けに開発。インシデントはExein Runtimeに送信されるか、APIやWebhookを通じて直接SOCに送信されます。詳細はこちら：https://t.co/yANnujefGi</p><p><a href="https://www.exein.io/blog/introducing-the-zephyr-agent-runtime-monitoring-for-small-devices">exein.io/blog/introduci…</a></p><p><a href="https://x.com/Exein_io/status/2134930447125610916">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Most microcontrollers in the field have one security signal: the reboot. Our Zephyr agent, now in public beta, runs inside the device in te…</title>
+    <link>https://x.com/Exein_io/status/2134930406101438716</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2134930406101438716</guid>
+    <pubDate>Mon, 21 Dec 2026 08:34:08 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>Most microcontrollers in the field have one security signal: the reboot. Our Zephyr agent, now in public beta, runs inside the device in tens of kilobytes and flags heap exhaustion, memory leaks and stack overflow risk before they turn into a mystery crash.</p><p>訳: 現場で使われているマイクロコントローラーの大半には、再起動という1つのセキュリティシグナルしかありません。現在パブリックベータ版を公開している当社のZephyrエージェントは、数十キロバイトのサイズでデバイス内で動作し、ヒープの枯渇、メモリリーク、スタックオーバーフローのリスクを、原因不明のクラッシュに発展する前に検知します。</p><p><img src="https://pbs.twimg.com/media/HaDL3mtXwAAQZdE.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2134930406101438716">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@eetimes Eight months after opening our APAC HQ in Taipei, this recognition from Asia's leading electronics media means a lot. More on the …</title>
+    <link>https://x.com/Exein_io/status/2133486086567637446</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2133486086567637446</guid>
+    <pubDate>Thu, 17 Dec 2026 08:54:55 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>@eetimes Eight months after opening our APAC HQ in Taipei, this recognition from Asia's leading electronics media means a lot. More on the platform:</p><p>訳: 台北にAPAC本社を開設してから8か月、アジアを代表するエレクトロニクスメディアからのこの評価は、私たちにとって大きな意味があります。プラットフォームの詳細はこちら：https://t.co/WS5Q68Sos7</p><p><a href="https://exein.io/platform">exein.io/platform</a></p><p><a href="https://x.com/Exein_io/status/2133486086567637446">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The Exein Platform has been named Best Security Technology Platform at the EE Awards Asia 2026 by @eetimes and EDN. The award covers Analyz…</title>
+    <link>https://x.com/Exein_io/status/2133486038160994615</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2133486038160994615</guid>
+    <pubDate>Thu, 17 Dec 2026 08:54:44 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>The Exein Platform has been named Best Security Technology Platform at the EE Awards Asia 2026 by @eetimes and EDN. The award covers Analyzer and Runtime together: software-only security that protects devices in real time and helps makers meet the CRA, without hardware changes.</p><p>訳: Exein Platformが、@eetimesとEDNが主催するEE Awards Asia 2026で「最優秀セキュリティ技術プラットフォーム」に選ばれました。この賞はAnalyzerとRuntimeを一体として評価するもので、ハードウェアの変更なしに、ソフトウェアのみでデバイスをリアルタイムに保護し、メーカーがCRAへの対応を進めるのを支援します。</p><p><img src="https://pbs.twimg.com/media/HZuqDMqX0AAAoo1.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2133486038160994615">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@AdvantechEurope Why we believe Europe's device security has to be built as an ecosystem:</title>
+    <link>https://x.com/Exein_io/status/2132771847267876987</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2132771847267876987</guid>
+    <pubDate>Tue, 15 Dec 2026 09:36:48 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>@AdvantechEurope Why we believe Europe's device security has to be built as an ecosystem:</p><p>訳: なぜ私たちは、欧州のデバイスセキュリティをエコシステムとして構築する必要があると考えているのか：https://t.co/vwKsHDNvJM</p><p><a href="https://www.exein.io/blog/exein-advantech-europe-partnership">exein.io/blog/exein-adv…</a></p><p><a href="https://x.com/Exein_io/status/2132771847267876987">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>No company secures a connected device on its own: it takes the people who build the hardware and the people who protect it, working from th…</title>
+    <link>https://x.com/Exein_io/status/2132771778649116770</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2132771778649116770</guid>
+    <pubDate>Tue, 15 Dec 2026 09:36:31 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>No company secures a connected device on its own: it takes the people who build the hardware and the people who protect it, working from the start.<br><br>That's why we're joining forces with @AdvantechEurope, to help European manufacturers build devices that are secure from day one.</p><p>訳: どの企業も、自社だけで接続デバイスのセキュリティを確保することはできません。ハードウェアを開発する人々と、そのセキュリティを守る人々が、最初から協力して取り組むことが必要です。<br><br>だからこそ、私たちは@AdvantechEuropeと手を組み、欧州のメーカーが最初から安全なデバイスを開発できるよう支援します。</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HZkgmHhWcAAdnWf.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/Exein_io/status/2132771778649116770">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @giacuo: We just closed our best year ever at @Exein_io , cant be more proud and exited to share whats next.</title>
+    <link>https://x.com/giacuo/status/2132425724749647933</link>
+    <guid isPermaLink="true">https://x.com/giacuo/status/2132425724749647933</guid>
+    <pubDate>Mon, 14 Dec 2026 10:41:25 +0000</pubDate>
+    <dc:creator>@giacuo</dc:creator>
+    <description><![CDATA[<p>We just closed our best year ever at @Exein_io , cant be more proud and exited to share whats next.</p><p><a href="https://x.com/giacuo/status/2132425724749647933">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @EIB: Cybersecurity has become a strategic priority and 🇪🇺 tech champions are gaining momentum. At #ECOFIN, President @NadiaCalvino high…</title>
+    <link>https://x.com/EIB/status/2131345290649055456</link>
+    <guid isPermaLink="true">https://x.com/EIB/status/2131345290649055456</guid>
+    <pubDate>Fri, 11 Dec 2026 11:08:10 +0000</pubDate>
+    <dc:creator>@EIB</dc:creator>
+    <description><![CDATA[<p>Cybersecurity has become a strategic priority and 🇪🇺 tech champions are gaining momentum.<br><br>At #ECOFIN, President @NadiaCalvino highlighted the latest 3 unicorns backed by the European Tech Champions Initiative, all in cybersecurity:<br><br>🇮🇹 @exein_io<br>🇧🇪 @AikidoSecurity<br>🇪🇪 Blackwall</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2131328621021212672/img/kiuKGk1hU_LcafLP.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/EIB/status/2131345290649055456">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@channa In 2027 we'll contribute to IMC's standards harmonisation work with the Global Certification Forum, compliance tools for its adopte…</title>
+    <link>https://x.com/Exein_io/status/2131298016661512359</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2131298016661512359</guid>
+    <pubDate>Fri, 11 Dec 2026 08:00:19 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>@channa In 2027 we'll contribute to IMC's standards harmonisation work with the Global Certification Forum, compliance tools for its adopter members and its security education programme:</p><p><a href="https://iotm2mcouncil.org/iot-library/news/iot-newsdesk/exein-joins-imc-to-build-awareness-of-security-risks/">iotm2mcouncil.org/iot-library/ne…</a></p><p><a href="https://x.com/Exein_io/status/2131298016661512359">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A connected product can stay in service for decades, and the CRA now expects it to stay secure for all of that time. We've joined the IoT M…</title>
+    <link>https://x.com/Exein_io/status/2131297934193078423</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2131297934193078423</guid>
+    <pubDate>Fri, 11 Dec 2026 07:59:59 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>A connected product can stay in service for decades, and the CRA now expects it to stay secure for all of that time.<br><br>We've joined the IoT M2M Council, with @channa on its board, to help device makers and the 28,000+ organisations buying their products get there.</p><p><img src="https://pbs.twimg.com/media/HZPjdesWoAA5Ldk.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2131297934193078423">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@giacuo @handelsblatt The full story, including the megacycle of device replacement that has just begun, is here (Handelsblatt subscription…</title>
+    <link>https://x.com/Exein_io/status/2130617017027998064</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2130617017027998064</guid>
+    <pubDate>Wed, 09 Dec 2026 10:54:16 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>@giacuo @handelsblatt The full story, including the megacycle of device replacement that has just begun, is here (Handelsblatt subscription required):</p><p><a href="https://www.handelsblatt.com/unternehmen/start-ups/technologie-diese-firma-schuetzt-22-milliarden-geraete-vor-cyberangriffen/100274136.html">handelsblatt.com/unternehmen/st…</a></p><p><a href="https://x.com/Exein_io/status/2130617017027998064">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"We need better cyber hygiene. If you don't take care of that, you're better off not connecting devices at all." Our CEO @giacuo spoke to @…</title>
+    <link>https://x.com/Exein_io/status/2130616919522779521</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2130616919522779521</guid>
+    <pubDate>Wed, 09 Dec 2026 10:53:53 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>"We need better cyber hygiene. If you don't take care of that, you're better off not connecting devices at all."<br><br>Our CEO @giacuo spoke to @handelsblatt about why the devices around us have become the new front line of cybersecurity.</p><p><img src="https://pbs.twimg.com/media/HZF4boHXAAAkolL.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2130616919522779521">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>What the NSA advisory asks for, why the inventory has to reach inside the device, and how to check your own images. You can also ask Exein …</title>
+    <link>https://x.com/Exein_io/status/2128475286165479853</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2128475286165479853</guid>
+    <pubDate>Thu, 03 Dec 2026 13:03:48 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>What the NSA advisory asks for, why the inventory has to reach inside the device, and how to check your own images. You can also ask Exein Ray: “What is my post-quantum risk?”</p><p><a href="https://www.exein.io/blog/nsa-post-quantum-cryptography-firmware">exein.io/blog/nsa-post-…</a></p><p><a href="https://x.com/Exein_io/status/2128475286165479853">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Few hours ago, the NSA advised an immediate transition to post-quantum cryptography, and its first step is knowing what you use. Starting t…</title>
+    <link>https://x.com/Exein_io/status/2128475210848645361</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2128475210848645361</guid>
+    <pubDate>Thu, 03 Dec 2026 13:03:30 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>Few hours ago, the NSA advised an immediate transition to post-quantum cryptography, and its first step is knowing what you use.<br><br>Starting today, #ExeinAnalyzer shows the algorithm of every key in a firmware image and its Quantum Risk based on NSA CNSA 2.0, on new scans.</p><p><img src="https://pbs.twimg.com/media/HYnashbWgAEzRX3.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2128475210848645361">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>How the partnership works, what it means for Japanese manufacturers facing the CRA, the U.S. Cyber Trust Mark and JC-STAR, and how to reach…</title>
+    <link>https://x.com/Exein_io/status/2128404021337522502</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2128404021337522502</guid>
+    <pubDate>Thu, 03 Dec 2026 08:20:37 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>How the partnership works, what it means for Japanese manufacturers facing the CRA, the U.S. Cyber Trust Mark and JC-STAR, and how to reach our team in Japan:</p><p><a href="https://www.exein.io/blog/blog-exein-marubun-partnership-japan-physical-ai-security">exein.io/blog/blog-exei…</a></p><p><a href="https://x.com/Exein_io/status/2128404021337522502">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🇯🇵 In Japan they call it #monozukuri (ものづくり): the art of making things well, and of caring for them long after they leave the factory. Conn…</title>
+    <link>https://x.com/Exein_io/status/2128403852554539366</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2128403852554539366</guid>
+    <pubDate>Thu, 03 Dec 2026 08:19:56 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>🇯🇵 In Japan they call it #monozukuri (ものづくり): the art of making things well, and of caring for them long after they leave the factory.<br><br>Connected devices now need that care in their security too, for years. Today we start bringing it to Japanese manufacturers with #Marubun.</p><p><img src="https://pbs.twimg.com/media/HYmbYCNW0AAo1jD.jpg" alt=""></p><p><a href="https://x.com/Exein_io/status/2128403852554539366">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A firmware scan gives you hundreds of findings and no obvious place to start. Our Head of Product @sara_camnasio shows how Exein Ray lets y…</title>
+    <link>https://x.com/Exein_io/status/2125951455928689002</link>
+    <guid isPermaLink="true">https://x.com/Exein_io/status/2125951455928689002</guid>
+    <pubDate>Thu, 26 Nov 2026 13:55:00 +0000</pubDate>
+    <dc:creator>@Exein_io</dc:creator>
+    <description><![CDATA[<p>A firmware scan gives you hundreds of findings and no obvious place to start. Our Head of Product @sara_camnasio shows how Exein Ray lets you ask your Analyzer data where to begin, and why, while every decision stays with you 👇</p><p><a href="https://youtu.be/T7aTVVWKDxY">youtu.be/T7aTVVWKDxY</a></p><p><a href="https://x.com/Exein_io/status/2125951455928689002">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
