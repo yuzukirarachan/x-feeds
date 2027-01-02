@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @dandanetha</title>
+  <link>https://x.com/dandanetha</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/dandanetha.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @dandanetha on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 04:49:52 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>卧槽，说出去谁信啊！60 篇顶会获奖 AI 论文的写作门道，竟然被一个人压缩打包，做成了一个 Skill！ 今天要讲的开源项目是 Best-Paper-Writing-Skill，CVPR、ICCV、NeurIPS 三大顶会里那 60 篇获奖论文，被作者一篇篇拆开吃透，图的就是…</title>
+    <link>https://x.com/dandanetha/status/2139215607782641853</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139215607782641853</guid>
+    <pubDate>Sat, 02 Jan 2027 04:22:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>卧槽，说出去谁信啊！60 篇顶会获奖 AI 论文的写作门道，竟然被一个人压缩打包，做成了一个 Skill！<br><br>今天要讲的开源项目是 Best-Paper-Writing-Skill，CVPR、ICCV、NeurIPS 三大顶会里那 60 篇获奖论文，被作者一篇篇拆开吃透，图的就是让 AI 动笔写学术论文时显得更专业老练。</p><p>訳: マジかよ、これ、言っても誰が信じるんだよ！トップ会議で受賞した60本のAI論文の執筆ノウハウを、たった一人が凝縮してパッケージ化し、Skillにしたんだって！<br><br>今日紹介するオープンソースプロジェクトは Best-Paper-Writing-Skill。CVPR、ICCV、NeurIPSという三大トップ会議で受賞した60本の論文を、作者が一本ずつ徹底的に読み解き、AIが学術論文を書くときに、より専門的で練れた文章を書けるようにするのが狙いです。<br><br>次に挙げるのが、その真骨頂です：<br><br>1️⃣要旨や序論から手法、実験まで、各章を自動で書いてくれます。<br><br>2️⃣トップ会議の論文でどう論証し、どう論理を組み立てるか、それを学んで実践するので、紋切り型の表現や中身のない言葉、そしてAIっぽさをかなり減らせます。<br><br>3️⃣論文の図の配置、手法の構成図の描き方、LaTeXでの組版まで、全部やってくれます。<br><br>4️⃣論文チェック機能も付いていて、論理的に筋が通らない箇所、でっち上げのデータ、ルールに反する表現は、どれも見逃しません。<br><br>Claude CodeにもCodexにも対応していて、研究内容をしっかり伝えれば、論文の初稿が手元に届きます！<br><br>普段から論文をたくさん書き、研究に励み、投稿を準備している人は、まず保存しておくのが間違いなし！<br><br>URL：</p><p><img src="https://pbs.twimg.com/media/Ha-9igiaoAAY_sa.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2139215607782641853">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>照片拍得还行，一修就修过头了呢？这几个开源修图工具可以让 Muse 帮你分清各自适合干什么 滤镜叠了三层，皮肤和天空都假得发光。 darktable 是开源的摄影工作流软件，也是 RAW 显影工具。 RawTherapee 是跨平台的 RAW 照片处理程序。 GIMP</title>
+    <link>https://x.com/dandanetha/status/2139215104680108187</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139215104680108187</guid>
+    <pubDate>Sat, 02 Jan 2027 04:20:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>照片拍得还行，一修就修过头了呢？这几个开源修图工具可以让 Muse 帮你分清各自适合干什么<br><br>滤镜叠了三层，皮肤和天空都假得发光。<br><br>darktable 是开源的摄影工作流软件，也是 RAW 显影工具。<br><br><br>RawTherapee 是跨平台的 RAW 照片处理程序。<br><br><br>GIMP</p><p>訳: 写真はなかなかいい感じに撮れてるのに、レタッチしたらやりすぎになっちゃった？ このオープンソースのレタッチツールなら、Museがそれぞれの得意分野を整理してくれるよ<br><br>フィルターを3層も重ねたら、肌も空も不自然に光ってる。<br><br>darktableは、オープンソースの写真ワークフローソフトであり、RAW現像ツールでもある。<br>https://t.co/OzAtD5BAQ9<br><br>RawTherapeeは、クロスプラットフォームのRAW写真処理プログラム。<br>https://t.co/iMnKqT7D5E<br><br>GIMPは無料の画像編集ソフトで、このリポジトリはGitHub上の読み取り専用ミラー。<br>https://t.co/dqxBEL1IKW<br><br>Immichは、高性能でセルフホスト可能な写真・動画管理ツール。レタッチする前にまず元の写真を整理しておくと、かなり手間が省ける。<br>https://t.co/UIn9ZFYfYk<br><br>元の写真1枚とレタッチしたバージョンを一緒にMuseに送って、どこをやりすぎたのか、どこまで戻せばいいのか聞いてみよう。Museは方向性を示してくれるけど、最終的に見栄えがいいかどうかは、自分の目で判断しよう。</p><p><a href="https://github.com/darktable-org/darktable">github.com/darktable-org/…</a></p><p><a href="https://x.com/dandanetha/status/2139215104680108187">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>我发现了一款挺好用的视频下载工具。 它覆盖 YouTube、TikTok、Instagram、Bilibili 等多家主流平台，可以直接解析并下载无水印视频。 不只能下单条视频，还具备批量解析、音视频合并与图片解析的能力，实用性很强。 传送门：</title>
+    <link>https://x.com/dandanetha/status/2139205038480261593</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139205038480261593</guid>
+    <pubDate>Sat, 02 Jan 2027 03:40:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>我发现了一款挺好用的视频下载工具。<br><br>它覆盖 YouTube、TikTok、Instagram、Bilibili 等多家主流平台，可以直接解析并下载无水印视频。<br><br>不只能下单条视频，还具备批量解析、音视频合并与图片解析的能力，实用性很强。<br><br>传送门：</p><p>訳: 使いやすい動画ダウンロードツールを見つけました。<br><br>YouTube、TikTok、Instagram、Bilibiliなど、主要なプラットフォームに対応しており、透かしのない動画を直接解析してダウンロードできます。<br><br>単体の動画だけでなく、一括解析、音声と動画の結合、画像の解析にも対応しており、実用性が高いです。<br><br>リンク：https://t.co/TS6hMzzFa2</p><p><img src="https://pbs.twimg.com/media/Ha-9YgSbAAApc4_.png" alt=""></p><p><a href="https://downloadhd.net">downloadhd.net</a></p><p><a href="https://x.com/dandanetha/status/2139205038480261593">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>卧槽，刚有位大佬整出一个神器，PDF 到 Markdown 眨眼就转完，而且干净得不像话，速度直接飙到每秒 100 页，你敢信？🤯 显卡不用、API 费不掏、那些繁琐的解析步骤也一概没有。拿到的就是原始又好使的数据，真叫一个爽。 它到底能干啥？我一条条给你捋： 1️⃣ 表格？提…</title>
+    <link>https://x.com/dandanetha/status/2139189435417665719</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139189435417665719</guid>
+    <pubDate>Sat, 02 Jan 2027 02:38:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>卧槽，刚有位大佬整出一个神器，PDF 到 Markdown 眨眼就转完，而且干净得不像话，速度直接飙到每秒 100 页，你敢信？🤯<br><br>显卡不用、API 费不掏、那些繁琐的解析步骤也一概没有。拿到的就是原始又好使的数据，真叫一个爽。<br><br>它到底能干啥？我一条条给你捋：<br>1️⃣ 表格？提取完美，数据分毫不丢<br>2️⃣</p><p>訳: マジかよ、さっき大物がとんでもないツールを作った。PDFをMarkdownに一瞬で変換できて、しかも仕上がりがきれいすぎる。速度は秒間100ページまで一気に跳ね上がった。信じられる？🤯<br><br>GPUもいらない、API料金もかからない、面倒な解析手順も一切なし。手に入るのは、そのまま使える生のデータ。最高すぎる。<br><br>何ができるのかって？一つずつ説明するよ：<br>1️⃣ 表？完璧に抽出、データは1ミリも欠落しない<br>2️⃣ レイアウトが崩れてる？自動修復、ぐちゃぐちゃのページがきれいに整う<br>3️⃣ 入れ子のデータ？構造化して整理、回り道なし<br>4️⃣ スキャン文書？ぐちゃぐちゃのまま読みやすくなる<br><br>言っとくけど、これはちょっとした機能強化じゃない。リリースされたら、手作業でデータを整理する作業の9割が消える。一晩で、もう誰も夜更かししてデータを抜き出す必要がなくなる。<br><br>ツール名はOpenDataLoader。完全オープンソースで、無料で使える。<br><br>プロジェクトのURL：</p><p><img src="https://pbs.twimg.com/media/Ha-9QaGawAAcln0.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2139189435417665719">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>我勒个去，往后要是谁再拿“GitHub 挣不到钱”这套说辞来忽悠你，先甩这 8 个仓库到他面前，让他自己瞧！ 1️⃣ 关于靠信息差赚钱的门道，这个仓库摸得门儿清：AI 副业咋变现、初创团队从 0 到 1 要避开哪些坑、赚钱的思路怎么打开，这类硬货全给塞进去了。</title>
+    <link>https://x.com/dandanetha/status/2139173581351489564</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139173581351489564</guid>
+    <pubDate>Sat, 02 Jan 2027 01:35:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>我勒个去，往后要是谁再拿“GitHub 挣不到钱”这套说辞来忽悠你，先甩这 8 个仓库到他面前，让他自己瞧！<br><br>1️⃣<br>关于靠信息差赚钱的门道，这个仓库摸得门儿清：AI 副业咋变现、初创团队从 0 到 1 要避开哪些坑、赚钱的思路怎么打开，这类硬货全给塞进去了。</p><p>訳: マジかよ。これから誰かがまた「GitHubじゃ金にならない」なんて言ってあなたをだましたら、まずこの8つのリポジトリを相手の目の前に突きつけて、自分で見てみろって言ってやれ！<br><br>1️⃣https://t.co/nRdJPyEguE<br>情報格差を利用して稼ぐコツについては、このリポジトリが隅々まで押さえている。AI副業の収益化の仕方、スタートアップチームがゼロからイチを作るときに避けるべき落とし穴、稼ぐための発想の広げ方など、実践的な情報がぎっしり詰まっている。<br><br>2️⃣https://t.co/gYXkchXuPC<br>これはマジでヤバい！Xianyuを使うなら、一度は見ておくべきだ——Xianyuのスマート監視はこれ一択。商品や価格をリアルタイムでしっかり監視でき、複数アカウントを同時に動かしても耐えられる。Xianyuユーザーは見逃すな！<br><br>3️⃣https://t.co/ziXT9i3G5O<br>デジタルノマドの間では、ほぼ誰もが持っている一冊：100以上のリモート求人サイトを網羅し、5言語すべてに対応。面接のコツや賃貸の経験談など、実用的な情報もそろっている。<br>4️⃣https://t.co/qJKEmuCGnE<br>Telegramが使いこなせない人はこっちを見ろ！1万以上の優良Telegramグループとチャンネルのおすすめを、このリポジトリがすべて集めている。これでTelegramを使いこなすのも難しくない。<br>5️⃣https://t.co/zf6KVnP5AE<br>創作素材はどこで探すのか、インスピレーションはどこから得るのか。このプロジェクトはまさにその2つを専門に扱っている。他人が整理したテーマ、コンテンツ、素材をワンクリックで手に入れられ、コンテンツ制作で人より一歩先に進める。<br><br>6️⃣https://t.co/4X330LuA23<br>本格的なAI自動化の仕組みが欲しいなら、n8nという自動化ワークフロープラットフォームが頼りになる。9000以上のワークフローテンプレートと1500以上のサービス連携がすべて入っていて、効率を上げて時間を節約できる！<br><br>7️⃣https://t.co/pCA0shLz9N<br>クオンツ取引のリポジトリの中でも、かなり戦闘力が高い一品：40種類以上のクオンツ戦略、97の取引関連リポジトリとパッケージに加え、クオンツ取引を学び始める初心者向けのデータも大量にそろっている。始めたばかりの人でも使いやすい！<br><br>8️⃣https://t.co/Avm9uk5pqC<br>公開情報の中でも、質の高い情報源の一つ：上海交通大学の陳夏明博士が主導するプロジェクトで、各分野の高品質でテーマが明確なコンテンツの収集・整理を専門にしている。更新もかなり頻繁だ。</p><p><a href="https://github.com/XiaomingX/ai-money-maker-handbook">github.com/XiaomingX/ai-m…</a></p><p><a href="https://x.com/dandanetha/status/2139173581351489564">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse 画的系列配图风格老是不统一？我找到几个能把画风定下来的开源项目！！ 第一张是手绘，第二张突然变成 3D，第三张的配色又完全换了一套。 1· 小黑怪诞正文配图：一个中文配图生成技能，固定 16:9 白底手绘，只加少量红橙蓝批注，风格本身就很统一。 2·</title>
+    <link>https://x.com/dandanetha/status/2139169554475733202</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139169554475733202</guid>
+    <pubDate>Sat, 02 Jan 2027 01:19:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>Muse 画的系列配图风格老是不统一？我找到几个能把画风定下来的开源项目！！<br><br>第一张是手绘，第二张突然变成 3D，第三张的配色又完全换了一套。<br><br>1· 小黑怪诞正文配图：一个中文配图生成技能，固定 16:9 白底手绘，只加少量红橙蓝批注，风格本身就很统一。<br><br><br>2·</p><p>訳: Museで描いた連載の挿絵、いつも画風がバラバラになっていませんか？画風を統一できるオープンソースのプロジェクトをいくつか見つけました！！<br><br>1枚目は手描きなのに、2枚目は急に3Dになり、3枚目はまた配色がまったく別のものになっています。<br><br>1・ 小黑怪诞の本文用挿絵：中国語の挿絵生成スキル。16:9の白背景に手描き風の絵を固定し、赤・オレンジ・青の注釈を少しだけ加えるので、それ自体で統一感があります。<br>https://t.co/NB7enYeOft<br><br>2・ Krita：無料のオープンソースのデジタルペイントソフト。ゼロからデジタル作品を完成させられます。<br>https://t.co/xVb2Tw95NZ<br><br>3・ InvokeAI：プロのクリエイター、アーティスト、愛好家向けの画像・動画生成エンジン。<br>https://t.co/pDuA7XwxqD<br><br>4・ ComfyUI：モジュール式の拡散モデル用インターフェースとバックエンド。ノードグラフで生成フローを組み立てられるので、同じフローを繰り返し使いやすいです。<br>https://t.co/sJStoQJpkW<br><br>5・ anatomy：等角投影のイラストを生成するスキル。実在する機械や複雑なシステムを、細部まで描き込まれたインタラクティブなSVGにできます。<br>https://t.co/pl61fKqwX9<br><br>まず、Museにいちばん気に入っている1枚の絵をもとに、線、配色、背景、人物のプロポーションをまとめた画風の説明を書いてもらいましょう。その後、毎回その説明を添えて生成すれば、画風がぶれにくくなります。</p><p><a href="https://github.com/helloianneo/ian-xiaohei-illustrations">github.com/helloianneo/ia…</a></p><p><a href="https://x.com/dandanetha/status/2139169554475733202">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI 渗透平台 ARTEX 已经推出全球版本。这款工具最近热度被炒得很高，但还是要理性看待——围绕它的防御策略和规则，目前已有相当多的研究。 不妨把它的设计框架和核心能力当成参照，自己动手搭一个供个人使用的 AI 渗透工作台，再按你自身的业务需求和技术学习方向去 DIY。</title>
+    <link>https://x.com/dandanetha/status/2139157475089928386</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139157475089928386</guid>
+    <pubDate>Sat, 02 Jan 2027 00:31:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>AI 渗透平台 ARTEX 已经推出全球版本。这款工具最近热度被炒得很高，但还是要理性看待——围绕它的防御策略和规则，目前已有相当多的研究。<br><br>不妨把它的设计框架和核心能力当成参照，自己动手搭一个供个人使用的 AI 渗透工作台，再按你自身的业务需求和技术学习方向去 DIY。</p><p>訳: AIペネトレーションプラットフォーム「ARTEX」がグローバル版をリリースしました。このツールは最近、話題を大きく集めていますが、冷静に捉える必要があります。その防御戦略やルールについては、すでにかなり多くの研究が行われています。<br><br>その設計フレームワークとコア機能を参考に、自分で個人用のAIペネトレーションワークベンチを構築し、自分の業務ニーズや技術学習の方向性に合わせてDIYしてみるのもよいでしょう。<br><br>URL：</p><p><img src="https://pbs.twimg.com/media/Ha-5NJKboAATPoO.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2139157475089928386">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI 和儿童教育一结合，往后几年肯定是个必须盯紧的大风口！打算做 AI 创业、寻觅变现路径的朋友，这 6 个开源项目千万别错过！ 不少人心里清楚 AI 教育有前景，可真落到具体做什么产品时，缺技术团队、又不会写代码，就卡在了那里。 实际上，GitHub 上早就有人把一对一 AI</title>
+    <link>https://x.com/dandanetha/status/2139141620352143814</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139141620352143814</guid>
+    <pubDate>Fri, 01 Jan 2027 23:28:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>AI 和儿童教育一结合，往后几年肯定是个必须盯紧的大风口！打算做 AI 创业、寻觅变现路径的朋友，这 6 个开源项目千万别错过！<br><br>不少人心里清楚 AI 教育有前景，可真落到具体做什么产品时，缺技术团队、又不会写代码，就卡在了那里。<br><br>实际上，GitHub 上早就有人把一对一 AI</p><p>訳: AIと子どもの教育が組み合わさると、今後数年は間違いなく注目すべき大きなビジネスチャンスになる！AIで起業して収益化の道を探している人は、この6つのオープンソースプロジェクトを絶対に見逃さないで！<br><br>AI教育には将来性があると頭では分かっていても、具体的にどんな製品を作るかとなると、技術チームもなく、コードも書けず、そこで止まってしまう人は少なくない。<br><br>実はGitHubでは、すでにAIによる1対1の個別指導、双方向型の授業、子ども向け絵本、英語の会話練習、視覚的な教材といったプロジェクトが公開されており、いずれも中核となるコードは商用利用が認められている。<br><br>1️⃣OpenMAIC——AI双方向型授業<br><br>清華大学のチームがオープンソース化した、複数のAIエージェントによる双方向型学習プラットフォーム。学習内容を1つ入力するか、教材を1冊アップロードするだけで、AIが授業全体を生成できる。先生が音声で説明し、3Dの視覚化、模擬実験、ミニゲームと小テスト、クラスでのディスカッションまで盛り込める。<br>収益化の方向性：双方向型の電子教材、子ども向け科学授業、教育機関向けの授業資料、AI学習プラットフォーム。<br>🔗 https://t.co/G3hOBC96TA<br><br>2️⃣DeepTutor——AIによる1対1の個別指導<br><br>香港大学のチームがオープンソース化したAI指導システム。教材を知識ベースにすれば、質問への回答、学習内容の説明、学習計画の作成、問題作成と演習、間違えた問題の管理まで、何でもできる。学年や教科に合わせてパッケージ化すれば、特定分野に特化した製品にできる。<br>収益化の方向性：AI学習アシスタント、間違いノート、個別最適化された学習システム、教育機関向けのオンプレミス導入。<br>🔗 https://t.co/SdkVH07mev<br><br>3️⃣VisualLearning Skill——双方向型の視覚教材<br><br>AIエージェントに組み込める、視覚的な学習用スキル。抽象的な学習内容をアニメーション、操作できるウェブページ、動かせるモデルに変える。血液の循環、太陽系、歯車、ロケットの構造も、子どもが自分で操作できる双方向型の授業にできる。<br>収益化の方向性：子ども向け双方向型百科事典、科学の入門授業、視覚教材のセット、先生向けのカスタム授業資料。<br>🔗 https://t.co/z9iD3AQvEP<br><br>4️⃣Math-To-Manim——AIによる数学・物理のアニメーション生成<br>⭐ 3200 Stars｜MITライセンス<br>AIとManim、Blenderを組み合わせて、数学や物理の概念を動きのある教材アニメーションにする。幾何、関数の変化、空間構造、物理現象の動きは、以前なら専門のアニメーターに頼む必要があったが、今なら大幅にコストを抑えられる。<br>収益化の方向性：数学の解説を発信する個人メディア、子ども向けの数学入門動画、アニメーション素材ライブラリ、教育機関向けの動画制作サービス。<br>🔗 https://t.co/JGGjjRR9N5<br><br>5️⃣StoryCraft——AI子ども向け絵本生成ツール<br><br>3〜5歳の子ども向けに特化した、AIによる絵本生成プロジェクト。テーマを入力するだけで、物語と挿絵をまとめて生成できる。中国語と英語の二言語対応、画風の選択、PDF書き出しに対応し、年齢や興味、性格に合わせた絵本も作れる。<br>収益化の方向性：子ども向けのオーダーメイド絵本、二言語の入門物語、寝る前の読み聞かせの定期購読、電子絵本、AIで子ども向けの物語を発信する個人メディア。<br>🔗 https://t.co/2UO67ssdUo<br><br>6️⃣OpenLingo——AI言語学習プラットフォーム<br><br>15種類以上の言語に対応した、オープンソースのAI言語学習プラットフォーム。AIとの会話練習、リスニング・スピーキングの訓練、単語カード、間隔を空けた復習、一人ひとりに合わせたカリキュラムの生成、双方向型の練習とフィードバックを提供する。子ども向けに、かわいいキャラクターの画面やゲーム要素を作り直せば、英語の入門学習製品にできる。<br>収益化の方向性：子ども向けの英語会話練習アプリ、スピーキング訓練ツール、二言語学習製品、教育機関向けのカスタムシステム。<br>🔗 https://t.co/iQBsrzekxe<br><br>この6つのプロジェクトで本当に価値があるのは、技術だけではない。その裏にあるビジネスの仕組みもだ。<br><br>自分の得意分野に合わせて、3つの方向から選ぼう：<br>① AI教育の個人メディアを運営する：子ども向けの科学解説、英語の入門学習、漢詩や漢文のアニメーションを大量に作り、アクセス数、広告案件、デジタル商品で収益化する。<br>② AI教育製品を作る：オープンソースプロジェクトを二次開発して、特定分野に特化したアプリ、ミニプログラム、双方向型のウェブサイトにし、会員制の定期課金で収益化する。<br>③ AI教育のサービス事業者になる：幼稚園、学校、教育機関に、デジタル教材、スマート学習システム、カスタム開発を提供する。<br><br>開発ではCodexやClaude CodeのようなAIプログラミングツールに手伝ってもらい、個人メディアで見込み客を見つければ、一人でも製品開発から収益化までの道筋を実現できる。<br><br>以前は教育テック事業を始めるには資金調達やプログラマーの採用、教材研究チームの編成が必要だったが、今はオープンソースプロジェクトが、その技術面の大きな部分をすでに解決してくれている。<br><br>次のChatGPTを作ることばかり考えないで。子ども向け教育の中で、たった1つの細かなニーズをAIで作り直すだけでも、じっくり研究する価値はある。</p><p><a href="https://x.com/dandanetha/status/2139141620352143814">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>大模型的书我买过不止一本，大多翻两章就搁下了——要么光讲不练，要么代码根本跑不起来。 直到遇见《动手学大模型》，也就是 Hands-On Large Language Models，我才算真正从头到尾跟下来一遍，而且它是全开源的。 全书 12</title>
+    <link>https://x.com/dandanetha/status/2139124793375072748</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139124793375072748</guid>
+    <pubDate>Fri, 01 Jan 2027 22:21:08 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>大模型的书我买过不止一本，大多翻两章就搁下了——要么光讲不练，要么代码根本跑不起来。<br><br>直到遇见《动手学大模型》，也就是 Hands-On Large Language Models，我才算真正从头到尾跟下来一遍，而且它是全开源的。<br><br>全书 12</p><p>訳: 大規模モデルの本は、これまで何冊も買ってきたけど、たいてい2章くらい読んだところで積ん読になっていた——理論ばかりで実践がなかったり、コードがまったく動かなかったり。<br><br>そんな中で《Hands-On Large Language Models》（日本語版『ハンズオン大規模言語モデル』）に出会って、ようやく最初から最後まで一通り実践できた。しかも、すべてオープンソースだ。<br><br>全12章で、最も基礎的な言語モデルから始まり、プロンプトエンジニアリング、セマンティック検索、ファインチューニングへと進み、最後はマルチモーダルも扱っている。<br><br>各章のコードはColabに入れればそのまま動く。環境構築は自分でやる必要がなく、読みながらコードを打ち込めば、その場で動作を確認できる。<br><br>1⃣ 12章が段階的に進むので、初心者でもしっかり読み進められる<br>2⃣ コードはどれも動くので、環境構築の手間を省ける<br>3⃣ Colabでオンラインで実行できるので、ブラウザさえあれば始められる<br>4⃣ プロンプトエンジニアリングもファインチューニングも、実践例が載っている<br>5⃣ マルチモーダルの応用も含まれていて、テキストだけに偏っていない<br>6⃣ 公式サイトとGitHubが同期して更新されているので、内容が古くなる心配はほぼない<br><br>GitHub：</p><p><img src="https://pbs.twimg.com/media/Ha-yqHIacAA4-8r.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2139124793375072748">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>想读的书越存越多，真正打开的却总是那几本。 这 4 个电子书仓库，适合交给 Muse 分开整理！！ 下载目录里堆着电子书，有的读了一半，有的只是当时想读。找一本时，分不清哪些已经在读。 电子书的收藏和阅读，可以让 Muse 对着这 4 个仓库分开看。 ① 电子书管理｜calib…</title>
+    <link>https://x.com/dandanetha/status/2139021328950927740</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2139021328950927740</guid>
+    <pubDate>Fri, 01 Jan 2027 15:30:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>想读的书越存越多，真正打开的却总是那几本。<br><br>这 4 个电子书仓库，适合交给 Muse 分开整理！！<br><br>下载目录里堆着电子书，有的读了一半，有的只是当时想读。找一本时，分不清哪些已经在读。<br><br>电子书的收藏和阅读，可以让 Muse 对着这 4 个仓库分开看。<br><br>① 电子书管理｜calibre<br><br>calibre</p><p>訳: 読みたい本はどんどん溜まっていくのに、実際に開くのはいつも同じ数冊。<br><br>この4つの電子書籍ツール、Museに分けて整理してもらうのにぴったり！！<br><br>ダウンロードフォルダには電子書籍が山積み。半分まで読んだものもあれば、そのとき読みたいと思っただけの本もある。1冊探そうとしても、どれが読みかけなのか分からない。<br><br>電子書籍の管理と読書は、Museにこの4つのツールをそれぞれ見てもらうとよい。<br><br>① 電子書籍管理｜calibre<br><br>calibreは電子書籍管理ツールで、このリポジトリはその公式ソースコード。<br><br>https://t.co/FwgvdTmOVt<br><br>② 電子書籍リーダー｜Readest<br><br>Readestは、よく本を読む人向けのクロスプラットフォーム対応電子書籍リーダー。<br><br>https://t.co/xX5GQ5qVH8<br><br>③ 多形式対応リーダー｜KOReader<br><br>KOReaderはPDF、DjVu、EPUB、FB2など複数の形式に対応し、Kindle、Kobo、PocketBook、Androidなどの端末で動作する。<br><br>https://t.co/KQKWeMP7Dw<br><br>④ 読書と管理｜Koodo Reader<br><br>Koodo Readerは、同期とバックアップ機能を備えた電子書籍管理・読書ツールで、デスクトップ、スマートフォン、ウェブに対応。<br><br>https://t.co/h3Zt4wicpK<br><br>📌 使い方<br><br>Museに、持っている本、読みかけの本、普段どの端末で読むかを伝える。まず「読んでいる本」「読みたい本」「今は読まない本」に分けてもらい、そのうえで管理ツールとリーダーのどちらを使うか提案してもらう。<br><br>まず読みかけの本を整理すれば、読みたい本がずっと積み上がったままにならずに済む。📝</p><p><img src="https://pbs.twimg.com/media/Ha2rM13bkAAI7W1.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2139021328950927740">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>创作者 12 月 26 日放出一部 103 分钟的 AI《鬼灭之刃》粉丝电影，海外只火了几天，就被版权方一封投诉打了下来。 他说自己独立完成，花了约五天，用上视频生成、编程助手、对话模型和音乐工具，共 1519 段片段，带日语配音和中英双语字幕。国内播放量接近百万；下架前海外视…</title>
+    <link>https://x.com/dandanetha/status/2138989115656044874</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138989115656044874</guid>
+    <pubDate>Fri, 01 Jan 2027 13:22:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>创作者 12 月 26 日放出一部 103 分钟的 AI《鬼灭之刃》粉丝电影，海外只火了几天，就被版权方一封投诉打了下来。<br><br>他说自己独立完成，花了约五天，用上视频生成、编程助手、对话模型和音乐工具，共 1519 段片段，带日语配音和中英双语字幕。国内播放量接近百万；下架前海外视频站破百万，社媒浏览破</p><p><img src="https://pbs.twimg.com/media/Ha2wRYHbMAAJPuz.png" alt=""></p><p><a href="https://x.com/dandanetha/status/2138989115656044874">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>数字都摆在那儿，做成图却看不出变化？ 把这 几个个图表仓库交给 Muse！！📌 表里的数是齐的，图做出来却只是把数字换了个样子，涨跌看不出来。 要把数据画成图，可以让 Muse 先看这 4 个图表仓库，再决定用哪种图。 ① 交互图表｜Apache ECharts Apache …</title>
+    <link>https://x.com/dandanetha/status/2138966969487663484</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138966969487663484</guid>
+    <pubDate>Fri, 01 Jan 2027 11:54:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>数字都摆在那儿，做成图却看不出变化？<br><br>把这 几个个图表仓库交给 Muse！！📌<br><br>表里的数是齐的，图做出来却只是把数字换了个样子，涨跌看不出来。<br><br>要把数据画成图，可以让 Muse 先看这 4 个图表仓库，再决定用哪种图。<br><br>① 交互图表｜Apache ECharts<br><br>Apache ECharts</p><p><a href="https://x.com/dandanetha/status/2138966969487663484">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>技能仓库多到挑花眼时，先看这张图。 awesome-claude-skills 把面向 Claude 工作流的技能、资源和工具按用途归了类。 它不是安装器，是一张地图：开发、写作、浏览器、数据、团队协作分门别类，点进去再看仓库说明和示例。适合刚给 Claude Code 或同类…</title>
+    <link>https://x.com/dandanetha/status/2138931486086885477</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138931486086885477</guid>
+    <pubDate>Fri, 01 Jan 2027 09:33:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>技能仓库多到挑花眼时，先看这张图。<br><br>awesome-claude-skills 把面向 Claude 工作流的技能、资源和工具按用途归了类。<br><br>它不是安装器，是一张地图：开发、写作、浏览器、数据、团队协作分门别类，点进去再看仓库说明和示例。适合刚给 Claude Code 或同类宿主加技能、却不知道从哪包试起的人。</p><p><img src="https://pbs.twimg.com/media/Ha2vzbAbsAAOE7a.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2138931486086885477">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>助手越装越多，窗口和密钥越管越乱。AionUi 想做把终端窗口收编的工作台，让 OpenClaw、Hermes、Claude Code、Codex、OpenCode 等二十多个命令行智能体在这里被指派、盯进度和交接。 三大桌面系统都有包。重点不是再做一个聊天框，而是让不同 CLI</title>
+    <link>https://x.com/dandanetha/status/2138899525037347016</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138899525037347016</guid>
+    <pubDate>Fri, 01 Jan 2027 07:26:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>助手越装越多，窗口和密钥越管越乱。AionUi 想做把终端窗口收编的工作台，让 OpenClaw、Hermes、Claude Code、Codex、OpenCode 等二十多个命令行智能体在这里被指派、盯进度和交接。<br><br>三大桌面系统都有包。重点不是再做一个聊天框，而是让不同 CLI</p><p><img src="https://pbs.twimg.com/media/Ha2vgJRasAAAz8E.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2138899525037347016">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>一段流程讲了半天，Muse 居然能先帮你收成一张图！？👀 步骤用文字写了一长段，别人看完还是要再问：先做哪一步，分叉在哪里。 想把流程画出来，可以让 Muse 对着这 4 个画图仓库，分开看文字生成图和手绘白板。 ① 文字生成图表｜Mermaid Mermaid 用类似 Mar…</title>
+    <link>https://x.com/dandanetha/status/2138865299634168083</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138865299634168083</guid>
+    <pubDate>Fri, 01 Jan 2027 05:10:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>一段流程讲了半天，Muse 居然能先帮你收成一张图！？👀<br><br>步骤用文字写了一长段，别人看完还是要再问：先做哪一步，分叉在哪里。<br><br>想把流程画出来，可以让 Muse 对着这 4 个画图仓库，分开看文字生成图和手绘白板。<br><br>① 文字生成图表｜Mermaid<br><br>Mermaid 用类似 Markdown</p><p><img src="https://pbs.twimg.com/media/Ha2q1hvagAAA0O2.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2138865299634168083">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>想在 X 上读帖、看评论，先卡在 API 密钥和登录上。muse-xkit 给的是一条免费、只读的旁路：不要密钥，也不要账号 Cookie。 一条命令就能读帖全文、看评论、扒时间线、做关键词搜索，还能盯趋势和中文平台热榜。每条能力背后都是多通道回退——FxEmbed、公开 Ni…</title>
+    <link>https://x.com/dandanetha/status/2138839630510260286</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138839630510260286</guid>
+    <pubDate>Fri, 01 Jan 2027 03:28:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>想在 X 上读帖、看评论，先卡在 API 密钥和登录上。muse-xkit 给的是一条免费、只读的旁路：不要密钥，也不要账号 Cookie。<br><br>一条命令就能读帖全文、看评论、扒时间线、做关键词搜索，还能盯趋势和中文平台热榜。每条能力背后都是多通道回退——FxEmbed、公开 Nitter、本地 SearXNG、Exa</p><p><a href="https://x.com/dandanetha/status/2138839630510260286">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>权限和插件在各平台裂成好几摊，AstrBot 却把它们收成一套：接上模型，用插件扩展能力，再部署到 QQ、微信、飞书、钉钉、Telegram、Discord、Slack 等通道。</title>
+    <link>https://x.com/dandanetha/status/2138807921546772928</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138807921546772928</guid>
+    <pubDate>Fri, 01 Jan 2027 01:22:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>权限和插件在各平台裂成好几摊，AstrBot 却把它们收成一套：接上模型，用插件扩展能力，再部署到 QQ、微信、飞书、钉钉、Telegram、Discord、Slack 等通道。</p><p><img src="https://pbs.twimg.com/media/Ha2vJSLbIAA9pO0.jpg" alt=""></p><p><a href="https://x.com/dandanetha/status/2138807921546772928">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>表格里同一件事写成了好几种叫法的人，可以让 Muse 先把列和口径对齐！！ 同一列里，有的写全称，有的写简称。筛一遍之后，数字还是对不上。 整理表格时，可以让 Muse 对着这 4 个表格仓库，先看数据怎么查看、怎么归拢。 ① 电子表格｜Grist Grist</title>
+    <link>https://x.com/dandanetha/status/2138775457650667690</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138775457650667690</guid>
+    <pubDate>Thu, 31 Dec 2026 23:13:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>表格里同一件事写成了好几种叫法的人，可以让 Muse 先把列和口径对齐！！<br><br>同一列里，有的写全称，有的写简称。筛一遍之后，数字还是对不上。<br><br>整理表格时，可以让 Muse 对着这 4 个表格仓库，先看数据怎么查看、怎么归拢。<br><br>① 电子表格｜Grist<br><br>Grist</p><p><img src="https://pbs.twimg.com/media/Ha2qIbAbYAEmShk.png" alt=""></p><p><a href="https://x.com/dandanetha/status/2138775457650667690">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>智能体自己决定调谁之后，企业的权限与账单就有点失控了 腾讯云 AI 网关新版的解法，是把模型网关、MCP 网关和 Agent 网关集成进一个产品，再加一个 AI 注册中心。</title>
+    <link>https://x.com/dandanetha/status/2138742994467422361</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138742994467422361</guid>
+    <pubDate>Thu, 31 Dec 2026 21:04:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>智能体自己决定调谁之后，企业的权限与账单就有点失控了<br><br>腾讯云 AI 网关新版的解法，是把模型网关、MCP 网关和 Agent 网关集成进一个产品，再加一个 AI 注册中心。</p><p><img src="https://pbs.twimg.com/media/Ha2ttP7aIAAneH_.png" alt=""></p><p><a href="https://x.com/dandanetha/status/2138742994467422361">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>登录态、标签页、插件环境都在你自己浏览器里，mcp-chrome 干脆直接借来用：它是基于扩展的协议服务，把当前 Chrome 的能力暴露给对话助手。 做自动化、抓取、分析时，助手直接走你已经打开的会话，查后台、填已登录的表单、顺着现有标签继续点，比从空白浏览器重新登录现实得多…</title>
+    <link>https://x.com/dandanetha/status/2138666743564218781</link>
+    <guid isPermaLink="true">https://x.com/dandanetha/status/2138666743564218781</guid>
+    <pubDate>Thu, 31 Dec 2026 16:01:00 +0000</pubDate>
+    <dc:creator>@dandanetha</dc:creator>
+    <description><![CDATA[<p>登录态、标签页、插件环境都在你自己浏览器里，mcp-chrome 干脆直接借来用：它是基于扩展的协议服务，把当前 Chrome 的能力暴露给对话助手。<br><br>做自动化、抓取、分析时，助手直接走你已经打开的会话，查后台、填已登录的表单、顺着现有标签继续点，比从空白浏览器重新登录现实得多。人还看着自己的</p><p><a href="https://x.com/dandanetha/status/2138666743564218781">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

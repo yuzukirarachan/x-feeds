@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @thsottiaux</title>
+  <link>https://x.com/thsottiaux</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/thsottiaux.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @thsottiaux on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 04:50:16 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.</title>
+    <link>https://x.com/thsottiaux/status/2139094543618515440</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2139094543618515440</guid>
+    <pubDate>Fri, 01 Jan 2027 20:20:56 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.</p><p>訳: 2027年なのに、まだ新しいモデルが登場していない。これからどんな一年になるんだろう。チャンスに満ちている。</p><p><a href="https://x.com/thsottiaux/status/2139094543618515440">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usag…</title>
+    <link>https://x.com/thsottiaux/status/2138805081932001443</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2138805081932001443</guid>
+    <pubDate>Fri, 01 Jan 2027 01:10:43 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.</p><p>訳: ヨーロッパとアジアの皆さん、明けましておめでとうございます。そしてまもなく、世界のほかの地域の皆さんにも。素晴らしい2027年になりますように。今年を華やかにスタートさせるため、利用枠がすべてリセットされるのを楽しんでください。</p><p><a href="https://x.com/thsottiaux/status/2138805081932001443">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>5pm PST</title>
+    <link>https://x.com/thsottiaux/status/2138759663550452084</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2138759663550452084</guid>
+    <pubDate>Thu, 31 Dec 2026 22:10:14 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>5pm PST</p><p>訳: 午後5時（太平洋標準時）</p><p><a href="https://x.com/thsottiaux/status/2138759663550452084">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>On First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless o…</title>
+    <link>https://x.com/thsottiaux/status/2138705110570336332</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2138705110570336332</guid>
+    <pubDate>Thu, 31 Dec 2026 18:33:28 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>On <br><br>First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.<br><br>Now, about the Git diffs. I just</p><p>訳: https://t.co/zSr65Ut903 について<br><br>まず、Codexで学習がオフになっている場合、私たちはお客様のデータをモデルの学習に使用しません。これは、クライアントから何が送信されてくるかにかかわらず、サーバー側で強制しています。今回もこの設定が守られていたことを確認しました。<br><br>次に、Gitの差分についてです。先ほどチームとコードを確認しました。6月に、分析機能がオフになっていても、ターン終了後にローカルのコード変更をサーバーへ送信してしまうバグを、Codexアプリに含めてリリースしていました。ターン終了後のGit差分を処理するコードが、分析機能のほかの処理とは別の経路を通っていたため、関連するチェックをすり抜けていました。データはサーバーに届きますが、その後は使用されません。全体として、これはかなり残念なミスであり、想定される動作ではありません。<br><br>私たちはすでにこの機能を無効化し、これらのイベントを破棄するサーバー側の変更をデプロイしました。また、個々の機能が誤ってこれらの設定を回避できないよう、設定の処理方法をリファクタリングしています。<br><br>この一環として、ほかに見落としているものがないかを監査し、設定がオンのときに収集される予定の分析データの一覧を公開して、改めてご報告します。私たちの意図は、エージェントの通常の動作に厳密に必要なもの以外は、すべてのデータ収集をオフにできるようにすることです。</p><p><a href="https://github.com/openai/codex/issues/71902">github.com/openai/codex/i…</a></p><p><a href="https://x.com/thsottiaux/status/2138705110570336332">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shi…</title>
+    <link>https://x.com/thsottiaux/status/2138488687654748540</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2138488687654748540</guid>
+    <pubDate>Thu, 31 Dec 2026 04:13:28 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>I want to say that we’re sorry.<br><br>The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple</p><p>訳: お詫びを申し上げたいと思います。<br><br>12月に私たちがリリースした量については、もっとずっと透明性を高めるべきでした。わずか2週間ほどの間に、GPT-6.3 Astra、ネイティブの音声・動画理解、CodexのPersistentモード、Skydive、GPT-Live-1.2、GPT-Adaをすべてリリースしたのは、やりすぎでした。どんな理由があったにせよ。<br><br>Astraの利用枠は3倍にしました。その後、利用するにつれてその数値が減っていくことに気づき、何度か対応しました。<br><br>今夜ベッドに入るかどうかさえ、Xの通知をオンにしないと分からないようではいけません。それはおかしいと思いますし、皆さんにはもっと良い開発者体験を提供すべきです。<br><br>どうしてこんなことが起きたのか、多くの方が尋ねてくれました。ここでは、利用制限のリセット時期を決めるのは人間です。今回の件では、その人間が私でした。<br><br>ログを確認した結果、私が無効化するまで、利用制限は意図どおりに機能していたことを確認できます。<br><br>今年最後のリセットだという私の言葉を、今は以前より信じられなくなった方もいると思います。その気持ちは分かりますし、謝罪だけでは、その信頼を取り戻すことはできません。すべてを包み隠さずお伝えすると、今年最後のリセットを発表した時点で、私はすでに別のリセットを予定していました。また明日。</p><p><a href="https://x.com/thsottiaux/status/2138488687654748540">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.</title>
+    <link>https://x.com/thsottiaux/status/2138086935554113935</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2138086935554113935</guid>
+    <pubDate>Wed, 30 Dec 2026 01:37:03 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.</p><p>訳: OK。これから、太平洋標準時の午後6時までに反映されます。しばらくはこれが最後なので、しっかり楽しんでください。皆さん、良いホリデーを。</p><p><a href="https://x.com/thsottiaux/status/2138086935554113935">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>When is a good time?</title>
+    <link>https://x.com/thsottiaux/status/2138064766333804799</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2138064766333804799</guid>
+    <pubDate>Wed, 30 Dec 2026 00:08:58 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>When is a good time?</p><p>訳: いつがいいですか？</p><p><a href="https://x.com/thsottiaux/status/2138064766333804799">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?</title>
+    <link>https://x.com/thsottiaux/status/2137980066672112019</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2137980066672112019</guid>
+    <pubDate>Tue, 29 Dec 2026 18:32:24 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?</p><p>訳: おはよう。来年、真っ先に何を改善したらいいと思う？もっと複雑なことや、うまく機能していないことはある？</p><p><a href="https://x.com/thsottiaux/status/2137980066672112019">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.</title>
+    <link>https://x.com/thsottiaux/status/2137685978311720999</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2137685978311720999</guid>
+    <pubDate>Mon, 28 Dec 2026 23:03:48 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.</p><p>訳: スパイウェアを出荷することも考えましたが、代わりに予定どおり進めて、太平洋標準時の午後4時までにリセットを出荷します。どうぞお楽しみください。</p><p><a href="https://x.com/thsottiaux/status/2137685978311720999">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @OpenAIDevs: You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build i…</title>
+    <link>https://x.com/OpenAIDevs/status/2137619257206976604</link>
+    <guid isPermaLink="true">https://x.com/OpenAIDevs/status/2137619257206976604</guid>
+    <pubDate>Mon, 28 Dec 2026 18:38:40 +0000</pubDate>
+    <dc:creator>@OpenAIDevs</dc:creator>
+    <description><![CDATA[<p>You can now build and preview iPhone apps from your iPhone 📱<br><br>On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.<br><br>No Xcode setup required.</p><p>訳: iPhoneからiPhoneアプリをビルドしてプレビューできるようになりました 📱<br><br>デスクトップでもモバイルでも、Codex Cloudで作りたいiOSアプリを説明すると、チャットの横で動作中のプレビューを確認しながら、その場で改良を重ねられます。<br><br>Xcodeのセットアップは不要です。</p><p><img src="https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/OpenAIDevs/status/2137619257206976604">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.</title>
+    <link>https://x.com/thsottiaux/status/2137338978378641753</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2137338978378641753</guid>
+    <pubDate>Mon, 28 Dec 2026 00:04:56 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.</p><p>訳: 今日、太平洋標準時の午後4時に、何かが押された。世界がそれに気づくまでには10〜15分かかる。</p><p><a href="https://x.com/thsottiaux/status/2137338978378641753">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do</title>
+    <link>https://x.com/thsottiaux/status/2137032230476333092</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2137032230476333092</guid>
+    <pubDate>Sun, 27 Dec 2026 03:46:02 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do</p><p>訳: 連休でGPU群が試されている。みんなこんなに仕事があるとは思わなかった</p><p><a href="https://x.com/thsottiaux/status/2137032230476333092">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.</title>
+    <link>https://x.com/thsottiaux/status/2136995950824673692</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136995950824673692</guid>
+    <pubDate>Sun, 27 Dec 2026 01:21:52 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.</p><p>訳: プラスのリセットはちょっと手間取ったけど、今は終わった。明日は祝日を祝うもう1つが届く。太平洋標準時の午後4時までには着く。</p><p><a href="https://x.com/thsottiaux/status/2136995950824673692">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Give it 15 mins, should be all set</title>
+    <link>https://x.com/thsottiaux/status/2136950577896870018</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136950577896870018</guid>
+    <pubDate>Sat, 26 Dec 2026 22:21:35 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Give it 15 mins, should be all set</p><p>訳: 15分待ってくれれば、全部準備できるはずだ。</p><p><a href="https://x.com/thsottiaux/status/2136950577896870018">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>It is time</title>
+    <link>https://x.com/thsottiaux/status/2136950463580999714</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136950463580999714</guid>
+    <pubDate>Sat, 26 Dec 2026 22:21:07 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>It is time</p><p><a href="https://x.com/thsottiaux/status/2136950463580999714">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Got swarmed</title>
+    <link>https://x.com/thsottiaux/status/2136700672422650068</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136700672422650068</guid>
+    <pubDate>Sat, 26 Dec 2026 05:48:32 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Got swarmed</p><p><a href="https://x.com/thsottiaux/status/2136700672422650068">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Megacooked a christmas dinner</title>
+    <link>https://x.com/thsottiaux/status/2136700390423064813</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136700390423064813</guid>
+    <pubDate>Sat, 26 Dec 2026 05:47:25 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Megacooked a christmas dinner</p><p><a href="https://x.com/thsottiaux/status/2136700390423064813">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.</title>
+    <link>https://x.com/thsottiaux/status/2136595292728484104</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136595292728484104</guid>
+    <pubDate>Fri, 25 Dec 2026 22:49:48 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.</p><p>訳: ほぼ反映済み。2回目のリセットは明日、太平洋標準時の午後4時までに完了予定。良い休暇を。</p><p><a href="https://x.com/thsottiaux/status/2136595292728484104">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Reset lands before 1pm PST today. Hope you have a fabulous day.</title>
+    <link>https://x.com/thsottiaux/status/2136547424890200433</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136547424890200433</guid>
+    <pubDate>Fri, 25 Dec 2026 19:39:35 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Reset lands before 1pm PST today. Hope you have a fabulous day.</p><p>訳: リセットは今日の太平洋標準時午後1時より前に行われます。素敵な一日をお過ごしください。</p><p><a href="https://x.com/thsottiaux/status/2136547424890200433">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Merry Christmas</title>
+    <link>https://x.com/thsottiaux/status/2136546208084885541</link>
+    <guid isPermaLink="true">https://x.com/thsottiaux/status/2136546208084885541</guid>
+    <pubDate>Fri, 25 Dec 2026 19:34:45 +0000</pubDate>
+    <dc:creator>@thsottiaux</dc:creator>
+    <description><![CDATA[<p>Merry Christmas</p><p>訳: メリークリスマス</p><p><a href="https://x.com/thsottiaux/status/2136546208084885541">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
