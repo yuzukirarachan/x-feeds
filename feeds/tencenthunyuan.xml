@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @TencentHunyuan</title>
+  <link>https://x.com/TencentHunyuan</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/tencenthunyuan.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @TencentHunyuan on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 06:29:48 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>2026 was the year we began to rebuild Hy. Hy 2027, time to ship bigger. Happy New Year ! 🥳 👉Hy Research Blog：</title>
+    <link>https://x.com/TencentHunyuan/status/2138274143573529039</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2138274143573529039</guid>
+    <pubDate>Wed, 30 Dec 2026 14:00:57 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>2026 was the year we began to rebuild Hy.<br><br>Hy 2027, time to ship bigger.<br><br>Happy New Year !   🥳<br><br>👉Hy Research Blog：</p><p>訳: 2026年は、私たちがHyの再構築に着手した年でした。<br><br>Hy 2027、もっと大きなものを世に出そう。<br><br>明けましておめでとうございます！   🥳<br><br>👉Hy Research Blog：https://t.co/oJ33KRIBCU</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138272885227827200/img/xtgyUZLKcLSLsMr6.jpg" alt=""></p><p>[動画]</p><p><a href="https://hy.tencent.ai/research">hy.tencent.ai/research</a></p><p><a href="https://x.com/TencentHunyuan/status/2138274143573529039">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @TencentAI_News: Hy4.1 flash already has 40%+ more community builds on Hugging Face than Hy4 flash in just 5 days, across GGUF, MLX, EXL…</title>
+    <link>https://x.com/TencentAI_News/status/2137844321382727759</link>
+    <guid isPermaLink="true">https://x.com/TencentAI_News/status/2137844321382727759</guid>
+    <pubDate>Tue, 29 Dec 2026 09:33:00 +0000</pubDate>
+    <dc:creator>@TencentAI_News</dc:creator>
+    <description><![CDATA[<p>Hy4.1 flash already has 40%+ more community builds on Hugging Face than Hy4 flash in just 5 days, across GGUF, MLX, EXL3, EXLR8 and NVFP4. Big thanks for all the community enthusiasm:<br><br>1. Project Maya: 5-tier GGUF quants (XS-8GB to L) with SSD Engram and optional vision.<br><br>2.</p><p>訳: Hy4.1 flashは、GGUF、MLX、EXL3、EXLR8、NVFP4の各形式で、わずか5日でHugging Face上のコミュニティ製ビルド数がHy4 flashを40%以上も上回っています。コミュニティの皆さんの熱意に心から感謝します：<br><br>1. Project Maya: SSD Engramとオプションの視覚機能を備えた、5段階のGGUF量子化モデル（XS-8GBからLまで）。<br><br>2. Xylolabs: テキストと視覚に対応するllama.cpp用GGUFに加え、MLX、EXL3、NVFP4のビルド。<br><br>3. ISTA-DASLab: 視覚機能とDFly2.1をサポートする、非均一量子化のGSQ-RCO GGUF。<br><br>4. Sushi: SSD EngramとDFly2.1を備えた、96GB以上のMac向けネイティブApple Silicon STQビルド。<br><br>5. mlx-community: ピークRAM使用量が6GB未満でMac上で動作する、OptiQ 2ビットMLXビルド。<br><br>6. KindlingAI: 視覚機能とDFly2を備えた、Tessera向けの複数幅EXLR8-v4重み。<br><br>7. SAGE-REXL3: 5層のDFly2.1ドラフターを備えた、5.36bpwの混合精度EXL3ビルド。<br><br>8. TandemLLM: 128GBのDGX Spark 1台向けの3.56bpw EXL3ビルド（112.4GB）。<br><br>9. RadixArk: SGLangのレシピ付き、NVIDIA ModelOpt NVFP4（W4A4）量子化モデル。<br><br>10. atakans: vLLM上でデュアルDGX Sparks向けの、FP8 Engramテーブルを備えた164.9GBのNVFP4ビルド。<br><br>すべてのリンクは下のリプライにあります。もし漏れていたら、あなたのリンクもぜひ投稿してください！</p><p><img src="https://pbs.twimg.com/media/HaskLMpbcAAJFhs.jpg" alt=""></p><p><a href="https://x.com/TencentAI_News/status/2137844321382727759">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Can skills transfer to a different robot? We trained on fixed-base, dual-arm tabletop tasks. RoboCasa365 uses a mobile, single-arm kitchen …</title>
+    <link>https://x.com/TencentHunyuan/status/2137539273897422889</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2137539273897422889</guid>
+    <pubDate>Mon, 28 Dec 2026 13:20:51 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>Can skills transfer to a different robot?<br><br>We trained on fixed-base, dual-arm tabletop tasks. RoboCasa365 uses a mobile, single-arm kitchen robot we never trained on.<br><br>Hy4 → Hy4-Hypa<br>50 atomic tasks: 36% → 66%<br>50 composite tasks: 10% → 26%<br>Overall: 23% → 46%</p><p>訳: スキルは別のロボットに転移できるのか？<br><br>私たちは、固定ベースの双腕ロボットによるテーブル上のタスクで学習しました。RoboCasa365では、学習したことのない移動式の単腕キッチンロボットを使用します。<br><br>Hy4 → Hy4-Hypa<br>50の基本タスク：36% → 66%<br>50の複合タスク：10% → 26%<br>全体：23% → 46%</p><p><img src="https://pbs.twimg.com/media/HaoPB1IbkAA-NQG.jpg" alt=""></p><p><a href="https://x.com/TencentHunyuan/status/2137539273897422889">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>What if the agent can’t run code? On RoboDojo, we removed camera calibration and depth maps, then disabled code execution. Hy4-Hypa’s lead …</title>
+    <link>https://x.com/TencentHunyuan/status/2137539276317606139</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2137539276317606139</guid>
+    <pubDate>Mon, 28 Dec 2026 13:20:51 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>What if the agent can’t run code?<br><br>On RoboDojo, we removed camera calibration and depth maps, then disabled code execution. Hy4-Hypa’s lead over DeepSeek V4.1 Flash grew from 5.5 to 16.1 percentage points.<br><br>Next up: testing on real robots.</p><p>訳: エージェントがコードを実行できない場合はどうなる？<br><br>RoboDojoでは、カメラのキャリブレーションと深度マップを取り除き、その後コードの実行を無効にしました。Hy4-HypaのDeepSeek V4.1 Flashに対するリードは、5.5パーセントポイントから16.1パーセントポイントに広がりました。<br><br>次は、実機のロボットでテストします。</p><p><img src="https://pbs.twimg.com/media/HaoPIlZbwAAqULR.jpg" alt=""></p><p><a href="https://x.com/TencentHunyuan/status/2137539276317606139">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meet Hypa: scaling digital agents into the physical world. 🤖 34.0→64.7% on RoboDojo-Sim &amp;amp; RoboTwin 2.0; 23→46% on an unseen robot. 🛠️ R…</title>
+    <link>https://x.com/TencentHunyuan/status/2137539261385826754</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2137539261385826754</guid>
+    <pubDate>Mon, 28 Dec 2026 13:20:48 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>Meet Hypa: scaling digital agents into the physical world.<br><br>🤖 34.0→64.7% on RoboDojo-Sim &amp;amp; RoboTwin 2.0; 23→46% on an unseen robot.<br>🛠️ Reuse coding agent harness + 5 robot tools.<br>🌍 Let coding agents build simulation environments at scale.<br><br>👉</p><p>訳: Hypaをご紹介：デジタルエージェントを物理世界へとスケールさせる。<br><br>🤖 RoboDojo-SimとRoboTwin 2.0で34.0→64.7%；未知のロボットで23→46%。<br>🛠️ コーディングエージェントのハーネスと5つのロボットツールを再利用。<br>🌍 コーディングエージェントにシミュレーション環境を大規模に構築させる。<br><br>👉 https://t.co/xEwqCzxiui</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137536569896730624/img/VcDo0JvOaIVdVHx6.jpg" alt=""></p><p>[動画]</p><p><a href="https://hy.tencent.com/research/hypa">hy.tencent.com/research/hypa</a></p><p><a href="https://x.com/TencentHunyuan/status/2137539261385826754">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @beingsalluu: i thought HY4.1 Flash was slow 💀 &amp;gt; three.js beach city simulator &amp;gt; time : 23 min &amp;gt; context: 138k / 983k &amp;gt; cach…</title>
+    <link>https://x.com/beingsalluu/status/2136494885272518671</link>
+    <guid isPermaLink="true">https://x.com/beingsalluu/status/2136494885272518671</guid>
+    <pubDate>Fri, 25 Dec 2026 16:10:49 +0000</pubDate>
+    <dc:creator>@beingsalluu</dc:creator>
+    <description><![CDATA[<p>i thought HY4.1 Flash was slow 💀<br><br>&amp;gt; three.js beach city simulator <br>&amp;gt; time : 23 min <br>&amp;gt; context: 138k / 983k<br>&amp;gt; cache hit: 98.44%<br>&amp;gt; people still blocky<br>&amp;gt; 20-23 FPS on my PC<br><br>sunset ocean + night city lights look insane for a Chinese model at this price</p><p>訳: HY4.1 Flashは遅いと思ってた 💀<br><br>&amp;gt; three.jsのビーチシティシミュレーター<br>&amp;gt; 時間：23分<br>&amp;gt; コンテキスト：138k / 983k<br>&amp;gt; キャッシュヒット率：98.44%<br>&amp;gt; 人は相変わらずブロック状<br>&amp;gt; 自分のPCでは20〜23 FPS<br><br>この価格帯の中国製モデルにしては、夕暮れの海＋夜の街の明かりがヤバい</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136494375886852097/img/7EBiBb55OFqK0bWU.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/beingsalluu/status/2136494885272518671">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>This is a Christmas Eve mini-game generated with Hy4.1 flash on WorkBuddy — pretty fun.</title>
+    <link>https://x.com/TencentHunyuan/status/2136417794350838136</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136417794350838136</guid>
+    <pubDate>Fri, 25 Dec 2026 11:04:29 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>This is a Christmas Eve mini-game generated with Hy4.1 flash on WorkBuddy — pretty fun.</p><p>訳: これはWorkBuddyでHy4.1 flashを使って作ったクリスマスイブのミニゲーム。なかなか面白いよ。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136417078353797120/img/DalIm-7vEZReScHX.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TencentHunyuan/status/2136417794350838136">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A short clip or live demo is all we need. Just quote the post above and briefly tell us: · What you got done with Hy4.1 flash · What the ta…</title>
+    <link>https://x.com/TencentHunyuan/status/2136408393942511667</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136408393942511667</guid>
+    <pubDate>Fri, 25 Dec 2026 10:27:08 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>A short clip or live demo is all we need. Just quote the post above and briefly tell us:<br><br>· What you got done with Hy4.1 flash<br>· What the task or workflow was<br>· (Optional but encouraged) How it compared to your usual model on speed, cost, or quality<br><br>Already-finished work is</p><p>訳: 短い動画やライブデモがあれば十分です。上の投稿を引用して、以下を簡単に教えてください：<br><br>· Hy4.1 flashで何を達成したか<br>· どんなタスクやワークフローだったか<br>· （任意ですが、ぜひ）普段使っているモデルと比べて、速度・コスト・品質はどうだったか<br><br>すでに完成している作業でも歓迎します。この企画のためだけに新しく何かを作る必要はありません。</p><p><a href="https://x.com/TencentHunyuan/status/2136408393942511667">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🎁🎄🥳Holiday Gift: 10 Billion Hy4.1 flash Tokens for Our Favorite Demos We’ve loved seeing what you’ve already built with Hy4.1 flash. As a h…</title>
+    <link>https://x.com/TencentHunyuan/status/2136408391421694441</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136408391421694441</guid>
+    <pubDate>Fri, 25 Dec 2026 10:27:07 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>🎁🎄🥳Holiday Gift: 10 Billion Hy4.1 flash Tokens for Our Favorite Demos <br><br>We’ve loved seeing what you’ve already built with Hy4.1 flash.<br><br>As a holiday gift, we’re giving 10 billion Hy4.1 flash API tokens each to the people behind our favorite demos.  <br><br>How to enter:<br><br>Quote this</p><p>訳: 🎁🎄🥳ホリデーギフト：お気に入りのデモを作ってくれた皆さんに、Hy4.1 flashのトークンを100億個ずつプレゼント<br><br>Hy4.1 flashで皆さんがすでに何を作ってきたのか、とてもうれしく拝見しています。<br><br>ホリデーギフトとして、お気に入りのデモを作ってくれた皆さんに、Hy4.1 flash APIトークンをそれぞれ100億個プレゼントします。<br><br>応募方法：<br><br>Hy4.1 flashで何を実現したかを紹介する短いデモ（動画やライブでの実演がぴったりです）を添えて、この投稿を引用してください。<br><br>主なルール：<br><br>・1人につき1回まで<br>・2027年1月5日まで<br>・すべての応募を確認し、その後まもなくお気に入りを発表します<br><br>詳しくはスレッドをご覧ください。素敵なホリデーを — 皆さんが作ったものを見せてください。</p><p><a href="https://x.com/TencentHunyuan/status/2136408391421694441">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hy 3D 3.6 available on OpenRouter</title>
+    <link>https://x.com/TencentHunyuan/status/2136397303116337280</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136397303116337280</guid>
+    <pubDate>Fri, 25 Dec 2026 09:43:04 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>Hy 3D 3.6 available on OpenRouter</p><p>訳: OpenRouterсЂДHy 3D 3.6сЂїтѕЕућетЈ»УЃйсЂФ</p><p><a href="https://x.com/TencentHunyuan/status/2136397303116337280">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @0x_fokki: I wanted to see how far I could push a coding model with 100,000 dots. so i gave Tencent's new Hy4.1 flash a slightly unreaso…</title>
+    <link>https://x.com/0x_fokki/status/2136119843128476151</link>
+    <guid isPermaLink="true">https://x.com/0x_fokki/status/2136119843128476151</guid>
+    <pubDate>Thu, 24 Dec 2026 15:20:32 +0000</pubDate>
+    <dc:creator>@0x_fokki</dc:creator>
+    <description><![CDATA[<p>I wanted to see how far I could push a coding model with 100,000 dots.<br><br>so i gave Tencent's new Hy4.1 flash a slightly unreasonable task.<br><br>build a 3D animation in JavaScript where the same 100,000 particles turn into 5 different things.<br><br>butterfly → DNA → jellyfish → dragon →</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2136119111298035714/img/PutMh6s38UGppc6R.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/0x_fokki/status/2136119843128476151">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hy4.1 flash GGUF link：</title>
+    <link>https://x.com/TencentHunyuan/status/2136036924641189931</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136036924641189931</guid>
+    <pubDate>Thu, 24 Dec 2026 09:51:03 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>Hy4.1 flash GGUF link：</p><p><a href="https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF">huggingface.co/AngelSlim/Hy4.…</a></p><p><a href="https://x.com/TencentHunyuan/status/2136036924641189931">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>SGLang Day-0 support for Hy4.1 flash 👉</title>
+    <link>https://x.com/TencentHunyuan/status/2136013860075454701</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136013860075454701</guid>
+    <pubDate>Thu, 24 Dec 2026 08:19:24 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>SGLang Day-0 support for Hy4.1 flash 👉</p><p><a href="https://x.com/TencentHunyuan/status/2136013860075454701">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>vLLM Day 0 support for Hy4.1 flash. 🥳</title>
+    <link>https://x.com/TencentHunyuan/status/2136013556261015944</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2136013556261015944</guid>
+    <pubDate>Thu, 24 Dec 2026 08:18:11 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>vLLM Day 0 support for Hy4.1 flash. 🥳</p><p><a href="https://x.com/TencentHunyuan/status/2136013556261015944">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @ItsmeAjayKV: Maya is fast 👀 Get ready to run Hy4.1-Flash locally within few hours !</title>
+    <link>https://x.com/ItsmeAjayKV/status/2136004749011062912</link>
+    <guid isPermaLink="true">https://x.com/ItsmeAjayKV/status/2136004749011062912</guid>
+    <pubDate>Thu, 24 Dec 2026 07:43:11 +0000</pubDate>
+    <dc:creator>@ItsmeAjayKV</dc:creator>
+    <description><![CDATA[<p>Maya is fast 👀 <br><br>Get ready to run Hy4.1-Flash locally within few hours !</p><p><a href="https://x.com/ItsmeAjayKV/status/2136004749011062912">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @0xBakeer: This was the early-access model 👀 I've been running Hy4.1 Flash before launch, and it's now open source with BF16 and INT4 we…</title>
+    <link>https://x.com/0xBakeer/status/2135999476313768382</link>
+    <guid isPermaLink="true">https://x.com/0xBakeer/status/2135999476313768382</guid>
+    <pubDate>Thu, 24 Dec 2026 07:22:14 +0000</pubDate>
+    <dc:creator>@0xBakeer</dc:creator>
+    <description><![CDATA[<p>This was the early-access model 👀<br><br>I've been running Hy4.1 Flash before launch, and it's now open source with BF16 and INT4 weights on day one. Congrats to the Tencent Hunyuan team on the release.</p><p><a href="https://x.com/0xBakeer/status/2135999476313768382">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash! 👉Everyday productivity: Stronger at editing slides, working with documents, and ha…</title>
+    <link>https://x.com/TencentHunyuan/status/2135963306020180200</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2135963306020180200</guid>
+    <pubDate>Thu, 24 Dec 2026 04:58:31 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash!<br><br>👉Everyday productivity:  Stronger at editing slides, working with documents, and handling spreadsheets.<br><br>🎦Frontend generation:​  Builds better frontends from a single prompt, especially SVGs, 2D animations, and</p><p>訳: ⚡⚡⚡️Hy4.1 flashが登場！Hy4 flashから大幅に進化しました！<br><br>👉日々の生産性：スライドの編集、文書の作成・編集、スプレッドシートの操作がさらに得意に。<br><br>🎦フロントエンド生成：1つのプロンプトから、より優れたフロントエンドを構築。特にSVG、2Dアニメーション、Code2Imgで高品質。<br><br>🖥️コンピューター操作：OSWorld 2.1でタスク成功率74.9%を達成。Hy4 flashから6.8ポイント向上。<br><br>オープンウェイトを公開中。vLLMとSGLangでは公開当日からのサポートに対応。<br><br>HuggingFace: https://t.co/doj6nPVdey <br>Github:</p><p><img src="https://pbs.twimg.com/media/HaR1fbgbMAETc1Q.jpg" alt=""></p><p><a href="https://x.com/TencentHunyuan/status/2135963306020180200">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>More Details 👇</title>
+    <link>https://x.com/TencentHunyuan/status/2135300774129533137</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2135300774129533137</guid>
+    <pubDate>Tue, 22 Dec 2026 09:05:51 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>More Details 👇</p><p><img src="https://pbs.twimg.com/media/HaIcYTfboAAW1kB.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaIcY5TaEAAqCOt.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HaIcZZ5a4AA3Gqp.jpg" alt=""></p><p><a href="https://x.com/TencentHunyuan/status/2135300774129533137">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Meet Hy World 3. Turn text or images into a 3D world you can explore and edit. We generate an 8K panorama and synthesize new views. Camera-…</title>
+    <link>https://x.com/TencentHunyuan/status/2135300770920833390</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2135300770920833390</guid>
+    <pubDate>Tue, 22 Dec 2026 09:05:50 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>Meet Hy World 3. Turn text or images into a 3D world you can explore and edit.<br><br>We generate an 8K panorama and synthesize new views. Camera-indexed RoPE helps the model recognize a viewpoint it has seen before, even hundreds of frames later. A single forward pass produces an</p><p>訳: Hy World 3をご紹介します。テキストや画像から、探索・編集できる3Dワールドを生成します。<br><br>8Kのパノラマ画像を生成し、新しい視点の画像を合成します。カメラ位置に基づくRoPEにより、モデルは数百フレーム前に見た視点でも、以前に見た視点だと認識できます。1回の順伝播で、初期の3Dガウシアンシーンを生成します。その後、復元したパノラマ画像と照合してシーンを洗練し、ぼやけやゴーストを軽減します。<br><br>編集では、オブジェクトを背景から分離します。Hy3Dがそれらのオブジェクトのテクスチャ付きメッシュを生成し、コーディングエージェントが複数の視点にわたって配置を調整します。Blenderでは、部屋を作り直さずに椅子を動かせます。<br><br>Hy World 3を試してみてください：https://t.co/swscD5KGu2<br>技術レポート：</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135299868822577152/img/2TqCL3FkMZHfUBh2.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/TencentHunyuan/status/2135300770920833390">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Hy4 holding its own on NL2Repo-Pro — solid results among Chinese models, especially the +12.1 jump on 2026 repos. Specs → full libraries is…</title>
+    <link>https://x.com/TencentHunyuan/status/2134553548277047554</link>
+    <guid isPermaLink="true">https://x.com/TencentHunyuan/status/2134553548277047554</guid>
+    <pubDate>Sun, 20 Dec 2026 07:36:38 +0000</pubDate>
+    <dc:creator>@TencentHunyuan</dc:creator>
+    <description><![CDATA[<p>Hy4 holding its own on NL2Repo-Pro — solid results among Chinese models, especially the +12.1 jump on 2026 repos. Specs → full libraries is still hard.<br> Nice benchmark. 🤝</p><p><a href="https://x.com/TencentHunyuan/status/2134553548277047554">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
