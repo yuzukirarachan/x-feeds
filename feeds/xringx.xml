@@ -5,8 +5,16 @@
   <link>https://x.com/xringx</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/xringx.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @xringx on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 02 Jan 2027 07:52:43 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 08:08:57 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>RT @BloombergJapan: UAE､領空を一部閉鎖－イラン攻撃再開でドバイやアブダビ発着便に混乱</title>
+    <link>https://x.com/BloombergJapan/status/2139266721202499855</link>
+    <guid isPermaLink="true">https://x.com/BloombergJapan/status/2139266721202499855</guid>
+    <pubDate>Sat, 02 Jan 2027 07:45:06 +0000</pubDate>
+    <dc:creator>@BloombergJapan</dc:creator>
+    <description><![CDATA[<p>UAE､領空を一部閉鎖－イラン攻撃再開でドバイやアブダビ発着便に混乱</p><p><a href="https://www.bloomberg.com/jp/news/articles/2027-01-02/TR03CDT9NJLS00?taid=6b38ab02bf10a8000173b022&amp;utm_campaign=trueanthem&amp;utm_content=japan&amp;utm_medium=social&amp;utm_source=twitter">bloomberg.com/jp/news/articl…</a></p><p><a href="https://x.com/BloombergJapan/status/2139266721202499855">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @jijicom: イラン、湾岸諸国に報復攻撃 ペルシャ湾で石油タンカー接岸禁止 #時事通信 #ニュース #時事ドットコム</title>
     <link>https://x.com/jijicom/status/2139256975884165321</link>
@@ -798,14 +806,6 @@
     <pubDate>Wed, 30 Dec 2026 04:51:53 +0000</pubDate>
     <dc:creator>@xRINGx</dc:creator>
     <description><![CDATA[<p>ドル円</p><p><img src="https://pbs.twimg.com/media/HawvUm_aUAAc-CD.png" alt=""></p><p><a href="https://x.com/xRINGx/status/2138135965189509440">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>為替！なんかきてる</title>
-    <link>https://x.com/xRINGx/status/2138135799065653509</link>
-    <guid isPermaLink="true">https://x.com/xRINGx/status/2138135799065653509</guid>
-    <pubDate>Wed, 30 Dec 2026 04:51:13 +0000</pubDate>
-    <dc:creator>@xRINGx</dc:creator>
-    <description><![CDATA[<p>為替！なんかきてる</p><p><a href="https://x.com/xRINGx/status/2138135799065653509">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
