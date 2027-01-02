@@ -5,8 +5,16 @@
   <link>https://x.com/xringx</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/xringx.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @xringx on X (auto-generated RSS)</description>
-  <lastBuildDate>Sat, 02 Jan 2027 08:59:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 09:16:15 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>[動画]</title>
+    <link>https://x.com/xRINGx/status/2139288453091394000</link>
+    <guid isPermaLink="true">https://x.com/xRINGx/status/2139288453091394000</guid>
+    <pubDate>Sat, 02 Jan 2027 09:11:27 +0000</pubDate>
+    <dc:creator>@xRINGx</dc:creator>
+    <description><![CDATA[<p><img src="https://pbs.twimg.com/tweet_video_thumb/HbBHgX9bIAAnevC.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/xRINGx/status/2139288453091394000">Xで見る</a></p>]]></description>
+  </item>
   <item>
     <title>RT @takaichi_sanae: イラン情勢に関して、先刻申し上げたとおり、「情報収集・分析」の徹底及び日本関係船舶の安全確保を含む中東地域における「邦人保護」に、全力を注いでいます。 イランを含め一部の国には既に「退避勧告」が出されていますが、まもなく湾岸諸国等の周辺国…</title>
     <link>https://x.com/takaichi_sanae/status/2139282056479674662</link>
@@ -798,14 +806,6 @@
     <pubDate>Wed, 30 Dec 2026 05:03:31 +0000</pubDate>
     <dc:creator>@xRINGx</dc:creator>
     <description><![CDATA[<p>HiJOJO ↓　-17％</p><p><a href="https://x.com/xRINGx/status/2138138893249900883">Xで見る</a></p>]]></description>
-  </item>
-  <item>
-    <title>RT @rakuten_fx: ドル円、連休前に売り戻し優勢 28日レンジの半値を下回り下げ加速 #fx</title>
-    <link>https://x.com/rakuten_fx/status/2138136508469321747</link>
-    <guid isPermaLink="true">https://x.com/rakuten_fx/status/2138136508469321747</guid>
-    <pubDate>Wed, 30 Dec 2026 04:54:02 +0000</pubDate>
-    <dc:creator>@rakuten_fx</dc:creator>
-    <description><![CDATA[<p>ドル円、連休前に売り戻し優勢　28日レンジの半値を下回り下げ加速 #fx</p><p><a href="https://x.com/rakuten_fx/status/2138136508469321747">Xで見る</a></p>]]></description>
   </item>
 </channel>
 </rss>
