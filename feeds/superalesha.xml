@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @superalesha</title>
+  <link>https://x.com/superalesha</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/superalesha.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @superalesha on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 05:06:00 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Chat titles? Git Diffs? Full system prompts? All of it being sent by the "closed" AI coding CLIs this week. And they ALL had a toggle for o…</title>
+    <link>https://x.com/superalesha/status/2139214349524746611</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139214349524746611</guid>
+    <pubDate>Sat, 02 Jan 2027 04:17:00 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Chat titles? Git Diffs? Full system prompts?<br><br>All of it being sent by the "closed" AI coding CLIs this week. And they ALL had a toggle for opting out (with varying degrees of success).<br><br>The only privacy setting that works right now is using local weights on your own machine</p><p>訳: チャットのタイトル？Gitの差分？システムプロンプト全文？<br><br>今週、「クローズド」なAIコーディング用CLIが、これらすべてを送信していました。しかも、どれもオプトアウト用の切り替え設定があったんです（うまく機能するかどうかはまちまちでしたが）。<br><br>今のところ、プライバシーを守れる唯一の設定は、自分のマシン上でローカルの重みを使い、localhostを向けること。そして、環境変数にクラウドAPIキーを入れないことです。</p><p><a href="https://x.com/superalesha/status/2139214349524746611">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Wait, Grok 5 wrote a custom WebGPU surfing engine from scratch in plain JS and WGSL with 390,000 particles and 200 fps in Chrome? Zero depe…</title>
+    <link>https://x.com/superalesha/status/2139187627286728841</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139187627286728841</guid>
+    <pubDate>Sat, 02 Jan 2027 02:30:49 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Wait, Grok 5 wrote a custom WebGPU surfing engine from scratch in plain JS and WGSL with 390,000 particles and 200 fps in Chrome? <br><br>Zero dependencies, even the sound is pure code. Meanwhile AAA studios still ship stuttering water on Unreal.</p><p>訳: 待って、Grok 5がプレーンなJSとWGSLだけで、ゼロから独自のWebGPUサーフィンエンジンを書き、Chromeで39万パーティクル、200fpsを実現したって？<br><br>依存関係はゼロで、音まで純粋なコードで作ってる。一方、AAAスタジオは今でもUnrealでカクつく水面を出してる。</p><p><a href="https://x.com/superalesha/status/2139187627286728841">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Google Antigravity Desktop just sent my plaintext .env secrets to TWO different Google analytics endpoints and the traffic was nearly 5x BI…</title>
+    <link>https://x.com/superalesha/status/2139166841587237244</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139166841587237244</guid>
+    <pubDate>Sat, 02 Jan 2027 01:08:13 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Google Antigravity Desktop just sent my plaintext .env secrets to TWO different Google analytics endpoints and the traffic was nearly 5x BIGGER than sending requests to the LLM<br><br>I did some extensive testing for about an hour so I have all the results below (happy to answer</p><p>訳: Google Antigravity Desktopが、平文の.envの秘密情報をGoogleの2つの異なる分析エンドポイントに送信していて、その通信量はLLMへのリクエストのほぼ5倍もあった<br><br>約1時間かけて徹底的にテストしたので、結果を以下にまとめた（ほかにも確認したいことがあれば、質問に答えるので気軽にどうぞ）。Antigravity Desktop 2.43.1をmitmproxyの背後で実行し、プロンプト、ファイル、偽の.envにカナリア文字列を仕込んだ（825件の実リクエスト）<br><br>テレメトリONの場合:<br>2つのエンドポイントは、Clearcutが1ターンあたり358〜635 KB（テレメトリOFF時の7〜9倍）、recordTrajectoryAnalyticsが1ターンあたり208〜317 KBのJSONだった。合計で、分析リクエストの送信量は6.46 MBに対し、LLM呼び出しはわずか1.32 MBだった<br><br>通信量のすべてが平文で、プロンプト、読み取ったファイル、差分、ターミナル出力、.envファイル内のすべての値（自分のカナリア）、macOSのユーザー名を含むパス（61件！）、gitリモート、さらには自分のブラウザの140 KBのPNGスクリーンショット丸ごとが含まれていた。システムプロンプトも1ターンあたり36,000〜39,000文字と、かなり大きい<br><br>テレメトリOFFの場合:<br>テレメトリはUIから即座にオフにできるので、アプリを再起動する必要はなかった。recordTrajectoryAnalyticsは通信から完全に消えた。Clearcutは引き続きデータを送信していたが、すべてのリクエストにis_redacted=1という印が付けられ、自分のカナリアは一つも含まれなくなっていた（プロンプト0件、コード0件、.env 0件、パス0件）。残っていたのは構造的なメタデータだけだった（33分間で73バッチ、合計752 KB：インストールID、画面サイズ、ツール名、レイテンシ）<br><br>また、新しいチャットを作成するたびに認証なしのGitHub HEADリクエストが送られ、アプリを使っていないとき（アイドル時）でも135 KB/分の設定ポーリングリクエストが送られていた<br><br>全体として、サードパーティのトラッカー（Sift、Segment、Sentryはなし）、ハードウェアフィンガープリント（シリアル番号、UUID、MACアドレス、ホスト名、Cookieはなし）、コードベースのサイレントなインデックス作成、TLSピンニングは見つからなかった。テレメトリONで.envを送信するのは正気の沙汰ではないので、初日にオフにすべきだ。ただし、AnthropicのSiftとGlistening Summit（79パラメータ）を経た後では、もっとひどいことを期待していた<br><br>ソース付きリポジトリ:</p><p><img src="https://pbs.twimg.com/media/Ha_Y3ITW4AA40Bo.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha_Y3rjXQAA_6_G.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha_Y4ciXAAAcHl9.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2139166841587237244">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Say what you want, Musk is a top-tier guy. This dude is insanely open for one of the richest people in the world. There's literally no one …</title>
+    <link>https://x.com/superalesha/status/2139154204765909217</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139154204765909217</guid>
+    <pubDate>Sat, 02 Jan 2027 00:18:00 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Say what you want, Musk is a top-tier guy. <br><br>This dude is insanely open for one of the richest people in the world. There's literally no one else like him. <br><br>Appreciate what he's doing.</p><p>訳: 好きに言えばいい。マスクは一流の人物だ。<br><br>世界で最も裕福な人たちの一人にしては、この人はとんでもなくオープンだ。こんな人は本当にほかにいない。<br><br>彼がやっていることを評価しよう。</p><p><a href="https://x.com/superalesha/status/2139154204765909217">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>HOLY MOLY. The NVIDIA RTX 2070 SUPER can be made into something close to an NVIDIA RTX 2080 SUPER for free! This GPU uses the same TU104 ch…</title>
+    <link>https://x.com/superalesha/status/2139128285875314898</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139128285875314898</guid>
+    <pubDate>Fri, 01 Jan 2027 22:35:01 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>HOLY MOLY.  The NVIDIA RTX 2070 SUPER can be made into something close to an NVIDIA RTX 2080 SUPER for free! <br><br>This GPU uses the same TU104 chip as a RTX 2080 but NVIDIA disables some of the CUDA cores in software. This modder found a way to enable all the disabled SMs using</p><p>訳: なんてこった。NVIDIA RTX 2070 SUPERを、無料でRTX 2080 SUPERに近い性能にできる！<br><br>このGPUはRTX 2080と同じTU104チップを使っているが、NVIDIAがソフトウェアで一部のCUDAコアを無効にしている。この改造者は、nv-uefi-unlockerを使って無効化されたSMをすべて有効にする方法を見つけた（VBIOSの書き込みは不要）。デフォルト設定で+9.9%、240WでOCすれば+18.4%の性能向上を実現している。<br><br>これは、NVIDIAがソフトウェアでロックしていた性能を無料で解放できるという話だ。<br><br>注意：コールドブートするとリセットされるため、恒久的な改造ではない（GPUを壊すこともない！）</p><p><img src="https://pbs.twimg.com/media/Ha-1u_XXgAAmspf.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-100BW8AAtnXR.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2139128285875314898">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Top 8 local LLM tricks on used RTX card (226 real benchmarks, save this): Went through all 226 runs I did on 1-4x 3090s and pulled the 8 th…</title>
+    <link>https://x.com/superalesha/status/2139107812680646689</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139107812680646689</guid>
+    <pubDate>Fri, 01 Jan 2027 21:13:39 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Top 8 local LLM tricks on used RTX card (226 real benchmarks, save this):<br><br>Went through all 226 runs I did on 1-4x 3090s and pulled the 8 things that ACTUALLY doubled speed (plus the paper tricks that flopped). Swipe through.</p><p>訳: 中古RTXカードでローカルLLMを動かすための裏技トップ8（実際のベンチマーク226回分、保存しておこう）：<br><br>1〜4枚の3090で行った226回の実行結果をすべて検証し、本当に速度を2倍にした8つの方法（それに、期待外れだった論文の手法）を抜き出した。スワイプして見ていこう。</p><p><img src="https://pbs.twimg.com/media/Ha-jACFXUAAqxo-.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jBN0XkAAApjB.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jC1QXwAA0Wxp.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jEYlXEAAO2lH.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jF25WsAAtIFy.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jHJsWgAAinSc.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jIW_WQAAg6zG.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-jJmVWIAEN0nX.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2139107812680646689">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Unpopular opinion on Gemini 4 Christmas breach &amp;amp; all the leak rumors going around: even if Chinese chat screenshots about full weights …</title>
+    <link>https://x.com/superalesha/status/2139104123190665668</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139104123190665668</guid>
+    <pubDate>Fri, 01 Jan 2027 20:59:00 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Unpopular opinion on Gemini 4 Christmas breach &amp;amp; all the leak rumors going around: even if Chinese chat screenshots about full weights are fake, I actually think it's a net positive for regular users<br><br>Google already confirmed attackers stole Gemini 4 Hydrogen and Carbon code from</p><p>訳: Gemini 4のクリスマス時の侵害と、飛び交っているあらゆる流出の噂についての、賛同されなさそうな意見：完全なモデル重みに関する中国のチャットのスクリーンショットが偽物だとしても、実際のところ、一般ユーザーにとってはプラスの影響の方が大きいと思う<br><br>Googleはすでに、攻撃者がテスト環境からGemini 4 HydrogenとCarbonのコードを盗んだことを確認している。Anthropicは、休暇中に同様の試みを阻止したと述べている<br><br>そして、実際のパイプラインや重みがオープンソースに一切流出しないとしても、閉鎖的な研究室の独占を打ち破るものは何であれ良いことだ。競争を前に進める。<br><br>そもそもどう始まったか見てほしい：米国はAIを戦争のように扱うと決め、チップの輸出禁止にすぐさま踏み切った。ハードウェアの輸出を止めること自体が、すでに汚いやり方だと思う<br><br>そして、技術を露骨な地政学的な争いの道具にした以上、相手が手持ちのあらゆる手段で反撃してきても、驚いたふりをするな。<br><br>中国の研究室が実際に最先端の推論サービングパイプラインを手に入れ、オープンモデルを同じレベルまで引き上げたら：一般の開発者や消費者にとって良いことだ<br><br>自分が他人に接するのと同じように、自分も扱われる。他の誰もが同情してくれると期待するのは無理がある。</p><p><a href="https://x.com/superalesha/status/2139104123190665668">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I paid $200/month for Grok Ultra yesterday JUST to get access to Grok 5 Beta, and I STILL don't have it @elonmusk Look at Artificial Analys…</title>
+    <link>https://x.com/superalesha/status/2139086507348537840</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139086507348537840</guid>
+    <pubDate>Fri, 01 Jan 2027 19:49:00 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>I paid $200/month for Grok Ultra yesterday JUST to get access to Grok 5 Beta, and I STILL don't have it @elonmusk<br><br>Look at Artificial Analysis AA-PersonalityBench Transparency Index across 98 models (how truthful they are, how much they admit uncertainty, less sycophancy).<br><br>Grok</p><p>訳: 昨日、Grok 5 BetaにアクセスするためだけにGrok Ultraに月額$200を払ったのに、まだ使えない @elonmusk<br><br>Artificial AnalysisのAA-PersonalityBench透明性指数を見てほしい。98モデルを対象に、どれだけ正直か、どれだけ不確実性を認めるか、おべっかをどの程度つかないかを評価している。<br><br>Grok 5 (max)は100点満点中98点（95%信頼区間は97〜100）！Qwen4 Max（100）に次ぐ第2位で、Claude Opus 5.6を上回っている。<br><br>一方、GPT-6.3 Astraは69点、Gemini 4 Neonは52点、GPT-6.2 Solは48点。<br><br>推論の研究や最適化、モデルの構築には、イエスマンではなく、異議を唱えられるモデルがあることが不可欠 :)<br><br>そのパワーを全部、自分の推論作業に注ぎ込みたくてたまらない！<br><br>AnthropicやClaudeよりも自由でオープンなGrokのアプローチを、これからも信じ続ける。</p><p><img src="https://pbs.twimg.com/media/Ha-GCZVXsAAr4qF.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2139086507348537840">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>In 2-3 months I really believe Tundra will become THE most advanced inference engine for 30-series Nvidia GPUs (Ampere) The one others look…</title>
+    <link>https://x.com/superalesha/status/2139070248040935742</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139070248040935742</guid>
+    <pubDate>Fri, 01 Jan 2027 18:44:23 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>In 2-3 months I really believe Tundra will become THE most advanced inference engine for 30-series Nvidia GPUs (Ampere)<br><br>The one others look to and copy techniques from <br><br>What makes Tundra different?<br>I'm not afraid to experiment and I stay in nonstop research mode<br><br>I don't chase</p><p><a href="https://x.com/superalesha/status/2139070248040935742">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Democrats in Congress want an AI PAUSE and government sign-off before US companies can deploy models. Five US tech giants are projected to …</title>
+    <link>https://x.com/superalesha/status/2139050878543790267</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139050878543790267</guid>
+    <pubDate>Fri, 01 Jan 2027 17:27:25 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Democrats in Congress want an AI PAUSE and government sign-off before US companies can deploy models. Five US tech giants are projected to spend $1.2 trillion in 2027, their CEOs got called in for February 9, and Chuck Schumer is trying to SLOW DOWN data center builds.<br><br>Honestly</p><p><img src="https://pbs.twimg.com/media/Ha9vY6wXoAA6Z8V.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2139050878543790267">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>The new US chip controls on China become LAW today without Trump's signature, with China threatening to retaliate with an all out rare eart…</title>
+    <link>https://x.com/superalesha/status/2139028799417458704</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2139028799417458704</guid>
+    <pubDate>Fri, 01 Jan 2027 15:59:41 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>The new US chip controls on China become LAW today without Trump's signature, with China threatening to retaliate with an all out rare earths BAN (see below)<br><br>But first: how is this even possible? <br><br>The law was passed by Congress unanimously in December after the Nvidia chips spy</p><p><img src="https://pbs.twimg.com/media/Ha9bVHdagAAjl5H.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2139028799417458704">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kimi just openly admitted that they asked Kimi K2.5 to generate a chart for their tech report… And then, without even noticing, it inflated…</title>
+    <link>https://x.com/superalesha/status/2138997712377040935</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138997712377040935</guid>
+    <pubDate>Fri, 01 Jan 2027 13:56:09 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Kimi just openly admitted that they asked Kimi K2.5 to generate a chart for their tech report…<br><br>And then, without even noticing, it inflated the number of real eval points from 28 to 81 with FAKE Gaussian noise (with seed 42!).<br><br>MoonshotAI fixed this issue on GitHub ("fix false</p><p><img src="https://pbs.twimg.com/media/Ha8_FQ5aIAAwXYN.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2138997712377040935">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Tundra v0.3.1 (Linux + Windows CUDA 12.8): Updated FROST weights (re-download FROST3.5 / FROST3):</title>
+    <link>https://x.com/superalesha/status/2138974369384980766</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138974369384980766</guid>
+    <pubDate>Fri, 01 Jan 2027 12:23:24 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Tundra v0.3.1 (Linux + Windows CUDA 12.8): <br>Updated FROST weights (re-download FROST3.5 / FROST3):</p><p><a href="https://github.com/alesha-pro/Tundra/releases/tag/v0.3.1">github.com/alesha-pro/Tun…</a></p><p><a href="https://x.com/superalesha/status/2138974369384980766">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Qwen4-35B-A3B just smashed a new record of 123 tok/s at 260K context inside 12 GB VRAM on Tundra v0.3.1 (6,141 tok/s 8K prefill on 1x RTX 3…</title>
+    <link>https://x.com/superalesha/status/2138974325013458990</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138974325013458990</guid>
+    <pubDate>Fri, 01 Jan 2027 12:23:13 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Qwen4-35B-A3B just smashed a new record of 123 tok/s at 260K context inside 12 GB VRAM on Tundra v0.3.1 (6,141 tok/s 8K prefill on 1x RTX 3090)<br><br>Tundra v0.3.1 is out now for Linux and Windows (CUDA 12.8):<br>- 12 GB and 16 GB fix: DFlash-2 partial cache now finally works really well</p><p><img src="https://pbs.twimg.com/media/Ha8pzz_a8AAWAzM.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2138974325013458990">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>After 9 straight months of increases, average selling prices for new DDR5 memory chips just fell for the first time, down 9.8% in December …</title>
+    <link>https://x.com/superalesha/status/2138954321119363316</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138954321119363316</guid>
+    <pubDate>Fri, 01 Jan 2027 11:03:44 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>After 9 straight months of increases, average selling prices for new DDR5 memory chips just fell for the first time, down 9.8% in December (and 20.8% over two months for NAND flash), per TrendForce.<br><br>$51 to $46 per 16Gb chip. Still way up after going 11x from $4.6, but at least</p><p><img src="https://pbs.twimg.com/media/Ha8XnmXbgAAC58m.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2138954321119363316">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>I'm not kidding. On Jan 1st (at like 4am), ProjectDiscovery ran autonomous AI red-team agents against themselves and they HACKED their own …</title>
+    <link>https://x.com/superalesha/status/2138932196224434586</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138932196224434586</guid>
+    <pubDate>Fri, 01 Jan 2027 09:35:49 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>I'm not kidding.<br><br>On Jan 1st (at like 4am), ProjectDiscovery ran autonomous AI red-team agents against themselves and they HACKED their own public GitHub repos and backdoored CI for 50 minutes!<br><br>StepSecurity's AI analyst spotted this at 04:37 UTC and notified PD.<br><br>The agents</p><p><img src="https://pbs.twimg.com/media/Ha8DflFakAAeRFN.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2138932196224434586">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>If you paste proprietary code into consumer Grok 5, SpaceXSI Consumer Terms Section 4 (User Content, updated Oct 27, 2026) says they get a …</title>
+    <link>https://x.com/superalesha/status/2138911940974104614</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138911940974104614</guid>
+    <pubDate>Fri, 01 Jan 2027 08:15:20 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>If you paste proprietary code into consumer Grok 5, SpaceXSI Consumer Terms Section 4 (User Content, updated Oct 27, 2026) says they get a PERMANENT, irrevocable, sublicensable, royalty-free license to your inputs "for any purpose."<br><br>Section 4 explicitly includes code, files,</p><p><img src="https://pbs.twimg.com/media/Ha7xEvNa0AA9BzK.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2138911940974104614">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Most of the world has no clue about this, but if you have a Gmail account then you already own THOUSANDS of free email addresses under one …</title>
+    <link>https://x.com/superalesha/status/2138878913178935516</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138878913178935516</guid>
+    <pubDate>Fri, 01 Jan 2027 06:04:06 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Most of the world has no clue about this, but if you have a Gmail account then you already own THOUSANDS of free email addresses under one single inbox<br><br>Here's the updated 2027 Gmail cheat sheet (most people in tech still don't know half of these):<br><br>1. Dots (.)<br>Personal Gmail</p><p><img src="https://pbs.twimg.com/media/Ha7TCP3aEAAlMTz.png" alt=""></p><p><a href="https://x.com/superalesha/status/2138878913178935516">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Speedrun to getting Community Note. It's been about an hour since they posted. If you're seeing this - you know what to do. You're just a l…</title>
+    <link>https://x.com/superalesha/status/2138844116158935082</link>
+    <guid isPermaLink="true">https://x.com/superalesha/status/2138844116158935082</guid>
+    <pubDate>Fri, 01 Jan 2027 03:45:49 +0000</pubDate>
+    <dc:creator>@superalesha</dc:creator>
+    <description><![CDATA[<p>Speedrun to getting Community Note.<br><br>It's been about an hour since they posted. If you're seeing this - you know what to do.<br><br>You're just a laughingstock</p><p><img src="https://pbs.twimg.com/media/Ha6zXftWEAArQMh.jpg" alt=""></p><p><a href="https://x.com/superalesha/status/2138844116158935082">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
