@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @viktor_com</title>
+  <link>https://x.com/viktor_com</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/viktor_com.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @viktor_com on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 01:46:32 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Check out the product hunt listing:</title>
+    <link>https://x.com/viktor_com/status/2137534035593187522</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2137534035593187522</guid>
+    <pubDate>Mon, 28 Dec 2026 13:00:02 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Check out the product hunt listing:</p><p>訳: Product Huntの掲載ページをチェックしてみてください: https://t.co/Fy8YXFn9yS</p><p><a href="https://www.producthunt.com/products/viktor/launches/viktor-jobs">producthunt.com/products/vikto…</a></p><p><a href="https://x.com/viktor_com/status/2137534035593187522">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We got #2 product of the day on Product Hunt and it's all thanks to Viktor. @MattSwulinski gave the launch to Viktor as a job and he did ne…</title>
+    <link>https://x.com/viktor_com/status/2137534034443923624</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2137534034443923624</guid>
+    <pubDate>Mon, 28 Dec 2026 13:00:01 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>We got #2 product of the day on Product Hunt and it's all thanks to Viktor.<br><br>@MattSwulinski gave the launch to Viktor as a job and he did nearly all the work. <br><br>He drafted the listing based on the marketing brief, sent nine teammates their asks in Slack, planned the run of show</p><p>訳: Product Huntで#2のプロダクト・オブ・ザ・デイを獲得できました。すべてはViktorのおかげです。<br><br>@MattSwulinski はViktorにローンチを仕事として任せ、Viktorがほぼすべての作業をこなしました。<br><br>マーケティングの概要に基づいて掲載ページの下書きを作成し、Slackで9人のチームメンバーにそれぞれ依頼を送り、進行スケジュールを1時間単位で計画し、チームがすべてのコメントに返信できるように掲載ページを監視しました。<br><br>Mattがやる必要があったのは、いくつか承認し、Viktorの作業を確認して、公開ボタンを押すことだけでした。<br><br>詳しくはブログでどうぞ：</p><p><img src="https://pbs.twimg.com/media/HaLNdOSXUAAHKXe.jpg" alt=""></p><p><a href="https://x.com/viktor_com/status/2137534034443923624">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>How it works:</title>
+    <link>https://x.com/viktor_com/status/2135424036163223690</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135424036163223690</guid>
+    <pubDate>Tue, 22 Dec 2026 17:15:39 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>How it works:</p><p>訳: 仕組み：https://t.co/BXUa7IpPxf</p><p><a href="https://viktor.com/blog/how-to-build-a-product-feedback-loop">viktor.com/blog/how-to-bu…</a></p><p><a href="https://x.com/viktor_com/status/2135424036163223690">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Every product team has a feedback channel in Slack. At Viktor, fixes go live in under an hour. Bojan gave his to Viktor as one job. He sort…</title>
+    <link>https://x.com/viktor_com/status/2135424033944379420</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135424033944379420</guid>
+    <pubDate>Tue, 22 Dec 2026 17:15:38 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Every product team has a feedback channel in Slack. At Viktor, fixes go live in under an hour.<br><br>Bojan gave his to Viktor as one job. He sorts every request, gets bugs fixed automatically, and scopes new features for Bojan to approve.</p><p>訳: どのプロダクトチームにもSlackのフィードバック用チャンネルがあります。Viktorでは、修正が1時間以内に本番環境に反映されます。<br><br>BojanはViktorに、そのチャンネルの対応を一括で任せました。Viktorはすべてのリクエストを仕分け、バグを自動で修正し、新機能の要件を整理してBojanの承認を得ます。</p><p><img src="https://pbs.twimg.com/media/HaKM1-pWEAAPzv4.jpg" alt=""></p><p><a href="https://x.com/viktor_com/status/2135424033944379420">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Viktor with Opus 5.6 is better at avoiding compounding errors on long-running jobs. One missed check early and it can derail a great outcom…</title>
+    <link>https://x.com/viktor_com/status/2135389910794375293</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135389910794375293</guid>
+    <pubDate>Tue, 22 Dec 2026 15:00:03 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Viktor with Opus 5.6 is better at avoiding compounding errors on long-running jobs. One missed check early and it can derail a great outcome. <br><br>Minute 81 was crucial during the making of this video.</p><p>訳: Opus 5.6を使ったViktorは、長時間かかる作業でエラーが積み重なるのを防ぐのが得意です。最初のほうでチェックを一つ見落とすだけで、素晴らしい結果が台無しになることもあります。<br><br>この動画を制作していたとき、81分の時点がとても重要でした。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135197559492665344/img/hmQPbIHmw5cTJ9I9.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/viktor_com/status/2135389910794375293">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Want to recreate this video? Tell Viktor to: Make a 20-second 3D shot in Blender of a Christmas tree being modeled procedurally, rendered a…</title>
+    <link>https://x.com/viktor_com/status/2135100526807384515</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135100526807384515</guid>
+    <pubDate>Mon, 21 Dec 2026 19:50:08 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Want to recreate this video? Tell Viktor to: <br><br>Make a 20-second 3D shot in Blender of a Christmas tree being modeled procedurally, rendered as one continuous camera move.<br><br>Story: it starts from a single trunk line in a cozy dark scene; branches grow recursively; needles instance</p><p>訳: この動画を再現してみませんか？ヴィクトルに次のように伝えてください：<br><br>Blenderで、クリスマスツリーがプロシージャルにモデリングされる様子を、カメラを一度も止めずに動かし続ける20秒の3Dショットとして制作してください。<br><br>ストーリー：居心地のよい暗いシーンの中、幹を表す一本の線から始まります。枝が再帰的に伸び、その上に針葉がインスタンス化され、オーナメントとライトがツリーを彩ります。雪が降り、温かな光が広がっていき、最後はライトに照らされたツリーの美しいヒーローショットで締めくくります。このショットは約18秒から20秒まで続きます。オリジナルデザイン：シーン内のどこにもブランド、キャラクター、テキスト、ロゴ、アルコール、ボトルを入れないでください。<br><br>要件：<br><br>- すべてBlender内で構築・レンダリングしてください（プロシージャルジオメトリ、ジオメトリノード、Pythonのいずれでも構いません）。生成動画、有料の画像生成、ダウンロードしたモデルやテクスチャは使用しないでください。<br><br>- 出力：1920x1080、30fps、H.264のMP4を1本、音声なし、オーバーレイやテキストなし、ちょうど20秒で、OUT_DIR/final.mp4に出力してください。加えて、OUT_DIRにヒーローカットの静止画（PNG）を2〜3枚出力してください。<br><br>- 品質基準：ハイエンドのシネマティックなモーショングラフィックス。シネマティックな照明、モーションブラー、実際の被写界深度を使い、Blenderのデフォルトシーンに見えるような要素は一切入れないでください。レンダリング時間の許す範囲でEeveeまたはCyclesを使用してください。<br><br>できる限り印象的に仕上げてください。</p><p><a href="https://x.com/viktor_com/status/2135100526807384515">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Pick Opus 5.6 is in Viktor’s model menu to try it today. 👉</title>
+    <link>https://x.com/viktor_com/status/2135100524034916814</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135100524034916814</guid>
+    <pubDate>Mon, 21 Dec 2026 19:50:07 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Pick Opus 5.6 is in Viktor’s model menu to try it today.<br><br>👉</p><p>訳: Pick Opus 5.6がヴィクトルのモデルメニューに追加されたので、今日試してみてください。<br><br>👉  https://t.co/TfX5gg21c1</p><p><img src="https://pbs.twimg.com/media/HaFlmliWkAA42xD.jpg" alt=""></p><p><a href="https://viktor.com/">viktor.com</a></p><p><a href="https://x.com/viktor_com/status/2135100524034916814">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Claude Opus 5.6 is now live in Viktor. We gave Opus 5.6 and Opus 5.5 the same brief: build a christmas tree in Blender, starting with a sin…</title>
+    <link>https://x.com/viktor_com/status/2135100519911719021</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135100519911719021</guid>
+    <pubDate>Mon, 21 Dec 2026 19:50:06 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Claude Opus 5.6 is now live in Viktor.<br><br>We gave Opus 5.6 and Opus 5.5 the same brief: build a christmas tree in Blender, starting with a single trunk line. Each model completed one run through Viktor.<br><br>See the results for yourself.</p><p>訳: Claude Opus 5.6がViktorで利用可能になりました。<br><br>Opus 5.6とOpus 5.5に同じ課題を与えました。幹を1本の線から始めて、Blenderでクリスマスツリーを作ることです。どちらのモデルもViktorで1回ずつ実行を完了しました。<br><br>結果をぜひご自身の目で確かめてください。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2135099108075487232/img/ZT3vd6FdoNFCJ_56.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/viktor_com/status/2135100519911719021">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We gotta get this doggo a purple collar</title>
+    <link>https://x.com/viktor_com/status/2135076589264068641</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135076589264068641</guid>
+    <pubDate>Mon, 21 Dec 2026 18:15:01 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>We gotta get this doggo a purple collar</p><p><a href="https://x.com/viktor_com/status/2135076589264068641">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Marketers struggle to scale their creator campaigns because they run them on spreadsheets and Slack threads. Nazar, from the Viktor team, g…</title>
+    <link>https://x.com/viktor_com/status/2135012916328124538</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2135012916328124538</guid>
+    <pubDate>Mon, 21 Dec 2026 14:02:00 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Marketers struggle to scale their creator campaigns because they run them on spreadsheets and Slack threads.  <br><br>Nazar, from the Viktor team, gave his whole launch campaign to Viktor. He sorted 526 creator offers and booked 171 posts. In just 3 days.<br><br>He's clearly doing something</p><p><img src="https://pbs.twimg.com/media/HZ1wuxobsAARO2N.jpg" alt=""></p><p><a href="https://x.com/viktor_com/status/2135012916328124538">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Apply now 👉</title>
+    <link>https://x.com/viktor_com/status/2134261555894055092</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2134261555894055092</guid>
+    <pubDate>Sat, 19 Dec 2026 12:16:22 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Apply now 👉</p><p><a href="https://viktor.com/fellowship?src=x-extension">viktor.com/fellowship?src…</a></p><p><a href="https://x.com/viktor_com/status/2134261555894055092">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Last chance to apply for the Viktor Fellowship! 🚨 Deadline extended to Sunday 20 December, 23:59 Warsaw time. Four weeks in Warsaw, real wo…</title>
+    <link>https://x.com/viktor_com/status/2134261553608241629</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2134261553608241629</guid>
+    <pubDate>Sat, 19 Dec 2026 12:16:21 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Last chance to apply for the Viktor Fellowship! 🚨 Deadline extended to Sunday 20 December, 23:59 Warsaw time. Four weeks in Warsaw, real work on one of six teams, USD 5,000 gross plus travel and stay. Links to your work are enough!</p><p><img src="https://pbs.twimg.com/media/HZ5rktyWsAAvRDt.jpg" alt=""></p><p><a href="https://x.com/viktor_com/status/2134261553608241629">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Email, Slack, Calendar. All covered by Viktor while you're OOO this holiday season.</title>
+    <link>https://x.com/viktor_com/status/2133984703913103705</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133984703913103705</guid>
+    <pubDate>Fri, 18 Dec 2026 17:56:15 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Email, Slack, Calendar. All covered by Viktor while you're OOO this holiday season.</p><p><a href="https://x.com/viktor_com/status/2133984703913103705">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AGI will save us from ourselves</title>
+    <link>https://x.com/viktor_com/status/2133982847803543675</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133982847803543675</guid>
+    <pubDate>Fri, 18 Dec 2026 17:48:53 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>AGI will save us from ourselves</p><p><a href="https://x.com/viktor_com/status/2133982847803543675">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Every marketer knows that shipping a new set of ads is a ton of tedious work. New creative, resizing, exporting, loading, and tracking. Tha…</title>
+    <link>https://x.com/viktor_com/status/2133653536093143421</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133653536093143421</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:19 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Every marketer knows that shipping a new set of ads is a ton of tedious work.<br><br>New creative, resizing, exporting, loading, and tracking.<br><br>That’s why Kate, on the Viktor team, gave her latest batch to Viktor. He did everything to get 13 ads ready to run.<br><br>Read all about it below.</p><p><img src="https://pbs.twimg.com/media/HZxClY6XQAApumM.jpg" alt=""></p><p><a href="https://x.com/viktor_com/status/2133653536093143421">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Read the detailed instructional guide here:</title>
+    <link>https://x.com/viktor_com/status/2133653538546848018</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133653538546848018</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:19 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>Read the detailed instructional guide here:</p><p><a href="https://viktor.com/blog/how-to-launch-meta-ads-with-ai">viktor.com/blog/how-to-la…</a></p><p><a href="https://x.com/viktor_com/status/2133653538546848018">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>💡 @searchbrat dropping some serious knowledge about how to run a marketing team with an ai employee</title>
+    <link>https://x.com/viktor_com/status/2133231059290734941</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133231059290734941</guid>
+    <pubDate>Wed, 16 Dec 2026 16:01:32 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>💡 @searchbrat dropping some serious knowledge about how to run a marketing team with an ai employee</p><p><a href="https://x.com/viktor_com/status/2133231059290734941">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>People hand Viktor code changes too. Checking how a change looks used to mean reading the code and picturing it. Now when Viktor changes ho…</title>
+    <link>https://x.com/viktor_com/status/2133019357521301790</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133019357521301790</guid>
+    <pubDate>Wed, 16 Dec 2026 02:00:19 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>People hand Viktor code changes too. Checking how a change looks used to mean reading the code and picturing it. Now when Viktor changes how something looks, his GitHub pull request comes with before and after screenshots. No need to ask.</p><p><img src="https://pbs.twimg.com/media/HZoBzHkXEAACDjU.jpg" alt=""></p><p><a href="https://x.com/viktor_com/status/2133019357521301790">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>And he doesn't vanish once he hands it back. When checks finish, a review lands or it gets merged, Viktor comes back to the chat. Connect G…</title>
+    <link>https://x.com/viktor_com/status/2133019360197288193</link>
+    <guid isPermaLink="true">https://x.com/viktor_com/status/2133019360197288193</guid>
+    <pubDate>Wed, 16 Dec 2026 02:00:19 +0000</pubDate>
+    <dc:creator>@viktor_com</dc:creator>
+    <description><![CDATA[<p>And he doesn't vanish once he hands it back. When checks finish, a review lands or it gets merged, Viktor comes back to the chat. Connect GitHub to get started:</p><p><img src="https://pbs.twimg.com/media/HZoBzTBX0AAhEvE.jpg" alt=""></p><p><a href="https://viktor.com/docs/what-viktor-can-do#change-code-and-open-pull-requests">viktor.com/docs/what-vikt…</a></p><p><a href="https://x.com/viktor_com/status/2133019360197288193">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

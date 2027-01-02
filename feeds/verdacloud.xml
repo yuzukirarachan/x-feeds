@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @verdacloud</title>
+  <link>https://x.com/verdacloud</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/verdacloud.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @verdacloud on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 01:48:29 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>By optimizing the full stack, from the hardware we own to the serving software, we give our customers access to frontier open-weight models…</title>
+    <link>https://x.com/verdacloud/status/2138667944930431140</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138667944930431140</guid>
+    <pubDate>Thu, 31 Dec 2026 16:05:47 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>By optimizing the full stack, from the hardware we own to the serving software, we give our customers access to frontier open-weight models reliably and securely.<br><br>Learn how we built Verda Inference with @sgl_project and Mooncake from @KVCache_AI:</p><p>訳: 自社で所有するハードウェアから推論サービス用ソフトウェアまで、スタック全体を最適化することで、お客様に最先端のオープンウェイトモデルを安定かつ安全に利用していただけます。<br><br>@sgl_project と @KVCache_AI の Mooncake を活用して、Verda Inference をどのように構築したのかをご覧ください: https://t.co/g0KmCVoMAO</p><p><a href="https://verda.com/blog/inside-verda-inference-kimi-k3-1-pro?utm_source=x&amp;utm_medium=social&amp;utm_campaign=inference&amp;utm_content=flagship_blog">verda.com/blog/inside-ve…</a></p><p><a href="https://x.com/verdacloud/status/2138667944930431140">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We thank our customers, partners, and team for an incredible year. See you in 2027!</title>
+    <link>https://x.com/verdacloud/status/2138667947505926214</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138667947505926214</guid>
+    <pubDate>Thu, 31 Dec 2026 16:05:47 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>We thank our customers, partners, and team for an incredible year.<br><br>See you in 2027!</p><p>訳: 素晴らしい一年を過ごすことができたお客様、パートナー、そしてチームの皆さんに感謝します。<br><br>2027年にまたお会いしましょう！</p><p><a href="https://x.com/verdacloud/status/2138667947505926214">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Proud to wrap up 2026 on track to become the world’s leading inference provider, born out of Europe. It’s been an incredible journey so far…</title>
+    <link>https://x.com/verdacloud/status/2138667939457081356</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138667939457081356</guid>
+    <pubDate>Thu, 31 Dec 2026 16:05:45 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Proud to wrap up 2026 on track to become the world’s leading inference provider, born out of Europe. <br><br>It’s been an incredible journey so far, including partnerships with @Kimi_Moonshot, @Zai_org and @alibaba_cloud.<br><br>Here are a few highlights 🧵</p><p>訳: 欧州発の私たちが、世界をリードする推論サービスプロバイダーへと歩みを進める2026年を締めくくれることを誇りに思います。<br><br>@Kimi_Moonshot、@Zai_org、@alibaba_cloudとの提携など、これまでの歩みは本当に素晴らしいものでした。<br><br>主なハイライトをいくつかご紹介します 🧵</p><p><img src="https://pbs.twimg.com/media/Ha4SrVFXEAAVdHd.jpg" alt=""></p><p><a href="https://x.com/verdacloud/status/2138667939457081356">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Proud to have joined the ranks of Europe’s unicorns this year. And we’re just getting started!</title>
+    <link>https://x.com/verdacloud/status/2138653229097382232</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138653229097382232</guid>
+    <pubDate>Thu, 31 Dec 2026 15:07:18 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Proud to have joined the ranks of Europe’s unicorns this year. And we’re just getting started!</p><p>訳: 今年、欧州のユニコーン企業の仲間入りを果たせたことを誇りに思います。そして、これはまだ始まりにすぎません！</p><p><a href="https://x.com/verdacloud/status/2138653229097382232">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Qwen4-Max is now on Verda Inference in Europe, through our partnership with @alibaba_cloud. Make your first call at 50% off, for a limited …</title>
+    <link>https://x.com/verdacloud/status/2138602081606893848</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138602081606893848</guid>
+    <pubDate>Thu, 31 Dec 2026 11:44:04 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Qwen4-Max is now on Verda Inference in Europe, through our partnership with @alibaba_cloud. Make your first call at 50% off, for a limited time.<br><br>Alibaba's new flagship takes complex work from brief to finished result. It reads text and images, and holds 1M tokens of context.<br><br>→</p><p>訳: Qwen4-Maxが、@alibaba_cloudとの提携を通じて、欧州のVerda Inferenceで利用可能になりました。期間限定で、初回のAPI呼び出しが50%オフになります。<br><br>アリババの新たなフラッグシップモデルは、複雑な作業を、簡単な指示から完成した成果物まで一気通貫でこなします。テキストと画像を読み取り、100万トークンのコンテキストを保持します。<br><br>→ 調査の問いをレポートに<br><br>→ データルームや提出書類をレビューに<br><br>→ 決算報告書を分析に<br><br>欧州のデータセンターから、長時間稼働するエージェント型ワークロード向けに構築されたインフラで提供します。<br><br>発表を読む：</p><p><img src="https://pbs.twimg.com/media/Ha3W5r4W8AAgiwx.jpg" alt=""></p><p><a href="https://x.com/verdacloud/status/2138602081606893848">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kimi K3.2 Flash scores above leading closed models on agent and document benchmarks, as reported by Moonshot AI. Pair it with Kimi K3.1 Pro…</title>
+    <link>https://x.com/verdacloud/status/2138217917158130031</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138217917158130031</guid>
+    <pubDate>Wed, 30 Dec 2026 10:17:32 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Kimi K3.2 Flash scores above leading closed models on agent and document benchmarks, as reported by Moonshot AI.<br><br>Pair it with Kimi K3.1 Pro through one API. Both run in Verda’s data center in Europe.<br><br>Try both on Verda Inference:</p><p>訳: Moonshot AIによると、Kimi K3.2 Flashは、エージェントおよびドキュメント関連のベンチマークで、主要なクローズドモデルを上回るスコアを記録しています。<br><br>Kimi K3.1 Proと1つのAPIで組み合わせて利用できます。どちらもVerdaの欧州データセンターで動作します。<br><br>Verda Inferenceで両方を試してみてください：<br>https://t.co/UMaREMZpLo</p><p><a href="https://console.verda.com/signin?utm_source=x&amp;utm_medium=social&amp;utm_campaign=kimi-k3-2-flash&amp;utm_content=verda-thread-day-0">console.verda.com/signin?utm_sou…</a></p><p><a href="https://x.com/verdacloud/status/2138217917158130031">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Kimi K3.2 Flash from @MoonshotAI is live on Verda Inference from day 0. On a closed model, your agents’ routine steps cost as much as the h…</title>
+    <link>https://x.com/verdacloud/status/2138217914440491263</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2138217914440491263</guid>
+    <pubDate>Wed, 30 Dec 2026 10:17:31 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Kimi K3.2 Flash from @MoonshotAI is live on Verda Inference from day 0.<br><br>On a closed model, your agents’ routine steps cost as much as the hardest ones. Run them on K3.2 Flash instead, at 85% to 97% less per token.<br><br>Launch offer: 5% off.<br><br>Learn more:</p><p>訳: @MoonshotAI の Kimi K3.2 Flash が、Verda Inference で初日から利用可能になりました。<br><br>クローズドモデルでは、エージェントの定型的な処理にも、最も難しい処理と同じだけのコストがかかります。代わりに K3.2 Flash を使えば、トークンあたりのコストを85%〜97%削減できます。<br><br>ローンチ特典：5%オフ。<br><br>詳細はこちら：<br><br>https://t.co/w2dDocGYpu</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138217584931618816/img/xGdpAwrA85kzvVcJ.jpg" alt=""></p><p>[動画]</p><p><a href="https://verda.com/blog/kimi-k3-2-flash?utm_source=x&amp;utm_medium=social&amp;utm_campaign=kimi-k3-2-flash&amp;utm_content=verda-post-day-0">verda.com/blog/kimi-k3-2…</a></p><p><a href="https://x.com/verdacloud/status/2138217914440491263">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Built on @sgl_project and Mooncake from @KVCache_AI, with our fixes sent back upstream. Kimi K3.1 Pro is live on Verda Inference, with a di…</title>
+    <link>https://x.com/verdacloud/status/2136406803650953723</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2136406803650953723</guid>
+    <pubDate>Fri, 25 Dec 2026 10:20:49 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Built on @sgl_project and Mooncake from @KVCache_AI, with our fixes sent back upstream.<br><br>Kimi K3.1 Pro is live on Verda Inference, with a discount for a limited time: $1.90 input, $0.19 cached input and $9.50 output per 1M tokens.<br><br>Try it:</p><p>訳: @sgl_project と @KVCache_AI の Mooncake をベースに構築し、当社の修正は上流プロジェクトにも反映済みです。<br><br>Kimi K3.1 Pro が Verda Inference で利用可能になりました。期間限定で割引価格を提供中です。100万トークンあたり、入力 $1.90、キャッシュ済み入力 $0.19、出力 $9.50。<br><br>お試しください: https://t.co/nUDZezrmYF</p><p><a href="https://verda.com/models/kimi-k3-1-pro?utm_source=x&amp;utm_medium=social&amp;utm_campaign=inference&amp;utm_content=flagship_blog">verda.com/models/kimi-k3…</a></p><p><a href="https://x.com/verdacloud/status/2136406803650953723">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We also run reading the prompt and writing the answer on separate servers, so one huge prompt doesn't hold up everyone else. Together, it l…</title>
+    <link>https://x.com/verdacloud/status/2136406801042010569</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2136406801042010569</guid>
+    <pubDate>Fri, 25 Dec 2026 10:20:48 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>We also run reading the prompt and writing the answer on separate servers, so one huge prompt doesn't hold up everyone else.<br><br>Together, it lets us run 16x more agent sessions per GPU than our first deployment.<br><br>How we built each part, and what we learned doing it:</p><p>訳: プロンプトの読み込みと回答の生成も別々のサーバーで処理しているので、巨大なプロンプトが他のすべての処理を遅らせることはありません。<br><br>これらを組み合わせることで、最初のデプロイ時と比べてGPUあたりのエージェントセッション数を16倍に増やせています。<br><br>各部分をどう構築したか、そしてその過程で何を学んだか：https://t.co/ct6iD6PQKt</p><p><a href="https://x.com/verdacloud/status/2136406801042010569">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A London AI lab, an open NVIDIA model and Verda data centers in Finland. Europe needs more AI capacity, and we're building it. Making sure …</title>
+    <link>https://x.com/verdacloud/status/2133983578249945097</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133983578249945097</guid>
+    <pubDate>Fri, 18 Dec 2026 17:51:47 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>A London AI lab, an open NVIDIA model and Verda data centers in Finland.<br><br>Europe needs more AI capacity, and we're building it. Making sure every GPU we run does useful work around the clock is part of that too.<br><br>Read the full story:</p><p>訳: ロンドンのAIラボ、NVIDIAのオープンモデル、そしてフィンランドのVerdaデータセンター。<br><br>欧州には、より多くのAI処理能力が必要です。私たちは、その構築に取り組んでいます。稼働するすべてのGPUが24時間体制で有用な処理を担えるようにすることも、その一環です。<br><br>詳しい記事はこちら：https://t.co/uUZ21oNb2c</p><p><a href="https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/">siliconangle.com/2026/12/16/bri…</a></p><p><a href="https://x.com/verdacloud/status/2133983578249945097">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>So what does this mean if you're pretraining on Verda? You don't have to wait for a reserved block of identical nodes to get started. With …</title>
+    <link>https://x.com/verdacloud/status/2133983576014131443</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133983576014131443</guid>
+    <pubDate>Fri, 18 Dec 2026 17:51:46 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>So what does this mean if you're pretraining on Verda?<br><br>You don't have to wait for a reserved block of identical nodes to get started. With fault-tolerant training, you can run on spot today, mix anything from NVIDIA RTX PRO™ 6000 Blackwell Server Edition to NVIDIA HGX™ B300,</p><p><a href="https://x.com/verdacloud/status/2133983576014131443">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A 30B model, pretrained entirely on Verda spot GPUs. @MacrocosmosAI trained @nvidia Nemotron 3 Nano on spare capacity across our two Finnis…</title>
+    <link>https://x.com/verdacloud/status/2133983569047334957</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133983569047334957</guid>
+    <pubDate>Fri, 18 Dec 2026 17:51:45 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>A 30B model, pretrained entirely on Verda spot GPUs.<br><br>@MacrocosmosAI trained @nvidia Nemotron 3 Nano on spare capacity across our two Finnish data centers. No reserved cluster, just GPUs that would otherwise have been idle.<br><br>Here's what our spot capacity made possible 🧵</p><p><img src="https://pbs.twimg.com/media/HZ1uPBpXoAAUFAJ.jpg" alt=""></p><p><a href="https://x.com/verdacloud/status/2133983569047334957">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>During validation, NVSentinel cordoned an Xid 79 node in under 9 seconds and the restarted VM was Ready in about 8 minutes. PR:</title>
+    <link>https://x.com/verdacloud/status/2133866166821216380</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133866166821216380</guid>
+    <pubDate>Fri, 18 Dec 2026 10:05:14 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>During validation, NVSentinel cordoned an Xid 79 node in under 9 seconds and the restarted VM was Ready in about 8 minutes.<br><br>PR:</p><p><a href="https://github.com/NVIDIA/NVSentinel/pull/2717">github.com/NVIDIA/NVSenti…</a></p><p><a href="https://x.com/verdacloud/status/2133866166821216380">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>@nvidia’s open-source NVSentinel can now restart faulty GPU nodes on Verda, starting with v1.36.0. When a GPU fault needs a restart, it sto…</title>
+    <link>https://x.com/verdacloud/status/2133866162576384449</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133866162576384449</guid>
+    <pubDate>Fri, 18 Dec 2026 10:05:13 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>@nvidia’s open-source NVSentinel can now restart faulty GPU nodes on Verda, starting with v1.36.0.<br><br>When a GPU fault needs a restart, it stops and boots the VM via the Verda Cloud API, then waits until the node is Ready.<br><br>Thanks to Ezgi Taştan on our team for the NVSentinel PR 🧵</p><p><a href="https://x.com/verdacloud/status/2133866162576384449">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Verda Instant Clusters on Kubernetes come with NVSentinel and repairs on by default: → Detect faults (Xid, ECC, NVLink, InfiniBand) → Cordo…</title>
+    <link>https://x.com/verdacloud/status/2133866164522569789</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133866164522569789</guid>
+    <pubDate>Fri, 18 Dec 2026 10:05:13 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Verda Instant Clusters on Kubernetes come with NVSentinel and repairs on by default:<br><br>→ Detect faults (Xid, ECC, NVLink, InfiniBand)<br>→ Cordon and drain the node<br>→ Reset the GPU or restart the node<br>→ Run a diagnostic, then return it<br><br>How it works:</p><p><a href="https://verda.com/blog/how-verda-repairs-faulty-gpu-nodes-with-nvsentinel">verda.com/blog/how-verda…</a></p><p><a href="https://x.com/verdacloud/status/2133866164522569789">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Verda Instant Clusters on Kubernetes come with NVSentinel and repairs on by default: → Detect faults (Xid, ECC, NVLink, InfiniBand) → Cordo…</title>
+    <link>https://x.com/verdacloud/status/2133864958400123203</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133864958400123203</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:26 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Verda Instant Clusters on Kubernetes come with NVSentinel and repairs on by default:<br><br>→ Detect faults (Xid, ECC, NVLink, InfiniBand)<br>→ Cordon and drain the node<br>→ Reset the GPU or restart the node<br>→ Run a diagnostic, then return it<br><br>How it works:</p><p><a href="https://verda.com/blog/how-verda-repairs-faulty-gpu-nodes-with-nvsentinel">verda.com/blog/how-verda…</a></p><p><a href="https://x.com/verdacloud/status/2133864958400123203">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>During validation, NVSentinel cordoned an Xid 79 node in under 9 seconds and the restarted VM was Ready in about 8 minutes. Built-in safegu…</title>
+    <link>https://x.com/verdacloud/status/2133864960706990179</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133864960706990179</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:26 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>During validation, NVSentinel cordoned an Xid 79 node in under 9 seconds and the restarted VM was Ready in about 8 minutes.<br><br>Built-in safeguard: after three failed repairs, the node stays out of service and our engineers are alerted.<br><br>PR:</p><p><a href="https://github.com/NVIDIA/NVSentinel/pull/2717">github.com/NVIDIA/NVSenti…</a></p><p><a href="https://x.com/verdacloud/status/2133864960706990179">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Verda Instant Clusters on Kubernetes come with NVSentinel and repairs on by default: → Detect faults (Xid, ECC, NVLink, InfiniBand) → Cordo…</title>
+    <link>https://x.com/verdacloud/status/2133864358526521829</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133864358526521829</guid>
+    <pubDate>Fri, 18 Dec 2026 09:58:03 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>Verda Instant Clusters on Kubernetes come with NVSentinel and repairs on by default:<br><br>→ Detect faults (Xid, ECC, NVLink, InfiniBand)<br>→ Cordon and drain the node<br>→ Reset the GPU or restart the node<br>→ Run a diagnostic, then return it<br><br>How it works:</p><p><a href="https://verda.com/blog/how-verda-repairs-faulty-gpu-nodes-with-nvsentinel">verda.com/blog/how-verda…</a></p><p><a href="https://x.com/verdacloud/status/2133864358526521829">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>During validation, NVSentinel cordoned an Xid 79 node in under 9 seconds and the restarted VM was Ready in about 8 minutes. Built-in safegu…</title>
+    <link>https://x.com/verdacloud/status/2133864361265643548</link>
+    <guid isPermaLink="true">https://x.com/verdacloud/status/2133864361265643548</guid>
+    <pubDate>Fri, 18 Dec 2026 09:58:03 +0000</pubDate>
+    <dc:creator>@verdacloud</dc:creator>
+    <description><![CDATA[<p>During validation, NVSentinel cordoned an Xid 79 node in under 9 seconds and the restarted VM was Ready in about 8 minutes.<br><br>Built-in safeguard: after three failed repairs, the node stays out of service and our engineers are alerted.<br><br>PR:</p><p><a href="https://github.com/NVIDIA/NVSentinel/pull/2717">github.com/NVIDIA/NVSenti…</a></p><p><a href="https://x.com/verdacloud/status/2133864361265643548">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @recursive_si</title>
+  <link>https://x.com/recursive_si</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/recursive_si.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @recursive_si on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 01:47:31 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>Flint 1.1 is out. Reliable tool calling. Better performance across a broad range of harnesses and improved quantization without loss. Thank…</title>
+    <link>https://x.com/Recursive_SI/status/2128179077949579309</link>
+    <guid isPermaLink="true">https://x.com/Recursive_SI/status/2128179077949579309</guid>
+    <pubDate>Wed, 02 Dec 2026 17:26:46 +0000</pubDate>
+    <dc:creator>@Recursive_SI</dc:creator>
+    <description><![CDATA[<p>Flint 1.1 is out.<br><br>Reliable tool calling. Better performance across a broad range of harnesses and improved quantization without loss. Thank you for the feedback!<br><br>Open weights. Available today on Hugging Face and through our partners.</p><p>訳: Flint 1.1がリリースされました。<br><br>ツール呼び出しの信頼性が向上。幅広いハーネスでパフォーマンスが改善し、精度を損なうことなく量子化も改善しました。フィードバックをありがとうございます！<br><br>重みは公開されています。本日よりHugging Faceおよびパートナー経由で利用可能です。</p><p><a href="https://x.com/Recursive_SI/status/2128179077949579309">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @cong_ml: The noise speedrun is an awesome benchmark for backprop-free LLM training: get to 3.5 val loss ASAP. We had fun pointing the E…</title>
+    <link>https://x.com/cong_ml/status/2125252787235901885</link>
+    <guid isPermaLink="true">https://x.com/cong_ml/status/2125252787235901885</guid>
+    <pubDate>Tue, 24 Nov 2026 15:38:44 +0000</pubDate>
+    <dc:creator>@cong_ml</dc:creator>
+    <description><![CDATA[<p>The noise speedrun is an awesome benchmark for backprop-free LLM training: get to 3.5 val loss ASAP.<br><br>We had fun pointing the Eureka Machine at it, and we set a new record under 10 seconds: 9.85 s, from &amp;gt;14s, see GIF for the discoveries!<br><br>New record:</p><p>訳: ノイズ・スピードランは、バックプロパゲーションを使わないLLM学習の素晴らしいベンチマークです。検証損失をできるだけ早く3.5まで下げましょう。<br><br>私たちはEureka Machineをこれに向けて試すのが楽しく、10秒未満の新記録を樹立しました。14秒超から9.85秒へ。発見の様子はGIFをご覧ください！<br><br>新記録：https://t.co/zoWOiad76b</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HX5qB0lXoAAOYiD.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/qlabs-eng/noise">github.com/qlabs-eng/noise</a></p><p><a href="https://x.com/cong_ml/status/2125252787235901885">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @RichardSocher: "I used Flint to build a bunch of programs and found it to be both fast and very capable. In my experience, models of th…</title>
+    <link>https://x.com/RichardSocher/status/2112997407671910554</link>
+    <guid isPermaLink="true">https://x.com/RichardSocher/status/2112997407671910554</guid>
+    <pubDate>Wed, 21 Oct 2026 20:00:14 +0000</pubDate>
+    <dc:creator>@RichardSocher</dc:creator>
+    <description><![CDATA[<p>"I used Flint to build a bunch of programs and found it to be both fast and very capable. In my experience, models of this size can be annoyingly error-prone or slow compared to Claude or Codex, but Flint nailed my coding requests every time." — @willknight, @WIRED</p><p>訳: 「私はFlintを使ってたくさんのプログラムを構築し、それが速くて非常に優れていることがわかりました。私の経験では、このサイズのモデルはClaudeやCodexと比べて、うんざりするほどエラーが出やすいか遅いものですが、Flintは私のコーディングのリクエストを毎回完璧にこなしました。」 — @willknight, @WIRED <br><br>https://t.co/EvXe313QfJ</p><p><a href="https://x.com/RichardSocher/status/2112997407671910554">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>"I used Flint to build a bunch of programs and found it to be both fast and very capable. In my experience, models of this size can be anno…</title>
+    <link>https://x.com/Recursive_SI/status/2112980448456405485</link>
+    <guid isPermaLink="true">https://x.com/Recursive_SI/status/2112980448456405485</guid>
+    <pubDate>Wed, 21 Oct 2026 18:52:50 +0000</pubDate>
+    <dc:creator>@Recursive_SI</dc:creator>
+    <description><![CDATA[<p>"I used Flint to build a bunch of programs and found it to be both fast and very capable. In my experience, models of this size can be annoyingly error-prone or slow compared to Claude or Codex, but Flint nailed my coding requests every time," writes @willknight.</p><p>訳: 「私はFlintを使ってたくさんのプログラムを構築し、それが速くて非常に優れていることがわかりました。私の経験では、このサイズのモデルはClaudeやCodexと比べて、煩わしいほどエラーが出やすいか遅いものですが、Flintは私のコーディングの要望を毎回完璧にこなしました」と@willknightは書いています。</p><p><a href="https://x.com/Recursive_SI/status/2112980448456405485">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @NVIDIARTXSpark: Congrats @Recursive_SI on launching Flint 40B MoE trained on NVIDIA GB300 NVL72! 🙌 The open weight model was built with…</title>
+    <link>https://x.com/NVIDIARTXSpark/status/2112963691469787433</link>
+    <guid isPermaLink="true">https://x.com/NVIDIARTXSpark/status/2112963691469787433</guid>
+    <pubDate>Wed, 21 Oct 2026 17:46:15 +0000</pubDate>
+    <dc:creator>@NVIDIARTXSpark</dc:creator>
+    <description><![CDATA[<p>Congrats @Recursive_SI on launching Flint 40B MoE trained on NVIDIA GB300 NVL72! 🙌 <br> <br>The open weight model was built with Eureka Machine, their automated AI research system that proposes ideas, tests them, and learns what to try next, all in under 4 months.  <br> <br>Run the model</p><p>訳: @Recursive_SI が NVIDIA GB300 NVL72 で訓練された Flint 40B MoE をローンチしたおめでとう！ 🙌 <br> <br>オープンウェイトモデルは、Eureka Machine を使って構築されました。これは彼らの自動化された AI リサーチシステムで、アイデアを提案し、テストし、次に何を試すべきかを学び、すべて4ヶ月以内に完了しています。  <br> <br>RTX Spark、DGX Spark、RTX PRO 6000 Blackwell でローカル実行してください。NVFP4 チェックポイントは @huggingface にあります:  https://t.co/brURociBX1</p><p><a href="https://x.com/NVIDIARTXSpark/status/2112963691469787433">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @josh_tobin_: A fun small win for automated research: We found and helped fix some edge cases that could affect inference performance in…</title>
+    <link>https://x.com/josh_tobin_/status/2093107857793462678</link>
+    <guid isPermaLink="true">https://x.com/josh_tobin_/status/2093107857793462678</guid>
+    <pubDate>Thu, 27 Aug 2026 22:46:16 +0000</pubDate>
+    <dc:creator>@josh_tobin_</dc:creator>
+    <description><![CDATA[<p>A fun small win for automated research:<br><br>We found and helped fix some edge cases that could affect inference performance in vLLM and SGLang.<br><br>In our last blog post, we described a reward hacking judge we developed for performance optimization tasks.<br><br>While applying the judge to</p><p>訳: 自動研究のための楽しい小さな勝利：<br><br>私たちは、vLLMとSGLangで推論性能に影響を与える可能性のあるいくつかのエッジケースを見つけ、修正を手助けしました。<br><br>前回のブログ投稿では、パフォーマンス最適化タスクのために開発した報酬ハッキング判別器について説明しました。<br><br>この判別器を新しい自動研究作業に適用している際、FlashInfer（vLLMとSGLangを支えるライブラリ）のいくつかのカーネルが、マスク付き注意のセンチネルとしてハードコードされた-50,000という値を、QKの有効な値がそれよりも小さくなる可能性があるにもかかわらず、使用していることが判明しました。<br><br>このような数値的に誤っているが静かに失敗するコーナーケースは、見つけたり修正したりするのに膨大な頭痛の種を引き起こすことがあります。例えば、フラッシュアテンションをめぐる歴史的な議論（https://t.co/WtoQH97rYM）などです。<br><br>AIの優れたユースケースです。<br>https://t.co/aiTEQn8hR3</p><p><a href="https://x.com/josh_tobin_/status/2093107857793462678">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/Recursive_SI/status/2064980090702962699</link>
+    <guid isPermaLink="true">https://x.com/Recursive_SI/status/2064980090702962699</guid>
+    <pubDate>Thu, 11 Jun 2026 07:56:33 +0000</pubDate>
+    <dc:creator>@Recursive_SI</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/Recursive_SI/status/2064980090702962699">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @KanishkaNarayan: It was such a privilege to join cofounders, @_rockt and Alexey Dosovitskiy, and a phenomenal team to celebrate @Recurs…</title>
+    <link>https://x.com/KanishkaNarayan/status/2055268272623243358</link>
+    <guid isPermaLink="true">https://x.com/KanishkaNarayan/status/2055268272623243358</guid>
+    <pubDate>Fri, 15 May 2026 12:45:15 +0000</pubDate>
+    <dc:creator>@KanishkaNarayan</dc:creator>
+    <description><![CDATA[<p>It was such a privilege to join cofounders, @_rockt and Alexey Dosovitskiy, and a phenomenal team to celebrate @Recursive_SI’s launch and $650m raise last night. <br><br>I have been struck by Tim’s exceptional ambition, experience and humility in the last few months. I am delighted he</p><p>訳: 昨夜、共同創業者である @_rockt と Alexey Dosovitskiy、そして素晴らしいチームに加わって、@Recursive_SI のローンチと6億5,000万ドルの資金調達を祝うことができて、本当に光栄でした。<br><br>この数ヶ月で、Tim の卓越した野心、経験、そして謙虚さに心を打たれました。彼とチームがまさにここイギリス 🇬🇧 で AI の最前線を押し進めてくれるのが、とても嬉しく思います。</p><p><img src="https://pbs.twimg.com/media/HIXHmWsXcAEaDsV.jpg" alt=""></p><p><a href="https://x.com/KanishkaNarayan/status/2055268272623243358">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>[投稿]</title>
+    <link>https://x.com/Recursive_SI/status/2054490801972166898</link>
+    <guid isPermaLink="true">https://x.com/Recursive_SI/status/2054490801972166898</guid>
+    <pubDate>Wed, 13 May 2026 09:15:52 +0000</pubDate>
+    <dc:creator>@Recursive_SI</dc:creator>
+    <description><![CDATA[<p><a href="https://x.com/Recursive_SI/status/2054490801972166898">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>X: @ineffablelabs</title>
+  <link>https://x.com/ineffablelabs</link>
+  <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/ineffablelabs.xml" rel="self" type="application/rss+xml"/>
+  <description>Posts from @ineffablelabs on X (auto-generated RSS)</description>
+  <lastBuildDate>Sat, 02 Jan 2027 01:47:17 +0000</lastBuildDate>
+  <language>ja</language>
+  <item>
+    <title>RT @heather_gorham_: superlearners need a serious playground. huge thanks to the @nvidia and @googlecloud teams for building ours. we have …</title>
+    <link>https://x.com/heather_gorham_/status/2113563697696195031</link>
+    <guid isPermaLink="true">https://x.com/heather_gorham_/status/2113563697696195031</guid>
+    <pubDate>Fri, 23 Oct 2026 09:30:28 +0000</pubDate>
+    <dc:creator>@heather_gorham_</dc:creator>
+    <description><![CDATA[<p>superlearners need a serious playground. huge thanks to the @nvidia and @googlecloud teams for building ours. we have a few things in mind :)</p><p>訳: スーパーラーナーには、本格的な遊び場が必要です。私たちの遊び場を作ってくれた @nvidia と @googlecloud のチームに、心から感謝します。いくつか構想もあります :)</p><p><a href="https://x.com/heather_gorham_/status/2113563697696195031">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>“So that's what we're out to do; to build systems that can discover everything.” Our CEO David Silver cohosted @NVIDIAGTC pre-game show, di…</title>
+    <link>https://x.com/IneffableLabs/status/2112881271919788039</link>
+    <guid isPermaLink="true">https://x.com/IneffableLabs/status/2112881271919788039</guid>
+    <pubDate>Wed, 21 Oct 2026 12:18:45 +0000</pubDate>
+    <dc:creator>@IneffableLabs</dc:creator>
+    <description><![CDATA[<p>“So that's what we're out to do; to build systems that can discover everything.”<br><br>Our CEO David Silver cohosted @NVIDIAGTC pre-game show, discussing Ineffable's path to the discovery and the science of superintelligence -- all built on @nvidia GPU.</p><p>訳: 「それが私たちが目指すことです。すべてを発見できるシステムを構築することです。」<br><br>私たちのCEOであるDavid Silverが@NVIDIAGTCのプレゲームショーを共催し、Ineffableの発見への道のりと超知能の科学について議論しました -- すべて@nvidia GPUを基盤に構築されています。<br><br>https://t.co/Bp5reZwKMW</p><p><img src="https://pbs.twimg.com/media/HVJzJ5zXgAA76Yn.jpg" alt=""></p><p><a href="https://www.youtube.com/watch?v=PrA_ayyy22E">youtube.com/watch?v=PrA_ay…</a></p><p><a href="https://x.com/IneffableLabs/status/2112881271919788039">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>A closer look at how we think about the path to superintelligence at Ineffable. David Silver and Lasse Espeholt joined Sonya to talk about …</title>
+    <link>https://x.com/IneffableLabs/status/2110067525199269960</link>
+    <guid isPermaLink="true">https://x.com/IneffableLabs/status/2110067525199269960</guid>
+    <pubDate>Tue, 13 Oct 2026 17:57:55 +0000</pubDate>
+    <dc:creator>@IneffableLabs</dc:creator>
+    <description><![CDATA[<p>A closer look at how we think about the path to superintelligence at Ineffable.<br><br>David Silver and Lasse Espeholt joined Sonya to talk about the opportunity ahead.<br><br>Thanks for having us!</p><p>訳: Ineffable における超知能への道について、私たちがどのように考えているかの詳細な考察。<br><br>David Silver と Lasse Espeholt が Sonya に加わり、これからの機会について語りました。<br><br>お招きいただきありがとう！</p><p><a href="https://x.com/IneffableLabs/status/2110067525199269960">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @NandoDF: A wonderful article on AI.</title>
+    <link>https://x.com/NandoDF/status/2108961682349338951</link>
+    <guid isPermaLink="true">https://x.com/NandoDF/status/2108961682349338951</guid>
+    <pubDate>Sat, 10 Oct 2026 16:43:42 +0000</pubDate>
+    <dc:creator>@NandoDF</dc:creator>
+    <description><![CDATA[<p>A wonderful article on AI.</p><p>訳: AIに関する素晴らしい記事。https://t.co/b1hDkw8ZYh</p><p><a href="https://www.ft.com/content/462c303b-b96c-4262-a7ca-e9ae7e440828?syn-25a6b1a6=1">ft.com/content/462c30…</a></p><p><a href="https://x.com/NandoDF/status/2108961682349338951">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>We're building on the largest @nvidia Vera Rubin NVL72 GPU cluster on @googlecloud. This is going to be really fun :)</title>
+    <link>https://x.com/IneffableLabs/status/2066856801044246869</link>
+    <guid isPermaLink="true">https://x.com/IneffableLabs/status/2066856801044246869</guid>
+    <pubDate>Tue, 16 Jun 2026 12:13:56 +0000</pubDate>
+    <dc:creator>@IneffableLabs</dc:creator>
+    <description><![CDATA[<p>We're building on the largest @nvidia Vera Rubin NVL72 GPU cluster on @googlecloud. This is going to be really fun :)</p><p>訳: @googlecloud 上で、最大規模の @nvidia Vera Rubin NVL72 GPU クラスターを構築しています。これは本当に楽しみです :)</p><p><a href="https://x.com/IneffableLabs/status/2066856801044246869">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>NVIDIA have been phenomenal partners with us from day 0. Today, we’re sharing more on our engineering collaboration. Together, @nvidia and …</title>
+    <link>https://x.com/IneffableLabs/status/2054587091737031015</link>
+    <guid isPermaLink="true">https://x.com/IneffableLabs/status/2054587091737031015</guid>
+    <pubDate>Wed, 13 May 2026 15:38:29 +0000</pubDate>
+    <dc:creator>@IneffableLabs</dc:creator>
+    <description><![CDATA[<p>NVIDIA have been phenomenal partners with us from day 0. Today, we’re sharing more on our engineering collaboration.<br><br>Together, @nvidia  and Ineffable are developing the infrastructure required for large-scale reinforcement learning systems - systems that learn continuously from</p><p>訳: NVIDIAは、最初の日から素晴らしいパートナーであり続けてくれています。本日は、エンジニアリング分野での協業について、さらに詳しくご紹介します。<br><br>@nvidia とIneffableは共同で、大規模な強化学習システムに必要なインフラを開発しています。このシステムは、人間が作成したデータセットではなく、経験から継続的に学習します。こうしたワークロードは、計算処理、メモリ帯域幅、インターコネクト、推論サービスに対して、それぞれ異なる要件を課します。そのためには、このパラダイムに特化して設計された、新たな学習パイプライン、アーキテクチャ、アルゴリズムが必要になります。<br><br>この取り組みは、Vera Rubinプラットフォームを含む、NVIDIAの最新ハードウェア上で進めていきます。<br><br>詳しくは、こちらのブログをご覧ください：<br>https://t.co/fGyag459JK</p><p><img src="https://pbs.twimg.com/media/HINcBqtW4AA1SxD.png" alt=""></p><p><a href="https://x.com/IneffableLabs/status/2054587091737031015">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @AlexLaterre: We're hiring exceptional DevOps Engineers to join @ineffablelabs in London. If you've battled with K8s at scale (1000+ GPU…</title>
+    <link>https://x.com/AlexLaterre/status/2052036293903679605</link>
+    <guid isPermaLink="true">https://x.com/AlexLaterre/status/2052036293903679605</guid>
+    <pubDate>Wed, 06 May 2026 14:42:32 +0000</pubDate>
+    <dc:creator>@AlexLaterre</dc:creator>
+    <description><![CDATA[<p>We're hiring exceptional DevOps Engineers to join @ineffablelabs in London.<br><br>If you've battled with K8s at scale (1000+ GPUs, hardware failures, autoscaling, storage, scheduler) come build the infrastructure Superintelligence will run on.</p><p>訳: @ineffablelabs のロンドン拠点で、卓越したスキルを持つDevOpsエンジニアを募集しています。<br><br>大規模なK8s環境（GPU 1000台以上、ハードウェア障害、オートスケーリング、ストレージ、スケジューラー）との格闘経験がある方は、超知能を動かすインフラの構築に一緒に取り組みませんか。 https://t.co/YcqTYWASpR</p><p><a href="https://jobs.ashbyhq.com/ineffable/224b677d-a130-4497-90fa-95fb72aa58d7">jobs.ashbyhq.com/ineffable/224b…</a></p><p><a href="https://x.com/AlexLaterre/status/2052036293903679605">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Introducing Ineffable Intelligence. Led by David Silver, we're assembling the best engineers and researchers in the world to make first con…</title>
+    <link>https://x.com/IneffableLabs/status/2048775952876851547</link>
+    <guid isPermaLink="true">https://x.com/IneffableLabs/status/2048775952876851547</guid>
+    <pubDate>Mon, 27 Apr 2026 14:47:06 +0000</pubDate>
+    <dc:creator>@IneffableLabs</dc:creator>
+    <description><![CDATA[<p>Introducing Ineffable Intelligence. Led by David Silver, we're assembling the best engineers and researchers in the world to make first contact with superintelligence. We’ll be solving the hardest problems in AI on the way. Come join us.</p><p>訳: Ineffable Intelligenceの紹介。David Silverが率いる我々は、世界最高のエンジニアと研究者を集め、超知能との初接触を実現します。道中で、AIにおける最も難しい問題を解決します。一緒に働きに来ませんか。<br><br>https://t.co/zUuvPJGmcq</p><p><img src="https://pbs.twimg.com/media/HG62WOYboAAEUWc.png" alt=""></p><p><a href="http://ineffable.ai">ineffable.ai</a></p><p><a href="https://x.com/IneffableLabs/status/2048775952876851547">Xで見る</a></p>]]></description>
+  </item>
+</channel>
+</rss>
