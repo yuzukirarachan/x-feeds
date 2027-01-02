@@ -5,7 +5,319 @@
   <link>https://x.com/okapi_fukugyo</link>
   <atom:link href="https://yuzukirarachan.github.io/x-feeds/feeds/okapi_fukugyo.xml" rel="self" type="application/rss+xml"/>
   <description>Posts from @okapi_fukugyo on X (auto-generated RSS)</description>
-  <lastBuildDate>Fri, 25 Dec 2026 18:58:18 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 10:22:08 +0000</lastBuildDate>
   <language>ja</language>
+  <item>
+    <title>GPT-6.3 Astraを動画制作スタジオに変える10のツール。 3D世界の制作からアニメーション、GIF、動画編集まで、Codexでできることが一気に広がる👇 ① Three.js ブラウザ上に動く3D世界を作る ② GSAP 文字や画像に滑らかな動きをつける ③</title>
+    <link>https://x.com/okapi_fukugyo/status/2139305784337199344</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2139305784337199344</guid>
+    <pubDate>Sat, 02 Jan 2027 10:20:20 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraを動画制作スタジオに変える10のツール。<br><br>3D世界の制作からアニメーション、GIF、動画編集まで、Codexでできることが一気に広がる👇<br><br>① Three.js<br>ブラウザ上に動く3D世界を作る<br><br><br>② GSAP<br>文字や画像に滑らかな動きをつける<br><br><br>③</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2139305707128360960/img/86X2S6BgwsyEE7iB.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/mrdoob/three.js">github.com/mrdoob/three.js</a></p><p><a href="https://x.com/okapi_fukugyo/status/2139305784337199344">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Museで作った動画が、なんとなく「AIっぽい」 原因はだいたい動き。 イージング、カメラワーク、トランジション。 ここを直すツールを20個まとめました。 最初に入れるならこの3つ。 GSAP Skillsで動きを書いて、Motion Design Skillで心地よくして、H…</title>
+    <link>https://x.com/okapi_fukugyo/status/2139245800190607659</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2139245800190607659</guid>
+    <pubDate>Sat, 02 Jan 2027 06:21:58 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Museで作った動画が、なんとなく「AIっぽい」<br><br>原因はだいたい動き。<br>イージング、カメラワーク、トランジション。<br>ここを直すツールを20個まとめました。<br><br>最初に入れるならこの3つ。<br>GSAP Skillsで動きを書いて、Motion Design Skillで心地よくして、HyperFramesでMP4に。</p><p><a href="https://x.com/okapi_fukugyo/status/2139245800190607659">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Antigravity × 映像VFX、ぜんぶオープンソースで揃います。 API不要・サブスク不要。 動画生成、切り抜き、奥行き、3D化、カメラ逆算、ライティング、顔アニメ、スロー化、4Kアップスケール、効果音、字幕まで。 14個の無料オープンソースを、Antigravityか…</title>
+    <link>https://x.com/okapi_fukugyo/status/2139186708340166977</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2139186708340166977</guid>
+    <pubDate>Sat, 02 Jan 2027 02:27:10 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Antigravity × 映像VFX、ぜんぶオープンソースで揃います。<br><br>API不要・サブスク不要。<br><br>動画生成、切り抜き、奥行き、3D化、カメラ逆算、ライティング、顔アニメ、スロー化、4Kアップスケール、効果音、字幕まで。<br><br>14個の無料オープンソースを、Antigravityからまとめて扱える形で整理しました。<br><br>01</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2139186135884828672/img/c0HzFjPvKPBkMAtW.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/okapi_fukugyo/status/2139186708340166977">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>▼ Antigravityへのコピペ用プロンプト 「上の14個の無料オープンソースVFXリポジトリを使って、私のAntigravity用パイプライン構成を整えて。 1. まず手元のPC（GPU / Python / VRAM / ディスク空き容量）を確認して 2. 軽いものから…</title>
+    <link>https://x.com/okapi_fukugyo/status/2139186710730981813</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2139186710730981813</guid>
+    <pubDate>Sat, 02 Jan 2027 02:27:10 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>▼ Antigravityへのコピペ用プロンプト<br><br>「上の14個の無料オープンソースVFXリポジトリを使って、私のAntigravity用パイプライン構成を整えて。<br>1. まず手元のPC（GPU / Python / VRAM / ディスク空き容量）を確認して<br>2. 軽いものから安全に導入できるよう、以下の順で手順と依存関係を整理して：</p><p><a href="https://x.com/okapi_fukugyo/status/2139186710730981813">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>この12個のGitHubリポジトリで、Museが自分専用のモーションデザインスタジオになる。 動画の丸ごと生成、文字の動き、3D、シェーダー、Blender、撮った素材の編集まで👇 01 Remotion Skills → プロンプトから動画を丸ごと 02 HyperFrame…</title>
+    <link>https://x.com/okapi_fukugyo/status/2139142799350235602</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2139142799350235602</guid>
+    <pubDate>Fri, 01 Jan 2027 23:32:41 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>この12個のGitHubリポジトリで、Museが自分専用のモーションデザインスタジオになる。<br><br>動画の丸ごと生成、文字の動き、3D、シェーダー、Blender、撮った素材の編集まで👇<br><br>01 Remotion Skills → プロンプトから動画を丸ごと<br><br><br>02 HyperFrames →</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2139135612833943553/img/jGn25gBVEfEUZ7QG.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/remotion-dev/skills">github.com/remotion-dev/s…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2139142799350235602">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Grokに聞いてみた。 X収益のレートが人によって全然違う理由。 自分の場合も、インプ数は前回より増えてるのに収益は減ってる。 同じインプ数でも、認証済みインプの割合やオーディエンスの地域でだいぶ変わるみたい。（Premium比率が高く、米国・カナダ中心だとレートが上がりやすい）</title>
+    <link>https://x.com/okapi_fukugyo/status/2139126271422742602</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2139126271422742602</guid>
+    <pubDate>Fri, 01 Jan 2027 22:27:00 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Grokに聞いてみた。<br>X収益のレートが人によって全然違う理由。<br><br>自分の場合も、インプ数は前回より増えてるのに収益は減ってる。<br><br>同じインプ数でも、認証済みインプの割合やオーディエンスの地域でだいぶ変わるみたい。（Premium比率が高く、米国・カナダ中心だとレートが上がりやすい）</p><p><img src="https://pbs.twimg.com/media/Ha-u5rNakAAreST.png" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha-u8hPbEAAppWB.png" alt=""></p><p><a href="https://x.com/okapi_fukugyo/status/2139126271422742602">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI動画を一段上げたいなら、MVから盗め。 使うのは、この6サイト。 ① 名作MVを監督・年・国から探せるアーカイブ。MVだけで1,800本以上 ② 「neon dance」のように言葉で映像のカットを検索。MVは8,000本収録（MVでの絞り込みは有料プラン） ③</title>
+    <link>https://x.com/okapi_fukugyo/status/2138976661739872689</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138976661739872689</guid>
+    <pubDate>Fri, 01 Jan 2027 12:32:31 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>AI動画を一段上げたいなら、MVから盗め。<br><br>使うのは、この6サイト。<br><br>① <br>名作MVを監督・年・国から探せるアーカイブ。MVだけで1,800本以上<br><br>② <br>「neon dance」のように言葉で映像のカットを検索。MVは8,000本収録（MVでの絞り込みは有料プラン）<br><br>③</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138976450086936576/img/eOQsTmRUo0kCxwjA.jpg" alt=""></p><p>[動画]</p><p><a href="https://directorslibrary.com">directorslibrary.com</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138976661739872689">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AIのスキル、★や人気ランキングだけで選んでない？ 先月、人気スキルと同じ名前の偽物がランキング上位に。3社の安全性チェックをすり抜けたものまであった。 そこで、GitHubとでそれぞれ見るべき3つのポイントをまとめた👇 【GitHub】 ① 公開者名 / リポジトリ名</title>
+    <link>https://x.com/okapi_fukugyo/status/2138913717622591908</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138913717622591908</guid>
+    <pubDate>Fri, 01 Jan 2027 08:22:24 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>AIのスキル、★や人気ランキングだけで選んでない？<br><br>先月、人気スキルと同じ名前の偽物がランキング上位に。3社の安全性チェックをすり抜けたものまであった。<br><br>そこで、GitHubとでそれぞれ見るべき3つのポイントをまとめた👇<br><br>【GitHub】<br><br>① 公開者名 / リポジトリ名</p><p><img src="https://pbs.twimg.com/media/Ha7gk1JaIAA7QLA.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/Ha7glzTaUAAFwN6.jpg" alt=""></p><p><a href="https://skills.sh">skills.sh</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138913717622591908">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @yot451594285295: 【うち版】Museで動く動画の道具18個を平たく整理🎬 結論：全部入れない。まずRemotion Skills＋Motion Canvas＋GSAPで短い図解を1本作る。残りは絵に合わせて足す。 おかぴさんの保存版を真似した👇</title>
+    <link>https://x.com/yot451594285295/status/2138896101369590197</link>
+    <guid isPermaLink="true">https://x.com/yot451594285295/status/2138896101369590197</guid>
+    <pubDate>Fri, 01 Jan 2027 07:12:23 +0000</pubDate>
+    <dc:creator>@yot451594285295</dc:creator>
+    <description><![CDATA[<p>【うち版】Museで動く動画の道具18個を平たく整理🎬<br>結論：全部入れない。まずRemotion Skills＋Motion Canvas＋GSAPで短い図解を1本作る。残りは絵に合わせて足す。<br>おかぴさんの保存版を真似した👇</p><p><a href="https://x.com/yot451594285295/status/2138896101369590197">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>集中線ひとつで、AI画像は一気に「マンガ」になる。 ベタフラッシュ、ゴゴゴ、インパクト… Museで使えるマンガ演出を、35種類1枚にまとめました。 使い方はかんたん。 この画像を保存してMuseに渡し、 「この一覧の『ゴゴゴ』で、〈描きたいもの〉を1枚描いて」 と、演出の名前…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138891081102311509</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138891081102311509</guid>
+    <pubDate>Fri, 01 Jan 2027 06:52:27 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>集中線ひとつで、AI画像は一気に「マンガ」になる。<br><br>ベタフラッシュ、ゴゴゴ、インパクト…<br>Museで使えるマンガ演出を、35種類1枚にまとめました。<br><br>使い方はかんたん。<br>この画像を保存してMuseに渡し、<br>「この一覧の『ゴゴゴ』で、〈描きたいもの〉を1枚描いて」<br>と、演出の名前を選んで頼むだけ。</p><p><img src="https://pbs.twimg.com/media/Ha7W-0maMAAjp2P.jpg" alt=""></p><p><a href="https://x.com/okapi_fukugyo/status/2138891081102311509">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Google Antigravity にまず入れるなら、この3つ。 ・google/skills Google公式。安全に土台を強化できる鉄板。 ・microsoft/markitdown PDFやExcelをAIが即読める形に変換。 ・mermaid-js/mermaid 日…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138872920508416322</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138872920508416322</guid>
+    <pubDate>Fri, 01 Jan 2027 05:40:17 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Google Antigravity にまず入れるなら、この3つ。<br><br>・google/skills<br>Google公式。安全に土台を強化できる鉄板。<br><br>・microsoft/markitdown<br>PDFやExcelをAIが即読める形に変換。<br><br>・mermaid-js/mermaid<br>日本語からフロー図・構成図を一発生成。<br><br>迷ってる時間がもったいないので、この3つだけでOKです👇</p><p><a href="https://x.com/okapi_fukugyo/status/2138872920508416322">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>正月なので、Claude 3D Buildsに「餅つき機」を作ってもらったら、こうなった。</title>
+    <link>https://x.com/okapi_fukugyo/status/2138850613769412954</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138850613769412954</guid>
+    <pubDate>Fri, 01 Jan 2027 04:11:38 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>正月なので、Claude 3D Buildsに「餅つき機」を作ってもらったら、こうなった。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138631005322047488/img/rcH7dL_q6QRY-t9w.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/okapi_fukugyo/status/2138850613769412954">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraで動画を作りたい人は、この20選をそのままCodexに渡してみてください👇 【まずは1カット作る】 1. Anime.js 手描きみたいに、ロゴの線がスッとつながる 2. Remotion Skills 5秒の新商品紹介を「つかみ・商品・発売日」の3カ…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138830594192928831</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138830594192928831</guid>
+    <pubDate>Fri, 01 Jan 2027 02:52:05 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraで動画を作りたい人は、この20選をそのままCodexに渡してみてください👇<br><br>【まずは1カット作る】<br>1. Anime.js<br>手描きみたいに、ロゴの線がスッとつながる<br><br><br>2. Remotion Skills<br>5秒の新商品紹介を「つかみ・商品・発売日」の3カットに</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138830534096859136/img/tZ7uwseN3EwMHxdZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/juliangarnier/anime">github.com/juliangarnier/…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138830594192928831">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @marisa_hubee_jp: Antigravity、入れただけで終わってる人はこの10選が入口になりそう。 Google公式Agent Skills、UIデザインからコード生成、ブラウザで動く3Dワールドまで、作りたいものから逆算できる並びなのがいい。 全部試すよ…</title>
+    <link>https://x.com/marisa_hubee_jp/status/2138825550877843744</link>
+    <guid isPermaLink="true">https://x.com/marisa_hubee_jp/status/2138825550877843744</guid>
+    <pubDate>Fri, 01 Jan 2027 02:32:03 +0000</pubDate>
+    <dc:creator>@marisa_hubee_jp</dc:creator>
+    <description><![CDATA[<p>Antigravity、入れただけで終わってる人はこの10選が入口になりそう。<br><br>Google公式Agent Skills、UIデザインからコード生成、ブラウザで動く3Dワールドまで、作りたいものから逆算できる並びなのがいい。<br><br>全部試すより、1つ選んで小さく作る。保存しておく価値あり。</p><p><a href="https://x.com/marisa_hubee_jp/status/2138825550877843744">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Muse自身がおすすめする、アニメ動画制作ツール9選👇 【映像を作る】 ① HyperFrames HTMLからアニメや動画を作る ② Blender 背景やキャラクター、小物を3Dで作る ③ rembg 画像からキャラクターだけを切り抜く</title>
+    <link>https://x.com/okapi_fukugyo/status/2138804869217821042</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138804869217821042</guid>
+    <pubDate>Fri, 01 Jan 2027 01:09:52 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Muse自身がおすすめする、アニメ動画制作ツール9選👇<br><br>【映像を作る】<br><br>① HyperFrames<br>HTMLからアニメや動画を作る<br><br><br>② Blender<br>背景やキャラクター、小物を3Dで作る<br><br><br>③ rembg<br>画像からキャラクターだけを切り抜く</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138786130036408320/img/w9Q6GRwKmaWlJXEJ.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyp…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138804869217821042">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>あけましておめでとうございます！ 今年もAIの面白さや役立つ情報を発信していきます。 2027年もよろしくお願いします😊</title>
+    <link>https://x.com/okapi_fukugyo/status/2138796311407460801</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138796311407460801</guid>
+    <pubDate>Fri, 01 Jan 2027 00:35:52 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>あけましておめでとうございます！<br>今年もAIの面白さや役立つ情報を発信していきます。<br>2027年もよろしくお願いします😊</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/Ha6HvluboAA9rpi.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/okapi_fukugyo/status/2138796311407460801">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @imakentei: Googleが無料公開する10種のデザインスキルを、Antigravityで動かす構成を学びました。 ブランドの配色や余白を伝えるDESIGN.mdがとても参考になります。まずは指示を整えるenhance-promptから自分の案件で試してみたいで…</title>
+    <link>https://x.com/imakentei/status/2138764882581577946</link>
+    <guid isPermaLink="true">https://x.com/imakentei/status/2138764882581577946</guid>
+    <pubDate>Thu, 31 Dec 2026 22:30:58 +0000</pubDate>
+    <dc:creator>@imakentei</dc:creator>
+    <description><![CDATA[<p>Googleが無料公開する10種のデザインスキルを、Antigravityで動かす構成を学びました。<br><br>ブランドの配色や余白を伝えるDESIGN.mdがとても参考になります。まずは指示を整えるenhance-promptから自分の案件で試してみたいです。</p><p><a href="https://x.com/imakentei/status/2138764882581577946">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>みなさん、今年も一年お世話になりました。 いつもポストを見ていただいたり、 リアクションをありがとうございました🙏 Xをやめようかと思うときもありましたが、 続けたおかげでX収益化や フォロワーさん8,000人達成もできました。 AIがどこまで進化するのか予想がつかないですが、</title>
+    <link>https://x.com/okapi_fukugyo/status/2138648000436240868</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138648000436240868</guid>
+    <pubDate>Thu, 31 Dec 2026 14:46:32 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>みなさん、今年も一年お世話になりました。<br><br>いつもポストを見ていただいたり、<br>リアクションをありがとうございました🙏<br><br>Xをやめようかと思うときもありましたが、<br>続けたおかげでX収益化や<br>フォロワーさん8,000人達成もできました。<br><br>AIがどこまで進化するのか予想がつかないですが、</p><p><a href="https://x.com/okapi_fukugyo/status/2138648000436240868">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @unjeon_auto: 드디어 구글이 직접 풀어 줬음 구글이 무료로 공개한 디자인 스킬과 자료 10개를 안티그래비티에서 바로 쓰게 정리한 일본어 글임 AI 티 안 나는 페이지를 만드는 디자인 스킬, 내 브랜드 색과 글꼴을 한 장으로 넘기는 D…</title>
+    <link>https://x.com/unjeon_auto/status/2138592058063610346</link>
+    <guid isPermaLink="true">https://x.com/unjeon_auto/status/2138592058063610346</guid>
+    <pubDate>Thu, 31 Dec 2026 11:04:14 +0000</pubDate>
+    <dc:creator>@unjeon_auto</dc:creator>
+    <description><![CDATA[<p>드디어 구글이 직접 풀어 줬음<br><br>구글이 무료로 공개한 디자인 스킬과 자료 10개를 안티그래비티에서 바로 쓰게 정리한 일본어 글임<br>AI 티 안 나는 페이지를 만드는 디자인 스킬, 내 브랜드 색과 글꼴을 한 장으로 넘기는 DESIGN.md, 스크롤하면 깊이가 느껴지는 2.5D 패럴랙스 웹 스킬까지 들어 있음</p><p>訳: ついにGoogleが直接公開してくれた<br><br>Googleが無料で公開したデザインスキルと資料10個を、アンチグラビティですぐ使えるようにまとめた日本語の記事だ<br>AIっぽく見えないページを作るデザインスキル、自分のブランドカラーとフォントを1枚にまとめるDESIGN.md、スクロールすると深みが感じられる2.5Dパララックスのウェブスキルまで入っている<br><br>ウェブ、画像、動画をアンチグラビティ1つで完結させる構成なので、閲覧数が5万7千を超えた<br><br>DESIGN.mdを1枚にまとめてブランドを固定するという発想が、いちばん活用しやすそうに見える</p><p><a href="https://x.com/unjeon_auto/status/2138592058063610346">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Museでアニメーション動画を作るなら、この18個を入れておけばだいたい作れる。 全部GitHubで無料公開。 01 Remotion Skills → AIに動画を作らせる公式スキル 02 Motion Canvas → 図解アニメ 03 Motion → 画面切り替えの動き</title>
+    <link>https://x.com/okapi_fukugyo/status/2138568330608873556</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138568330608873556</guid>
+    <pubDate>Thu, 31 Dec 2026 09:29:57 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Museでアニメーション動画を作るなら、この18個を入れておけばだいたい作れる。<br><br>全部GitHubで無料公開。<br><br>01 Remotion Skills → AIに動画を作らせる公式スキル<br><br><br>02 Motion Canvas → 図解アニメ<br><br><br>03 Motion → 画面切り替えの動き</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138567210201481218/img/U2CbevJTzRoZPna1.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/remotion-dev/skills">github.com/remotion-dev/s…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138568330608873556">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @nashianADHD: アプリ作る時に必須のリポジトリ。保存推奨です！</title>
+    <link>https://x.com/nashianADHD/status/2138539836516769996</link>
+    <guid isPermaLink="true">https://x.com/nashianADHD/status/2138539836516769996</guid>
+    <pubDate>Thu, 31 Dec 2026 07:36:43 +0000</pubDate>
+    <dc:creator>@nashianADHD</dc:creator>
+    <description><![CDATA[<p>アプリ作る時に必須のリポジトリ。保存推奨です！</p><p><a href="https://x.com/nashianADHD/status/2138539836516769996">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astraで使いたいスキル、ベスト25。 サイトを作る。資料を作る。コピーを書く。SEOを診断する。コードをテストする。 使い方は、GitHubのリンクをCodexに渡して、やりたいことを伝えるだけ。 デザイン → 資料 → 集客 → 開発 → 検証 全部まとめ…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138512236914348314</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138512236914348314</guid>
+    <pubDate>Thu, 31 Dec 2026 05:47:03 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>GPT-6.3 Astraで使いたいスキル、ベスト25。<br><br>サイトを作る。資料を作る。コピーを書く。SEOを診断する。コードをテストする。<br><br>使い方は、GitHubのリンクをCodexに渡して、やりたいことを伝えるだけ。<br><br>デザイン → 資料 → 集客 → 開発 → 検証<br>全部まとめた↓<br><br>01 / デザイン・動き<br><br>1. Frontend</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138508371087282177/img/LC-c0Qji91u11zmg.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/okapi_fukugyo/status/2138512236914348314">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Antigravityに作らせたUIから、AIっぽさを消す15個。 紫のグラデーションも、どこかで見たカードも、もう出さない。 全部GitHubで無料公開↓ 01 shadcn/ui → 部品をコードごと自分のものにできるUIキット 02 Tailwind CSS → クラス名…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138470787770356020</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138470787770356020</guid>
+    <pubDate>Thu, 31 Dec 2026 03:02:21 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Antigravityに作らせたUIから、AIっぽさを消す15個。<br><br>紫のグラデーションも、どこかで見たカードも、もう出さない。<br><br>全部GitHubで無料公開↓<br><br>01 shadcn/ui → 部品をコードごと自分のものにできるUIキット<br><br><br>02 Tailwind CSS → クラス名を書くだけで見た目が美しく決まる</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138469789593133056/img/_fUeWeIhPo0zl_X4.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/shadcn-ui/ui">github.com/shadcn-ui/ui</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138470787770356020">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>モーション制作スタジオ、もう要らなくなるかもしれない。 理由は、Muse＋この12個のスキル。 アイデアを打って、スライダーを動かして、そのまま書き出す。 01 /hyperframes → HTMLを書くと、そのまま動画に（117K★） 02 /remotion-skills…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138450625394610586</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138450625394610586</guid>
+    <pubDate>Thu, 31 Dec 2026 01:42:14 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>モーション制作スタジオ、もう要らなくなるかもしれない。<br>理由は、Muse＋この12個のスキル。<br><br>アイデアを打って、スライダーを動かして、そのまま書き出す。<br><br>01 /hyperframes → HTMLを書くと、そのまま動画に（117K★）<br><br><br>02 /remotion-skills →</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138450499506696193/img/eGp1NAS6eFhC_dqZ.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyp…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138450625394610586">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @igorpontes2027: Gente, os design de aplicação estão basicamente os mesmos, sempre! Impressionante.</title>
+    <link>https://x.com/igorpontes2027/status/2138400302432731646</link>
+    <guid isPermaLink="true">https://x.com/igorpontes2027/status/2138400302432731646</guid>
+    <pubDate>Wed, 30 Dec 2026 22:22:16 +0000</pubDate>
+    <dc:creator>@igorpontes2027</dc:creator>
+    <description><![CDATA[<p>Gente, os design de aplicação estão basicamente os mesmos, sempre! Impressionante.</p><p>訳: みんな、アプリのデザインって、いつもほぼ同じなんだよね！すごい。</p><p><a href="https://x.com/igorpontes2027/status/2138400302432731646">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>「AIに詳しいなら、ローカルLLMを触って当然」 この空気感、私には普通にきついです。 Qwen4-35B-A3BやらGemma 4やら、 手元のPCで動くAIが一気に話題になっていますよね。 タイムラインを開くたびに、 ローカルLLMやハードの話題が嫌でも目に入ります。</title>
+    <link>https://x.com/okapi_fukugyo/status/2138360571934499144</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138360571934499144</guid>
+    <pubDate>Wed, 30 Dec 2026 19:44:23 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>「AIに詳しいなら、ローカルLLMを触って当然」<br><br>この空気感、私には普通にきついです。<br><br>Qwen4-35B-A3BやらGemma 4やら、<br>手元のPCで動くAIが一気に話題になっていますよね。<br><br>タイムラインを開くたびに、<br>ローカルLLMやハードの話題が嫌でも目に入ります。</p><p><a href="https://x.com/okapi_fukugyo/status/2138360571934499144">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @museaicodes: Really appreciate you discovering and sharing our Muse Skill Repository! 🙌 As the founder of @MuseAICodes, it's exciting t…</title>
+    <link>https://x.com/museaicodes/status/2138325387604271287</link>
+    <guid isPermaLink="true">https://x.com/museaicodes/status/2138325387604271287</guid>
+    <pubDate>Wed, 30 Dec 2026 17:24:35 +0000</pubDate>
+    <dc:creator>@museaicodes</dc:creator>
+    <description><![CDATA[<p>Really appreciate you discovering and sharing our Muse Skill Repository! 🙌<br><br>As the founder of @MuseAICodes, it's exciting to see the community exploring, using and sharing what we've built.<br><br>Thank you for being part of the journey! 🚀</p><p>訳: 私たちのMuse Skill Repositoryを見つけてシェアしてくれて、本当に感謝しています！ 🙌<br><br>@MuseAICodesの創設者として、コミュニティの皆さんが私たちが作ったものを試し、使って、シェアしてくれているのを見ると、わくわくします。<br><br>この旅に一緒に参加してくれてありがとう！ 🚀</p><p><a href="https://x.com/museaicodes/status/2138325387604271287">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @Haniwo_ai: AIの便利な使い方と一緒に、潜んでいるリスクも知っておかないとね。</title>
+    <link>https://x.com/Haniwo_ai/status/2138287764236058895</link>
+    <guid isPermaLink="true">https://x.com/Haniwo_ai/status/2138287764236058895</guid>
+    <pubDate>Wed, 30 Dec 2026 14:55:05 +0000</pubDate>
+    <dc:creator>@Haniwo_ai</dc:creator>
+    <description><![CDATA[<p>AIの便利な使い方と一緒に、潜んでいるリスクも知っておかないとね。</p><p><a href="https://x.com/Haniwo_ai/status/2138287764236058895">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @aChow_hz: 让 AI 给自己的产品做了条宣传片，画面挺干净，可怎么看都像一份会自己翻页的 PPT。😂 暂停一帧看看：角落挂着产品名，旁边写着“02 / 05”，标题在左，截图在右，每换一页都是淡入淡出。 模型未必不行，多半是没人教过它动效该怎么做。 おかぴ 整理…</title>
+    <link>https://x.com/aChow_hz/status/2138266592245072287</link>
+    <guid isPermaLink="true">https://x.com/aChow_hz/status/2138266592245072287</guid>
+    <pubDate>Wed, 30 Dec 2026 13:30:57 +0000</pubDate>
+    <dc:creator>@aChow_hz</dc:creator>
+    <description><![CDATA[<p>让 AI 给自己的产品做了条宣传片，画面挺干净，可怎么看都像一份会自己翻页的 PPT。😂<br><br>暂停一帧看看：角落挂着产品名，旁边写着“02 / 05”，标题在左，截图在右，每换一页都是淡入淡出。<br><br>模型未必不行，多半是没人教过它动效该怎么做。<br><br>おかぴ 整理了 20 个能给 AI</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2137713861566550016/img/_qei6IY-Yh0Xo6NT.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/aChow_hz/status/2138266592245072287">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>動画編集ソフトが使えなくても、ChatGPTで本格的な3D動画まで作れる。 GPT-6.3 Astraの動画制作に役立つ無料リポジトリ12選👇 【VIDEO｜動画制作】 01 HyperFrames：HTMLから動画を作る 02 Mediabunny：ブラウザ上で動画を生成・変…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138254537228271623</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138254537228271623</guid>
+    <pubDate>Wed, 30 Dec 2026 12:43:03 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>動画編集ソフトが使えなくても、ChatGPTで本格的な3D動画まで作れる。<br><br>GPT-6.3 Astraの動画制作に役立つ無料リポジトリ12選👇<br><br>【VIDEO｜動画制作】<br><br>01 HyperFrames：HTMLから動画を作る<br><br><br>02 Mediabunny：ブラウザ上で動画を生成・変換<br><br><br>03</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138254452771758080/img/mnJBT0zNay4Ner92.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyp…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138254537228271623">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @muse_karin: 動画作りたいけど 編集で手が止まる人めっちゃいる GSAPとかRemotionとか Museに足せる道具20個まとまってる 年末の休みで1本作るなら まずここから入れるのが早い</title>
+    <link>https://x.com/muse_karin/status/2138237663748792731</link>
+    <guid isPermaLink="true">https://x.com/muse_karin/status/2138237663748792731</guid>
+    <pubDate>Wed, 30 Dec 2026 11:36:00 +0000</pubDate>
+    <dc:creator>@muse_karin</dc:creator>
+    <description><![CDATA[<p>動画作りたいけど<br>編集で手が止まる人めっちゃいる<br><br>GSAPとかRemotionとか<br>Museに足せる道具20個まとまってる<br><br>年末の休みで1本作るなら<br>まずここから入れるのが早い</p><p><a href="https://x.com/muse_karin/status/2138237663748792731">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>AI時代のサイバー攻撃。プロンプトインジェクション、ディープフェイク詐欺、ランサムウェア…。 名前は聞くのに、説明できない。 正直、自分もそうでした。 【AIまわりを狙う攻撃】 ・プロンプトインジェクション：文章に隠した命令でAIを操る</title>
+    <link>https://x.com/okapi_fukugyo/status/2138226822391443745</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138226822391443745</guid>
+    <pubDate>Wed, 30 Dec 2026 10:52:55 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>AI時代のサイバー攻撃。プロンプトインジェクション、ディープフェイク詐欺、ランサムウェア…。<br><br>名前は聞くのに、説明できない。<br>正直、自分もそうでした。<br><br>【AIまわりを狙う攻撃】<br>・プロンプトインジェクション：文章に隠した命令でAIを操る</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138226693257179136/img/IL--Scc85Cm_5jy8.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138226715122102272/img/bBzn5GF5qvlmYk1m.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/okapi_fukugyo/status/2138226822391443745">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>▼ Antigravityへのコピペ用プロンプト 「上の10個の公式リソースを読み込んで、私のAntigravity用デザイン＆動画制作環境を整えて。 1. 01・04・05・06・07・08 のスキルを導入候補として整理して 2. 02と03を参考に、このプロジェクト用の D…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138172953699418335</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138172953699418335</guid>
+    <pubDate>Wed, 30 Dec 2026 07:18:52 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>▼ Antigravityへのコピペ用プロンプト<br><br>「上の10個の公式リソースを読み込んで、私のAntigravity用デザイン＆動画制作環境を整えて。<br>1. 01・04・05・06・07・08 のスキルを導入候補として整理して<br>2. 02と03を参考に、このプロジェクト用の DESIGN.md を作って<br>3. 画面を作るときは</p><p><a href="https://x.com/okapi_fukugyo/status/2138172953699418335">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Antigravity × Googleのデザインキット、これは強い。 Googleが無料で公開しているデザインスキル・資料10個を、 Antigravityでそのまま使える形でまとめました。 AIっぽくないページ、ブランドに合った配色、画像、動画まで、 Antigravity…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138172951455527341</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138172951455527341</guid>
+    <pubDate>Wed, 30 Dec 2026 07:18:51 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Antigravity × Googleのデザインキット、これは強い。<br><br>Googleが無料で公開しているデザインスキル・資料10個を、<br>Antigravityでそのまま使える形でまとめました。<br><br>AIっぽくないページ、ブランドに合った配色、画像、動画まで、<br>Antigravityひとつでまとめて作れます。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138172856077086720/img/KBQjguxLuLB6hAkb.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/okapi_fukugyo/status/2138172951455527341">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>RT @mitsuki32k32k: 【実践15日目】おかぴさんの投稿を元に、今の私に必要なツールはどれか考えさせて読み込んでもらったら、GSAPとRemotionを導入してました。</title>
+    <link>https://x.com/mitsuki32k32k/status/2138133783924891996</link>
+    <guid isPermaLink="true">https://x.com/mitsuki32k32k/status/2138133783924891996</guid>
+    <pubDate>Wed, 30 Dec 2026 04:43:13 +0000</pubDate>
+    <dc:creator>@mitsuki32k32k</dc:creator>
+    <description><![CDATA[<p>【実践15日目】おかぴさんの投稿を元に、今の私に必要なツールはどれか考えさせて読み込んでもらったら、GSAPとRemotionを導入してました。</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138133734276915200/img/V3e2_dT9EtFd8bAj.jpg" alt=""></p><p>[動画]</p><p><a href="https://x.com/mitsuki32k32k/status/2138133783924891996">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>バズの正体、X公式がデータで分解してた。 X収益化やフォロワー増を狙うなら、一度は見ておきたい資料。 アルゴリズムはすぐ変わる。 でも、人がリポストする「理由」は変わらない。 旧Twitter</title>
+    <link>https://x.com/okapi_fukugyo/status/2138119174379680159</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138119174379680159</guid>
+    <pubDate>Wed, 30 Dec 2026 03:45:10 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>バズの正体、X公式がデータで分解してた。<br>X収益化やフォロワー増を狙うなら、一度は見ておきたい資料。<br><br>アルゴリズムはすぐ変わる。<br>でも、人がリポストする「理由」は変わらない。<br><br>旧Twitter</p><p><img src="https://pbs.twimg.com/media/HawfbqWaQAA5hlD.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HawfcnTbcAA0B10.jpg" alt=""></p><p><a href="https://x.com/okapi_fukugyo/status/2138119174379680159">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>原本はこちら（無料・登録不要、全168ページ） 16の熱量それぞれに、実際にバズった投稿の例も載っています。</title>
+    <link>https://x.com/okapi_fukugyo/status/2138119176653082974</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138119176653082974</guid>
+    <pubDate>Wed, 30 Dec 2026 03:45:10 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>原本はこちら（無料・登録不要、全168ページ）<br>16の熱量それぞれに、実際にバズった投稿の例も載っています。</p><p><a href="https://marketing.x.com/ja/insights/kakusan">marketing.x.com/ja/insights/ka…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138119176653082974">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>Museの力を100％引き出すGitHubリポジトリ10選： 1. Muse向けスキル集（SKILL.mdを貼るだけ） 2. AI動画エディター 3. 3Dワールド 4. コードで作る動画 5. アニメーション解説動画</title>
+    <link>https://x.com/okapi_fukugyo/status/2138078218418803118</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138078218418803118</guid>
+    <pubDate>Wed, 30 Dec 2026 01:02:25 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>Museの力を100％引き出すGitHubリポジトリ10選：<br><br>1. Muse向けスキル集（SKILL.mdを貼るだけ）<br><br><br>2. AI動画エディター<br><br><br>3. 3Dワールド<br><br><br>4. コードで作る動画<br><br><br>5. アニメーション解説動画</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2138078190254112768/img/3wDxPaIn_Uw4fxrl.jpg" alt=""></p><p>[動画]</p><p><a href="https://github.com/aicodedecode/awesome-muse-skills">github.com/aicodedecode/a…</a></p><p><a href="https://x.com/okapi_fukugyo/status/2138078218418803118">Xで見る</a></p>]]></description>
+  </item>
+  <item>
+    <title>🚨今週のAI×セキュリティニュース5選 ①Google、Geminiのコード流出 12/24〜25、従業員の認証情報を悪用され、テスト用クラウド環境に侵入された。Gemini 4 HydrogenとCarbonのコードが盗まれたが、顧客データへのアクセスはなし。 ②Claude…</title>
+    <link>https://x.com/okapi_fukugyo/status/2138062721598013799</link>
+    <guid isPermaLink="true">https://x.com/okapi_fukugyo/status/2138062721598013799</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:50 +0000</pubDate>
+    <dc:creator>@okapi_fukugyo</dc:creator>
+    <description><![CDATA[<p>🚨今週のAI×セキュリティニュース5選<br><br>①Google、Geminiのコード流出<br>12/24〜25、従業員の認証情報を悪用され、テスト用クラウド環境に侵入された。Gemini 4 HydrogenとCarbonのコードが盗まれたが、顧客データへのアクセスはなし。<br><br>②Claudeアプリの隠しモジュール削除</p><p><a href="https://x.com/okapi_fukugyo/status/2138062721598013799">Xで見る</a></p>]]></description>
+  </item>
 </channel>
 </rss>
